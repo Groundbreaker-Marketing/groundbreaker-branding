@@ -135,6 +135,7 @@
   },
   {
    "id": "water-fleas",
+   "dropped": "2026-11-29: Ashley approved it, then said she doesn't want it scheduled; removed from Ops",
    "source": "01_footage/zoom-160319-clean.mov",
    "words": "02_audio/words/160319.json",
    "keep": [
@@ -710,6 +711,7 @@
   },
   {
    "id": "yard-drainage",
+   "dropped": "2026-11-29: Ashley approved it, then said she doesn't want it scheduled; removed from Ops",
    "source": "01_footage/zoom-160319-clean.mov",
    "words": "02_audio/words/160319.json",
    "keep": [
