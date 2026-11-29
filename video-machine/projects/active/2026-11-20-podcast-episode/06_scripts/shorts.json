@@ -4,10 +4,22 @@
  "max_gap": 1.0,
  "guests": {
   "kate": {
-   "name": "Kate Carney"
+   "name": "Kate Carney",
+   "no_account": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
   },
   "church": {
-   "name": "CHURCH Onsite Wastewater Consultants"
+   "name": "CHURCH Onsite Wastewater Consultants",
+   "no_account": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
   },
   "nowra": {
    "name": "NOWRA",
