@@ -1,0 +1,162 @@
+{
+ "slug": "septic-inspection-referrals",
+ "title": "How Septic Inspections Became His Best Source of Repair Jobs",
+ "title_options": [
+  "How Septic Inspections Became His Best Source of Repair Jobs",
+  "Why Real Estate Agents Are a Septic Company's Best Referral Source",
+  "He Kept Referring Out Septic Repairs, Then Started Doing Them Himself",
+  "Gravelless Chambers in Bad Soil: A Westchester Septic Pro Weighs In",
+  "Why He Doesn't Pump the Tank During a Septic Inspection"
+ ],
+ "takes": {
+  "220042": {
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json"
+  }
+ },
+ "keep": [
+  [
+   0,
+   5879,
+   "220042"
+  ]
+ ],
+ "drop": {},
+ "fixes": {
+  "220042": {}
+ },
+ "fillers": false,
+ "lower_third": {
+  "y": 970,
+  "people": [
+   {
+    "name": "Ashley Christian",
+    "org": "Groundbreaker Marketing",
+    "at": 5.0
+   },
+   {
+    "name": "Chris Sudano",
+    "org": "Sudano Septic and Sanitation",
+    "at": 38.0
+   }
+  ]
+ },
+ "chapters": [
+  [
+   0,
+   "220042",
+   "Meet Chris Sudano of Sudano Septic and Sanitation"
+  ],
+  [
+   229,
+   "220042",
+   "From teacher and hedge fund sales to a septic business"
+  ],
+  [
+   563,
+   "220042",
+   "Why he stopped referring out septic repairs and installs"
+  ],
+  [
+   830,
+   "220042",
+   "Learning septic with no mentor, and working with health departments"
+  ],
+  [
+   1301,
+   "220042",
+   "Why Westchester's gravelless chamber rules set systems up to fail"
+  ],
+  [
+   2350,
+   "220042",
+   "How his septic inspection works, step by step"
+  ],
+  [
+   3290,
+   "220042",
+   "How to win real estate agents as a referral source"
+  ],
+  [
+   3570,
+   "220042",
+   "How inspections lead to repair and install work"
+  ],
+  [
+   4200,
+   "220042",
+   "Does social media bring in septic customers?"
+  ],
+  [
+   4880,
+   "220042",
+   "Why hiring good septic help is so hard"
+  ],
+  [
+   5510,
+   "220042",
+   "The advice he would give his younger self"
+  ]
+ ],
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "publish": {
+  "approved": false,
+  "youtube": {
+   "title": "How Septic Inspections Became His Best Source of Repair Jobs",
+   "description": "Chris Sudano owns Sudano Septic and Sanitation, a septic inspection, installation and repair company on the Connecticut and New York border. He came to septic after teaching and hedge fund sales, and he joined me to talk about building a business that started with inspections and grew into repairs and installs.\n\nIf you run a septic business, you will hear how he gets real estate agents to send him inspection work, why he does not pump the tank during an inspection, what he does when a county will not allow stone around chambers, and why he thinks social media has not brought him many customers. He also talks about how hard it is to hire good people and what he would tell his younger self.\n\nWhat we cover:\n- Meet Chris Sudano of Sudano Septic and Sanitation\n- From teacher and hedge fund sales to a septic business\n- Why he stopped referring out septic repairs and installs\n- Learning septic with no mentor, and working with health departments\n- Why Westchester's gravelless chamber rules set systems up to fail\n- How his septic inspection works, step by step\n- How to win real estate agents as a referral source\n- How inspections lead to repair and install work\n- Does social media bring in septic customers?\n- Why hiring good septic help is so hard\n- The advice he would give his younger self\n\nLinks from Chris:\n- Sudano Septic and Sanitation: https://sudanoseptic.com\n",
+   "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
+   "category": "EDUCATION",
+   "tags": [
+    "septic",
+    "septic business",
+    "septic inspection",
+    "septic inspector",
+    "real estate septic inspection",
+    "septic referrals",
+    "septic repair",
+    "septic installation",
+    "gravelless chambers",
+    "Westchester septic",
+    "septic contractor",
+    "Sudano Septic and Sanitation",
+    "Chris Sudano",
+    "The #2 Septic Podcast"
+   ]
+  },
+  "thumbnail": "07_notes/episode/thumbnail.jpg"
+ },
+ "_how": "Recipe for podcast.episode. Guest episode, Chris Sudano, owner of Sudano Septic and Sanitation (the booking says 'Sudano Septic'; sudanoseptic.com says Sudano Septic & Sanitation, LLC), Bedford NY / New Fairfield CT, recorded on Zoom 2026-12-01 (meeting 6620561605, one part, 220042, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, word 0 to 5879; no internal cuts. Ashley's track gets late-reverb suppression (02_audio/ashley-clean.wav).",
+ "thumbnail": {
+  "layout": "cutout",
+  "bg": "black",
+  "at": 1409.0,
+  "source": "01_footage/zoom-220042.mp4",
+  "lines": [
+   [
+    "SEPTIC INSPECTIONS",
+    "big"
+   ],
+   [
+    "LEAD TO",
+    "big"
+   ],
+   [
+    "REPAIR JOBS",
+    "box"
+   ]
+  ],
+  "guest": {
+   "at": 1383.0
+  },
+  "out": "07_notes/episode/thumbnail.jpg",
+  "headline_w": 440,
+  "host_restore": 0.0,
+  "host_sharpen": 25,
+  "host_natural": 0.4,
+  "host_edge_clean": true
+ }
+}
