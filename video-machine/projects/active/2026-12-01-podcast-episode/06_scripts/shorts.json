@@ -130,7 +130,43 @@
    "cover_at": 1165.7,
    "fixes": {},
    "end_pad": 0.05,
-   "cover": "07_notes/shorts/covers/real-estate-agents.jpg"
+   "cover": "07_notes/shorts/covers/real-estate-agents.jpg",
+   "metricool": {
+    "post_id": 451042448,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 451042448
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451042470
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 451042489
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/1e4bc1254a9a4cfd.mp4",
+    "scheduled": "2027-01-06T12:00:00",
+    "caption_sha": "96d9faae6bb83e94",
+    "render_sha": "6777d4ac3517a911",
+    "cover": "https://static.metricool.com/video/4530374/202612/0c7467a3181d40b4.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/3775a4b333a94e60.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "fZ9SsOmS1vQ",
+    "url": "https://youtu.be/fZ9SsOmS1vQ",
+    "scheduled": "2027-01-06T12:00:00",
+    "caption_sha": "96d9faae6bb83e94",
+    "render_sha": "6777d4ac3517a911"
+   }
   },
   {
    "id": "gravelless-chambers",
@@ -161,7 +197,31 @@
    "cover_at": 511.7,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/gravelless-chambers.jpg"
+   "cover": "07_notes/shorts/covers/gravelless-chambers.jpg",
+   "metricool": {
+    "post_id": 451042664,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451042664
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/0053d4510fc1465f.mp4",
+    "scheduled": "2027-01-06T17:00:00",
+    "caption_sha": "c9b483194323e4fc",
+    "render_sha": "1b10837e1cb2c84b",
+    "cover": "https://static.metricool.com/video/4530374/202612/b303f8e5616f47a6.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/9b7dc6c7e467431a.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "F3lippYL0-s",
+    "url": "https://youtu.be/F3lippYL0-s",
+    "scheduled": "2027-01-06T17:00:00",
+    "caption_sha": "c9b483194323e4fc",
+    "render_sha": "1b10837e1cb2c84b"
+   }
   },
   {
    "id": "conflict-of-interest",
@@ -196,7 +256,43 @@
    "cover_at": 1258.2,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/conflict-of-interest.jpg"
+   "cover": "07_notes/shorts/covers/conflict-of-interest.jpg",
+   "metricool": {
+    "post_id": 451042898,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 451042898
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451042920
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 451042942
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/84aa70fe76de4ce3.mp4",
+    "scheduled": "2027-01-07T12:00:00",
+    "caption_sha": "576ae62719d0faeb",
+    "render_sha": "628f0c6c286b86eb",
+    "cover": "https://static.metricool.com/video/4530374/202612/1c26e8427f8d4b28.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/13831dc7299949a9.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "Fpz6rOJ7lus",
+    "url": "https://youtu.be/Fpz6rOJ7lus",
+    "scheduled": "2027-01-07T12:00:00",
+    "caption_sha": "576ae62719d0faeb",
+    "render_sha": "628f0c6c286b86eb"
+   }
   },
   {
    "id": "inspection-reports",
@@ -291,7 +387,31 @@
    "cover_at": 1800.0,
    "fixes": {},
    "end_pad": 0.1,
-   "cover": "07_notes/shorts/covers/seven-days-a-week.jpg"
+   "cover": "07_notes/shorts/covers/seven-days-a-week.jpg",
+   "metricool": {
+    "post_id": 451043090,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451043090
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/69758d6936414dec.mp4",
+    "scheduled": "2027-01-07T17:00:00",
+    "caption_sha": "388c8457427df09b",
+    "render_sha": "384d56ee6c3daaaf",
+    "cover": "https://static.metricool.com/video/4530374/202612/d58bf187287341ad.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/68be4326f92f471c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "JpTVXbZxNSc",
+    "url": "https://youtu.be/JpTVXbZxNSc",
+    "scheduled": "2027-01-07T17:00:00",
+    "caption_sha": "388c8457427df09b",
+    "render_sha": "384d56ee6c3daaaf"
+   }
   },
   {
    "id": "social-media-septic",
@@ -322,7 +442,31 @@
    "cover_at": 1462.0,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/social-media-septic.jpg"
+   "cover": "07_notes/shorts/covers/social-media-septic.jpg",
+   "metricool": {
+    "post_id": 451043229,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451043229
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/7818ffc935d54bc6.mp4",
+    "scheduled": "2027-01-08T17:00:00",
+    "caption_sha": "86d77a6b7aa48e3d",
+    "render_sha": "210b26f2b0cf4915",
+    "cover": "https://static.metricool.com/video/4530374/202612/d94db16f06894795.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ecadb2ef0657479d.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "QdAxrVqYWiA",
+    "url": "https://youtu.be/QdAxrVqYWiA",
+    "scheduled": "2027-01-08T17:00:00",
+    "caption_sha": "86d77a6b7aa48e3d",
+    "render_sha": "210b26f2b0cf4915"
+   }
   },
   {
    "id": "be-personable",
@@ -357,7 +501,43 @@
    "cover_at": 1947.0,
    "fixes": {},
    "end_pad": 0.1,
-   "cover": "07_notes/shorts/covers/be-personable.jpg"
+   "cover": "07_notes/shorts/covers/be-personable.jpg",
+   "metricool": {
+    "post_id": 451043379,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 451043379
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451043395
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 451043404
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/9ddabd0f594744fe.mp4",
+    "scheduled": "2027-01-08T12:00:00",
+    "caption_sha": "cd08fe2892349312",
+    "render_sha": "21957e95ee0efdef",
+    "cover": "https://static.metricool.com/video/4530374/202612/5c675e1f6e634a8b.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/3869e77eee704119.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "sBfRAO7y4Uc",
+    "url": "https://youtu.be/sBfRAO7y4Uc",
+    "scheduled": "2027-01-08T12:00:00",
+    "caption_sha": "cd08fe2892349312",
+    "render_sha": "21957e95ee0efdef"
+   }
   },
   {
    "id": "hiring-septic",
@@ -428,7 +608,43 @@
    "cover_at": 1886.5,
    "fixes": {},
    "end_pad": 0.1,
-   "cover": "07_notes/shorts/covers/advice-younger-self.jpg"
+   "cover": "07_notes/shorts/covers/advice-younger-self.jpg",
+   "metricool": {
+    "post_id": 451043548,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 451043548
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 451043570
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 451043586
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/ed8e6de19d974ae0.mp4",
+    "scheduled": "2027-01-11T12:00:00",
+    "caption_sha": "81cfae23e38533e4",
+    "render_sha": "e005cea21f542478",
+    "cover": "https://static.metricool.com/video/4530374/202612/c8da48f308a146bb.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ab6874010647491c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "1_JSdQmFOaw",
+    "url": "https://youtu.be/1_JSdQmFOaw",
+    "scheduled": "2027-01-11T12:00:00",
+    "caption_sha": "81cfae23e38533e4",
+    "render_sha": "e005cea21f542478"
+   }
   }
  ]
 }
