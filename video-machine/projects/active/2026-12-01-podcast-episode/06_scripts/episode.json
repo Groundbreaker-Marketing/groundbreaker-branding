@@ -2,6 +2,15 @@
  "slug": "septic-inspection-referrals",
  "title": "How Septic Inspections Became His Best Source of Repair Jobs",
  "title_options": [
+  "How to Grow Your Septic Business With Real Estate Inspections",
+  "How Real Estate Inspections Grew His Septic Business",
+  "How to Get Real Estate Agents to Send You Septic Inspections",
+  "Want More Septic Repair Jobs? Start With Real Estate Inspections",
+  "The Real Estate Referral Base Most Septic Companies Haven't Tapped",
+  "How Home Sale Septic Inspections Turn Into Repair and Install Jobs",
+  "We Were Referring Out Hundreds of Thousands in Septic Inspections",
+  "How Breakfast Meetings With Agents Grew His Septic Business",
+  "Real Estate Inspections to Installs: How He Grew His Septic Company",
   "How Septic Inspections Became His Best Source of Repair Jobs",
   "Why Real Estate Agents Are a Septic Company's Best Referral Source",
   "He Kept Referring Out Septic Repairs, Then Started Doing Them Himself",
@@ -23,7 +32,12 @@
  ],
  "drop": {},
  "fixes": {
-  "220042": {}
+  "220042": {
+   "3022": "Mitti,",
+   "3039": "Mitti,",
+   "3030": "SafetyCulture.",
+   "3031": ""
+  }
  },
  "fillers": false,
  "lower_third": {
@@ -107,7 +121,7 @@
   "approved": false,
   "youtube": {
    "title": "How Septic Inspections Became His Best Source of Repair Jobs",
-   "description": "Chris Sudano owns Sudano Septic and Sanitation, a septic inspection, installation and repair company on the Connecticut and New York border. He came to septic after teaching and hedge fund sales, and he joined me to talk about building a business that started with inspections and grew into repairs and installs.\n\nIf you run a septic business, you will hear how he gets real estate agents to send him inspection work, why he does not pump the tank during an inspection, what he does when a county will not allow stone around chambers, and why he thinks social media has not brought him many customers. He also talks about how hard it is to hire good people and what he would tell his younger self.\n\nWhat we cover:\n- Meet Chris Sudano of Sudano Septic and Sanitation\n- From teacher and hedge fund sales to a septic business\n- Why he stopped referring out septic repairs and installs\n- Learning septic with no mentor, and working with health departments\n- Why Westchester's gravelless chamber rules set systems up to fail\n- How his septic inspection works, step by step\n- How to win real estate agents as a referral source\n- How inspections lead to repair and install work\n- Does social media bring in septic customers?\n- Why hiring good septic help is so hard\n- The advice he would give his younger self\n\nLinks from Chris:\n- Sudano Septic and Sanitation: https://sudanoseptic.com\n",
+   "description": "Chris Sudano owns Sudano Septic and Sanitation, a septic inspection, installation and repair company on the Connecticut and New York border. He came to septic after teaching and hedge fund sales, and he joined me to talk about building a business that started with inspections and grew into repairs and installs.\n\nIf you run a septic business, you will hear how he gets real estate agents to send him inspection work, why he does not pump the tank during an inspection, what he does when a county will not allow stone around chambers, and why he thinks social media has not brought him many customers. He also talks about how hard it is to hire good people and what he would tell his younger self.\n\nWhat we cover:\n- Meet Chris Sudano of Sudano Septic and Sanitation\n- From teacher and hedge fund sales to a septic business\n- Why he stopped referring out septic repairs and installs\n- Learning septic with no mentor, and working with health departments\n- Why Westchester's gravelless chamber rules set systems up to fail\n- How his septic inspection works, step by step\n- How to win real estate agents as a referral source\n- How inspections lead to repair and install work\n- Does social media bring in septic customers?\n- Why hiring good septic help is so hard\n- The advice he would give his younger self\n\nLinks from Chris:\n- Sudano Septic and Sanitation: https://sudanoseptic.com\n- Mitti (formerly SafetyCulture), the app Chris uses for his septic inspection reports: https://mitti.com/\n",
    "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
    "category": "EDUCATION",
    "tags": [
@@ -129,7 +143,7 @@
   },
   "thumbnail": "07_notes/episode/thumbnail.jpg"
  },
- "_how": "Recipe for podcast.episode. Guest episode, Chris Sudano, owner of Sudano Septic and Sanitation (the booking says 'Sudano Septic'; sudanoseptic.com says Sudano Septic & Sanitation, LLC), Bedford NY / New Fairfield CT, recorded on Zoom 2026-12-01 (meeting 6620561605, one part, 220042, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, word 0 to 5879; no internal cuts. Ashley's track gets late-reverb suppression (02_audio/ashley-clean.wav).",
+ "_how": "Recipe for podcast.episode. Guest episode, Chris Sudano, owner of Sudano Septic and Sanitation (the booking says 'Sudano Septic'; sudanoseptic.com says Sudano Septic & Sanitation, LLC), Bedford NY / New Fairfield CT, recorded on Zoom 2026-12-01 (meeting 6620561605, one part, 220042, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, word 0 to 5879; no internal cuts. Ashley's track gets late-reverb suppression (02_audio/ashley-clean.wav). 2026-12-02 (Ashley): nine real estate title ideas added ahead of the first five in title_options (title unchanged until she picks); the inspection app is Mitti (formerly SafetyCulture, https://mitti.com/), Whisper heard 'MIDI', fixed in captions.",
  "thumbnail": {
   "layout": "cutout",
   "bg": "black",
@@ -137,26 +151,256 @@
   "source": "01_footage/zoom-220042.mp4",
   "lines": [
    [
-    "SEPTIC INSPECTIONS",
+    "HOW TO GROW YOUR",
+    "small"
+   ],
+   [
+    "SEPTIC BUSINESS",
     "big"
    ],
    [
-    "LEAD TO",
-    "big"
+    "WITH REAL ESTATE",
+    "small"
    ],
    [
-    "REPAIR JOBS",
+    "INSPECTIONS",
     "box"
    ]
   ],
   "guest": {
-   "at": 1383.0
+   "at": 2004.8,
+   "brighten": 1.28,
+   "gamma": 1.35,
+   "contrast": 1.1,
+   "sharpen": 90
   },
   "out": "07_notes/episode/thumbnail.jpg",
   "headline_w": 440,
   "host_restore": 0.0,
-  "host_sharpen": 25,
-  "host_natural": 0.4,
-  "host_edge_clean": true
+  "host_sharpen": 30,
+  "host_natural": 0.7,
+  "host_edge_clean": true,
+  "variants": {
+   "opt1": {
+    "at": 1409.0,
+    "guest": {
+     "at": 2004.8
+    },
+    "lines": [
+     [
+      "HOW TO GROW YOUR",
+      "small"
+     ],
+     [
+      "SEPTIC BUSINESS",
+      "big"
+     ],
+     [
+      "WITH REAL ESTATE",
+      "small"
+     ],
+     [
+      "INSPECTIONS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-1.jpg"
+   },
+   "opt2": {
+    "at": 380.0,
+    "guest": {
+     "at": 1525.5
+    },
+    "lines": [
+     [
+      "HOW REAL ESTATE",
+      "small"
+     ],
+     [
+      "INSPECTIONS",
+      "box"
+     ],
+     [
+      "GREW HIS",
+      "small"
+     ],
+     [
+      "SEPTIC BUSINESS",
+      "big"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-2.jpg"
+   },
+   "opt3": {
+    "at": 1518.0,
+    "guest": {
+     "at": 15.2
+    },
+    "lines": [
+     [
+      "HOW TO GET REAL ESTATE",
+      "small"
+     ],
+     [
+      "AGENTS",
+      "box"
+     ],
+     [
+      "TO SEND YOU",
+      "small"
+     ],
+     [
+      "SEPTIC INSPECTIONS",
+      "big"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-3.jpg"
+   },
+   "opt4": {
+    "at": 1646.0,
+    "guest": {
+     "at": 14.0
+    },
+    "lines": [
+     [
+      "WANT MORE SEPTIC",
+      "small"
+     ],
+     [
+      "REPAIR JOBS?",
+      "big"
+     ],
+     [
+      "START WITH REAL ESTATE",
+      "small"
+     ],
+     [
+      "INSPECTIONS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-4.jpg"
+   },
+   "opt5": {
+    "at": 1855.0,
+    "guest": {
+     "at": 2006.0
+    },
+    "lines": [
+     [
+      "SEPTIC INSPECTIONS",
+      "big"
+     ],
+     [
+      "LEAD TO",
+      "big"
+     ],
+     [
+      "REPAIR JOBS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-5.jpg"
+   },
+   "opt6": {
+    "at": 1409.0,
+    "guest": {
+     "at": 1013.0
+    },
+    "lines": [
+     [
+      "HOW BREAKFAST MEETINGS",
+      "small"
+     ],
+     [
+      "WITH AGENTS",
+      "box"
+     ],
+     [
+      "GREW HIS SEPTIC",
+      "small"
+     ],
+     [
+      "BUSINESS",
+      "big"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-6.jpg"
+   },
+   "opt7": {
+    "at": 370.0,
+    "guest": {
+     "at": 1401.5
+    },
+    "lines": [
+     [
+      "HOW TO GROW YOUR",
+      "small"
+     ],
+     [
+      "SEPTIC BUSINESS",
+      "big"
+     ],
+     [
+      "WITH REAL ESTATE",
+      "small"
+     ],
+     [
+      "INSPECTIONS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-7.jpg"
+   },
+   "opt8": {
+    "at": 1862.0,
+    "guest": {
+     "at": 2004.8
+    },
+    "lines": [
+     [
+      "SEPTIC INSPECTIONS",
+      "big"
+     ],
+     [
+      "LEAD TO",
+      "big"
+     ],
+     [
+      "REPAIR JOBS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-8.jpg"
+   },
+   "opt9": {
+    "at": 1409.0,
+    "guest": {
+     "at": 2004.8
+    },
+    "lines": [
+     [
+      "HOW TO GROW YOUR",
+      "small"
+     ],
+     [
+      "SEPTIC BUSINESS",
+      "big"
+     ],
+     [
+      "WITH REAL ESTATE",
+      "small"
+     ],
+     [
+      "INSPECTIONS",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-9.jpg",
+    "host_natural": 1.0,
+    "host_sharpen": 35
+   }
+  },
+  "note": "2026-12-02 (Ashley): nine two-person options in 08_docs/thumbnail-options (options.jpg, host and guest times labeled). Chris brighter and crisper (guest brighten 1.28, gamma 1.35, contrast 1.1, sharpen 90, frame with eyes open); Ashley with less retouching (host_restore 0, host_natural 0.7, host_sharpen 30; option 9 is her near untouched, host_natural 1.0). Current main = option 1 (Ashley 1409 s, Chris 2004.8 s) until she picks."
  }
 }

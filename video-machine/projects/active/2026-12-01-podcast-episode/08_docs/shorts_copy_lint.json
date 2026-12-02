@@ -1,14 +1,6 @@
 {
-  "referring-out": {
+  "be-personable": {
     "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
-  "conflict-of-interest": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
+    "warns": []
   }
 }
