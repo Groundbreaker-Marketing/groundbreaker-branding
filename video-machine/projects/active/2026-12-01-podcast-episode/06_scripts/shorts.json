@@ -1,0 +1,425 @@
+{
+ "_how": "Recipe for shorts.build (video-machine). 12 clips from Chris Sudano's guest episode (Chris Sudano, Sudano Septic and Sanitation, Bedford NY / New Fairfield CT), take 220042 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced and Chris's voice moved 64 ms later, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-06, week 2027-01-06..2027-01-12; every clip to YouTube + TikTok, two a day at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays: referring-out, real-estate-agents, conflict-of-interest, hiring-septic, advice-younger-self. Nothing else was booked in Metricool that week (checked 2026-12-01). {chris} tags Chris Sudano and {sudano} Sudano Septic & Sanitation. The company has Instagram @sudanoseptic (linked from sudanoseptic.com) and a Facebook page (667 followers, phone 203-309-6264 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Chris were found. The full episode ({episode}) is linked everywhere but Facebook.",
+ "fillers": true,
+ "max_gap": 1.0,
+ "guests": {
+  "sudano": {
+   "name": "Sudano Septic & Sanitation",
+   "instagram": "sudanoseptic",
+   "facebook": {
+    "id": "100067060820142",
+    "name": "Sudano Septic & Sanitation"
+   },
+   "no_account": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  "chris": {
+   "name": "Chris Sudano",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ },
+ "cover_with": "with Chris Sudano of Sudano Septic",
+ "title_y": 250,
+ "title_size": 58,
+ "clips": [
+  {
+   "id": "referring-out",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     656,
+     743
+    ]
+   ],
+   "title": "I referred out septic\nrepairs and got *nothing*",
+   "youtube": {
+    "title": "A septic inspector kept referring out a couple hundred thousand dollars in repairs",
+    "description": "{chris} of {sudano} was sending repairs and installs to other installers and getting nothing out of it. So he bought his own machine. Hear how he got there.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicinspection"
+   },
+   "captions": {
+    "tiktok": "Referring out work and getting nothing back. {chris} of {sudano} started with septic inspections, then sent probably a couple hundred thousand dollars in repairs and installs to other installers. He wasn't taking anything from it. So he decided to get his own machine and do the work himself. Ever done the math on what you refer out? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septicinspection #septiccontractor",
+    "instagram": "What you refer out adds up fast. {chris} of {sudano} started as a septic inspector and kept handing repairs and installs to other installers. He figures it was a couple hundred thousand dollars, and he wasn't getting anything out of it. So he got his own machine and started doing the work himself. Have you looked at how much work you send away?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicinspection #septiccontractor #septicinstaller",
+    "facebook": "Picture handing a couple hundred thousand dollars of work to someone else and getting nothing back for it. That's what {chris} of {sudano} told me happened early on. He started out doing septic inspections, and he kept referring the repairs and installs out to other installers. He wasn't taking anything from those jobs, so he decided to buy his own machine and do them himself. I loved how plainly he said it. If you refer work out right now, it's worth a look at what you're leaving on the table.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-06T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 250.0,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/referring-out.jpg"
+  },
+  {
+   "id": "no-pump-inspection",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     2352,
+     2462
+    ]
+   ],
+   "title": "Why I don't *pump the tank*\non a septic inspection",
+   "youtube": {
+    "title": "Why this septic inspector doesn't pump the tank during an inspection",
+    "description": "{chris} of {sudano} walks through how he inspects a septic system, and why he leaves the tank full while he does it. It's not what most people expect.\n\nFull episode: {episode}\n\n#septic #septicinspection #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "You have to be Superman to see cracks in a septic tank wall. {chris} of {sudano} doesn't pump the tank during an inspection. He finds the tank, opens it, puts a camera in to check the walls, and if the level isn't right, he knows there's a leak. Pump it and you can't really see anything on the walls. Would you do it this way?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicinspection #septicbusiness #septicinspector"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-06T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 820.7,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/no-pump-inspection.jpg"
+  },
+  {
+   "id": "real-estate-agents",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     3375,
+     3535
+    ]
+   ],
+   "title": "How I won *real estate agents*\nfor my septic business",
+   "youtube": {
+    "title": "How a septic company got real estate agents to send it work",
+    "description": "{chris} of {sudano} left his father's company with no referrals, so he started over. Here's how he got in front of real estate agents with breakfast meetings and emails.\n\nFull episode: {episode}\n\n#septic #realestate #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Real estate agents are a huge referral base if you haven't tapped into it. {chris} of {sudano} started over with no referrals. He called offices, went in for breakfast meetings with a short presentation, and blasted out emails to let agents know he had his own company. He says people who bought a house 10 years ago still go back to their agent for contractors. Are you in front of the agents?\n\nFull episode on our YouTube: {episode}\n\n#septic #realestate #septicbusiness #septicinspection",
+    "instagram": "Real estate agents are a huge referral base if you haven't tapped into it. {chris} of {sudano} started over with nothing. He called agent offices, went in for breakfast meetings with a short presentation, and emailed agents to say he had his own company. People who bought a house 10 years ago still ask their agent for contractors. Are you getting in front of agents?\n\nFull episode: {episode}\n\n#septic #realestate #septicbusiness #septicinspection #septiccontractor",
+    "facebook": "Imagine leaving a company and walking away with none of your referrals. That's where {chris} of {sudano} was. The agents' calls stayed in-house, so he started calling offices and going in for breakfast meetings with a short presentation. He also blasted out emails to let agents know he had his own company. He told me people who bought a house 10 years ago still go back to their real estate agent for contractors. If you haven't built those relationships yet, this is a good place to start.\n\n#septic #realestate"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-07T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1165.7,
+   "fixes": {},
+   "end_pad": 0.05,
+   "cover": "07_notes/shorts/covers/real-estate-agents.jpg"
+  },
+  {
+   "id": "gravelless-chambers",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     1465,
+     1605
+    ]
+   ],
+   "title": "Westchester won't allow\n*stone* around septic chambers",
+   "youtube": {
+    "title": "Gravelless septic chambers only work in perfect soil, and Westchester has little of it",
+    "description": "{chris} of {sudano} explains why one New York county won't allow stone with septic chambers, and why he thinks that sets systems up to fail.\n\nFull episode: {episode}\n\n#septic #drainfield #septicinstaller"
+   },
+   "captions": {
+    "tiktok": "They don't allow stone with chambers, believe it or not. {chris} of {sudano} says gravelless chambers are really only gravelless in perfect soil, and Westchester has maybe one neighborhood with sandy soil. Everywhere else, guys throw the chambers in and backfill with native soil. He calls it a five-year system. Set up for failure. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #drainfield #septicinstaller #septicsystem"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-07T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 511.7,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/gravelless-chambers.jpg"
+  },
+  {
+   "id": "conflict-of-interest",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     3641,
+     3748
+    ]
+   ],
+   "title": "Inspect and repair septic?\nNo *conflict* here",
+   "youtube": {
+    "title": "Is doing the septic inspection and the repair a conflict of interest?",
+    "description": "Some people say it is. {chris} of {sudano} explains why his customers don't see it that way, and what he tells every one of them to do.\n\nFull episode: {episode}\n\n#septic #septicinspection #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Some people say it's a conflict of interest to do the inspection and the repair. {chris} of {sudano} tells customers to get prices from two other installers. He takes pictures of everything so they know he's telling the truth, and a lot of them call another company to look at it. They agree all the time. Honest work speaks for itself. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicinspection #septicbusiness #septicrepair",
+    "instagram": "Some people say it's a conflict of interest to do the septic inspection and the repair. {chris} of {sudano} recommends getting a price from two other installers. He takes pictures of everything so customers know he isn't just trying to get work, and many have another company look at it. They agree all the time. Honest work speaks for itself. Agree?\n\nFull episode: {episode}\n\n#septic #septicinspection #septicbusiness #septicrepair #septiccontractor",
+    "facebook": "People will tell you it's a conflict of interest when the same company does the septic inspection and the repair. {chris} of {sudano} doesn't hide from that. He tells customers to get a price from two other installers, and he takes pictures of everything so they know he's telling the truth. A lot of them have another company look at it, and they agree all the time. He says he hasn't had anyone question him. I think that kind of openness is how you earn trust.\n\n#septic #septicinspection"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-08T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1258.2,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/conflict-of-interest.jpg"
+  },
+  {
+   "id": "inspection-reports",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     2840,
+     2942
+    ]
+   ],
+   "title": "I put *videos* in my\nseptic inspection reports",
+   "youtube": {
+    "title": "Why this septic inspector puts videos in his inspection reports",
+    "description": "{chris} of {sudano} sends typed reports with photos and video that customers can play right from their computer. Here's why he thinks handwritten reports don't cut it anymore.\n\nFull episode: {episode}\n\n#septic #septicinspection #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Typed, neat and detailed beats handwritten. {chris} of {sudano} can put videos right in his septic inspection reports, so when he sends the PDF, customers can play them from their computer. He says a handwritten report isn't that professional, and nowadays people want something typed and detailed. Does your report look like that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicinspection #septicbusiness #septicinspector"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-08T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 978.1,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/inspection-reports.jpg"
+  },
+  {
+   "id": "uncle-three-systems",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     1151,
+     1288
+    ]
+   ],
+   "title": "My uncle replaced his\nseptic *three times*",
+   "youtube": {
+    "title": "His uncle replaced his septic system three times",
+    "description": "Where does \"putting in a septic system is like burying a Cadillac\" come from? {chris} of {sudano} tells the story of his uncle's septic, sewage on the ground, and the holiday showers.\n\nFull episode: {episode}\n\n#septic #septicsystem #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Putting in a septic system is like burying a Cadillac. {chris} of {sudano} says his uncle's first septic went right away, with sewage on the ground. He replaced it three times, and around Christmas he'd ask people to shorten their showers. Now he has Chris to call if anything happens. Ever seen a system fail like that? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicsystem #septicbusiness #septicfailure"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-09T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 405.0,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/uncle-three-systems.jpg"
+  },
+  {
+   "id": "seven-days-a-week",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     5227,
+     5373
+    ]
+   ],
+   "title": "I worked *seven days*\na week in my septic business",
+   "youtube": {
+    "title": "The hardest part of owning a septic business: separating work from family",
+    "description": "{chris} of {sudano} says the hardest part of owning a septic company is separating work life from family life, because he doesn't like turning down a job. Hear what it cost him.\n\nFull episode: {episode}\n\n#septic #septicbusiness #businessowner"
+   },
+   "captions": {
+    "tiktok": "I don't like to turn down any jobs. {chris} of {sudano} says the hardest part of owning a septic business is separating work life from family life. He was working seven days a week and would miss his seven-year-old son's games. He's slowed down a little now. Is this you too?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #businessowner #worklifebalance"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-09T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1800.0,
+   "fixes": {},
+   "end_pad": 0.1,
+   "cover": "07_notes/shorts/covers/seven-days-a-week.jpg"
+  },
+  {
+   "id": "social-media-septic",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     4243,
+     4322
+    ]
+   ],
+   "title": "Social media never brought us\n*septic customers*",
+   "youtube": {
+    "title": "Does social media bring in septic customers? One owner says no",
+    "description": "{chris} of {sudano} likes social media, but he says it hasn't brought in much business for his septic company. Here's what he posts and who actually likes it.\n\nFull episode: {episode}\n\n#septic #socialmedia #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Believe it or not, social media hasn't brought us much business. {chris} of {sudano} likes posting, but he feels it's getting saturated, and he says most of the likes come from family. His posts are motivational or just show that they're staying busy. Has social media done anything for your septic business? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #socialmedia #septicbusiness #septicmarketing"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-10T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1462.0,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/social-media-septic.jpg"
+  },
+  {
+   "id": "be-personable",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     5658,
+     5758
+    ]
+   ],
+   "title": "You don't have to be the\nbest *septic guy* to win",
+   "youtube": {
+    "title": "You don't have to be the best septic guy to get the business",
+    "description": "{chris} of {sudano} says if you're personable, you're going to get the business, and nobody starts out the best. Plus why so many older septic owners' kids won't take over.\n\nFull episode: {episode}\n\n#septic #septicbusiness #trades"
+   },
+   "captions": {
+    "tiktok": "Even the guys who aren't the greatest septic guys can win. {chris} of {sudano} says if you're personable, you're going to get the business, and along the way you can become one of the best. Nobody starts out the best right away. And with older owners retiring and their kids not wanting the business, there's a lot of opportunity. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #trades #septicinstaller"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-10T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1944.3,
+   "fixes": {},
+   "end_pad": 0.1,
+   "cover": "07_notes/shorts/covers/be-personable.jpg"
+  },
+  {
+   "id": "hiring-septic",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     4879,
+     5043
+    ]
+   ],
+   "title": "Why I can't *hire*\ngood septic help",
+   "youtube": {
+    "title": "Why one septic owner can't hire good help, even with bonuses and paid cell phones",
+    "description": "{chris} of {sudano} pays well, gives bonuses and covers cell phone bills, and still can't find people with a work ethic. He tells it straight.\n\nFull episode: {episode}\n\n#septic #hiring #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "I haven't had much luck hiring, to be honest. {chris} of {sudano} tried to bring on other guys, but he says they didn't have the work ethic. He pays well, gives bonuses and pays their cell phone bill every month. Right now it's his father, his nephew and one main guy. Finding people has been very hard. Sound familiar? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #hiring #septicbusiness #septiccontractor",
+    "instagram": "\"I haven't had much luck hiring, to be honest.\" {chris} of {sudano} pays well, gives bonuses and covers his crew's cell phone bill every month. Right now it's his father, his nephew and one main guy, because the other hires didn't have the work ethic. Finding people has been very hard. Sound familiar?\n\nFull episode: {episode}\n\n#septic #hiring #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Hiring is the thing I hear about the most from septic owners. {chris} of {sudano} said it plainly: he hasn't had much luck. Right now it's his father, his nephew and one main guy. He pays well, gives bonuses and even pays their cell phone bill every month, and he says they treat their crew like family. Still, the people he brought on didn't have the work ethic, and finding others has been very hard. If you're in the same spot, you're not alone.\n\n#septic #hiring"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-11T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1680.0,
+   "fixes": {},
+   "end_pad": 0.15,
+   "cover": "07_notes/shorts/covers/hiring-septic.jpg"
+  },
+  {
+   "id": "advice-younger-self",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     5510,
+     5656
+    ]
+   ],
+   "title": "I wish I got into *septic*\nright out of school",
+   "youtube": {
+    "title": "What a septic owner would tell his younger self",
+    "description": "{chris} of {sudano} went from teaching to hedge fund sales to septic. His advice to his younger self: give everything a chance, and work hard.\n\nFull episode: {episode}\n\n#septic #trades #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "I wish I got into this right out of school. {chris} of {sudano} taught, worked at two hedge funds, then found septic. He says once you get established the money is going to come, and as long as you work hard, you're honest and you do good work, you can make a lot of money. Would you tell your younger self the same? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #trades #septicbusiness #careeradvice",
+    "instagram": "\"Once you get established, the money's going to come.\" {chris} of {sudano} taught school and worked at two hedge funds before septic. He wishes he'd started right out of school. His advice: give everything a chance, work hard, be honest and do good work. Would you tell your younger self the same?\n\nFull episode: {episode}\n\n#septic #trades #septicbusiness #careeradvice #smallbusiness",
+    "facebook": "When I asked {chris} of {sudano} what he'd tell his younger self, he didn't hesitate. He wishes he'd gotten into septic right out of school. He told me he never even thought about a trade in high school, after teaching and working at two hedge funds. His advice is to give everything a chance and actually look into it. Once you're established, he says the money comes, as long as you work hard, you're honest and you do good work. I think a lot of people need to hear that.\n\n#septic #trades"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.49,
+   "publish_at": "2027-01-12T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1886.5,
+   "fixes": {},
+   "end_pad": 0.1,
+   "cover": "07_notes/shorts/covers/advice-younger-self.jpg"
+  }
+ ]
+}
