@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build (video-machine). 12 clips from Chris Sudano's guest episode (Chris Sudano, Sudano Septic and Sanitation, Bedford NY / New Fairfield CT), take 220042 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced and Chris's voice moved 64 ms later, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-06, week 2027-01-06..2027-01-12; every clip to YouTube + TikTok, two a day at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays: referring-out, real-estate-agents, conflict-of-interest, hiring-septic, advice-younger-self. Nothing else was booked in Metricool that week (checked 2026-12-01). {chris} tags Chris Sudano and {sudano} Sudano Septic & Sanitation. The company has Instagram @sudanoseptic (linked from sudanoseptic.com) and a Facebook page (667 followers, phone 203-309-6264 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Chris were found. The full episode ({episode}) is linked everywhere but Facebook.",
+ "_how": "Recipe for shorts.build (video-machine). 12 clips from Chris Sudano's guest episode (Chris Sudano, Sudano Septic and Sanitation, Bedford NY / New Fairfield CT), take 220042 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced and Chris's voice moved 64 ms later, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-06, week 2027-01-06..2027-01-12; every clip to YouTube + TikTok, two a day at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays: referring-out, real-estate-agents, conflict-of-interest, hiring-septic, advice-younger-self. Nothing else was booked in Metricool that week (checked 2026-12-01). {chris} tags Chris Sudano and {sudano} Sudano Septic & Sanitation. The company has Instagram @sudanoseptic (linked from sudanoseptic.com) and a Facebook page (667 followers, phone 203-309-6264 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Chris were found. The full episode ({episode}) is linked everywhere but Facebook. 2026-12-02: be-personable also goes to Instagram and Facebook (Ashley's note in Ops: publish to Facebook and Instagram as well), its time (Jan 10, 5 PM CT) is unchanged.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -336,7 +336,9 @@
     "description": "{chris} of {sudano} says if you're personable, you're going to get the business, and nobody starts out the best. Plus why so many older septic owners' kids won't take over.\n\nFull episode: {episode}\n\n#septic #septicbusiness #trades"
    },
    "captions": {
-    "tiktok": "Even the guys who aren't the greatest septic guys can win. {chris} of {sudano} says if you're personable, you're going to get the business, and along the way you can become one of the best. Nobody starts out the best right away. And with older owners retiring and their kids not wanting the business, there's a lot of opportunity. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #trades #septicinstaller"
+    "tiktok": "Even the guys who aren't the greatest septic guys can win. {chris} of {sudano} says if you're personable, you're going to get the business, and along the way you can become one of the best. Nobody starts out the best right away. And with older owners retiring and their kids not wanting the business, there's a lot of opportunity. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #trades #septicinstaller",
+    "instagram": "Nobody starts out the best right away. {chris} of {sudano} says even guys who aren't the greatest septic installers will get the business if they're personable, and they can become one of the best along the way. With older owners retiring and their kids not taking over, he sees a lot of opportunity. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #trades #septicinstaller #septiccontractor",
+    "facebook": "Here's something I loved hearing from {chris} of {sudano}. You don't have to be the greatest septic guy out there to win. He says if you're personable, you're going to get the business, and along the way you can become one of the best, because no one starts out the best right away. He also sees a lot of opportunity right now, since older owners are retiring and a lot of their kids don't want to take over the business. If you've been waiting to feel ready, this one's for you.\n\n#septic #trades"
    },
    "approved": false,
    "layout": "crop",
@@ -344,7 +346,9 @@
    "publish_at": "2027-01-10T17:00:00",
    "networks": [
     "youtube",
-    "tiktok"
+    "tiktok",
+    "instagram",
+    "facebook"
    ],
    "cover_at": 1944.3,
    "fixes": {},
