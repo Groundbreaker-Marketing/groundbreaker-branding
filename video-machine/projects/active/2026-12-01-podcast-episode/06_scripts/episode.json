@@ -147,7 +147,7 @@
  "thumbnail": {
   "layout": "cutout",
   "bg": "black",
-  "at": 1409.0,
+  "at": 1518.0,
   "source": "01_footage/zoom-220042.mp4",
   "lines": [
    [
@@ -172,7 +172,7 @@
    ]
   ],
   "guest": {
-   "at": 2004.8,
+   "at": 2006.0,
    "brighten": 1.28,
    "gamma": 1.35,
    "contrast": 1.1,
@@ -449,6 +449,6 @@
     "host_sharpen": 35
    }
   },
-  "note": "2026-12-02 (Ashley): nine two-person options in 08_docs/thumbnail-options (options.jpg, host and guest times labeled). Chris brighter and crisper (guest brighten 1.28, gamma 1.35, contrast 1.1, sharpen 90, frame with eyes open); Ashley with less retouching (host_restore 0, host_natural 0.7, host_sharpen 30; option 9 is her near untouched, host_natural 1.0). Current main = option 1 (Ashley 1409 s, Chris 2004.8 s) until she picks. 2026-12-02: Ashley picked the title 'How to Grow Your Septic Business With Real Estate Inspections' (her words: I like #1); every option now carries the full title as its headline, lime box on Real Estate Inspections."
+  "note": "2026-12-02 (Ashley): nine two-person options in 08_docs/thumbnail-options (options.jpg, host and guest times labeled). Chris brighter and crisper (guest brighten 1.28, gamma 1.35, contrast 1.1, sharpen 90, frame with eyes open); Ashley with less retouching (host_restore 0, host_natural 0.7, host_sharpen 30; option 9 is her near untouched, host_natural 1.0). Current main = option 1 (Ashley 1409 s, Chris 2004.8 s) until she picks. 2026-12-02: Ashley picked the title 'How to Grow Your Septic Business With Real Estate Inspections' (her words: I like #1); every option now carries the full title as its headline, lime box on Real Estate Inspections. 2026-12-02 (Ashley): picked 'my face in #3 and Chris's in #5': main thumbnail = Ashley at 1518 s (option 3) and Chris at 2006 s (option 5), the options' face settings and full-title headline."
  }
 }
