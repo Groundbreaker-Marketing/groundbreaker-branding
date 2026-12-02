@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build (video-machine). 12 clips from Chris Sudano's guest episode (Chris Sudano, Sudano Septic and Sanitation, Bedford NY / New Fairfield CT), take 220042 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced and Chris's voice moved 64 ms later, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-06, week 2027-01-06..2027-01-12; every clip to YouTube + TikTok, two a day at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays: referring-out, real-estate-agents, conflict-of-interest, hiring-septic, advice-younger-self. Nothing else was booked in Metricool that week (checked 2026-12-01). {chris} tags Chris Sudano and {sudano} Sudano Septic & Sanitation. The company has Instagram @sudanoseptic (linked from sudanoseptic.com) and a Facebook page (667 followers, phone 203-309-6264 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Chris were found. The full episode ({episode}) is linked everywhere but Facebook. 2026-12-02: be-personable also goes to Instagram and Facebook (Ashley's note in Ops: publish to Facebook and Instagram as well), its time (Jan 10, 5 PM CT) is unchanged.",
+ "_how": "Recipe for shorts.build (video-machine). 12 clips from Chris Sudano's guest episode (Chris Sudano, Sudano Septic and Sanitation, Bedford NY / New Fairfield CT), take 220042 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced and Chris's voice moved 64 ms later, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-06, week 2027-01-06..2027-01-12; every clip to YouTube + TikTok, two a day at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays: referring-out, real-estate-agents, conflict-of-interest, hiring-septic, advice-younger-self. Nothing else was booked in Metricool that week (checked 2026-12-01). {chris} tags Chris Sudano and {sudano} Sudano Septic & Sanitation. The company has Instagram @sudanoseptic (linked from sudanoseptic.com) and a Facebook page (667 followers, phone 203-309-6264 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Chris were found. The full episode ({episode}) is linked everywhere but Facebook. 2026-12-02: be-personable also goes to Instagram and Facebook (Ashley's note in Ops: publish to Facebook and Instagram as well), its time (Jan 10, 5 PM CT) is unchanged. 2026-12-02: Ashley removed referring-out, no-pump-inspection, inspection-reports, uncle-three-systems and hiring-septic in Ops (marked dropped). Seven Shorts remain, re-spaced: Jan 6 noon real-estate-agents, 5 PM gravelless-chambers; Jan 7 noon conflict-of-interest, 5 PM seven-days-a-week; Jan 8 noon be-personable, 5 PM social-media-septic; Jan 11 noon advice-younger-self. Instagram and Facebook (noon, weekdays): real-estate-agents, conflict-of-interest, be-personable, advice-younger-self.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -62,7 +62,8 @@
    "cover_at": 250.0,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/referring-out.jpg"
+   "cover": "07_notes/shorts/covers/referring-out.jpg",
+   "dropped": "removed by Ashley in Ops 2026-12-02"
   },
   {
    "id": "no-pump-inspection",
@@ -93,7 +94,8 @@
    "cover_at": 820.7,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/no-pump-inspection.jpg"
+   "cover": "07_notes/shorts/covers/no-pump-inspection.jpg",
+   "dropped": "removed by Ashley in Ops 2026-12-02"
   },
   {
    "id": "real-estate-agents",
@@ -118,7 +120,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-07T12:00:00",
+   "publish_at": "2027-01-06T12:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -151,7 +153,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-07T17:00:00",
+   "publish_at": "2027-01-06T17:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -184,7 +186,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-08T12:00:00",
+   "publish_at": "2027-01-07T12:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -225,7 +227,8 @@
    "cover_at": 978.1,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/inspection-reports.jpg"
+   "cover": "07_notes/shorts/covers/inspection-reports.jpg",
+   "dropped": "removed by Ashley in Ops 2026-12-02"
   },
   {
    "id": "uncle-three-systems",
@@ -256,7 +259,8 @@
    "cover_at": 405.0,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/uncle-three-systems.jpg"
+   "cover": "07_notes/shorts/covers/uncle-three-systems.jpg",
+   "dropped": "removed by Ashley in Ops 2026-12-02"
   },
   {
    "id": "seven-days-a-week",
@@ -279,7 +283,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-09T17:00:00",
+   "publish_at": "2027-01-07T17:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -310,7 +314,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-10T12:00:00",
+   "publish_at": "2027-01-08T17:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -343,14 +347,14 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-10T17:00:00",
+   "publish_at": "2027-01-08T12:00:00",
    "networks": [
     "youtube",
     "tiktok",
     "instagram",
     "facebook"
    ],
-   "cover_at": 1944.3,
+   "cover_at": 1947.0,
    "fixes": {},
    "end_pad": 0.1,
    "cover": "07_notes/shorts/covers/be-personable.jpg"
@@ -388,7 +392,8 @@
    "cover_at": 1680.0,
    "fixes": {},
    "end_pad": 0.15,
-   "cover": "07_notes/shorts/covers/hiring-septic.jpg"
+   "cover": "07_notes/shorts/covers/hiring-septic.jpg",
+   "dropped": "removed by Ashley in Ops 2026-12-02"
   },
   {
    "id": "advice-younger-self",
@@ -413,7 +418,7 @@
    "approved": false,
    "layout": "crop",
    "crop_x": 0.49,
-   "publish_at": "2027-01-12T12:00:00",
+   "publish_at": "2027-01-11T12:00:00",
    "networks": [
     "youtube",
     "tiktok",
