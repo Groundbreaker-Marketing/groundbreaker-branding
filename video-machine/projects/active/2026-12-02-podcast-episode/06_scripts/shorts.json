@@ -1,0 +1,437 @@
+{
+ "_how": "Recipe for shorts.build (video-machine). 12 clips from Ben Bahler's guest episode (Ben Bahler, Drainage Experts LLC, Ellington CT), take 210209 (Zoom HD 1280x720, speaker view, no upscale; source = the clean remix with Ashley's room echo reduced, Ashley's voice moved 56 ms and Ben's 653 ms earlier, in sync). keep = inclusive word-index ranges. Posting plan: release Wednesday 2027-01-13, week 2027-01-13..2027-01-19; every clip to YouTube + TikTok, two a day at noon and 5 PM CT through Sunday; the five best also to Instagram and Facebook at noon on weekdays: values-cant-be-taught, dad-quit-school, handshake-deal, grow-slower, advice-younger-self. Nothing was booked in Metricool that week (checked 2026-12-04). {ben} tags Ben Bahler and {drainage} Drainage Experts LLC. The company has Instagram @drainageexperts (linked from drainageexpertsllc.com) and a Facebook page (4,333 followers, phone (860) 858-6524 matches the site; id looked up through the proxy); no TikTok or YouTube channel was found on their site or by web search. No personal accounts for Ben were found. The full episode ({episode}) is linked everywhere but Facebook. Tank Track and the retiring owner's company were not named on air and are not used.",
+ "fillers": true,
+ "max_gap": 1.0,
+ "guests": {
+  "drainage": {
+   "name": "Drainage Experts LLC",
+   "instagram": "drainageexperts",
+   "facebook": {
+    "id": "100063601028772",
+    "name": "Drainage Experts"
+   },
+   "no_account": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  "ben": {
+   "name": "Ben Bahler",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ },
+ "cover_with": "with Ben Bahler of Drainage Experts",
+ "title_y": 250,
+ "title_size": 58,
+ "clips": [
+  {
+   "id": "values-cant-be-taught",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     3030,
+     3119
+    ]
+   ],
+   "title": "You can't teach\n*values*",
+   "youtube": {
+    "title": "You can't teach values, but you can teach the septic work",
+    "description": "{ben} of {drainage} says you can't teach values, but you can teach the job. Hear why they hire for respect, honesty and work ethic first and train the rest themselves.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
+   },
+   "captions": {
+    "tiktok": "You can't teach values, but you can teach the work. {ben} of {drainage} heard it from other septic owners at an industry show: if you want good guys, you find the ones with good values and train them yourself. Respectful, honest, hard working. The rest they'll teach. Hiring for skills or hiring for values? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
+    "instagram": "You can't teach values. You can teach the work. {ben} of {drainage} picked that up from other septic owners at an industry show: if you want good guys, find the ones with good values and train them yourself. Respectful, honest, hard working. They'll teach everything else. Do you hire for skills or for values? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor #hiring",
+    "facebook": "I asked {ben} of {drainage} how they find good people, and his answer wasn't a hiring trick. Years ago he talked with other septic owners at an industry show, and the advice he kept was this: you can't teach values, but you can teach the work. So they look for people who are respectful, honest and willing to work hard, and then they train them from there. If hiring has you frustrated, it might be worth asking what you're really screening for.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-13T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1136.0,
+   "fixes": {},
+   "end_pad": 0.09,
+   "trim_start": -0.215,
+   "cover": "07_notes/shorts/covers/values-cant-be-taught.jpg"
+  },
+  {
+   "id": "fifty-hires",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     2751,
+     2913
+    ]
+   ],
+   "title": "50 hires in 8 years.\n*Values* were the problem",
+   "youtube": {
+    "title": "50 septic hires in 8 years: the problem was values, not skill",
+    "description": "{ben} of {drainage} looked back at 8 years of hiring and counted about 50 different hires. The guys could get the work done. What was missing was the values.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
+   },
+   "captions": {
+    "tiktok": "About 50 hires in 8 years. {ben} of {drainage} says hiring has been their biggest bottleneck, and it wasn't skill. Guys could get the work done, but if they won't respect the customer's property like you would, it just doesn't work. He doesn't claim to have a magic solution. Anyone else counted their hires?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-13T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1030.0,
+   "fixes": {},
+   "end_pad": 0.05,
+   "trim_start": -0.3,
+   "cover": "07_notes/shorts/covers/fifty-hires.jpg"
+  },
+  {
+   "id": "dad-quit-school",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     1832,
+     1928
+    ]
+   ],
+   "title": "My dad said, find\nsomething you *love*",
+   "youtube": {
+    "title": "His dad quit school for the farm. His advice sent him back to septic",
+    "description": "{ben} of {drainage} left a family dairy farm to come back to septic. Hear the advice his dad gave him, from a man who quit high school his junior year to work that farm.\n\nFull episode: {episode}\n\n#septic #septicbusiness #familybusiness"
+   },
+   "captions": {
+    "tiktok": "His dad quit high school his junior year to work the family farm and stayed until he was 40. So when {ben} of {drainage} decided farming wasn't for him, his dad's advice was simple: if you don't like it, do something else. Find something you love. That's how he got back into septic. Who gave you the best career advice?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #familybusiness #septiccontractor",
+    "instagram": "His dad quit high school his junior year to work the family farm, and stayed until he was 40. So when {ben} of {drainage} decided farming wasn't for him, his dad told him: if you don't like it, do something else. Find something you love. He went back to septic. Who gave you the best advice about your work?\n\nFull episode: {episode}\n\n#septic #septicbusiness #familybusiness #septiccontractor",
+    "facebook": "This septic owner's dad didn't get to finish high school. The family farm needed help, so he quit his junior year and worked there until he was 40. When {ben} came to the same fork and realized farming wasn't his thing, his dad didn't push. He told him if you don't like it, do something else, find something you love. That is why he is back in septic with {drainage}. It's one of my favorite stories from this conversation, and I'd love to hear who gave you the advice that changed your work.\n\n#septic #familybusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-14T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 718.0,
+   "fixes": {},
+   "end_pad": 0.155,
+   "trim_start": 0.0,
+   "cover": "07_notes/shorts/covers/dad-quit-school.jpg"
+  },
+  {
+   "id": "trial-day",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     3911,
+     4054
+    ]
+   ],
+   "title": "Every septic hire works\na *day* first",
+   "youtube": {
+    "title": "How a septic company tests a new hire before the job is theirs",
+    "description": "{ben} of {drainage} explains their hiring process: a relaxed interview, then a day working alongside the crew in the rain, snow and cold, because people can put on a good show.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
+   },
+   "captions": {
+    "tiktok": "Interviews make everyone nervous, so {ben} of {drainage} starts with a conversation to break down the walls. If it goes well, the new hire works with them for a day. Rain, snow, cold, and sometimes you're in it. Septic isn't for everyone, and people can put on a good show in an interview. They've been burned before. Would you try a work day?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-14T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1460.0,
+   "fixes": {},
+   "end_pad": 0.145,
+   "trim_start": -0.03,
+   "cover": "07_notes/shorts/covers/trial-day.jpg"
+  },
+  {
+   "id": "business-partner",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     1394,
+     1522
+    ]
+   ],
+   "title": "Why my septic business\npartner *works*",
+   "youtube": {
+    "title": "Why this septic business partnership works",
+    "description": "{ben} of {drainage} met his business partner at the septic company they both worked for. Hear the shared mindset that made them sure the partnership would work.\n\nFull episode: {episode}\n\n#septic #septicbusiness #businesspartner"
+   },
+   "captions": {
+    "tiktok": "Some people were leery when his business partner talked about taking on a partner. {ben} of {drainage} says they knew it would work because they'd already worked together, and both wanted the same thing: good, honest, hard work and treating people right. You don't know how someone works until you work with them. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #businesspartner #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-15T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 543.0,
+   "fixes": {},
+   "end_pad": 0.13,
+   "trim_start": 0.0,
+   "cover": "07_notes/shorts/covers/business-partner.jpg"
+  },
+  {
+   "id": "handshake-deal",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     6070,
+     6212
+    ]
+   ],
+   "title": "A septic company handed\nover with *nothing* signed",
+   "youtube": {
+    "title": "He handed over his septic company with nothing signed",
+    "description": "{ben} of {drainage} bought a retiring septic owner's company on terms that fit on one breath: a flat amount, paid each July for six years. Then the owner drove his files over to the shop. Hear how trust made it work.\n\nFull episode: {episode}\n\n#septic #septicbusiness #buyingabusiness"
+   },
+   "captions": {
+    "tiktok": "A flat amount every year for six years, paid in July when the money's flowing. That was the deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff yet. Seven years of trust did the work. Would you do it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor",
+    "instagram": "A flat amount each year for six years, paid in July when the money's flowing. That was the whole deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff figured out yet. Seven years of trust did the work. Could you do a deal like that?\n\nFull episode: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor",
+    "facebook": "Picture this. It's December 31st, and the man you've known for seven years pulls up to your shop in his septic truck. He carries in six or eight big files and says, here you go. {ben} of {drainage} told me they hadn't figured out the lawyer stuff, and nothing was signed. The terms were simple: a flat amount, paid every July for six years. It worked because the owner knew who they were and trusted them. Have you ever made a deal on trust like that?\n\n#septic #buyingabusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-15T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 2226.0,
+   "fixes": {},
+   "end_pad": 0.05,
+   "trim_start": -0.24,
+   "cover": "07_notes/shorts/covers/handshake-deal.jpg"
+  },
+  {
+   "id": "doubled-revenue",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     6750,
+     6909
+    ]
+   ],
+   "title": "We *doubled* the pumping\ncompany's revenue",
+   "youtube": {
+    "title": "How buying a septic pumping company doubled its revenue in a year",
+    "description": "{ben} of {drainage} says the pumping company they bought had steady revenue for years. This year they doubled it, with a full-time guy in the truck doing 6 to 8 stops a day.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicpumping"
+   },
+   "captions": {
+    "tiktok": "The pumping company {ben} of {drainage} bought had steady revenue for years. This year they doubled it. They had pumped a little on their own with a truck bought in 2023, but this was their first full year with a guy in the truck doing 6 to 8 stops a day. Taking on his customers helped their growth too. Is pumping the next step for you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-16T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2468.0,
+   "fixes": {},
+   "end_pad": 0.09,
+   "trim_start": -0.3,
+   "cover": "07_notes/shorts/covers/doubled-revenue.jpg"
+  },
+  {
+   "id": "grab-the-shovel",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     4914,
+     5023
+    ]
+   ],
+   "title": "Be the boss who'll grab\nthe *shovel*",
+   "youtube": {
+    "title": "Why a septic owner still grabs the shovel himself",
+    "description": "{ben} of {drainage} says his crew sees how much he cares because he is in and out of the field. When your boss will stick his head in a septic tank, you can too.\n\nFull episode: {episode}\n\n#septic #septicbusiness #leadership"
+   },
+   "captions": {
+    "tiktok": "When the leader can grab the shovel and do everything they hired you to do, it goes a long way. {ben} of {drainage} is in and out of the field with his crew. If my boss is willing to get dirty or stick his head in the septic tank, then I think I can do that myself. They try to practice what they preach. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #leadership #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-16T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1808.0,
+   "fixes": {},
+   "end_pad": 0.1,
+   "trim_start": -0.03,
+   "cover": "07_notes/shorts/covers/grab-the-shovel.jpg"
+  },
+  {
+   "id": "retired-owner-trains",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     7032,
+     7165
+    ]
+   ],
+   "title": "The retiring owner\n*trained* our driver",
+   "youtube": {
+    "title": "Why we paid the retiring septic owner to train our new pumper",
+    "description": "{ben} of {drainage} says having the previous owner train their new driver was huge for the transition. Customers saw a new company with a familiar face still around.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicpumping"
+   },
+   "captions": {
+    "tiktok": "They didn't throw their new driver into a truck alone. {ben} of {drainage} paid the retiring owner by the day to train him. Someone who ran the business for 30 years, and wasn't his boss, played a large part in how well their driver does. The old customers saw he was still around and still involved. Smart move, or too slow?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-17T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2567.0,
+   "fixes": {},
+   "end_pad": 0.05,
+   "trim_start": -0.215,
+   "cover": "07_notes/shorts/covers/retired-owner-trains.jpg"
+  },
+  {
+   "id": "six-totes",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     5922,
+     6030
+    ]
+   ],
+   "title": "Buying a septic company:\n*six totes* of invoices",
+   "youtube": {
+    "title": "Buying a septic company that ran on pen and paper: six totes of invoices",
+    "description": "{ben} of {drainage} wanted to know what they were buying from a retiring septic owner. The answer: six totes of invoices from 30 years.\n\nFull episode: {episode}\n\n#septic #septicbusiness #buyingabusiness"
+   },
+   "captions": {
+    "tiktok": "The owner's truck frame was going bad and he said he was done December 31st. Everything was pen and paper. {ben} of {drainage} asked how many customers they were buying. His answer: I don't know, I have six totes of invoices from 30 years. That's what buying a septic company can look like. How good are your records?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-17T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2164.0,
+   "fixes": {},
+   "end_pad": 0.09,
+   "trim_start": -0.275,
+   "cover": "07_notes/shorts/covers/six-totes.jpg"
+  },
+  {
+   "id": "grow-slower",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     4663,
+     4790
+    ]
+   ],
+   "title": "We won't sacrifice our\n*values* to grow",
+   "youtube": {
+    "title": "He could have grown his septic company faster. Here's why he didn't",
+    "description": "{ben} of {drainage} heard from everyone that there was no good help to find. They never gave up hope, and they would not trade their values just to grow.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
+   },
+   "captions": {
+    "tiktok": "Everyone told {ben} of {drainage} the same thing: there's no good help out there. They never gave up hope. The work and the growth were there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
+    "instagram": "Everybody said there's no good help out there. {ben} of {drainage} never gave up hope. The work was there and the growth was there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster, and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor #hiring",
+    "facebook": "It seems like every septic owner says the same thing: there's nobody out there to hire. {ben} of {drainage} said he thought that too. But they never gave up hope, and they wouldn't sacrifice their values just to fill a seat. He told me they could have grown a lot faster and done a lot more, and they're not going to sacrifice on that. They'll grow as needed when they find the right people. It's a hard choice, and I respect it.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-18T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1722.0,
+   "fixes": {},
+   "end_pad": 0.07,
+   "trim_start": -0.265,
+   "cover": "07_notes/shorts/covers/grow-slower.jpg"
+  },
+  {
+   "id": "advice-younger-self",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     8194,
+     8300
+    ]
+   ],
+   "title": "Talk less.\n*Listen* more",
+   "youtube": {
+    "title": "The advice a septic owner would give his 18-year-old self",
+    "description": "{ben} of {drainage} started in septic right out of high school. Asked what he would tell his younger self, he says ask more questions, talk less and listen more.\n\nFull episode: {episode}\n\n#septic #septicbusiness #advice"
+   },
+   "captions": {
+    "tiktok": "God gave us two ears and one mouth for a reason. That's the advice {ben} of {drainage} would give his younger self when he started in septic out of high school. Ask more questions, listen to people who've done it longer, and learn from both their mistakes and their wins. It's not what you know, it's who you know. What would you tell your 18-year-old self?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #advice #septiccontractor",
+    "instagram": "God gave us two ears and one mouth for a reason. That's what {ben} of {drainage} would tell his younger self, back when he started in septic right out of high school. Ask more questions. Listen to people who've done it longer. Learn from their mistakes and their wins. It's not what you know, it's who you know. What would you tell your 18-year-old self?\n\nFull episode: {episode}\n\n#septic #septicbusiness #advice #septiccontractor",
+    "facebook": "I asked {ben} what he'd tell himself at 18, when he first started working for a septic company. His answer was short: ask more questions, and talk less, listen more. He said God gave us two ears and one mouth for a reason. Learn from people who've done it a lot longer, and from the ones who've made mistakes and the ones who've done well, because it's not what you know, it's who you know. It's good advice at any age.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.59,
+   "publish_at": "2027-01-19T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 2990.0,
+   "fixes": {},
+   "end_pad": 0.11,
+   "trim_start": 0.0,
+   "cover": "07_notes/shorts/covers/advice-younger-self.jpg"
+  }
+ ]
+}

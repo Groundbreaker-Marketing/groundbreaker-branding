@@ -1,0 +1,141 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:47.80,Title,,0,0,0,,{\an5\pos(540,250)}We won't sacrifice our\N{\c&H0060ECCD}values{\c&H00FFFFFF&} to grow
+Dialogue: 1,0:00:00.15,0:00:00.42,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} would say we
+Dialogue: 1,0:00:00.42,0:00:00.96,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}would{\c&H00FFFFFF&} say we
+Dialogue: 1,0:00:00.96,0:00:01.28,Cap,,0,0,0,,{\pos(540,1400)}I would {\c&H0060ECCD}say{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:01.28,0:00:01.86,Cap,,0,0,0,,{\pos(540,1400)}I would say {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.03,0:00:03.23,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} certainly had
+Dialogue: 1,0:00:03.23,0:00:03.83,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}certainly{\c&H00FFFFFF&} had
+Dialogue: 1,0:00:03.83,0:00:04.19,Cap,,0,0,0,,{\pos(540,1400)}we certainly {\c&H0060ECCD}had{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.19,0:00:04.43,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} mindset like
+Dialogue: 1,0:00:04.43,0:00:04.87,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}mindset{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:04.87,0:00:05.43,Cap,,0,0,0,,{\pos(540,1400)}that mindset {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.43,0:00:05.79,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}all{\c&H00FFFFFF&} right there's
+Dialogue: 1,0:00:05.79,0:00:05.90,Cap,,0,0,0,,{\pos(540,1400)}all {\c&H0060ECCD}right{\c&H00FFFFFF&} there's
+Dialogue: 1,0:00:05.90,0:00:06.33,Cap,,0,0,0,,{\pos(540,1400)}all right {\c&H0060ECCD}there's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.33,0:00:06.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}no{\c&H00FFFFFF&} one out there
+Dialogue: 1,0:00:06.53,0:00:06.67,Cap,,0,0,0,,{\pos(540,1400)}no {\c&H0060ECCD}one{\c&H00FFFFFF&} out there
+Dialogue: 1,0:00:06.67,0:00:06.87,Cap,,0,0,0,,{\pos(540,1400)}no one {\c&H0060ECCD}out{\c&H00FFFFFF&} there
+Dialogue: 1,0:00:06.87,0:00:07.23,Cap,,0,0,0,,{\pos(540,1400)}no one out {\c&H0060ECCD}there{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.23,0:00:08.09,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everybody{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:08.09,0:00:08.37,Cap,,0,0,0,,{\pos(540,1400)}everybody {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.37,0:00:08.71,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}talked{\c&H00FFFFFF&} to like
+Dialogue: 1,0:00:08.71,0:00:09.05,Cap,,0,0,0,,{\pos(540,1400)}talked {\c&H0060ECCD}to{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:09.05,0:00:09.49,Cap,,0,0,0,,{\pos(540,1400)}talked to {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.49,0:00:09.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}can't{\c&H00FFFFFF&} find good
+Dialogue: 1,0:00:09.81,0:00:10.03,Cap,,0,0,0,,{\pos(540,1400)}can't {\c&H0060ECCD}find{\c&H00FFFFFF&} good
+Dialogue: 1,0:00:10.03,0:00:10.23,Cap,,0,0,0,,{\pos(540,1400)}can't find {\c&H0060ECCD}good{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.23,0:00:10.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}people{\c&H00FFFFFF&} can't find
+Dialogue: 1,0:00:10.69,0:00:11.14,Cap,,0,0,0,,{\pos(540,1400)}people {\c&H0060ECCD}can't{\c&H00FFFFFF&} find
+Dialogue: 1,0:00:11.14,0:00:11.37,Cap,,0,0,0,,{\pos(540,1400)}people can't {\c&H0060ECCD}find{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.37,0:00:11.59,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}good{\c&H00FFFFFF&} help like
+Dialogue: 1,0:00:11.59,0:00:11.93,Cap,,0,0,0,,{\pos(540,1400)}good {\c&H0060ECCD}help{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:11.93,0:00:12.23,Cap,,0,0,0,,{\pos(540,1400)}good help {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.23,0:00:12.87,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everybody's{\c&H00FFFFFF&} short
+Dialogue: 1,0:00:12.87,0:00:13.01,Cap,,0,0,0,,{\pos(540,1400)}everybody's {\c&H0060ECCD}short{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.01,0:00:13.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}staff{\c&H00FFFFFF&} like I
+Dialogue: 1,0:00:13.35,0:00:13.83,Cap,,0,0,0,,{\pos(540,1400)}staff {\c&H0060ECCD}like{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:13.83,0:00:14.35,Cap,,0,0,0,,{\pos(540,1400)}staff like {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.35,0:00:14.57,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}guess{\c&H00FFFFFF&} there's no
+Dialogue: 1,0:00:14.57,0:00:14.83,Cap,,0,0,0,,{\pos(540,1400)}guess {\c&H0060ECCD}there's{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:14.83,0:00:15.05,Cap,,0,0,0,,{\pos(540,1400)}guess there's {\c&H0060ECCD}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.05,0:00:15.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}one{\c&H00FFFFFF&} out there and
+Dialogue: 1,0:00:15.17,0:00:15.37,Cap,,0,0,0,,{\pos(540,1400)}one {\c&H0060ECCD}out{\c&H00FFFFFF&} there and
+Dialogue: 1,0:00:15.37,0:00:15.71,Cap,,0,0,0,,{\pos(540,1400)}one out {\c&H0060ECCD}there{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:15.71,0:00:16.26,Cap,,0,0,0,,{\pos(540,1400)}one out there {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.26,0:00:17.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} it was we
+Dialogue: 1,0:00:17.16,0:00:17.60,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}it{\c&H00FFFFFF&} was we
+Dialogue: 1,0:00:17.60,0:00:17.84,Cap,,0,0,0,,{\pos(540,1400)}but it {\c&H0060ECCD}was{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:17.84,0:00:18.52,Cap,,0,0,0,,{\pos(540,1400)}but it was {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.52,0:00:18.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}never{\c&H00FFFFFF&} gave up
+Dialogue: 1,0:00:18.98,0:00:19.36,Cap,,0,0,0,,{\pos(540,1400)}never {\c&H0060ECCD}gave{\c&H00FFFFFF&} up
+Dialogue: 1,0:00:19.36,0:00:19.56,Cap,,0,0,0,,{\pos(540,1400)}never gave {\c&H0060ECCD}up{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.56,0:00:20.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}hope{\c&H00FFFFFF&} we knew we
+Dialogue: 1,0:00:20.64,0:00:21.10,Cap,,0,0,0,,{\pos(540,1400)}hope {\c&H0060ECCD}we{\c&H00FFFFFF&} knew we
+Dialogue: 1,0:00:21.10,0:00:21.92,Cap,,0,0,0,,{\pos(540,1400)}hope we {\c&H0060ECCD}knew{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:21.92,0:00:22.62,Cap,,0,0,0,,{\pos(540,1400)}hope we knew {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.62,0:00:22.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}knew{\c&H00FFFFFF&} we didn't
+Dialogue: 1,0:00:22.82,0:00:23.02,Cap,,0,0,0,,{\pos(540,1400)}knew {\c&H0060ECCD}we{\c&H00FFFFFF&} didn't
+Dialogue: 1,0:00:23.02,0:00:23.24,Cap,,0,0,0,,{\pos(540,1400)}knew we {\c&H0060ECCD}didn't{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.24,0:00:23.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}want{\c&H00FFFFFF&} to sacrifice
+Dialogue: 1,0:00:23.44,0:00:23.74,Cap,,0,0,0,,{\pos(540,1400)}want {\c&H0060ECCD}to{\c&H00FFFFFF&} sacrifice
+Dialogue: 1,0:00:23.74,0:00:24.38,Cap,,0,0,0,,{\pos(540,1400)}want to {\c&H0060ECCD}sacrifice{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.38,0:00:25.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}our{\c&H00FFFFFF&} values of how
+Dialogue: 1,0:00:25.37,0:00:26.77,Cap,,0,0,0,,{\pos(540,1400)}our {\c&H0060ECCD}values{\c&H00FFFFFF&} of how
+Dialogue: 1,0:00:26.77,0:00:27.17,Cap,,0,0,0,,{\pos(540,1400)}our values {\c&H0060ECCD}of{\c&H00FFFFFF&} how
+Dialogue: 1,0:00:27.17,0:00:27.57,Cap,,0,0,0,,{\pos(540,1400)}our values of {\c&H0060ECCD}how{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.57,0:00:27.75,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} did things to
+Dialogue: 1,0:00:27.75,0:00:27.93,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}did{\c&H00FFFFFF&} things to
+Dialogue: 1,0:00:27.93,0:00:28.33,Cap,,0,0,0,,{\pos(540,1400)}we did {\c&H0060ECCD}things{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:28.33,0:00:28.61,Cap,,0,0,0,,{\pos(540,1400)}we did things {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.61,0:00:28.87,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} grow the
+Dialogue: 1,0:00:28.87,0:00:30.09,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}grow{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:30.09,0:00:30.79,Cap,,0,0,0,,{\pos(540,1400)}just grow {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.79,0:00:31.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}work{\c&H00FFFFFF&} was there
+Dialogue: 1,0:00:31.01,0:00:31.23,Cap,,0,0,0,,{\pos(540,1400)}work {\c&H0060ECCD}was{\c&H00FFFFFF&} there
+Dialogue: 1,0:00:31.23,0:00:31.57,Cap,,0,0,0,,{\pos(540,1400)}work was {\c&H0060ECCD}there{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.57,0:00:32.41,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} and the
+Dialogue: 1,0:00:32.41,0:00:32.65,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}and{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:32.65,0:00:33.25,Cap,,0,0,0,,{\pos(540,1400)}and and {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.25,0:00:33.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}growth{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:33.63,0:00:34.17,Cap,,0,0,0,,{\pos(540,1400)}growth {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.17,0:00:34.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}definitely{\c&H00FFFFFF&} there
+Dialogue: 1,0:00:34.51,0:00:34.95,Cap,,0,0,0,,{\pos(540,1400)}definitely {\c&H0060ECCD}there{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.95,0:00:35.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} we just
+Dialogue: 1,0:00:35.35,0:00:35.57,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}we{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:35.57,0:00:35.85,Cap,,0,0,0,,{\pos(540,1400)}but we {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.85,0:00:36.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}really{\c&H00FFFFFF&} didn't
+Dialogue: 1,0:00:36.31,0:00:36.55,Cap,,0,0,0,,{\pos(540,1400)}really {\c&H0060ECCD}didn't{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.55,0:00:36.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}want{\c&H00FFFFFF&} to sacrifice
+Dialogue: 1,0:00:36.69,0:00:36.81,Cap,,0,0,0,,{\pos(540,1400)}want {\c&H0060ECCD}to{\c&H00FFFFFF&} sacrifice
+Dialogue: 1,0:00:36.81,0:00:37.25,Cap,,0,0,0,,{\pos(540,1400)}want to {\c&H0060ECCD}sacrifice{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.25,0:00:37.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}those{\c&H00FFFFFF&} values so
+Dialogue: 1,0:00:37.69,0:00:38.15,Cap,,0,0,0,,{\pos(540,1400)}those {\c&H0060ECCD}values{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:38.15,0:00:38.53,Cap,,0,0,0,,{\pos(540,1400)}those values {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.53,0:00:39.39,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} why it's
+Dialogue: 1,0:00:39.39,0:00:39.55,Cap,,0,0,0,,{\pos(540,1400)}that's {\c&H0060ECCD}why{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:39.55,0:00:39.73,Cap,,0,0,0,,{\pos(540,1400)}that's why {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.73,0:00:39.85,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}been{\c&H00FFFFFF&} a big
+Dialogue: 1,0:00:39.85,0:00:40.03,Cap,,0,0,0,,{\pos(540,1400)}been {\c&H0060ECCD}a{\c&H00FFFFFF&} big
+Dialogue: 1,0:00:40.03,0:00:40.31,Cap,,0,0,0,,{\pos(540,1400)}been a {\c&H0060ECCD}big{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.31,0:00:40.95,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}bottleneck{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:40.95,0:00:41.11,Cap,,0,0,0,,{\pos(540,1400)}bottleneck {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.11,0:00:41.27,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}like{\c&H00FFFFFF&} we could
+Dialogue: 1,0:00:41.27,0:00:41.55,Cap,,0,0,0,,{\pos(540,1400)}like {\c&H0060ECCD}we{\c&H00FFFFFF&} could
+Dialogue: 1,0:00:41.55,0:00:41.85,Cap,,0,0,0,,{\pos(540,1400)}like we {\c&H0060ECCD}could{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.85,0:00:42.21,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}have{\c&H00FFFFFF&} grown a lot
+Dialogue: 1,0:00:42.21,0:00:42.43,Cap,,0,0,0,,{\pos(540,1400)}have {\c&H0060ECCD}grown{\c&H00FFFFFF&} a lot
+Dialogue: 1,0:00:42.43,0:00:42.63,Cap,,0,0,0,,{\pos(540,1400)}have grown {\c&H0060ECCD}a{\c&H00FFFFFF&} lot
+Dialogue: 1,0:00:42.63,0:00:42.73,Cap,,0,0,0,,{\pos(540,1400)}have grown a {\c&H0060ECCD}lot{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.73,0:00:43.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}faster{\c&H00FFFFFF&} we could
+Dialogue: 1,0:00:43.17,0:00:43.39,Cap,,0,0,0,,{\pos(540,1400)}faster {\c&H0060ECCD}we{\c&H00FFFFFF&} could
+Dialogue: 1,0:00:43.39,0:00:43.79,Cap,,0,0,0,,{\pos(540,1400)}faster we {\c&H0060ECCD}could{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.79,0:00:43.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}have{\c&H00FFFFFF&} done a lot
+Dialogue: 1,0:00:43.93,0:00:44.11,Cap,,0,0,0,,{\pos(540,1400)}have {\c&H0060ECCD}done{\c&H00FFFFFF&} a lot
+Dialogue: 1,0:00:44.11,0:00:44.25,Cap,,0,0,0,,{\pos(540,1400)}have done {\c&H0060ECCD}a{\c&H00FFFFFF&} lot
+Dialogue: 1,0:00:44.25,0:00:44.39,Cap,,0,0,0,,{\pos(540,1400)}have done a {\c&H0060ECCD}lot{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.39,0:00:44.83,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}more{\c&H00FFFFFF&} but we're
+Dialogue: 1,0:00:44.83,0:00:45.45,Cap,,0,0,0,,{\pos(540,1400)}more {\c&H0060ECCD}but{\c&H00FFFFFF&} we're
+Dialogue: 1,0:00:45.45,0:00:45.63,Cap,,0,0,0,,{\pos(540,1400)}more but {\c&H0060ECCD}we're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.63,0:00:45.91,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}not{\c&H00FFFFFF&} we're not
+Dialogue: 1,0:00:45.91,0:00:46.43,Cap,,0,0,0,,{\pos(540,1400)}not {\c&H0060ECCD}we're{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:46.43,0:00:46.53,Cap,,0,0,0,,{\pos(540,1400)}not we're {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.53,0:00:46.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}going{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:46.63,0:00:46.71,Cap,,0,0,0,,{\pos(540,1400)}going {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.71,0:00:47.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sacrifice{\c&H00FFFFFF&} on that
+Dialogue: 1,0:00:47.11,0:00:47.51,Cap,,0,0,0,,{\pos(540,1400)}sacrifice {\c&H0060ECCD}on{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:47.51,0:00:47.85,Cap,,0,0,0,,{\pos(540,1400)}sacrifice on {\c&H0060ECCD}that{\c&H00FFFFFF&}
