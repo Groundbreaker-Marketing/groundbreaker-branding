@@ -1,0 +1,156 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:51.64,Title,,0,0,0,,{\an5\pos(540,250)}Every septic hire works\Na {\c&H0060ECCD}day{\c&H00FFFFFF&} first
+Dialogue: 1,0:00:00.00,0:00:00.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}typically{\c&H00FFFFFF&} if they
+Dialogue: 1,0:00:00.37,0:00:01.32,Cap,,0,0,0,,{\pos(540,1400)}typically {\c&H0060ECCD}if{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:01.32,0:00:02.22,Cap,,0,0,0,,{\pos(540,1400)}typically if {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.22,0:00:02.50,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}like{\c&H00FFFFFF&} us we like
+Dialogue: 1,0:00:02.50,0:00:02.76,Cap,,0,0,0,,{\pos(540,1400)}like {\c&H0060ECCD}us{\c&H00FFFFFF&} we like
+Dialogue: 1,0:00:02.76,0:00:02.94,Cap,,0,0,0,,{\pos(540,1400)}like us {\c&H0060ECCD}we{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:02.94,0:00:03.24,Cap,,0,0,0,,{\pos(540,1400)}like us we {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.24,0:00:03.66,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}them{\c&H00FFFFFF&} things seem
+Dialogue: 1,0:00:03.66,0:00:04.30,Cap,,0,0,0,,{\pos(540,1400)}them {\c&H0060ECCD}things{\c&H00FFFFFF&} seem
+Dialogue: 1,0:00:04.30,0:00:04.64,Cap,,0,0,0,,{\pos(540,1400)}them things {\c&H0060ECCD}seem{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.64,0:00:04.92,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} be going in
+Dialogue: 1,0:00:04.92,0:00:05.90,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}be{\c&H00FFFFFF&} going in
+Dialogue: 1,0:00:05.90,0:00:06.12,Cap,,0,0,0,,{\pos(540,1400)}to be {\c&H0060ECCD}going{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:06.12,0:00:06.26,Cap,,0,0,0,,{\pos(540,1400)}to be going {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.26,0:00:06.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} right
+Dialogue: 1,0:00:06.32,0:00:06.44,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}right{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.44,0:00:06.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}direction{\c&H00FFFFFF&} we'll
+Dialogue: 1,0:00:06.80,0:00:07.14,Cap,,0,0,0,,{\pos(540,1400)}direction {\c&H0060ECCD}we'll{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.14,0:00:07.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we'll{\c&H00FFFFFF&} have them
+Dialogue: 1,0:00:07.46,0:00:07.66,Cap,,0,0,0,,{\pos(540,1400)}we'll {\c&H0060ECCD}have{\c&H00FFFFFF&} them
+Dialogue: 1,0:00:07.66,0:00:07.74,Cap,,0,0,0,,{\pos(540,1400)}we'll have {\c&H0060ECCD}them{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.74,0:00:07.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}work{\c&H00FFFFFF&} with us for
+Dialogue: 1,0:00:07.94,0:00:08.08,Cap,,0,0,0,,{\pos(540,1400)}work {\c&H0060ECCD}with{\c&H00FFFFFF&} us for
+Dialogue: 1,0:00:08.08,0:00:08.24,Cap,,0,0,0,,{\pos(540,1400)}work with {\c&H0060ECCD}us{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:08.24,0:00:08.40,Cap,,0,0,0,,{\pos(540,1400)}work with us {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.40,0:00:08.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} day just
+Dialogue: 1,0:00:08.54,0:00:08.76,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}day{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:08.76,0:00:10.02,Cap,,0,0,0,,{\pos(540,1400)}a day {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.02,0:00:10.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}because{\c&H00FFFFFF&} it's some
+Dialogue: 1,0:00:10.40,0:00:10.86,Cap,,0,0,0,,{\pos(540,1400)}because {\c&H0060ECCD}it's{\c&H00FFFFFF&} some
+Dialogue: 1,0:00:10.86,0:00:11.62,Cap,,0,0,0,,{\pos(540,1400)}because it's {\c&H0060ECCD}some{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.62,0:00:11.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}days{\c&H00FFFFFF&} are great
+Dialogue: 1,0:00:11.86,0:00:12.06,Cap,,0,0,0,,{\pos(540,1400)}days {\c&H0060ECCD}are{\c&H00FFFFFF&} great
+Dialogue: 1,0:00:12.06,0:00:12.38,Cap,,0,0,0,,{\pos(540,1400)}days are {\c&H0060ECCD}great{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.38,0:00:12.66,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} some days
+Dialogue: 1,0:00:12.66,0:00:12.84,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}some{\c&H00FFFFFF&} days
+Dialogue: 1,0:00:12.84,0:00:13.08,Cap,,0,0,0,,{\pos(540,1400)}but some {\c&H0060ECCD}days{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.08,0:00:13.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} working out
+Dialogue: 1,0:00:13.28,0:00:13.56,Cap,,0,0,0,,{\pos(540,1400)}we're {\c&H0060ECCD}working{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:13.56,0:00:13.74,Cap,,0,0,0,,{\pos(540,1400)}we're working {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.74,0:00:13.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}in{\c&H00FFFFFF&} the rain the
+Dialogue: 1,0:00:13.86,0:00:13.96,Cap,,0,0,0,,{\pos(540,1400)}in {\c&H0060ECCD}the{\c&H00FFFFFF&} rain the
+Dialogue: 1,0:00:13.96,0:00:14.26,Cap,,0,0,0,,{\pos(540,1400)}in the {\c&H0060ECCD}rain{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:14.26,0:00:14.52,Cap,,0,0,0,,{\pos(540,1400)}in the rain {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.52,0:00:14.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}snow{\c&H00FFFFFF&} the cold as
+Dialogue: 1,0:00:14.86,0:00:15.08,Cap,,0,0,0,,{\pos(540,1400)}snow {\c&H0060ECCD}the{\c&H00FFFFFF&} cold as
+Dialogue: 1,0:00:15.08,0:00:16.08,Cap,,0,0,0,,{\pos(540,1400)}snow the {\c&H0060ECCD}cold{\c&H00FFFFFF&} as
+Dialogue: 1,0:00:16.08,0:00:16.72,Cap,,0,0,0,,{\pos(540,1400)}snow the cold {\c&H0060ECCD}as{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.72,0:00:16.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}well{\c&H00FFFFFF&} as if we're
+Dialogue: 1,0:00:16.88,0:00:17.16,Cap,,0,0,0,,{\pos(540,1400)}well {\c&H0060ECCD}as{\c&H00FFFFFF&} if we're
+Dialogue: 1,0:00:17.16,0:00:17.62,Cap,,0,0,0,,{\pos(540,1400)}well as {\c&H0060ECCD}if{\c&H00FFFFFF&} we're
+Dialogue: 1,0:00:17.62,0:00:18.18,Cap,,0,0,0,,{\pos(540,1400)}well as if {\c&H0060ECCD}we're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.18,0:00:18.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}working{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:18.68,0:00:18.84,Cap,,0,0,0,,{\pos(540,1400)}working {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:18.84,0:00:18.92,Cap,,0,0,0,,{\pos(540,1400)}working in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.92,0:00:19.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}septic{\c&H00FFFFFF&} industry
+Dialogue: 1,0:00:19.28,0:00:19.64,Cap,,0,0,0,,{\pos(540,1400)}septic {\c&H0060ECCD}industry{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.64,0:00:19.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} not a clean
+Dialogue: 1,0:00:19.98,0:00:20.24,Cap,,0,0,0,,{\pos(540,1400)}it's {\c&H0060ECCD}not{\c&H00FFFFFF&} a clean
+Dialogue: 1,0:00:20.24,0:00:20.40,Cap,,0,0,0,,{\pos(540,1400)}it's not {\c&H0060ECCD}a{\c&H00FFFFFF&} clean
+Dialogue: 1,0:00:20.40,0:00:20.94,Cap,,0,0,0,,{\pos(540,1400)}it's not a {\c&H0060ECCD}clean{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.94,0:00:22.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you're{\c&H00FFFFFF&} sometimes
+Dialogue: 1,0:00:22.12,0:00:22.78,Cap,,0,0,0,,{\pos(540,1400)}you're {\c&H0060ECCD}sometimes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.78,0:00:23.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you're{\c&H00FFFFFF&} in it and
+Dialogue: 1,0:00:23.18,0:00:23.34,Cap,,0,0,0,,{\pos(540,1400)}you're {\c&H0060ECCD}in{\c&H00FFFFFF&} it and
+Dialogue: 1,0:00:23.34,0:00:24.02,Cap,,0,0,0,,{\pos(540,1400)}you're in {\c&H0060ECCD}it{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:24.02,0:00:25.02,Cap,,0,0,0,,{\pos(540,1400)}you're in it {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.02,0:00:25.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} not for
+Dialogue: 1,0:00:25.90,0:00:26.06,Cap,,0,0,0,,{\pos(540,1400)}that's {\c&H0060ECCD}not{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:26.06,0:00:26.28,Cap,,0,0,0,,{\pos(540,1400)}that's not {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.28,0:00:27.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everyone{\c&H00FFFFFF&} so we'll
+Dialogue: 1,0:00:27.64,0:00:28.18,Cap,,0,0,0,,{\pos(540,1400)}everyone {\c&H0060ECCD}so{\c&H00FFFFFF&} we'll
+Dialogue: 1,0:00:28.18,0:00:28.68,Cap,,0,0,0,,{\pos(540,1400)}everyone so {\c&H0060ECCD}we'll{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.68,0:00:29.00,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}typically{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:29.00,0:00:29.36,Cap,,0,0,0,,{\pos(540,1400)}typically {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.36,0:00:29.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}them{\c&H00FFFFFF&} work with us
+Dialogue: 1,0:00:29.44,0:00:29.64,Cap,,0,0,0,,{\pos(540,1400)}them {\c&H0060ECCD}work{\c&H00FFFFFF&} with us
+Dialogue: 1,0:00:29.64,0:00:29.78,Cap,,0,0,0,,{\pos(540,1400)}them work {\c&H0060ECCD}with{\c&H00FFFFFF&} us
+Dialogue: 1,0:00:29.78,0:00:29.94,Cap,,0,0,0,,{\pos(540,1400)}them work with {\c&H0060ECCD}us{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.94,0:00:30.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}for{\c&H00FFFFFF&} a day and
+Dialogue: 1,0:00:30.10,0:00:30.22,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}a{\c&H00FFFFFF&} day and
+Dialogue: 1,0:00:30.22,0:00:30.44,Cap,,0,0,0,,{\pos(540,1400)}for a {\c&H0060ECCD}day{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:30.44,0:00:30.90,Cap,,0,0,0,,{\pos(540,1400)}for a day {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.32,0:00:32.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sometimes{\c&H00FFFFFF&} a day
+Dialogue: 1,0:00:32.52,0:00:33.02,Cap,,0,0,0,,{\pos(540,1400)}sometimes {\c&H0060ECCD}a{\c&H00FFFFFF&} day
+Dialogue: 1,0:00:33.02,0:00:33.20,Cap,,0,0,0,,{\pos(540,1400)}sometimes a {\c&H0060ECCD}day{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.20,0:00:33.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}is{\c&H00FFFFFF&} not enough but
+Dialogue: 1,0:00:33.36,0:00:33.56,Cap,,0,0,0,,{\pos(540,1400)}is {\c&H0060ECCD}not{\c&H00FFFFFF&} enough but
+Dialogue: 1,0:00:33.56,0:00:33.88,Cap,,0,0,0,,{\pos(540,1400)}is not {\c&H0060ECCD}enough{\c&H00FFFFFF&} but
+Dialogue: 1,0:00:33.88,0:00:34.18,Cap,,0,0,0,,{\pos(540,1400)}is not enough {\c&H0060ECCD}but{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.18,0:00:34.56,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}usually{\c&H00FFFFFF&} it's you
+Dialogue: 1,0:00:34.56,0:00:35.10,Cap,,0,0,0,,{\pos(540,1400)}usually {\c&H0060ECCD}it's{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:35.10,0:00:35.62,Cap,,0,0,0,,{\pos(540,1400)}usually it's {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.62,0:00:35.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}get{\c&H00FFFFFF&} the feeling
+Dialogue: 1,0:00:35.80,0:00:35.96,Cap,,0,0,0,,{\pos(540,1400)}get {\c&H0060ECCD}the{\c&H00FFFFFF&} feeling
+Dialogue: 1,0:00:35.96,0:00:36.30,Cap,,0,0,0,,{\pos(540,1400)}get the {\c&H0060ECCD}feeling{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.30,0:00:36.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}of{\c&H00FFFFFF&} like okay
+Dialogue: 1,0:00:36.52,0:00:36.68,Cap,,0,0,0,,{\pos(540,1400)}of {\c&H0060ECCD}like{\c&H00FFFFFF&} okay
+Dialogue: 1,0:00:36.68,0:00:37.00,Cap,,0,0,0,,{\pos(540,1400)}of like {\c&H0060ECCD}okay{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.00,0:00:38.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}maybe{\c&H00FFFFFF&} they can't
+Dialogue: 1,0:00:38.16,0:00:38.36,Cap,,0,0,0,,{\pos(540,1400)}maybe {\c&H0060ECCD}they{\c&H00FFFFFF&} can't
+Dialogue: 1,0:00:38.36,0:00:38.76,Cap,,0,0,0,,{\pos(540,1400)}maybe they {\c&H0060ECCD}can't{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.76,0:00:39.06,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}operate{\c&H00FFFFFF&} but they
+Dialogue: 1,0:00:39.06,0:00:39.32,Cap,,0,0,0,,{\pos(540,1400)}operate {\c&H0060ECCD}but{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:39.32,0:00:39.44,Cap,,0,0,0,,{\pos(540,1400)}operate but {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.44,0:00:39.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}can{\c&H00FFFFFF&} do other
+Dialogue: 1,0:00:39.58,0:00:39.72,Cap,,0,0,0,,{\pos(540,1400)}can {\c&H0060ECCD}do{\c&H00FFFFFF&} other
+Dialogue: 1,0:00:39.72,0:00:39.96,Cap,,0,0,0,,{\pos(540,1400)}can do {\c&H0060ECCD}other{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.96,0:00:40.34,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}things{\c&H00FFFFFF&} or you
+Dialogue: 1,0:00:40.34,0:00:40.66,Cap,,0,0,0,,{\pos(540,1400)}things {\c&H0060ECCD}or{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:40.66,0:00:41.86,Cap,,0,0,0,,{\pos(540,1400)}things or {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.32,0:00:42.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} see kind of
+Dialogue: 1,0:00:42.52,0:00:42.72,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}see{\c&H00FFFFFF&} kind of
+Dialogue: 1,0:00:42.72,0:00:42.94,Cap,,0,0,0,,{\pos(540,1400)}just see {\c&H0060ECCD}kind{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:42.94,0:00:43.02,Cap,,0,0,0,,{\pos(540,1400)}just see kind {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.02,0:00:43.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}where{\c&H00FFFFFF&} their work
+Dialogue: 1,0:00:43.16,0:00:43.32,Cap,,0,0,0,,{\pos(540,1400)}where {\c&H0060ECCD}their{\c&H00FFFFFF&} work
+Dialogue: 1,0:00:43.32,0:00:43.56,Cap,,0,0,0,,{\pos(540,1400)}where their {\c&H0060ECCD}work{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.56,0:00:43.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}ethic{\c&H00FFFFFF&} is at and
+Dialogue: 1,0:00:43.82,0:00:44.06,Cap,,0,0,0,,{\pos(540,1400)}ethic {\c&H0060ECCD}is{\c&H00FFFFFF&} at and
+Dialogue: 1,0:00:44.06,0:00:44.30,Cap,,0,0,0,,{\pos(540,1400)}ethic is {\c&H0060ECCD}at{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:44.30,0:00:44.69,Cap,,0,0,0,,{\pos(540,1400)}ethic is at {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.69,0:00:45.87,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}people{\c&H00FFFFFF&} can put on
+Dialogue: 1,0:00:45.87,0:00:46.07,Cap,,0,0,0,,{\pos(540,1400)}people {\c&H0060ECCD}can{\c&H00FFFFFF&} put on
+Dialogue: 1,0:00:46.07,0:00:46.23,Cap,,0,0,0,,{\pos(540,1400)}people can {\c&H0060ECCD}put{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:46.23,0:00:46.39,Cap,,0,0,0,,{\pos(540,1400)}people can put {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.39,0:00:46.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} good show we've
+Dialogue: 1,0:00:46.51,0:00:46.65,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}good{\c&H00FFFFFF&} show we've
+Dialogue: 1,0:00:46.65,0:00:47.47,Cap,,0,0,0,,{\pos(540,1400)}a good {\c&H0060ECCD}show{\c&H00FFFFFF&} we've
+Dialogue: 1,0:00:47.47,0:00:47.91,Cap,,0,0,0,,{\pos(540,1400)}a good show {\c&H0060ECCD}we've{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.91,0:00:48.09,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}been{\c&H00FFFFFF&} burned by
+Dialogue: 1,0:00:48.09,0:00:48.49,Cap,,0,0,0,,{\pos(540,1400)}been {\c&H0060ECCD}burned{\c&H00FFFFFF&} by
+Dialogue: 1,0:00:48.49,0:00:48.69,Cap,,0,0,0,,{\pos(540,1400)}been burned {\c&H0060ECCD}by{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.69,0:00:48.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} before
+Dialogue: 1,0:00:48.93,0:00:49.35,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}before{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.35,0:00:50.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} typically
+Dialogue: 1,0:00:50.31,0:00:50.61,Cap,,0,0,0,,{\pos(540,1400)}that's {\c&H0060ECCD}typically{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.61,0:00:50.91,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}what{\c&H00FFFFFF&} we do
+Dialogue: 1,0:00:50.91,0:00:51.09,Cap,,0,0,0,,{\pos(540,1400)}what {\c&H0060ECCD}we{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:51.09,0:00:51.61,Cap,,0,0,0,,{\pos(540,1400)}what we {\c&H0060ECCD}do{\c&H00FFFFFF&}

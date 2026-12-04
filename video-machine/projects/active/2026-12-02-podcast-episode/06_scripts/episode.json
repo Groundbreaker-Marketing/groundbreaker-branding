@@ -1,0 +1,295 @@
+{
+ "slug": "buying-a-septic-company",
+ "title": "He Bought a Retiring Septic Company and Doubled Its Revenue",
+ "title_options": [
+  "He Bought a Retiring Septic Company and Doubled Its Revenue",
+  "50 Hires in 8 Years: How One Septic Company Hires for Values",
+  "How to Buy a Septic Company From a Retiring Owner",
+  "From Pen and Paper to a CRM: Buying a Septic Company With 30 Years of Files",
+  "You Can't Teach Values: What 50 Hires Taught a Septic Owner"
+ ],
+ "takes": {
+  "210209": {
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json"
+  }
+ },
+ "keep": [
+  [
+   61,
+   8345,
+   "210209"
+  ]
+ ],
+ "drop": {},
+ "fixes": {
+  "210209": {
+   "396": "Luke,",
+   "1207": "John",
+   "3453": "Hormozi",
+   "6558": "Facebook",
+   "8008": "CRM"
+  }
+ },
+ "fillers": false,
+ "lower_third": {
+  "y": 970,
+  "people": [
+   {
+    "name": "Ashley Christian",
+    "org": "Groundbreaker Marketing",
+    "at": 35.0
+   },
+   {
+    "name": "Ben Bahler",
+    "org": "Drainage Experts LLC",
+    "at": 50.0
+   }
+  ]
+ },
+ "chapters": [
+  [
+   61,
+   "210209",
+   "Meet Ben Bahler of Drainage Experts"
+  ],
+  [
+   410,
+   "210209",
+   "How a high school septic job turned into a business partnership"
+  ],
+  [
+   1200,
+   "210209",
+   "Why good people around you matter"
+  ],
+  [
+   2400,
+   "210209",
+   "Why hiring for values beats hiring for skills"
+  ],
+  [
+   3600,
+   "210209",
+   "How they hire: referrals, an interview and a trial day"
+  ],
+  [
+   5050,
+   "210209",
+   "Turn the mirror on yourself as the owner"
+  ],
+  [
+   5560,
+   "210209",
+   "How they bought a retiring septic company"
+  ],
+  [
+   6453,
+   "210209",
+   "Moving 30 years of pen and paper into a database"
+  ],
+  [
+   8130,
+   "210209",
+   "The advice he would give his younger self"
+  ]
+ ],
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "publish": {
+  "approved": false,
+  "youtube": {
+   "title": "He Bought a Retiring Septic Company and Doubled Its Revenue",
+   "description": "Ben Bahler is co-owner and director of operations at Drainage Experts LLC in Ellington, Connecticut, a full-service septic, sewer and drainage company he runs with his business partner. He started in septic right out of high school, spent two years on his family's dairy farm, and came back to the trade when his partner started the company in 2018.\n\nIf you run a septic business, you will hear how they have hired about 50 people in 8 years and why they will not trade their values for a warm body, how they use referrals and a trial day to find good people, and what it was like to buy a retiring septic company this winter and turn 30 years of pen and paper records into a digital database. Ben also shares the advice he would give his younger self.\n\nWhat we cover:\n- Meet Ben Bahler of Drainage Experts\n- How a high school septic job turned into a business partnership\n- Why good people around you matter\n- Why hiring for values beats hiring for skills\n- How they hire: referrals, an interview and a trial day\n- Turn the mirror on yourself as the owner\n- How they bought a retiring septic company\n- Moving 30 years of pen and paper into a database\n- The advice he would give his younger self\n\nLinks from Ben:\n- Drainage Experts LLC: https://drainageexpertsllc.com\n",
+   "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
+   "category": "EDUCATION",
+   "tags": [
+    "septic",
+    "septic business",
+    "buying a septic company",
+    "septic company acquisition",
+    "hiring septic employees",
+    "septic company culture",
+    "septic business partner",
+    "septic CRM",
+    "Connecticut septic",
+    "septic contractor",
+    "Drainage Experts LLC",
+    "Ben Bahler",
+    "The #2 Septic Podcast"
+   ]
+  },
+  "thumbnail": "07_notes/episode/thumbnail.jpg"
+ },
+ "_how": "Recipe for podcast.episode. Guest episode, Ben (Benjamin) Bahler, co-owner and director of operations of Drainage Experts LLC (booking: Drainage Experts LLC; drainageexpertsllc.com: Drainage Experts LLC, 121 Jobs Hill Rd, Ellington CT; MapQuest names the owners as Jonathan Skipper and Benjamin Bahler; the site names no one), recorded on Zoom 2026-12-02 (meeting 6620561605, one part, 210209, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, word 61 to 8345 (starts at 'Hey everyone', after the echo check and false start); no internal cuts. Source = the clean remix: Ashley's own track de-reverbed (02_audio/ashley-clean.wav, rescaled to float in ashley-clean-norm.wav), Ashley's voice moved 56 ms and Ben's 653 ms earlier to match lips (avsync measure at +-40 frames: Ben peak corr 0.39 over 30 windows; the default +-12 frame range only hit its edge). Tank Track, the 446 reviews and the retiring owner's company were not said on air and are not used.",
+ "thumbnail": {
+  "layout": "cutout",
+  "bg": "black",
+  "at": 951.3,
+  "source": "01_footage/zoom-210209.mp4",
+  "lines": [
+   [
+    "HE BOUGHT A",
+    "small"
+   ],
+   [
+    "SEPTIC COMPANY",
+    "big"
+   ],
+   [
+    "AND DOUBLED",
+    "small"
+   ],
+   [
+    "ITS REVENUE",
+    "box"
+   ]
+  ],
+  "guest": {
+   "at": 494.7,
+   "brighten": 1.15,
+   "gamma": 1.2,
+   "contrast": 1.05,
+   "sharpen": 90
+  },
+  "out": "07_notes/episode/thumbnail.jpg",
+  "headline_w": 440,
+  "host_restore": 0.0,
+  "host_sharpen": 30,
+  "host_natural": 0.7,
+  "host_edge_clean": true,
+  "variants": {
+   "opt1": {
+    "at": 951.3,
+    "guest": {
+     "at": 494.7
+    },
+    "lines": [
+     [
+      "HE BOUGHT A",
+      "small"
+     ],
+     [
+      "SEPTIC COMPANY",
+      "big"
+     ],
+     [
+      "AND DOUBLED",
+      "small"
+     ],
+     [
+      "ITS REVENUE",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-1.jpg"
+   },
+   "opt2": {
+    "at": 951.3,
+    "guest": {
+     "at": 2549.4
+    },
+    "lines": [
+     [
+      "HE BOUGHT A",
+      "small"
+     ],
+     [
+      "SEPTIC COMPANY",
+      "big"
+     ],
+     [
+      "AND DOUBLED",
+      "small"
+     ],
+     [
+      "ITS REVENUE",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-2.jpg"
+   },
+   "opt3": {
+    "at": 1864.5,
+    "guest": {
+     "at": 494.7
+    },
+    "lines": [
+     [
+      "HE BOUGHT A",
+      "small"
+     ],
+     [
+      "SEPTIC COMPANY",
+      "big"
+     ],
+     [
+      "AND DOUBLED",
+      "small"
+     ],
+     [
+      "ITS REVENUE",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-3.jpg"
+   },
+   "opt4": {
+    "at": 31.0,
+    "guest": {
+     "at": 1179.6
+    },
+    "lines": [
+     [
+      "HE BOUGHT A",
+      "small"
+     ],
+     [
+      "SEPTIC COMPANY",
+      "big"
+     ],
+     [
+      "AND DOUBLED",
+      "small"
+     ],
+     [
+      "ITS REVENUE",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-4.jpg"
+   },
+   "opt5": {
+    "at": 951.3,
+    "guest": {
+     "at": 494.7
+    },
+    "lines": [
+     [
+      "HE BOUGHT A",
+      "small"
+     ],
+     [
+      "SEPTIC COMPANY",
+      "big"
+     ],
+     [
+      "AND DOUBLED",
+      "small"
+     ],
+     [
+      "ITS REVENUE",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-5.jpg",
+    "host_natural": 1.0,
+    "host_sharpen": 35
+   }
+  },
+  "note": "2026-12-04: five two-person options in 08_docs/thumbnail-options. Ben brighter and crisper (guest brighten 1.15, gamma 1.2, contrast 1.05, sharpen 90; his webcam is already well lit), Ashley with less retouching (host_restore 0, host_natural 0.7, host_sharpen 30; option 5 is her near untouched, host_natural 1.0). Main = option 1."
+ }
+}

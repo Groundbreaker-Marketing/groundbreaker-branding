@@ -1,0 +1,54 @@
+{
+  "values-cant-be-taught": {
+    "fails": [],
+    "warns": []
+  },
+  "fifty-hires": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "dad-quit-school": {
+    "fails": [],
+    "warns": []
+  },
+  "trial-day": {
+    "fails": [],
+    "warns": []
+  },
+  "business-partner": {
+    "fails": [],
+    "warns": []
+  },
+  "handshake-deal": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "doubled-revenue": {
+    "fails": [],
+    "warns": []
+  },
+  "grab-the-shovel": {
+    "fails": [],
+    "warns": []
+  },
+  "retired-owner-trains": {
+    "fails": [],
+    "warns": []
+  },
+  "six-totes": {
+    "fails": [],
+    "warns": []
+  },
+  "grow-slower": {
+    "fails": [],
+    "warns": []
+  },
+  "advice-younger-self": {
+    "fails": [],
+    "warns": []
+  }
+}

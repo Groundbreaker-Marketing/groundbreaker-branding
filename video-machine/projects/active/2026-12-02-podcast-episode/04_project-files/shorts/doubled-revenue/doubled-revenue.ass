@@ -1,0 +1,172 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:57.26,Title,,0,0,0,,{\an5\pos(540,250)}We {\c&H0060ECCD}doubled{\c&H00FFFFFF&} the pumping\Ncompany's revenue
+Dialogue: 1,0:00:00.28,0:00:01.55,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} don't know if
+Dialogue: 1,0:00:01.55,0:00:02.03,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}don't{\c&H00FFFFFF&} know if
+Dialogue: 1,0:00:02.03,0:00:02.59,Cap,,0,0,0,,{\pos(540,1400)}I don't {\c&H0060ECCD}know{\c&H00FFFFFF&} if
+Dialogue: 1,0:00:02.59,0:00:02.83,Cap,,0,0,0,,{\pos(540,1400)}I don't know {\c&H0060ECCD}if{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.83,0:00:02.97,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} could have
+Dialogue: 1,0:00:02.97,0:00:03.17,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}could{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:03.17,0:00:03.31,Cap,,0,0,0,,{\pos(540,1400)}we could {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.31,0:00:03.47,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}done{\c&H00FFFFFF&} it any
+Dialogue: 1,0:00:03.47,0:00:03.65,Cap,,0,0,0,,{\pos(540,1400)}done {\c&H0060ECCD}it{\c&H00FFFFFF&} any
+Dialogue: 1,0:00:03.65,0:00:03.85,Cap,,0,0,0,,{\pos(540,1400)}done it {\c&H0060ECCD}any{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.85,0:00:05.21,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}different{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:05.21,0:00:06.03,Cap,,0,0,0,,{\pos(540,1400)}different {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.03,0:00:06.19,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}been{\c&H00FFFFFF&} really good
+Dialogue: 1,0:00:06.19,0:00:06.47,Cap,,0,0,0,,{\pos(540,1400)}been {\c&H0060ECCD}really{\c&H00FFFFFF&} good
+Dialogue: 1,0:00:06.47,0:00:06.73,Cap,,0,0,0,,{\pos(540,1400)}been really {\c&H0060ECCD}good{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.73,0:00:07.89,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we've{\c&H00FFFFFF&} doubled his
+Dialogue: 1,0:00:07.89,0:00:08.91,Cap,,0,0,0,,{\pos(540,1400)}we've {\c&H0060ECCD}doubled{\c&H00FFFFFF&} his
+Dialogue: 1,0:00:08.91,0:00:09.65,Cap,,0,0,0,,{\pos(540,1400)}we've doubled {\c&H0060ECCD}his{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.65,0:00:10.87,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}revenue{\c&H00FFFFFF&} And since
+Dialogue: 1,0:00:10.87,0:00:11.53,Cap,,0,0,0,,{\pos(540,1400)}revenue {\c&H0060ECCD}And{\c&H00FFFFFF&} since
+Dialogue: 1,0:00:11.53,0:00:12.13,Cap,,0,0,0,,{\pos(540,1400)}revenue And {\c&H0060ECCD}since{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.14,0:00:13.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}his{\c&H00FFFFFF&} revenue was
+Dialogue: 1,0:00:13.54,0:00:13.96,Cap,,0,0,0,,{\pos(540,1400)}his {\c&H0060ECCD}revenue{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:13.96,0:00:14.20,Cap,,0,0,0,,{\pos(540,1400)}his revenue {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.20,0:00:14.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} consistent
+Dialogue: 1,0:00:14.46,0:00:14.92,Cap,,0,0,0,,{\pos(540,1400)}pretty {\c&H0060ECCD}consistent{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.92,0:00:15.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}for{\c&H00FFFFFF&} the last few
+Dialogue: 1,0:00:15.14,0:00:15.24,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}the{\c&H00FFFFFF&} last few
+Dialogue: 1,0:00:15.24,0:00:15.50,Cap,,0,0,0,,{\pos(540,1400)}for the {\c&H0060ECCD}last{\c&H00FFFFFF&} few
+Dialogue: 1,0:00:15.50,0:00:15.72,Cap,,0,0,0,,{\pos(540,1400)}for the last {\c&H0060ECCD}few{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.72,0:00:16.30,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}years{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.38,0:00:16.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we've doubled
+Dialogue: 1,0:00:16.94,0:00:17.20,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}we've{\c&H00FFFFFF&} doubled
+Dialogue: 1,0:00:17.20,0:00:17.48,Cap,,0,0,0,,{\pos(540,1400)}and we've {\c&H0060ECCD}doubled{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.48,0:00:18.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&} this year
+Dialogue: 1,0:00:18.04,0:00:18.26,Cap,,0,0,0,,{\pos(540,1400)}it {\c&H0060ECCD}this{\c&H00FFFFFF&} year
+Dialogue: 1,0:00:18.26,0:00:18.64,Cap,,0,0,0,,{\pos(540,1400)}it this {\c&H0060ECCD}year{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.74,0:00:19.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} were pumping a
+Dialogue: 1,0:00:19.96,0:00:20.30,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}were{\c&H00FFFFFF&} pumping a
+Dialogue: 1,0:00:20.30,0:00:20.90,Cap,,0,0,0,,{\pos(540,1400)}we were {\c&H0060ECCD}pumping{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:20.90,0:00:22.34,Cap,,0,0,0,,{\pos(540,1400)}we were pumping {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.73,0:00:22.95,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}little{\c&H00FFFFFF&} bit on our
+Dialogue: 1,0:00:22.95,0:00:23.15,Cap,,0,0,0,,{\pos(540,1400)}little {\c&H0060ECCD}bit{\c&H00FFFFFF&} on our
+Dialogue: 1,0:00:23.15,0:00:23.41,Cap,,0,0,0,,{\pos(540,1400)}little bit {\c&H0060ECCD}on{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:23.41,0:00:23.53,Cap,,0,0,0,,{\pos(540,1400)}little bit on {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.53,0:00:23.87,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}own{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.87,0:00:23.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}We{\c&H00FFFFFF&} had gotten a
+Dialogue: 1,0:00:23.93,0:00:24.11,Cap,,0,0,0,,{\pos(540,1400)}We {\c&H0060ECCD}had{\c&H00FFFFFF&} gotten a
+Dialogue: 1,0:00:24.11,0:00:24.41,Cap,,0,0,0,,{\pos(540,1400)}We had {\c&H0060ECCD}gotten{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:24.41,0:00:24.55,Cap,,0,0,0,,{\pos(540,1400)}We had gotten {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.55,0:00:24.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}truck{\c&H00FFFFFF&} back in
+Dialogue: 1,0:00:24.81,0:00:25.05,Cap,,0,0,0,,{\pos(540,1400)}truck {\c&H0060ECCD}back{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:25.05,0:00:25.23,Cap,,0,0,0,,{\pos(540,1400)}truck back {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.23,0:00:25.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}2023{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.15,0:00:26.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}He{\c&H00FFFFFF&} was a super
+Dialogue: 1,0:00:26.63,0:00:26.75,Cap,,0,0,0,,{\pos(540,1400)}He {\c&H0060ECCD}was{\c&H00FFFFFF&} a super
+Dialogue: 1,0:00:26.75,0:00:26.87,Cap,,0,0,0,,{\pos(540,1400)}He was {\c&H0060ECCD}a{\c&H00FFFFFF&} super
+Dialogue: 1,0:00:26.87,0:00:27.15,Cap,,0,0,0,,{\pos(540,1400)}He was a {\c&H0060ECCD}super{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.15,0:00:27.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}big{\c&H00FFFFFF&} supporter of
+Dialogue: 1,0:00:27.37,0:00:27.81,Cap,,0,0,0,,{\pos(540,1400)}big {\c&H0060ECCD}supporter{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:27.81,0:00:28.09,Cap,,0,0,0,,{\pos(540,1400)}big supporter {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.09,0:00:28.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.52,0:00:29.00,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}He{\c&H00FFFFFF&} said we were
+Dialogue: 1,0:00:29.00,0:00:29.20,Cap,,0,0,0,,{\pos(540,1400)}He {\c&H0060ECCD}said{\c&H00FFFFFF&} we were
+Dialogue: 1,0:00:29.20,0:00:29.60,Cap,,0,0,0,,{\pos(540,1400)}He said {\c&H0060ECCD}we{\c&H00FFFFFF&} were
+Dialogue: 1,0:00:29.60,0:00:29.76,Cap,,0,0,0,,{\pos(540,1400)}He said we {\c&H0060ECCD}were{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.76,0:00:30.06,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}silly{\c&H00FFFFFF&} not to do
+Dialogue: 1,0:00:30.06,0:00:30.34,Cap,,0,0,0,,{\pos(540,1400)}silly {\c&H0060ECCD}not{\c&H00FFFFFF&} to do
+Dialogue: 1,0:00:30.34,0:00:30.52,Cap,,0,0,0,,{\pos(540,1400)}silly not {\c&H0060ECCD}to{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:30.52,0:00:30.66,Cap,,0,0,0,,{\pos(540,1400)}silly not to {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.66,0:00:30.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.88,0:00:30.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}so{\c&H00FFFFFF&} we jumped on
+Dialogue: 1,0:00:30.96,0:00:31.10,Cap,,0,0,0,,{\pos(540,1400)}so {\c&H0060ECCD}we{\c&H00FFFFFF&} jumped on
+Dialogue: 1,0:00:31.10,0:00:31.48,Cap,,0,0,0,,{\pos(540,1400)}so we {\c&H0060ECCD}jumped{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:31.48,0:00:31.64,Cap,,0,0,0,,{\pos(540,1400)}so we jumped {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.64,0:00:31.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}board{\c&H00FFFFFF&} and bought
+Dialogue: 1,0:00:31.86,0:00:32.02,Cap,,0,0,0,,{\pos(540,1400)}board {\c&H0060ECCD}and{\c&H00FFFFFF&} bought
+Dialogue: 1,0:00:32.02,0:00:32.22,Cap,,0,0,0,,{\pos(540,1400)}board and {\c&H0060ECCD}bought{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.22,0:00:32.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} truck
+Dialogue: 1,0:00:32.36,0:00:32.68,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}truck{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.68,0:00:32.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}And{\c&H00FFFFFF&} we would
+Dialogue: 1,0:00:32.94,0:00:34.04,Cap,,0,0,0,,{\pos(540,1400)}And {\c&H0060ECCD}we{\c&H00FFFFFF&} would
+Dialogue: 1,0:00:34.04,0:00:34.20,Cap,,0,0,0,,{\pos(540,1400)}And we {\c&H0060ECCD}would{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.20,0:00:34.42,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}still{\c&H00FFFFFF&} use them if
+Dialogue: 1,0:00:34.42,0:00:34.72,Cap,,0,0,0,,{\pos(540,1400)}still {\c&H0060ECCD}use{\c&H00FFFFFF&} them if
+Dialogue: 1,0:00:34.72,0:00:34.84,Cap,,0,0,0,,{\pos(540,1400)}still use {\c&H0060ECCD}them{\c&H00FFFFFF&} if
+Dialogue: 1,0:00:34.84,0:00:35.06,Cap,,0,0,0,,{\pos(540,1400)}still use them {\c&H0060ECCD}if{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.06,0:00:35.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} didn't have
+Dialogue: 1,0:00:35.24,0:00:35.84,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}didn't{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:35.84,0:00:36.28,Cap,,0,0,0,,{\pos(540,1400)}we didn't {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.28,0:00:36.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} time or
+Dialogue: 1,0:00:36.40,0:00:36.68,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}time{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:36.68,0:00:36.80,Cap,,0,0,0,,{\pos(540,1400)}the time {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.80,0:00:37.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}availability{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:37.36,0:00:37.66,Cap,,0,0,0,,{\pos(540,1400)}availability {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.66,0:00:37.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}pump{\c&H00FFFFFF&} some of our
+Dialogue: 1,0:00:37.94,0:00:38.18,Cap,,0,0,0,,{\pos(540,1400)}pump {\c&H0060ECCD}some{\c&H00FFFFFF&} of our
+Dialogue: 1,0:00:38.18,0:00:38.34,Cap,,0,0,0,,{\pos(540,1400)}pump some {\c&H0060ECCD}of{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:38.38,0:00:38.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}own{\c&H00FFFFFF&} stuff or some
+Dialogue: 1,0:00:38.60,0:00:38.98,Cap,,0,0,0,,{\pos(540,1400)}own {\c&H0060ECCD}stuff{\c&H00FFFFFF&} or some
+Dialogue: 1,0:00:38.98,0:00:39.40,Cap,,0,0,0,,{\pos(540,1400)}own stuff {\c&H0060ECCD}or{\c&H00FFFFFF&} some
+Dialogue: 1,0:00:39.40,0:00:40.24,Cap,,0,0,0,,{\pos(540,1400)}own stuff or {\c&H0060ECCD}some{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.24,0:00:40.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}of{\c&H00FFFFFF&} our customers
+Dialogue: 1,0:00:40.38,0:00:40.50,Cap,,0,0,0,,{\pos(540,1400)}of {\c&H0060ECCD}our{\c&H00FFFFFF&} customers
+Dialogue: 1,0:00:40.50,0:00:40.90,Cap,,0,0,0,,{\pos(540,1400)}of our {\c&H0060ECCD}customers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.90,0:00:41.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} couldn't get
+Dialogue: 1,0:00:41.14,0:00:41.38,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}couldn't{\c&H00FFFFFF&} get
+Dialogue: 1,0:00:41.38,0:00:41.58,Cap,,0,0,0,,{\pos(540,1400)}we couldn't {\c&H0060ECCD}get{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.58,0:00:41.92,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.48,0:00:42.66,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} we were
+Dialogue: 1,0:00:42.66,0:00:42.86,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}we{\c&H00FFFFFF&} were
+Dialogue: 1,0:00:42.86,0:00:43.02,Cap,,0,0,0,,{\pos(540,1400)}So we {\c&H0060ECCD}were{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.02,0:00:43.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}pumping{\c&H00FFFFFF&} a little
+Dialogue: 1,0:00:43.32,0:00:43.56,Cap,,0,0,0,,{\pos(540,1400)}pumping {\c&H0060ECCD}a{\c&H00FFFFFF&} little
+Dialogue: 1,0:00:43.56,0:00:43.72,Cap,,0,0,0,,{\pos(540,1400)}pumping a {\c&H0060ECCD}little{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.72,0:00:43.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}bit{\c&H00FFFFFF&} on our own
+Dialogue: 1,0:00:43.88,0:00:44.08,Cap,,0,0,0,,{\pos(540,1400)}bit {\c&H0060ECCD}on{\c&H00FFFFFF&} our own
+Dialogue: 1,0:00:44.08,0:00:44.24,Cap,,0,0,0,,{\pos(540,1400)}bit on {\c&H0060ECCD}our{\c&H00FFFFFF&} own
+Dialogue: 1,0:00:44.24,0:00:44.62,Cap,,0,0,0,,{\pos(540,1400)}bit on our {\c&H0060ECCD}own{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.66,0:00:44.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}maybe{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:44.88,0:00:45.12,Cap,,0,0,0,,{\pos(540,1400)}maybe {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.12,0:00:45.92,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}full-time{\c&H00FFFFFF&} two
+Dialogue: 1,0:00:45.92,0:00:46.16,Cap,,0,0,0,,{\pos(540,1400)}full-time {\c&H0060ECCD}two{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.16,0:00:46.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}days{\c&H00FFFFFF&} a week
+Dialogue: 1,0:00:46.40,0:00:46.54,Cap,,0,0,0,,{\pos(540,1400)}days {\c&H0060ECCD}a{\c&H00FFFFFF&} week
+Dialogue: 1,0:00:46.54,0:00:46.94,Cap,,0,0,0,,{\pos(540,1400)}days a {\c&H0060ECCD}week{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.94,0:00:47.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} then here and
+Dialogue: 1,0:00:47.54,0:00:47.78,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}then{\c&H00FFFFFF&} here and
+Dialogue: 1,0:00:47.78,0:00:49.00,Cap,,0,0,0,,{\pos(540,1400)}and then {\c&H0060ECCD}here{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:49.00,0:00:49.14,Cap,,0,0,0,,{\pos(540,1400)}and then here {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.14,0:00:49.48,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.56,0:00:49.70,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} this year has
+Dialogue: 1,0:00:49.70,0:00:50.28,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}this{\c&H00FFFFFF&} year has
+Dialogue: 1,0:00:50.28,0:00:50.50,Cap,,0,0,0,,{\pos(540,1400)}So this {\c&H0060ECCD}year{\c&H00FFFFFF&} has
+Dialogue: 1,0:00:50.50,0:00:50.64,Cap,,0,0,0,,{\pos(540,1400)}So this year {\c&H0060ECCD}has{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.64,0:00:50.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}really{\c&H00FFFFFF&} been our
+Dialogue: 1,0:00:50.88,0:00:51.12,Cap,,0,0,0,,{\pos(540,1400)}really {\c&H0060ECCD}been{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:51.12,0:00:51.32,Cap,,0,0,0,,{\pos(540,1400)}really been {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:51.32,0:00:51.76,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}first{\c&H00FFFFFF&} full year
+Dialogue: 1,0:00:51.76,0:00:52.08,Cap,,0,0,0,,{\pos(540,1400)}first {\c&H0060ECCD}full{\c&H00FFFFFF&} year
+Dialogue: 1,0:00:52.08,0:00:52.42,Cap,,0,0,0,,{\pos(540,1400)}first full {\c&H0060ECCD}year{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.42,0:00:52.72,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.72,0:00:52.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.88,0:00:53.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}having{\c&H00FFFFFF&} a guy in
+Dialogue: 1,0:00:53.24,0:00:53.40,Cap,,0,0,0,,{\pos(540,1400)}having {\c&H0060ECCD}a{\c&H00FFFFFF&} guy in
+Dialogue: 1,0:00:53.40,0:00:53.68,Cap,,0,0,0,,{\pos(540,1400)}having a {\c&H0060ECCD}guy{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:53.68,0:00:53.92,Cap,,0,0,0,,{\pos(540,1400)}having a guy {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:53.92,0:00:54.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} truck doing
+Dialogue: 1,0:00:54.04,0:00:54.44,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}truck{\c&H00FFFFFF&} doing
+Dialogue: 1,0:00:54.44,0:00:55.22,Cap,,0,0,0,,{\pos(540,1400)}the truck {\c&H0060ECCD}doing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:55.22,0:00:56.06,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}six{\c&H00FFFFFF&} to eight
+Dialogue: 1,0:00:56.06,0:00:56.20,Cap,,0,0,0,,{\pos(540,1400)}six {\c&H0060ECCD}to{\c&H00FFFFFF&} eight
+Dialogue: 1,0:00:56.20,0:00:56.40,Cap,,0,0,0,,{\pos(540,1400)}six to {\c&H0060ECCD}eight{\c&H00FFFFFF&}
+Dialogue: 1,0:00:56.40,0:00:56.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}stops{\c&H00FFFFFF&} a day
+Dialogue: 1,0:00:56.74,0:00:56.94,Cap,,0,0,0,,{\pos(540,1400)}stops {\c&H0060ECCD}a{\c&H00FFFFFF&} day
+Dialogue: 1,0:00:56.94,0:00:57.28,Cap,,0,0,0,,{\pos(540,1400)}stops a {\c&H0060ECCD}day{\c&H00FFFFFF&}
