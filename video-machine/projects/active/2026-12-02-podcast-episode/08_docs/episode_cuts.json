@@ -7,9 +7,9 @@
   "post": 0.45
  },
  "loudness_in": {
-  "input_i": "-20.31",
-  "input_tp": "0.67",
-  "input_lra": "9.70"
+  "input_i": "-20.25",
+  "input_tp": "1.53",
+  "input_lra": "9.80"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
