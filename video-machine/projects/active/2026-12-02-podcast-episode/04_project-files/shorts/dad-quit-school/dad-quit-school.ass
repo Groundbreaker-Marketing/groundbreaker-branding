@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:30.97,Title,,0,0,0,,{\an5\pos(540,250)}My dad said, find\Nsomething you {\c&H0060ECCD}love{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:30.93,Title,,0,0,0,,{\an5\pos(540,250)}My dad said, find\Nsomething you {\c&H0060ECCD}love{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}my{\c&H00FFFFFF&} father
 Dialogue: 1,0:00:00.16,0:00:00.52,Cap,,0,0,0,,{\pos(540,1400)}my {\c&H0060ECCD}father{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.52,0:00:00.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}who{\c&H00FFFFFF&} didn't really
