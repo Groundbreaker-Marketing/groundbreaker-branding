@@ -153,7 +153,9 @@
    "brighten": 1.15,
    "gamma": 1.2,
    "contrast": 1.05,
-   "sharpen": 90
+   "sharpen": 120,
+   "restore": 1.0,
+   "scale": 0.85
   },
   "out": "07_notes/episode/thumbnail.jpg",
   "headline_w": 440,
@@ -165,7 +167,13 @@
    "opt1": {
     "at": 951.3,
     "guest": {
-     "at": 494.7
+     "at": 494.7,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0,
+     "scale": 0.85
     },
     "lines": [
      [
@@ -190,7 +198,13 @@
    "opt2": {
     "at": 951.3,
     "guest": {
-     "at": 2549.4
+     "at": 1179.6,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0,
+     "scale": 0.85
     },
     "lines": [
      [
@@ -213,9 +227,15 @@
     "out": "08_docs/thumbnail-options/option-2.jpg"
    },
    "opt3": {
-    "at": 1864.5,
+    "at": 951.3,
     "guest": {
-     "at": 494.7
+     "at": 494.7,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0,
+     "scale": 0.8
     },
     "lines": [
      [
@@ -238,9 +258,15 @@
     "out": "08_docs/thumbnail-options/option-3.jpg"
    },
    "opt4": {
-    "at": 31.0,
+    "at": 951.3,
     "guest": {
-     "at": 1179.6
+     "at": 1179.6,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0,
+     "scale": 0.8
     },
     "lines": [
      [
@@ -261,35 +287,8 @@
      ]
     ],
     "out": "08_docs/thumbnail-options/option-4.jpg"
-   },
-   "opt5": {
-    "at": 951.3,
-    "guest": {
-     "at": 494.7
-    },
-    "lines": [
-     [
-      "HE BOUGHT A",
-      "small"
-     ],
-     [
-      "SEPTIC COMPANY",
-      "big"
-     ],
-     [
-      "AND DOUBLED",
-      "small"
-     ],
-     [
-      "ITS REVENUE",
-      "box"
-     ]
-    ],
-    "out": "08_docs/thumbnail-options/option-5.jpg",
-    "host_natural": 1.0,
-    "host_sharpen": 35
    }
   },
-  "note": "2026-12-04: five two-person options in 08_docs/thumbnail-options. Ben brighter and crisper (guest brighten 1.15, gamma 1.2, contrast 1.05, sharpen 90; his webcam is already well lit), Ashley with less retouching (host_restore 0, host_natural 0.7, host_sharpen 30; option 5 is her near untouched, host_natural 1.0). Main = option 1."
+  "note": "2026-12-06 (Ashley: 'is there a way to make his face in the thumbnail crisper? I also want his photos slightly smaller so it matches the size of mine.'): four options in 08_docs/thumbnail-options, Ashley unchanged (frame 951.3 s, host_restore 0, host_natural 0.7, host_sharpen 30) and Ben's tone unchanged (brighten 1.15, gamma 1.2, contrast 1.05), now with guest.restore 1.0 and sharpen 120 and guest.scale (his face size as a factor of hers) so his eyes and mouth match hers. Option 1 = Ben 494.7 s at scale 0.85 (main, the same pose smaller and crisper); 2 = Ben 1179.6 s at 0.85 (eyes more open); 3 = 494.7 s at 0.80; 4 = 1179.6 s at 0.80. 2026-12-04 first version: five options with Ben at sharpen 90, restore default."
  }
 }
