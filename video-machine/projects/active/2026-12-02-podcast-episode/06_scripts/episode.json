@@ -123,7 +123,12 @@
    ]
   },
   "thumbnail": "07_notes/episode/thumbnail.jpg",
-  "publish_at": "2027-01-13T08:00:00"
+  "publish_at": "2027-01-13T08:00:00",
+  "youtube_upload": {
+   "video_id": "sebX6wTKNuo",
+   "url": "https://youtu.be/sebX6wTKNuo",
+   "scheduled": "2027-01-13T08:00:00"
+  }
  },
  "_how": "Recipe for podcast.episode. Guest episode, Ben (Benjamin) Bahler, co-owner and director of operations of Drainage Experts LLC (booking: Drainage Experts LLC; drainageexpertsllc.com: Drainage Experts LLC, 121 Jobs Hill Rd, Ellington CT; MapQuest names the owners as Jonathan Skipper and Benjamin Bahler; the site names no one), recorded on Zoom 2026-12-02 (meeting 6620561605, one part, 210209, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, word 61 to 8345 (starts at 'Hey everyone', after the echo check and false start); no internal cuts. Source = the clean remix: Ashley's own track de-reverbed (02_audio/ashley-clean.wav, rescaled to float in ashley-clean-norm.wav), Ashley's voice moved 56 ms and Ben's 653 ms earlier to match lips (avsync measure at +-40 frames: Ben peak corr 0.39 over 30 windows; the default +-12 frame range only hit its edge). Tank Track, the 446 reviews and the retiring owner's company were not said on air and are not used. 2026-12-06 (Ashley picked option 3): Ben's own Zoom track stopped at 4 kHz (phone quality) and he sounded muffled next to her, so his track was run through dialogue.enhance in mode highs (presence EQ plus rebuilt highs above 3.8 kHz; his sound below that is as recorded; same timeline and loudness; 02_audio/null-enhanced.wav, run in six chunks cut at pauses) and the clean remix rebuilt with it in place of his Zoom file (same shifts, same file names). Mix loudness unchanged at -19.1 LUFS.",
  "thumbnail": {

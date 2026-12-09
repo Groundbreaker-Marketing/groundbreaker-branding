@@ -63,7 +63,43 @@
    "fixes": {},
    "end_pad": 0.09,
    "trim_start": -0.215,
-   "cover": "07_notes/shorts/covers/values-cant-be-taught.jpg"
+   "cover": "07_notes/shorts/covers/values-cant-be-taught.jpg",
+   "metricool": {
+    "post_id": 461083214,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 461083214
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461083232
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 461083252
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/34c3cc1a48fe4e54.mp4",
+    "scheduled": "2027-01-13T12:00:00",
+    "caption_sha": "dee57b8dd7db3930",
+    "render_sha": "a8576d6eda96a23e",
+    "cover": "https://static.metricool.com/video/4530374/202612/499a29e444bb4301.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ceeb780d24714186.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "49m6wUqS2Gg",
+    "url": "https://youtu.be/49m6wUqS2Gg",
+    "scheduled": "2027-01-13T12:00:00",
+    "caption_sha": "dee57b8dd7db3930",
+    "render_sha": "a8576d6eda96a23e"
+   }
   },
   {
    "id": "fifty-hires",
@@ -85,7 +121,7 @@
     "instagram": "About 50 hires in 8 years. {ben} of {drainage} says hiring has been their biggest bottleneck, and it wasn't skill. The guys could get the work done. But if they won't respect a customer's property like you would, it just doesn't work. He doesn't claim to have a magic solution. Anyone else counted their hires?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
     "facebook": "Hiring is the hardest part of running a septic company, and {ben} of {drainage} put a number on it. Looking back over 8 years, they've had about 50 hires. He said it wasn't a skill problem. The guys could get the work done. The problem was values: if someone won't respect the customer's property the way you would, it just doesn't work. And he was honest that he doesn't have a magic solution. If you've ever counted up your own hires, you know how that feels. How many have you had?\n\n#septic #septichiring"
    },
-   "approved": false,
+   "approved": true,
    "layout": "crop",
    "crop_x": 0.59,
    "publish_at": "2027-01-15T12:00:00",
@@ -99,7 +135,43 @@
    "fixes": {},
    "end_pad": 0.05,
    "trim_start": -0.3,
-   "cover": "07_notes/shorts/covers/fifty-hires.jpg"
+   "cover": "07_notes/shorts/covers/fifty-hires.jpg",
+   "metricool": {
+    "post_id": 461101052,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 461101052
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461101073
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 461101101
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/356e4b32ffff4487.mp4",
+    "scheduled": "2027-01-15T12:00:00",
+    "caption_sha": "010669fd0218fc4a",
+    "render_sha": "19b72cb64615f3aa",
+    "cover": "https://static.metricool.com/video/4530374/202612/32e1772bbbc94b56.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/01ec4c0c5d8d4c45.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "jlF1liq3f6s",
+    "url": "https://youtu.be/jlF1liq3f6s",
+    "scheduled": "2027-01-15T12:00:00",
+    "caption_sha": "010669fd0218fc4a",
+    "render_sha": "19b72cb64615f3aa"
+   }
   },
   {
    "id": "dad-quit-school",
@@ -135,7 +207,43 @@
    "fixes": {},
    "end_pad": 0.155,
    "trim_start": 0.0,
-   "cover": "07_notes/shorts/covers/dad-quit-school.jpg"
+   "cover": "07_notes/shorts/covers/dad-quit-school.jpg",
+   "metricool": {
+    "post_id": 461093432,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 461093432
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461093452
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 461093485
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/45b6038ce7f34e8e.mp4",
+    "scheduled": "2027-01-14T12:00:00",
+    "caption_sha": "b73e70705bd1cef6",
+    "render_sha": "d3a42da62ea58e42",
+    "cover": "https://static.metricool.com/video/4530374/202612/4ba8de674c1d48bf.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/eddbd904b2e04190.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "m5oUHfqdTFk",
+    "url": "https://youtu.be/m5oUHfqdTFk",
+    "scheduled": "2027-01-14T12:00:00",
+    "caption_sha": "b73e70705bd1cef6",
+    "render_sha": "d3a42da62ea58e42"
+   }
   },
   {
    "id": "trial-day",
@@ -167,7 +275,31 @@
    "fixes": {},
    "end_pad": 0.145,
    "trim_start": -0.03,
-   "cover": "07_notes/shorts/covers/trial-day.jpg"
+   "cover": "07_notes/shorts/covers/trial-day.jpg",
+   "metricool": {
+    "post_id": 461093609,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461093609
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/19bcf6cb8f524cae.mp4",
+    "scheduled": "2027-01-14T17:00:00",
+    "caption_sha": "510196833084bae9",
+    "render_sha": "9524178e910b4b15",
+    "cover": "https://static.metricool.com/video/4530374/202612/52037ddd87c84172.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/573ab92b3e0d46a8.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "ULLdCIwU8Fs",
+    "url": "https://youtu.be/ULLdCIwU8Fs",
+    "scheduled": "2027-01-14T17:00:00",
+    "caption_sha": "510196833084bae9",
+    "render_sha": "9524178e910b4b15"
+   }
   },
   {
    "id": "business-partner",
@@ -199,7 +331,31 @@
    "fixes": {},
    "end_pad": 0.13,
    "trim_start": 0.0,
-   "cover": "07_notes/shorts/covers/business-partner.jpg"
+   "cover": "07_notes/shorts/covers/business-partner.jpg",
+   "metricool": {
+    "post_id": 461093730,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461093730
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/5820f24319c2472e.mp4",
+    "scheduled": "2027-01-15T17:00:00",
+    "caption_sha": "e4ddc2fe5ea9e8b4",
+    "render_sha": "111690a80fbb734f",
+    "cover": "https://static.metricool.com/video/4530374/202612/a00b96226be543f0.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/c2e6304d549649f7.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "FOdzKf_GJbA",
+    "url": "https://youtu.be/FOdzKf_GJbA",
+    "scheduled": "2027-01-15T17:00:00",
+    "caption_sha": "e4ddc2fe5ea9e8b4",
+    "render_sha": "111690a80fbb734f"
+   }
   },
   {
    "id": "handshake-deal",
@@ -219,7 +375,7 @@
    "captions": {
     "tiktok": "A flat amount every year for six years, paid in July when the money's flowing. That was the deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff yet. Seven years of trust did the work. Would you do it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor"
    },
-   "approved": false,
+   "approved": true,
    "layout": "crop",
    "crop_x": 0.59,
    "publish_at": "2027-01-13T17:00:00",
@@ -231,7 +387,31 @@
    "fixes": {},
    "end_pad": 0.05,
    "trim_start": -0.24,
-   "cover": "07_notes/shorts/covers/handshake-deal.jpg"
+   "cover": "07_notes/shorts/covers/handshake-deal.jpg",
+   "metricool": {
+    "post_id": 461101268,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461101268
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/ca66af1e44464315.mp4",
+    "scheduled": "2027-01-13T17:00:00",
+    "caption_sha": "8b051b29b9967f29",
+    "render_sha": "3f502cb60b73e915",
+    "cover": "https://static.metricool.com/video/4530374/202612/ed4bd081c1f04b87.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/7dd150e9dc9d403e.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "kAUgez154nA",
+    "url": "https://youtu.be/kAUgez154nA",
+    "scheduled": "2027-01-13T17:00:00",
+    "caption_sha": "8b051b29b9967f29",
+    "render_sha": "3f502cb60b73e915"
+   }
   },
   {
    "id": "doubled-revenue",
@@ -253,7 +433,7 @@
     "instagram": "We doubled the pumping company's revenue. {ben} of {drainage} says it had steady revenue for years, then this year it doubled. They had pumped a little on their own with a truck bought in 2023, but this was their first full year with a guy in the truck doing 6 to 8 stops a day. Taking on his customers helped too. Is pumping your next step? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor",
     "facebook": "Here's a story I loved from {ben} of {drainage}. They bought a pumping company that had held steady for years. This year, the revenue doubled. He told me they'd pumped a little on their own before, with a truck they bought in 2023. But this was the first full year with a guy in the truck doing 6 to 8 stops a day, and taking on his customers helped them grow too. Sometimes the next step is already sitting in front of you. Have you thought about adding pumping?\n\n#septic #septicpumping"
    },
-   "approved": false,
+   "approved": true,
    "layout": "crop",
    "crop_x": 0.59,
    "publish_at": "2027-01-18T12:00:00",
@@ -268,7 +448,43 @@
    "fixes": {},
    "end_pad": 0.09,
    "trim_start": -0.3,
-   "cover": "07_notes/shorts/covers/doubled-revenue.jpg"
+   "cover": "07_notes/shorts/covers/doubled-revenue.jpg",
+   "metricool": {
+    "post_id": 461101544,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 461101544
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461101560
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 461101583
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/b869fa7044be460f.mp4",
+    "scheduled": "2027-01-18T12:00:00",
+    "caption_sha": "31e2c58bf297d1ff",
+    "render_sha": "634737b1d71e7dd0",
+    "cover": "https://static.metricool.com/video/4530374/202612/01c1c5d6a8f2418d.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/16a0e1a0ee624a69.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "eKqyUpRGf8A",
+    "url": "https://youtu.be/eKqyUpRGf8A",
+    "scheduled": "2027-01-18T12:00:00",
+    "caption_sha": "31e2c58bf297d1ff",
+    "render_sha": "634737b1d71e7dd0"
+   }
   },
   {
    "id": "grab-the-shovel",
@@ -300,7 +516,31 @@
    "fixes": {},
    "end_pad": 0.1,
    "trim_start": -0.03,
-   "cover": "07_notes/shorts/covers/grab-the-shovel.jpg"
+   "cover": "07_notes/shorts/covers/grab-the-shovel.jpg",
+   "metricool": {
+    "post_id": 461093829,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461093829
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/94576f13e5764d4e.mp4",
+    "scheduled": "2027-01-16T17:00:00",
+    "caption_sha": "de19735b4c793701",
+    "render_sha": "59603d3950d22aa9",
+    "cover": "https://static.metricool.com/video/4530374/202612/c7c2262c5bdb4930.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/29711fca29be42eb.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "MgbRBWpAHyU",
+    "url": "https://youtu.be/MgbRBWpAHyU",
+    "scheduled": "2027-01-16T17:00:00",
+    "caption_sha": "de19735b4c793701",
+    "render_sha": "59603d3950d22aa9"
+   }
   },
   {
    "id": "retired-owner-trains",
@@ -332,7 +572,31 @@
    "fixes": {},
    "end_pad": 0.05,
    "trim_start": -0.215,
-   "cover": "07_notes/shorts/covers/retired-owner-trains.jpg"
+   "cover": "07_notes/shorts/covers/retired-owner-trains.jpg",
+   "metricool": {
+    "post_id": 461093931,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461093931
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/71bba02489d64029.mp4",
+    "scheduled": "2027-01-17T12:00:00",
+    "caption_sha": "05afdde635532044",
+    "render_sha": "88a4002f33d22673",
+    "cover": "https://static.metricool.com/video/4530374/202612/c4f806af39604a45.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/27c0717e3c6846d6.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "6w19BQ_jtEk",
+    "url": "https://youtu.be/6w19BQ_jtEk",
+    "scheduled": "2027-01-17T12:00:00",
+    "caption_sha": "05afdde635532044",
+    "render_sha": "88a4002f33d22673"
+   }
   },
   {
    "id": "six-totes",
@@ -364,7 +628,31 @@
    "fixes": {},
    "end_pad": 0.09,
    "trim_start": -0.275,
-   "cover": "07_notes/shorts/covers/six-totes.jpg"
+   "cover": "07_notes/shorts/covers/six-totes.jpg",
+   "metricool": {
+    "post_id": 461094057,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461094057
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/19eadfb80af140ad.mp4",
+    "scheduled": "2027-01-17T17:00:00",
+    "caption_sha": "6d5a57d844eaddc3",
+    "render_sha": "435fd74e62ca235f",
+    "cover": "https://static.metricool.com/video/4530374/202612/96ca018ae4904ae5.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/97fa3091f3914e71.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "wqoEw8WSelQ",
+    "url": "https://youtu.be/wqoEw8WSelQ",
+    "scheduled": "2027-01-17T17:00:00",
+    "caption_sha": "6d5a57d844eaddc3",
+    "render_sha": "435fd74e62ca235f"
+   }
   },
   {
    "id": "grow-slower",
@@ -384,7 +672,7 @@
    "captions": {
     "tiktok": "Everyone told {ben} of {drainage} the same thing: there's no good help out there. They never gave up hope. The work and the growth were there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor"
    },
-   "approved": false,
+   "approved": true,
    "layout": "crop",
    "crop_x": 0.59,
    "publish_at": "2027-01-16T12:00:00",
@@ -396,7 +684,31 @@
    "fixes": {},
    "end_pad": 0.07,
    "trim_start": -0.3,
-   "cover": "07_notes/shorts/covers/grow-slower.jpg"
+   "cover": "07_notes/shorts/covers/grow-slower.jpg",
+   "metricool": {
+    "post_id": 461101727,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461101727
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/ff408b87f937435e.mp4",
+    "scheduled": "2027-01-16T12:00:00",
+    "caption_sha": "6f34e9ce3d62a70b",
+    "render_sha": "70adf412ac89f033",
+    "cover": "https://static.metricool.com/video/4530374/202612/fd630a48e8dd4b67.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/00eb24e425024626.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "MDQH-T5fjIY",
+    "url": "https://youtu.be/MDQH-T5fjIY",
+    "scheduled": "2027-01-16T12:00:00",
+    "caption_sha": "6f34e9ce3d62a70b",
+    "render_sha": "70adf412ac89f033"
+   }
   },
   {
    "id": "advice-younger-self",
@@ -432,7 +744,43 @@
    "fixes": {},
    "end_pad": 0.11,
    "trim_start": 0.0,
-   "cover": "07_notes/shorts/covers/advice-younger-self.jpg"
+   "cover": "07_notes/shorts/covers/advice-younger-self.jpg",
+   "metricool": {
+    "post_id": 461094153,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 461094153
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 461094175
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 461094194
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/5813cddfa15844cd.mp4",
+    "scheduled": "2027-01-19T12:00:00",
+    "caption_sha": "967f5d9efd83ab7a",
+    "render_sha": "e1e997c97623bce5",
+    "cover": "https://static.metricool.com/video/4530374/202612/4a96dce41e154ffe.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/62e6257fde1b4c41.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "JmogKhw3tIw",
+    "url": "https://youtu.be/JmogKhw3tIw",
+    "scheduled": "2027-01-19T12:00:00",
+    "caption_sha": "967f5d9efd83ab7a",
+    "render_sha": "e1e997c97623bce5"
+   }
   }
  ]
 }
