@@ -1,0 +1,596 @@
+{
+ "_how": "Recipe for shorts.build. 14 clips from the 2026-12-09 septage disposal crisis episode (Mandi Mastin, Mastin Septic & Well Service, Whitehouse OH; co-host Jon Jouvenaux, BBB Septic and Portable Toilets), take 160230 (Zoom HD 1280x720 speaker view, no upscale; source = clean remix with Ashley's room echo reduced, Mandi's voice moved 48 ms and Jon's 52 ms earlier). keep = inclusive word-index ranges. Release Wednesday 2027-01-20; every clip to YouTube and TikTok, two a day at noon and 5 PM CT Wed to Tue; the five best (thursday-new-pipe, 200k-dump-fees, build-a-moat, health-inspector-nothing, turd-herder-rotary) also to Instagram and Facebook at noon on weekdays. {jon}/{mandi} tag the people, {bbb}/{mastin} the companies.",
+ "fillers": true,
+ "max_gap": 1.0,
+ "guests": {
+  "bbb": {
+   "name": "BBB Septic and Portable Toilets",
+   "instagram": "bbbsepticandtoilet",
+   "youtube": "@bbbsepticsolution8375",
+   "facebook": {
+    "id": "100038356405981",
+    "name": "BBB Septic and Portable Toilets"
+   },
+   "no_account": [
+    "tiktok"
+   ]
+  },
+  "jon": {
+   "name": "Jon Jouvenaux",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  "mastin": {
+   "name": "Mastin Septic & Well Service",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  "mandi": {
+   "name": "Mandi Mastin",
+   "instagram": "sheknowsseptic",
+   "facebook": {
+    "id": "61584912341482",
+    "name": "She Knows Septic"
+   },
+   "no_account": [
+    "tiktok",
+    "youtube"
+   ]
+  }
+ },
+ "cover_with": "with Mandi Mastin and Jon Jouvenaux",
+ "title_y": 250,
+ "title_size": 58,
+ "clips": [
+  {
+   "id": "thursday-new-pipe",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     1999,
+     2102
+    ]
+   ],
+   "title": "The plant said\n*no more* dumping",
+   "youtube": {
+    "title": "Septic plant said no more dumping. Now what?",
+    "description": "{jon} of {bbb} got the call on a Thursday: the new pipe was on, the plant was over capacity and his trucks couldn't dump there anymore. Hear why he decided to take his septic disposal into his own hands.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "\"What am I going to do tomorrow?\" That was {jon} of {bbb} after the third wastewater plant told him his trucks couldn't dump there anymore. A new pipe was turned on the day before, and it was a Thursday. That's when he decided to quit depending on what some group of people somewhere decides. Ever had a plant cut you off?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"We've got to take our future into our own hands.\" {jon} of {bbb} got a call on a Thursday: the plant's over capacity, you can't dump here anymore. That was the third plant to cut him off. Asking what you'd do tomorrow is a lot different from having a plan. Do you have one?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "{jon} of {bbb} told me about the Thursday a wastewater plant called to say they had turned a new pipe on the day before, the plant was over capacity and his trucks couldn't dump there anymore. It was the third plant to do that to him. His first thought was what he was going to do the next day. His next one was that he could not keep depending on what some group of people somewhere decide. If you haul septage, how close are you to that call?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-20T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 655.0,
+   "fixes": {
+    "1999": "I",
+    "2045": "I",
+    "2054": "I",
+    "2056": "Dave"
+   },
+   "cover": "07_notes/shorts/covers/thursday-new-pipe.jpg"
+  },
+  {
+   "id": "rained-all-weekend",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     1186,
+     1331
+    ]
+   ],
+   "title": "We could pump.\nWe couldn't *dump*",
+   "youtube": {
+    "title": "It rained all weekend and this septic crew couldn't dump",
+    "description": "{mandi} of {mastin} says her septic business is capped by where she can dump. After a rainy weekend she was dumping trucks herself on Monday morning so her crew could keep pumping.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "It rained all weekend, so we could work but we couldn't dump anywhere. {mandi} of {mastin} says that Monday morning she dumped trucks herself while her guys pumped tanks, so the trucks wouldn't sit full. Her time is money, but she didn't want to tell a customer they were booked because of a dump run. Capped by disposal, not by customers. Sound familiar?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-20T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 392.0,
+   "fixes": {
+    "1209": "Mandi",
+    "1238": "I",
+    "1248": "I",
+    "1250": "I",
+    "1254": "I'm",
+    "1267": "I",
+    "1273": "I",
+    "1281": "I'm",
+    "1285": "I'm",
+    "1294": "I",
+    "1311": "I"
+   },
+   "cover": "07_notes/shorts/covers/rained-all-weekend.jpg"
+  },
+  {
+   "id": "200k-dump-fees",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     4175,
+     4249
+    ]
+   ],
+   "title": "$200,000 a year in\nseptic *dump fees*",
+   "youtube": {
+    "title": "$200,000 a year in septic dump fees",
+    "description": "{mandi} of {mastin} already pays about $200,000 a year in dump fees, and the real cost is the 45 minutes each way plus the time to unload. Hear why she is building her own disposal.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "$200,000 a year in dump fees. That's what {mandi} of {mastin} already pays, and it's not even the whole cost. She drives 45 minutes one way, spends 20 minutes dumping and drives 45 back, with the truck and a driver tied up the whole time. The fee isn't the expensive part, the hours are. Do you know your real cost per dump?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "The dump fee isn't the expensive part. {mandi} of {mastin} already pays about $200,000 a year in dump fees, and then there's the drive: 45 minutes one way, 20 minutes to dump, 45 back, with a truck and a driver tied up the whole time. Add it all up and that's the number that matters. Do you know yours?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "I asked {mandi} of {mastin} what dumping really costs her, and she didn't start with the fee. She drives 45 minutes one way, spends 20 minutes dumping and drives 45 back. That's a truck and a driver off the road for about two hours a trip, on top of about $200,000 a year in dump fees. That's why she is building her own disposal site. If you haul septage, when's the last time you added up the whole trip?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-21T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1362.0,
+   "fixes": {
+    "4190": "I",
+    "4214": "$200,000",
+    "4215": "",
+    "4241": "dry weight"
+   },
+   "cover": "07_notes/shorts/covers/200k-dump-fees.jpg"
+  },
+  {
+   "id": "half-a-million-gallons",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     1795,
+     1895
+    ]
+   ],
+   "title": "The plant would take\nonly *half a million* gallons",
+   "youtube": {
+    "title": "The septic plant could take only half a million gallons a year",
+    "description": "{jon} of {bbb} was trying to dump 750,000 to a million gallons a year when the plant said it could take about half a million. He explains why what haulers bring in is 40 to 50 times stronger than normal pipe flow.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "\"We can really only take about a half million gallons from you a year.\" {jon} of {bbb} was trying to dump 750,000 to a million. He says what haulers bring in is 40 to 50 times stronger than normal pipe flow, so a big dump causes a biological surge at the plant. Did you know that? Agree it's a real limit?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-21T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 598.0,
+   "fixes": {},
+   "cover": "07_notes/shorts/covers/half-a-million-gallons.jpg"
+  },
+  {
+   "id": "build-a-moat",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     4960,
+     5130
+    ]
+   ],
+   "title": "Build a *moat*\naround your septic business",
+   "youtube": {
+    "title": "Build a moat around your septic business",
+    "description": "Private equity is buying in and spending on marketing, and younger people want a business of their own. I told {jon} of {bbb} and {mandi} of {mastin} why doing the hard, expensive thing most owners won't do protects you.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "Do the thing most others won't do. I told {jon} of {bbb} and {mandi} of {mastin} that building your own disposal is insulating your business from competition. Private equity comes in and spends marketing dollars aggressively, and it can put people out of business who aren't paying attention. A moat stabilizes you long term. What's yours?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "Do the hard thing most others won't. I said it to {jon} of {bbb} and {mandi} of {mastin}: building your own disposal is a moat around your business. More young people want something AI proof that they own, and private equity can spend marketing dollars aggressively. Difficult and expensive keeps competition out. What's your moat?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "The septic industry is always in flux. I'm seeing more younger people who want a business that's AI proof and that they own, and private equity is coming in and spending on marketing really aggressively. I told {jon} of {bbb} and {mandi} of {mastin} that doing something difficult and expensive that most others won't do, like building your own disposal, is a moat around your business. It keeps you stable long term. What would your moat be?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-22T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1620.0,
+   "fixes": {
+    "5126": ""
+   },
+   "cover": "07_notes/shorts/covers/build-a-moat.jpg"
+  },
+  {
+   "id": "six-cents-a-gallon",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     4495,
+     4688
+    ]
+   ],
+   "title": "6 cents a gallon to\n*process* septage",
+   "youtube": {
+    "title": "What it costs to process septage: about 6 cents a gallon",
+    "description": "{jon} of {bbb} counts a little over 6 cents a gallon to process what his trucks haul, and one plant charged him more than 10 cents by selling tickets up front. Hear how the math works.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "A little over 6 cents a gallon. That's what {jon} of {bbb} spends to process septage once he counts everything. At one plant he paid 10 cents, but he had to buy a ticket book up front and pay for a half or whole ticket: a 2,000 gallon load cost him the same as 3,700. Are you paying for gallons you didn't haul?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-22T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1470.0,
+   "fixes": {
+    "4495": "I",
+    "4499": "I'm",
+    "4512": "I",
+    "4565": "I'm",
+    "4581": "I'm",
+    "4651": "",
+    "4652": "",
+    "4653": "",
+    "4654": "",
+    "4655": "",
+    "4656": "",
+    "4657": "",
+    "4658": "",
+    "4659": "",
+    "4501": ""
+   },
+   "cover": "07_notes/shorts/covers/six-cents-a-gallon.jpg"
+  },
+  {
+   "id": "health-inspector-nothing",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     7478,
+     7619
+    ]
+   ],
+   "title": "Is there any reason\nthis wouldn't *pass*?",
+   "youtube": {
+    "title": "I asked my septic inspector if my own disposal site would pass",
+    "description": "{mandi} of {mastin} started by asking her local health department inspector if there was any reason her own treatment site wouldn't pass. His answer: nothing.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "\"Is there any reason this wouldn't pass?\" That's the question {mandi} of {mastin} took to her local health department inspector, the same person she sends her septic designs to. His answer was \"nothing.\" He'd run it as a small flow commercial system. Sometimes it's that simple to start. Have you asked yours? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Nothing.\" That's what the health inspector told {mandi} of {mastin} when she asked if there was any reason her own treatment site wouldn't pass. She sends him her septic designs, and he said he'd run it as a small flow commercial system. Before you spend a dollar, ask the person who'd say yes or no. Have you?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "When {mandi} of {mastin} decided to build her own disposal site, she didn't hire anyone first. She went to her local health department inspector, the person she already sends her septic designs to, and asked if there was any reason it wouldn't pass. He said no. He'd run it as a small flow commercial system. A second person told her the same thing. If you're thinking about something big, who is the first person you could just ask?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-25T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 2445.0,
+   "fixes": {},
+   "cover": "07_notes/shorts/covers/health-inspector-nothing.jpg"
+  },
+  {
+   "id": "one-bad-apple",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     5289,
+     5374
+    ]
+   ],
+   "title": "One bad apple can\ncost your *permit*",
+   "youtube": {
+    "title": "One bad apple can cost your septic disposal permit",
+    "description": "{jon} of {bbb} explains why he won't share his disposal site with other haulers: one person claiming to dump less than they really do can cost everyone the permit.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "One bad apple can cost you your permit. {jon} of {bbb} says that's why he keeps his disposal site private. In a co-op, it only takes one person doing something without integrity, like claiming they dump less than they really do, and everyone can lose the ability to dump. Would you share a site? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-23T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1715.0,
+   "fixes": {
+    "5307": "Mandi",
+    "5294": "co-op",
+    "5295": ""
+   },
+   "cover": "07_notes/shorts/covers/one-bad-apple.jpg"
+  },
+  {
+   "id": "dilution-solution",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     5989,
+     6094
+    ]
+   ],
+   "title": "2.8 miles from the plant\nfixes the *surge*",
+   "youtube": {
+    "title": "Why a septage site 2.8 miles from the plant works",
+    "description": "{jon} of {bbb} says a septage drop-off at least 2.8 miles from the wastewater plant gives a 4,000 gallon dump time to level out and dilute before it arrives.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "If you're at least 2.8 miles from the wastewater plant, a surge of 4,000 gallons in 10 minutes gets leveled out over that distance. {jon} of {bbb} says by the time the load reaches the plant, it's been diluted so much the plant can't tell. \"Everybody knows in our industry, dilution is the solution.\" Did you know distance mattered?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-23T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1965.0,
+   "fixes": {
+    "5997": "2.8",
+    "5998": "",
+    "6019": "4,000",
+    "6020": ""
+   },
+   "cover": "07_notes/shorts/covers/dilution-solution.jpg"
+  },
+  {
+   "id": "drive-home-crickets",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     7995,
+     8146
+    ]
+   ],
+   "title": "On the drive home,\nit's *crickets*",
+   "youtube": {
+    "title": "The septic tour that makes owners go quiet",
+    "description": "{jon} of {bbb} gives free industry tours of his clean water farm. Visitors ask a hundred questions all day, then go silent on the drive home once they can finally picture it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "Visitors are chatterbugs all day. Then on the drive home, it's crickets. {jon} of {bbb} runs free industry tours that go from the depot to the ops center to the clean water farm, and he says people only go quiet once they can finally picture it. Seeing it beats hearing about it. Would you take the tour?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-24T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2600.0,
+   "fixes": {
+    "8004": "",
+    "8120": "Rolodex",
+    "8121": "",
+    "8122": ""
+   },
+   "cover": "07_notes/shorts/covers/drive-home-crickets.jpg"
+  },
+  {
+   "id": "cattle-field-image",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     9131,
+     9297
+    ]
+   ],
+   "title": "Septic's image\nproblem: the *cattle field*",
+   "youtube": {
+    "title": "What dumping in a cattle field does to the septic industry's image",
+    "description": "{jon} of {bbb} has met haulers who pull the cap off the truck in a farmer's field and then spend a slow day picking trash out of the pasture. He says it's time to lift how the public sees septic.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "They pump a tank, drive out to a farmer's field, pull the cap off the truck and pour it. Then on a slow day, they pick the trash out of the pasture. {jon} of {bbb} says he doesn't want to be known as a company that does that, and this whole way of thinking helps the image of our industry. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-24T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2945.0,
+   "fixes": {
+    "9159": "",
+    "9160": "",
+    "9161": "",
+    "9186": "yeah,",
+    "9187": ""
+   },
+   "cover": "07_notes/shorts/covers/cattle-field-image.jpg"
+  },
+  {
+   "id": "own-your-price",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     4696,
+     4815
+    ]
+   ],
+   "title": "Own your disposal.\nControl your *price*",
+   "youtube": {
+    "title": "Own your septic disposal and you control your pricing",
+    "description": "{jon} of {bbb} says when a plant raises its fee, you're stuck calling customers and changing prices. When you control your own disposal costs, you decide when to pass anything on.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "When the plant goes up 10 cents a gallon next month, you're calling customers to change their price, and nobody likes that call. {jon} of {bbb} says now he controls his expenses and when to pass anything on, instead of a knee-jerk reaction to the wastewater plant. Who's controlling your costs? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-25T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1525.0,
+   "fixes": {
+    "4700": "Mandi",
+    "4803": "I",
+    "4733": "knee-jerk",
+    "4734": ""
+   },
+   "cover": "07_notes/shorts/covers/own-your-price.jpg"
+  },
+  {
+   "id": "turd-herder-rotary",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     8680,
+     8850
+    ]
+   ],
+   "title": "Why a *turd herder*\nspeaks at Rotary",
+   "youtube": {
+    "title": "Why a septic owner speaks at Rotary Club meetings",
+    "description": "{jon} of {bbb} gets asked to speak at Rotary Club meetings. He explains why it's been great for marketing: people who aren't even on septic leave talking about what his company is doing.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "\"Why do you want this turd herder to come talk to your fancy Rotary Club?\" {jon} of {bbb} gets asked to speak anyway, and he says it's been great for marketing. People who may not even be on septic leave saying, have you heard what BBB's doing? Your name being spoken where you're not is gold. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Why do you want this turd herder to come talk to your Rotary Club?\" That's what {jon} of {bbb} asks when he's invited to speak. He says it's been great for marketing: people who aren't even on septic leave talking about what his company is doing. Your name being spoken where you're not is gold. Would you speak?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "{jon} of {bbb} gets invited to speak at Rotary Club meetings, and he asks why they'd want a self-described turd herder in front of a room of professionals. Then he explains why he goes: people who may not even be on septic leave talking about what his company is doing, and some of that gets back to the regulators. He says your name being spoken in places you're not is exciting. Where is your name being spoken?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-26T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 2800.0,
+   "fixes": {
+    "8680": "I",
+    "8699": "I'm",
+    "8801": "BBB's",
+    "8808": "Mastin's",
+    "8715": "Rotary",
+    "8824": "",
+    "8851": "",
+    "8852": ""
+   },
+   "cover": "07_notes/shorts/covers/turd-herder-rotary.jpg"
+  },
+  {
+   "id": "blockbuster-time-bomb",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     9643,
+     9714
+    ]
+   ],
+   "title": "Don't be a *Blockbuster*\nin a Netflix world",
+   "youtube": {
+    "title": "Don't be a Blockbuster in the septic world",
+    "description": "{mandi} of {mastin} says look 5 to 10 years ahead, and {jon} of {bbb} says depending on someone else for your disposal is a ticking time bomb.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "Don't be a Blockbuster in a Netflix world. {mandi} of {mastin} says keep looking 5 to 10 years ahead, and {jon} of {bbb} compares disposal to life insurance: nobody wants to talk about it, but when the unexpected happens, now what? If you depend on somebody else for it, you're sitting on a ticking time bomb. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2027-01-26T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 3103.0,
+   "fixes": {},
+   "cover": "07_notes/shorts/covers/blockbuster-time-bomb.jpg"
+  }
+ ]
+}

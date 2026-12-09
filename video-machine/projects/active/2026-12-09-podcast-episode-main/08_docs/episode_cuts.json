@@ -1,0 +1,17 @@
+{
+ "output_seconds": 3129.92,
+ "segments": 1,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-21.86",
+  "input_tp": "0.21",
+  "input_lra": "6.80"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": []
+}
