@@ -1,0 +1,86 @@
+{
+  "bleed-out-recognition-h1b1c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "bleed-out-recognition-h1b2c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "lay-off-crew-recognition-h2b1c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "lay-off-crew-recognition-h2b3c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "best-ones-back-recognition-h3b2c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "take-control-recognition-h4b2c1": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  }
+}

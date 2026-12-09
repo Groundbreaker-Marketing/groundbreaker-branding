@@ -1,0 +1,26 @@
+{
+  "bleed-out-recognition-h1b1c1": {
+    "fails": [],
+    "warns": []
+  },
+  "bleed-out-recognition-h1b2c1": {
+    "fails": [],
+    "warns": []
+  },
+  "lay-off-crew-recognition-h2b1c1": {
+    "fails": [],
+    "warns": []
+  },
+  "lay-off-crew-recognition-h2b3c1": {
+    "fails": [],
+    "warns": []
+  },
+  "best-ones-back-recognition-h3b2c1": {
+    "fails": [],
+    "warns": []
+  },
+  "take-control-recognition-h4b2c1": {
+    "fails": [],
+    "warns": []
+  }
+}

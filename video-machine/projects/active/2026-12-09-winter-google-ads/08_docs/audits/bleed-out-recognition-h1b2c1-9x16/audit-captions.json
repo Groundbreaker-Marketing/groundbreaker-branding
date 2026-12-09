@@ -1,0 +1,120 @@
+{
+  "clip": "bleed-out-recognition-h1b2c1-9x16.mp4",
+  "duration_s": 29.3,
+  "transcript_words": 0,
+  "caption_chunks": 33,
+  "video_wh": [
+    1080,
+    1920
+  ],
+  "verdict": "PASS",
+  "checks": {
+    "presence": {
+      "pass": true,
+      "caption_chunks": 33,
+      "issues": []
+    },
+    "accuracy": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "timing": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "gaps": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "speaker_color": {
+      "pass": true,
+      "colors": [],
+      "issues": [],
+      "note": "no colour(s) in use; speaker count unknown \u2014 distinctness not enforced"
+    },
+    "positioning": {
+      "pass": true,
+      "issues": [],
+      "note": "no positioning data"
+    },
+    "formatting": {
+      "pass": true,
+      "issues": [
+        {
+          "event": 0,
+          "text": "{ J Ue - AY > Sd . , . / septic company ",
+          "problem": "line long (44 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 3,
+          "text": "ee , \u00b0 es | trying not to ' i ae",
+          "problem": "line long (32 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 4,
+          "text": ">? ; bleed out this | yo.",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 6,
+          "text": "\u2019 weather turns cold 4 \u2018i a \\ nv",
+          "problem": "line long (32 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 19,
+          "text": "$8,000 in revenue :",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 21,
+          "text": "PF i . j ia *s did $173,000 in \u2018y \u2018",
+          "problem": "line long (35 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 22,
+          "text": "QF eS a revenue and the y 3 .",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 22,
+          "text": "QF eS a revenue and the y 3 .",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 26,
+          "text": "\u201cna Google Ads support \\ wo ; \\ .",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 26,
+          "text": "\u201cna Google Ads support \\ wo ; \\ .",
+          "problem": "line long (33 chars)",
+          "severity": "warn"
+        }
+      ]
+    },
+    "_mode": {
+      "pass": true,
+      "note": "captions audited via OCR of burnt-in pixels (no .ass); similarity=1.0"
+    }
+  },
+  "metadata": {
+    "ass": null,
+    "speakers": null,
+    "expected_colors": null,
+    "resolved_from": "none"
+  },
+  "summary": "All caption checks passed"
+}
