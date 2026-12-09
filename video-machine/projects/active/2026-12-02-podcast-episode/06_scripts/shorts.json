@@ -81,15 +81,19 @@
     "description": "{ben} of {drainage} looked back at 8 years of hiring and counted about 50 different hires. The guys could get the work done. What was missing was the values.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
    },
    "captions": {
-    "tiktok": "About 50 hires in 8 years. {ben} of {drainage} says hiring has been their biggest bottleneck, and it wasn't skill. Guys could get the work done, but if they won't respect the customer's property like you would, it just doesn't work. He doesn't claim to have a magic solution. Anyone else counted their hires?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor"
+    "tiktok": "About 50 hires in 8 years. {ben} of {drainage} says hiring has been their biggest bottleneck, and it wasn't skill. Guys could get the work done, but if they won't respect the customer's property like you would, it just doesn't work. He doesn't claim to have a magic solution. Anyone else counted their hires?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
+    "instagram": "About 50 hires in 8 years. {ben} of {drainage} says hiring has been their biggest bottleneck, and it wasn't skill. The guys could get the work done. But if they won't respect a customer's property like you would, it just doesn't work. He doesn't claim to have a magic solution. Anyone else counted their hires?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
+    "facebook": "Hiring is the hardest part of running a septic company, and {ben} of {drainage} put a number on it. Looking back over 8 years, they've had about 50 hires. He said it wasn't a skill problem. The guys could get the work done. The problem was values: if someone won't respect the customer's property the way you would, it just doesn't work. And he was honest that he doesn't have a magic solution. If you've ever counted up your own hires, you know how that feels. How many have you had?\n\n#septic #septichiring"
    },
    "approved": false,
    "layout": "crop",
    "crop_x": 0.59,
-   "publish_at": "2027-01-13T17:00:00",
+   "publish_at": "2027-01-15T12:00:00",
    "networks": [
     "youtube",
-    "tiktok"
+    "tiktok",
+    "instagram",
+    "facebook"
    ],
    "cover_at": 1030.0,
    "fixes": {},
@@ -213,19 +217,15 @@
     "description": "{ben} of {drainage} bought a retiring septic owner's company on terms that fit on one breath: a flat amount, paid each July for six years. Then the owner drove his files over to the shop. Hear how trust made it work.\n\nFull episode: {episode}\n\n#septic #septicbusiness #buyingabusiness"
    },
    "captions": {
-    "tiktok": "A flat amount every year for six years, paid in July when the money's flowing. That was the deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff yet. Seven years of trust did the work. Would you do it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor",
-    "instagram": "A flat amount each year for six years, paid in July when the money's flowing. That was the whole deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff figured out yet. Seven years of trust did the work. Could you do a deal like that?\n\nFull episode: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor",
-    "facebook": "Picture this. It's December 31st, and the man you've known for seven years pulls up to your shop in his septic truck. He carries in six or eight big files and says, here you go. {ben} of {drainage} told me they hadn't figured out the lawyer stuff, and nothing was signed. The terms were simple: a flat amount, paid every July for six years. It worked because the owner knew who they were and trusted them. Have you ever made a deal on trust like that?\n\n#septic #buyingabusiness"
+    "tiktok": "A flat amount every year for six years, paid in July when the money's flowing. That was the deal {ben} of {drainage} made with a retiring septic owner. On December 31st he drove his truck to their shop, carried in six or eight big files and said here you go. Nothing signed, no lawyer stuff yet. Seven years of trust did the work. Would you do it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #buyingabusiness #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
    "crop_x": 0.59,
-   "publish_at": "2027-01-15T12:00:00",
+   "publish_at": "2027-01-13T17:00:00",
    "networks": [
     "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
+    "tiktok"
    ],
    "cover_at": 2226.0,
    "fixes": {},
@@ -249,17 +249,22 @@
     "description": "{ben} of {drainage} says the pumping company they bought had steady revenue for years. This year they doubled it, with a full-time guy in the truck doing 6 to 8 stops a day.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicpumping"
    },
    "captions": {
-    "tiktok": "The pumping company {ben} of {drainage} bought had steady revenue for years. This year they doubled it. They had pumped a little on their own with a truck bought in 2023, but this was their first full year with a guy in the truck doing 6 to 8 stops a day. Taking on his customers helped their growth too. Is pumping the next step for you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor"
+    "tiktok": "The pumping company {ben} of {drainage} bought had steady revenue for years. This year they doubled it. They had pumped a little on their own with a truck bought in 2023, but this was their first full year with a guy in the truck doing 6 to 8 stops a day. Taking on his customers helped their growth too. Is pumping the next step for you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor",
+    "instagram": "We doubled the pumping company's revenue. {ben} of {drainage} says it had steady revenue for years, then this year it doubled. They had pumped a little on their own with a truck bought in 2023, but this was their first full year with a guy in the truck doing 6 to 8 stops a day. Taking on his customers helped too. Is pumping your next step? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicpumping #septiccontractor",
+    "facebook": "Here's a story I loved from {ben} of {drainage}. They bought a pumping company that had held steady for years. This year, the revenue doubled. He told me they'd pumped a little on their own before, with a truck they bought in 2023. But this was the first full year with a guy in the truck doing 6 to 8 stops a day, and taking on his customers helped them grow too. Sometimes the next step is already sitting in front of you. Have you thought about adding pumping?\n\n#septic #septicpumping"
    },
    "approved": false,
    "layout": "crop",
    "crop_x": 0.59,
-   "publish_at": "2027-01-16T12:00:00",
+   "publish_at": "2027-01-18T12:00:00",
    "networks": [
     "youtube",
-    "tiktok"
+    "tiktok",
+    "instagram",
+    "facebook"
    ],
-   "cover_at": 2468.0,
+   "cover_at": 2490.0,
+   "cover_raise": 350,
    "fixes": {},
    "end_pad": 0.09,
    "trim_start": -0.3,
@@ -367,7 +372,7 @@
    "words": "02_audio/words/210209-synced.json",
    "keep": [
     [
-     4663,
+     4668,
      4790
     ]
    ],
@@ -377,24 +382,20 @@
     "description": "{ben} of {drainage} heard from everyone that there was no good help to find. They never gave up hope, and they would not trade their values just to grow.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring"
    },
    "captions": {
-    "tiktok": "Everyone told {ben} of {drainage} the same thing: there's no good help out there. They never gave up hope. The work and the growth were there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor",
-    "instagram": "Everybody said there's no good help out there. {ben} of {drainage} never gave up hope. The work was there and the growth was there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster, and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor #hiring",
-    "facebook": "It seems like every septic owner says the same thing: there's nobody out there to hire. {ben} of {drainage} said he thought that too. But they never gave up hope, and they wouldn't sacrifice their values just to fill a seat. He told me they could have grown a lot faster and done a lot more, and they're not going to sacrifice on that. They'll grow as needed when they find the right people. It's a hard choice, and I respect it.\n\n#septic #septicbusiness"
+    "tiktok": "Everyone told {ben} of {drainage} the same thing: there's no good help out there. They never gave up hope. The work and the growth were there, but they didn't want to sacrifice their values just to grow. They could have grown a lot faster and they're not going to sacrifice on that. Would you grow slower to keep your culture? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septichiring #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
    "crop_x": 0.59,
-   "publish_at": "2027-01-18T12:00:00",
+   "publish_at": "2027-01-16T12:00:00",
    "networks": [
     "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
+    "tiktok"
    ],
    "cover_at": 1722.0,
    "fixes": {},
    "end_pad": 0.07,
-   "trim_start": -0.265,
+   "trim_start": -0.3,
    "cover": "07_notes/shorts/covers/grow-slower.jpg"
   },
   {
