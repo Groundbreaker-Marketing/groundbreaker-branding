@@ -1,0 +1,15 @@
+{
+ "name": "groundbreaker-sponsor-uncle-harry",
+ "kind": "commercial",
+ "use": "The Groundbreaker sponsor read, inserted about a third of the way into every episode at a natural stopping spot between topics, never mid-answer. Never in a Short, no chapter of its own. (Ashley, 2026-12-09: 'I want that at a natural stopping spot about a third of the way through the podcast.')",
+ "take": "151647",
+ "source": "take.mov",
+ "words": "words.json",
+ "keep": [1111, 1289, "151647"],
+ "fixes": {"1192": "Uncle", "1193": "Harry", "1214": "hard-earned", "1215": "", "1278": "groundbreakermarketing.com", "1279": ""},
+ "recorded": "2026-12-09, Zoom room 6620561605, part 2 of the 15:03 UTC recording (start 15:16:47 UTC), last take at 8:00 to 8:56 of that part",
+ "originals": "groundbreaker-branding video-machine/projects/active/2026-12-09-podcast-episode/01_footage/zoom-151647.mp4 (+ zoom-people/151647-ashley-christian.m4a); transcript 02_audio/words/151647.json",
+ "made": "take.mov = the part's picture with Ashley's own Zoom track de-reverbed (podcast.avsync apply, no shift); words.json = Whisper words, same indexes, except word 1111 ('This') re-timed to 480.45-480.70 (Whisper had stretched it back over silence)",
+ "text": "This podcast is sponsored by Groundbreaker Marketing. Groundbreaker is the only marketing agency that not only specializes in serving the septic and excavation industries, but we also report on how much money our clients are earning from every single dollar that they spend. Working with marketing agencies in the past, if you've ever done it, probably feels a lot like gambling, where you're just putting your money in and hoping for the best. It might be kind of like sitting with Uncle Harry and his oxygen tank at the slot machines and just crossing your fingers, or maybe it's felt like taking your hard-earned cash and putting it in a dumpster and lighting it on fire. We've actually heard those things from our clients before, and we're different, because we care about your results, so we track your results, and we report on your results. And spoiler alert, they're amazing. So if you're curious to learn more, we have packages for every budget. Go to our website, groundbreakermarketing.com, and schedule a meeting. We'd love to talk to you.",
+ "why": "About 15 takes in part 2. The last take (8:00 to 8:56) is complete, ends on 'We'd love to talk to you' and has no stumble; the take just before it (7:16 to 7:36) stops mid-sentence ('if you worked with a marketing agency before'), then two one-line restarts. Ashley asked for the last one, so the last one it is. 55 seconds."
+}

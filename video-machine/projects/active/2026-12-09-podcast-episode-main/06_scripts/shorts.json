@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build. 14 clips from the 2026-12-09 septage disposal crisis episode (Mandi Mastin, Mastin Septic & Well Service, Whitehouse OH; co-host Jon Jouvenaux, BBB Septic and Portable Toilets), take 160230 (Zoom HD 1280x720 speaker view, no upscale; source = clean remix with Ashley's room echo reduced, Mandi's voice moved 48 ms and Jon's 52 ms earlier). keep = inclusive word-index ranges. Release Wednesday 2027-01-20; every clip to YouTube and TikTok, two a day at noon and 5 PM CT Wed to Tue; the five best (thursday-new-pipe, 200k-dump-fees, build-a-moat, health-inspector-nothing, turd-herder-rotary) also to Instagram and Facebook at noon on weekdays. {jon}/{mandi} tag the people, {bbb}/{mastin} the companies.",
+ "_how": "Recipe for shorts.build. 14 clips from the 2026-12-09 septage disposal crisis episode (Mandi Mastin, Mastin Septic & Well Service, Whitehouse OH; co-host Jon Jouvenaux, BBB Septic and Portable Toilets), take 160230 (Zoom HD 1280x720 speaker view, no upscale; source = clean remix with Ashley's room echo reduced, Mandi's voice moved 48 ms and Jon's 52 ms earlier). keep = inclusive word-index ranges. Release FRIDAY 2026-12-11 (series episode); every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT Fri 12-11 to Thu 12-17 (noon and 5 PM CT are held by Justin Gamblin's and Kate Carney's Shorts); the five best (thursday-new-pipe, 200k-dump-fees, build-a-moat, health-inspector-nothing, turd-herder-rotary) also to Instagram and Facebook at 10 AM on weekdays. {jon}/{mandi} tag the people, {bbb}/{mastin} the companies.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -25,7 +25,7 @@
    ]
   },
   "mastin": {
-   "name": "Mastin Septic & Well Service",
+   "name": "Mastin Septic Tank, Inc.",
    "no_account": [
     "instagram",
     "tiktok",
@@ -75,7 +75,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-20T12:00:00",
+   "publish_at": "2026-12-11T10:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -114,7 +114,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-20T17:00:00",
+   "publish_at": "2026-12-11T15:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -134,6 +134,154 @@
     "1311": "I"
    },
    "cover": "07_notes/shorts/covers/rained-all-weekend.jpg"
+  },
+  {
+   "id": "one-bad-apple",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     5289,
+     5374
+    ]
+   ],
+   "title": "One bad apple can\ncost your *permit*",
+   "youtube": {
+    "title": "One bad apple can cost your septic disposal permit",
+    "description": "{jon} of {bbb} explains why he won't share his disposal site with other haulers: one person claiming to dump less than they really do can cost everyone the permit.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "One bad apple can cost you your permit. {jon} of {bbb} says that's why he keeps his disposal site private. In a co-op, it only takes one person doing something without integrity, like claiming they dump less than they really do, and everyone can lose the ability to dump. Would you share a site? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2026-12-12T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1715.0,
+   "fixes": {
+    "5307": "Mandi",
+    "5294": "co-op",
+    "5295": ""
+   },
+   "cover": "07_notes/shorts/covers/one-bad-apple.jpg"
+  },
+  {
+   "id": "dilution-solution",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     5989,
+     6094
+    ]
+   ],
+   "title": "2.8 miles from the plant\nfixes the *surge*",
+   "youtube": {
+    "title": "Why a septage site 2.8 miles from the plant works",
+    "description": "{jon} of {bbb} says a septage drop-off at least 2.8 miles from the wastewater plant gives a 4,000 gallon dump time to level out and dilute before it arrives.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "If you're at least 2.8 miles from the wastewater plant, a surge of 4,000 gallons in 10 minutes gets leveled out over that distance. {jon} of {bbb} says by the time the load reaches the plant, it's been diluted so much the plant can't tell. \"Everybody knows in our industry, dilution is the solution.\" Did you know distance mattered?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2026-12-12T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1965.0,
+   "fixes": {
+    "5997": "2.8",
+    "5998": "",
+    "6019": "4,000",
+    "6020": ""
+   },
+   "cover": "07_notes/shorts/covers/dilution-solution.jpg"
+  },
+  {
+   "id": "drive-home-crickets",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     7995,
+     8146
+    ]
+   ],
+   "title": "On the drive home,\nit's *crickets*",
+   "youtube": {
+    "title": "The septic tour that makes owners go quiet",
+    "description": "{jon} of {bbb} gives free industry tours of his clean water farm. Visitors ask a hundred questions all day, then go silent on the drive home once they can finally picture it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "Visitors are chatterbugs all day. Then on the drive home, it's crickets. {jon} of {bbb} runs free industry tours that go from the depot to the ops center to the clean water farm, and he says people only go quiet once they can finally picture it. Seeing it beats hearing about it. Would you take the tour?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2026-12-13T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2600.0,
+   "fixes": {
+    "8004": "",
+    "8120": "Rolodex",
+    "8121": "",
+    "8122": ""
+   },
+   "cover": "07_notes/shorts/covers/drive-home-crickets.jpg"
+  },
+  {
+   "id": "cattle-field-image",
+   "source": "01_footage/zoom-160230-clean.mov",
+   "words": "02_audio/words/160230-synced.json",
+   "keep": [
+    [
+     9131,
+     9297
+    ]
+   ],
+   "title": "Septic's image\nproblem: the *cattle field*",
+   "youtube": {
+    "title": "What dumping in a cattle field does to the septic industry's image",
+    "description": "{jon} of {bbb} has met haulers who pull the cap off the truck in a farmer's field and then spend a slow day picking trash out of the pasture. He says it's time to lift how the public sees septic.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+   },
+   "captions": {
+    "tiktok": "They pump a tank, drive out to a farmer's field, pull the cap off the truck and pour it. Then on a slow day, they pick the trash out of the pasture. {jon} of {bbb} says he doesn't want to be known as a company that does that, and this whole way of thinking helps the image of our industry. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "end_pad": 0.1,
+   "trim_start": -0.06,
+   "publish_at": "2026-12-13T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2945.0,
+   "fixes": {
+    "9159": "",
+    "9160": "",
+    "9161": "",
+    "9186": "yeah,",
+    "9187": ""
+   },
+   "cover": "07_notes/shorts/covers/cattle-field-image.jpg"
   },
   {
    "id": "200k-dump-fees",
@@ -160,7 +308,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-21T12:00:00",
+   "publish_at": "2026-12-14T10:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -199,7 +347,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-21T17:00:00",
+   "publish_at": "2026-12-14T15:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -233,7 +381,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-22T12:00:00",
+   "publish_at": "2026-12-15T10:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -269,7 +417,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-22T17:00:00",
+   "publish_at": "2026-12-15T15:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -319,7 +467,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-25T12:00:00",
+   "publish_at": "2026-12-16T10:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -329,154 +477,6 @@
    "cover_at": 2445.0,
    "fixes": {},
    "cover": "07_notes/shorts/covers/health-inspector-nothing.jpg"
-  },
-  {
-   "id": "one-bad-apple",
-   "source": "01_footage/zoom-160230-clean.mov",
-   "words": "02_audio/words/160230-synced.json",
-   "keep": [
-    [
-     5289,
-     5374
-    ]
-   ],
-   "title": "One bad apple can\ncost your *permit*",
-   "youtube": {
-    "title": "One bad apple can cost your septic disposal permit",
-    "description": "{jon} of {bbb} explains why he won't share his disposal site with other haulers: one person claiming to dump less than they really do can cost everyone the permit.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
-   },
-   "captions": {
-    "tiktok": "One bad apple can cost you your permit. {jon} of {bbb} says that's why he keeps his disposal site private. In a co-op, it only takes one person doing something without integrity, like claiming they dump less than they really do, and everyone can lose the ability to dump. Would you share a site? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
-   },
-   "approved": false,
-   "layout": "crop",
-   "crop_x": 0.5,
-   "end_pad": 0.1,
-   "trim_start": -0.06,
-   "publish_at": "2027-01-23T12:00:00",
-   "networks": [
-    "youtube",
-    "tiktok"
-   ],
-   "cover_at": 1715.0,
-   "fixes": {
-    "5307": "Mandi",
-    "5294": "co-op",
-    "5295": ""
-   },
-   "cover": "07_notes/shorts/covers/one-bad-apple.jpg"
-  },
-  {
-   "id": "dilution-solution",
-   "source": "01_footage/zoom-160230-clean.mov",
-   "words": "02_audio/words/160230-synced.json",
-   "keep": [
-    [
-     5989,
-     6094
-    ]
-   ],
-   "title": "2.8 miles from the plant\nfixes the *surge*",
-   "youtube": {
-    "title": "Why a septage site 2.8 miles from the plant works",
-    "description": "{jon} of {bbb} says a septage drop-off at least 2.8 miles from the wastewater plant gives a 4,000 gallon dump time to level out and dilute before it arrives.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
-   },
-   "captions": {
-    "tiktok": "If you're at least 2.8 miles from the wastewater plant, a surge of 4,000 gallons in 10 minutes gets leveled out over that distance. {jon} of {bbb} says by the time the load reaches the plant, it's been diluted so much the plant can't tell. \"Everybody knows in our industry, dilution is the solution.\" Did you know distance mattered?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
-   },
-   "approved": false,
-   "layout": "crop",
-   "crop_x": 0.5,
-   "end_pad": 0.1,
-   "trim_start": -0.06,
-   "publish_at": "2027-01-23T17:00:00",
-   "networks": [
-    "youtube",
-    "tiktok"
-   ],
-   "cover_at": 1965.0,
-   "fixes": {
-    "5997": "2.8",
-    "5998": "",
-    "6019": "4,000",
-    "6020": ""
-   },
-   "cover": "07_notes/shorts/covers/dilution-solution.jpg"
-  },
-  {
-   "id": "drive-home-crickets",
-   "source": "01_footage/zoom-160230-clean.mov",
-   "words": "02_audio/words/160230-synced.json",
-   "keep": [
-    [
-     7995,
-     8146
-    ]
-   ],
-   "title": "On the drive home,\nit's *crickets*",
-   "youtube": {
-    "title": "The septic tour that makes owners go quiet",
-    "description": "{jon} of {bbb} gives free industry tours of his clean water farm. Visitors ask a hundred questions all day, then go silent on the drive home once they can finally picture it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
-   },
-   "captions": {
-    "tiktok": "Visitors are chatterbugs all day. Then on the drive home, it's crickets. {jon} of {bbb} runs free industry tours that go from the depot to the ops center to the clean water farm, and he says people only go quiet once they can finally picture it. Seeing it beats hearing about it. Would you take the tour?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
-   },
-   "approved": false,
-   "layout": "crop",
-   "crop_x": 0.5,
-   "end_pad": 0.1,
-   "trim_start": -0.06,
-   "publish_at": "2027-01-24T12:00:00",
-   "networks": [
-    "youtube",
-    "tiktok"
-   ],
-   "cover_at": 2600.0,
-   "fixes": {
-    "8004": "",
-    "8120": "Rolodex",
-    "8121": "",
-    "8122": ""
-   },
-   "cover": "07_notes/shorts/covers/drive-home-crickets.jpg"
-  },
-  {
-   "id": "cattle-field-image",
-   "source": "01_footage/zoom-160230-clean.mov",
-   "words": "02_audio/words/160230-synced.json",
-   "keep": [
-    [
-     9131,
-     9297
-    ]
-   ],
-   "title": "Septic's image\nproblem: the *cattle field*",
-   "youtube": {
-    "title": "What dumping in a cattle field does to the septic industry's image",
-    "description": "{jon} of {bbb} has met haulers who pull the cap off the truck in a farmer's field and then spend a slow day picking trash out of the pasture. He says it's time to lift how the public sees septic.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
-   },
-   "captions": {
-    "tiktok": "They pump a tank, drive out to a farmer's field, pull the cap off the truck and pour it. Then on a slow day, they pick the trash out of the pasture. {jon} of {bbb} says he doesn't want to be known as a company that does that, and this whole way of thinking helps the image of our industry. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
-   },
-   "approved": false,
-   "layout": "crop",
-   "crop_x": 0.5,
-   "end_pad": 0.1,
-   "trim_start": -0.06,
-   "publish_at": "2027-01-24T17:00:00",
-   "networks": [
-    "youtube",
-    "tiktok"
-   ],
-   "cover_at": 2945.0,
-   "fixes": {
-    "9159": "",
-    "9160": "",
-    "9161": "",
-    "9186": "yeah,",
-    "9187": ""
-   },
-   "cover": "07_notes/shorts/covers/cattle-field-image.jpg"
   },
   {
    "id": "own-your-price",
@@ -501,7 +501,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-25T17:00:00",
+   "publish_at": "2026-12-16T15:00:00",
    "networks": [
     "youtube",
     "tiktok"
@@ -540,7 +540,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-26T12:00:00",
+   "publish_at": "2026-12-17T10:00:00",
    "networks": [
     "youtube",
     "tiktok",
@@ -583,7 +583,7 @@
    "crop_x": 0.5,
    "end_pad": 0.1,
    "trim_start": -0.06,
-   "publish_at": "2027-01-26T17:00:00",
+   "publish_at": "2026-12-17T15:00:00",
    "networks": [
     "youtube",
     "tiktok"

@@ -1,0 +1,15 @@
+{
+ "name": "septage-disposal-crisis-intro",
+ "kind": "series-intro",
+ "use": "Opens every Septage Disposal Crisis episode, ahead of the interview (Ashley, 2026-12-09).",
+ "take": "151049",
+ "source": "take.mov",
+ "words": "words.json",
+ "keep": [582, 731, "151049"],
+ "fixes": {"589": "2", "602": "co-host", "603": "", "604": "Jon", "605": "Jouvenaux."},
+ "recorded": "2026-12-09, Zoom room 6620561605, part 1 of the 15:03 UTC recording (start 15:10:49 UTC), take at 4:43 to 5:34 of that part",
+ "originals": "groundbreaker-branding video-machine/projects/active/2026-12-09-podcast-episode/01_footage/zoom-151049.mp4 (+ zoom-people/151049-ashley-christian.m4a); transcript 02_audio/words/151049.json",
+ "made": "take.mov = the part's picture with Ashley's own Zoom track de-reverbed (podcast.avsync apply, no shift); words.json = Whisper words, same indexes",
+ "text": "Hey everyone and welcome to the number 2 Septic Podcast. You are watching the Septage Disposal Crisis series with my co-host Jon Jouvenaux. The septage disposal crisis is nothing new, even though there's been a lot of news about it lately. It's been an issue since the early 1990s and is affecting over 30 states. So whether you're currently experiencing issues with your septage disposal, you're worried it could happen, or you're just curious of what it would look like to build your own facility and treatment center so your business is not so dependent upon somebody else, we're interviewing owners and operators from all over the country who have already solved this issue or are in the middle of doing it. We're going to hear about their joys, their successes, their hardships and everything they've learned along the way. So tune in. We're happy to have you here.",
+ "why": "About 20 takes in part 1. Takes at 0:03, 0:15, 1:40, 1:49, 2:12 and 4:21 stop or stumble partway (restarts, 'John Juvenot' run-ons, dropped lines). Two takes are complete: 3:20 to 4:11 ('listening to', one low-confidence word mid-take) and the LAST one, 4:43 to 5:34, which has no restart, no low-confidence word and no dead air, and carries the 1990s and 'lately in the news' lines. Picked the last one. Whisper hears the co-host's name as 'Juvenome'; the caption is 'Jon Jouvenaux' (his site, vibrawaste.com)."
+}

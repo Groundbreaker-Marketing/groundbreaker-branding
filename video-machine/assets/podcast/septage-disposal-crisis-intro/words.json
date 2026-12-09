@@ -1,0 +1,4404 @@
+{
+ "source": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-podcast-episode/01_footage/zoom-151049.mp4",
+ "start": 0.0,
+ "end": 341.867,
+ "duration": 341.867,
+ "language": "en",
+ "model": "large-v3-turbo",
+ "text": "Hey, everyone, and welcome back to The Number 2 Septic Podcast. You are listening to The Disposal Septage Crisis. Septage Disposal Crisis. Okay. Hey, everyone, and welcome to The Number 2 Septic Podcast. You are listening to The Septage Disposal Crisis series with my co-host, Jon Jouvenaux. The Disposal Crisis is not anything new, dating back to the 1990s and even earlier, and currently affects at least 30 states that we can find news stories on so you're either have experienced a disposal issue in the past or you're going so whether you've so whether you're currently experiencing disposal disposal problems or you're worried they might come to your area or you just like to get to the place where you're not your business is not dependent on a system and you're curious about what it would look like to build your own septic septage treatment your own septage treatment facility we're going to have guests on that have done that very thing guests on from across the country that have done that very thing that are sharing the the struggles the challenges and the successes that they've had doing so tune in Hey everyone and welcome back to the number two septic podcast. You are watching the septage disposal crisis series with my co-host John Juvenile. The septage crisis, the septage disposal crisis is not anything new. Dating back to the 1990s, many states have had issues and over 30 states are reporting issues currently. Hey everyone and welcome back to the number two septic podcast. you are watching the Septage Disposal Crisis series with my co-host John Juveno. The Septage Disposal Crisis is nothing new dating back to the 1990s when we first started having issues and currently affects over 30 states. So whether you're dealing with a huge disposal issue in your area, you're worried one might come, or you just don't like your business being dependent so heavily on someone else that could change the game at any time this series in this series we have owner operators from all over the country who have solved this problem themselves and built a treatment and built their own treatment solutions and built their own treatment solutions and so we're we're interviewing them to hear about the challenges and successes they've had if you're curious at something you're doing yourself. Hey everyone, and welcome to the number two septic podcast. You are listening to the Septage Disposal Crisis series with my co-host, John Juveno. The Septage Disposal Crisis is nothing new, dating back to the 1990s and currently affecting over 30 states. So whether your business is currently being impacted by this crisis, you're worried that it could be impacted, or you just don't like your business being dependent on someone else that can change the game completely at any time. Tune into this series where we're interviewing owner-operators from all over the country who have made their own treatment solutions and systems and facilities. We're going to hear about the joys, the challenges, and the successes that they've had. So if it's something you're curious about just learning more about or doing yourself, tune in. We're so happy to have you here. Hey everyone and welcome to the number two septic podcast. You are watching the septage disposal crisis series with my co-host John Juveno. The septage disposal crisis is nothing new dating back to the 1990s and probably even earlier than that. Hey everyone and welcome to the number two septic podcast. You are watching the septage disposal crisis series with my co-host John Juvenome. The septage disposal crisis is nothing new, even though there's been a lot of news about it lately. It's been an issue since the early 1990s and is affecting over 30 states. So whether you're currently experiencing issues with your septage disposal, you're worried it could happen, or you're just curious of what it would look like to build your own facility and treatment center so your business is not so dependent upon somebody else, we're interviewing owners and operators from all over the country who have already solved this issue or are in the middle of doing it. We're going to hear about their joys, their successes, their hardships, and everything they've learned along the way. So tune in. We're happy to have you here.",
+ "words": [
+  {
+   "word": "Hey,",
+   "start": 3.15,
+   "end": 3.61,
+   "prob": 0.98
+  },
+  {
+   "word": "everyone,",
+   "start": 3.91,
+   "end": 3.93,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 4.07,
+   "end": 4.11,
+   "prob": 1.0
+  },
+  {
+   "word": "welcome",
+   "start": 4.11,
+   "end": 4.35,
+   "prob": 1.0
+  },
+  {
+   "word": "back",
+   "start": 4.35,
+   "end": 4.59,
+   "prob": 0.991
+  },
+  {
+   "word": "to",
+   "start": 4.59,
+   "end": 4.75,
+   "prob": 1.0
+  },
+  {
+   "word": "The",
+   "start": 4.75,
+   "end": 4.87,
+   "prob": 0.002
+  },
+  {
+   "word": "Number",
+   "start": 4.87,
+   "end": 5.07,
+   "prob": 0.697
+  },
+  {
+   "word": "2",
+   "start": 5.07,
+   "end": 5.33,
+   "prob": 0.487
+  },
+  {
+   "word": "Septic",
+   "start": 5.33,
+   "end": 5.79,
+   "prob": 0.986
+  },
+  {
+   "word": "Podcast.",
+   "start": 5.79,
+   "end": 6.19,
+   "prob": 0.988
+  },
+  {
+   "word": "You",
+   "start": 6.19,
+   "end": 6.65,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 6.65,
+   "end": 6.83,
+   "prob": 1.0
+  },
+  {
+   "word": "listening",
+   "start": 6.83,
+   "end": 7.17,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 7.17,
+   "end": 7.53,
+   "prob": 1.0
+  },
+  {
+   "word": "The",
+   "start": 7.53,
+   "end": 7.77,
+   "prob": 0.723
+  },
+  {
+   "word": "Disposal",
+   "start": 7.77,
+   "end": 8.47,
+   "prob": 0.946
+  },
+  {
+   "word": "Septage",
+   "start": 8.47,
+   "end": 9.17,
+   "prob": 0.98
+  },
+  {
+   "word": "Crisis.",
+   "start": 9.17,
+   "end": 9.57,
+   "prob": 0.985
+  },
+  {
+   "word": "Septage",
+   "start": 10.64,
+   "end": 11.24,
+   "prob": 0.843
+  },
+  {
+   "word": "Disposal",
+   "start": 11.24,
+   "end": 11.78,
+   "prob": 0.957
+  },
+  {
+   "word": "Crisis.",
+   "start": 11.78,
+   "end": 12.06,
+   "prob": 0.988
+  },
+  {
+   "word": "Okay.",
+   "start": 12.34,
+   "end": 12.52,
+   "prob": 0.784
+  },
+  {
+   "word": "Hey,",
+   "start": 15.29,
+   "end": 15.89,
+   "prob": 0.999
+  },
+  {
+   "word": "everyone,",
+   "start": 15.99,
+   "end": 16.19,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 16.21,
+   "end": 16.37,
+   "prob": 1.0
+  },
+  {
+   "word": "welcome",
+   "start": 16.37,
+   "end": 16.61,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 16.61,
+   "end": 16.83,
+   "prob": 1.0
+  },
+  {
+   "word": "The",
+   "start": 16.83,
+   "end": 16.97,
+   "prob": 0.997
+  },
+  {
+   "word": "Number",
+   "start": 16.97,
+   "end": 17.21,
+   "prob": 0.998
+  },
+  {
+   "word": "2",
+   "start": 17.21,
+   "end": 17.43,
+   "prob": 1.0
+  },
+  {
+   "word": "Septic",
+   "start": 17.43,
+   "end": 17.89,
+   "prob": 0.999
+  },
+  {
+   "word": "Podcast.",
+   "start": 17.89,
+   "end": 18.27,
+   "prob": 1.0
+  },
+  {
+   "word": "You",
+   "start": 18.29,
+   "end": 18.89,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 18.89,
+   "end": 19.05,
+   "prob": 1.0
+  },
+  {
+   "word": "listening",
+   "start": 19.05,
+   "end": 19.41,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 19.41,
+   "end": 19.71,
+   "prob": 1.0
+  },
+  {
+   "word": "The",
+   "start": 19.71,
+   "end": 19.91,
+   "prob": 0.97
+  },
+  {
+   "word": "Septage",
+   "start": 19.91,
+   "end": 20.43,
+   "prob": 0.998
+  },
+  {
+   "word": "Disposal",
+   "start": 20.43,
+   "end": 21.13,
+   "prob": 0.999
+  },
+  {
+   "word": "Crisis",
+   "start": 21.13,
+   "end": 21.51,
+   "prob": 0.999
+  },
+  {
+   "word": "series",
+   "start": 21.51,
+   "end": 21.97,
+   "prob": 0.856
+  },
+  {
+   "word": "with",
+   "start": 21.97,
+   "end": 22.81,
+   "prob": 0.999
+  },
+  {
+   "word": "my",
+   "start": 22.81,
+   "end": 22.99,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 22.99,
+   "end": 23.19,
+   "prob": 1.0
+  },
+  {
+   "word": "-host,",
+   "start": 23.19,
+   "end": 23.43,
+   "prob": 0.997
+  },
+  {
+   "word": "Jon",
+   "start": 23.57,
+   "end": 23.73,
+   "prob": 0.166
+  },
+  {
+   "word": "Jouvenaux.",
+   "start": 23.73,
+   "end": 24.19,
+   "prob": 0.285
+  },
+  {
+   "word": "The",
+   "start": 32.65,
+   "end": 32.91,
+   "prob": 0.999
+  },
+  {
+   "word": "Disposal",
+   "start": 32.91,
+   "end": 33.43,
+   "prob": 0.959
+  },
+  {
+   "word": "Crisis",
+   "start": 33.43,
+   "end": 33.77,
+   "prob": 0.999
+  },
+  {
+   "word": "is",
+   "start": 33.77,
+   "end": 34.53,
+   "prob": 1.0
+  },
+  {
+   "word": "not",
+   "start": 34.53,
+   "end": 34.77,
+   "prob": 1.0
+  },
+  {
+   "word": "anything",
+   "start": 34.77,
+   "end": 35.17,
+   "prob": 1.0
+  },
+  {
+   "word": "new,",
+   "start": 35.17,
+   "end": 35.63,
+   "prob": 1.0
+  },
+  {
+   "word": "dating",
+   "start": 35.83,
+   "end": 36.37,
+   "prob": 0.999
+  },
+  {
+   "word": "back",
+   "start": 36.37,
+   "end": 36.75,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 36.75,
+   "end": 37.13,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 37.13,
+   "end": 37.45,
+   "prob": 1.0
+  },
+  {
+   "word": "1990s",
+   "start": 37.45,
+   "end": 38.53,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 38.53,
+   "end": 39.53,
+   "prob": 0.964
+  },
+  {
+   "word": "even",
+   "start": 39.94,
+   "end": 40.16,
+   "prob": 1.0
+  },
+  {
+   "word": "earlier,",
+   "start": 40.16,
+   "end": 40.68,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 40.68,
+   "end": 41.02,
+   "prob": 0.78
+  },
+  {
+   "word": "currently",
+   "start": 41.02,
+   "end": 41.44,
+   "prob": 0.992
+  },
+  {
+   "word": "affects",
+   "start": 41.44,
+   "end": 41.92,
+   "prob": 0.986
+  },
+  {
+   "word": "at",
+   "start": 41.92,
+   "end": 42.28,
+   "prob": 0.997
+  },
+  {
+   "word": "least",
+   "start": 42.28,
+   "end": 42.72,
+   "prob": 0.999
+  },
+  {
+   "word": "30",
+   "start": 42.72,
+   "end": 43.12,
+   "prob": 0.968
+  },
+  {
+   "word": "states",
+   "start": 43.12,
+   "end": 43.54,
+   "prob": 0.972
+  },
+  {
+   "word": "that",
+   "start": 43.54,
+   "end": 43.84,
+   "prob": 0.995
+  },
+  {
+   "word": "we",
+   "start": 43.84,
+   "end": 44.0,
+   "prob": 1.0
+  },
+  {
+   "word": "can",
+   "start": 44.0,
+   "end": 44.18,
+   "prob": 0.999
+  },
+  {
+   "word": "find",
+   "start": 44.18,
+   "end": 44.4,
+   "prob": 0.999
+  },
+  {
+   "word": "news",
+   "start": 44.4,
+   "end": 44.68,
+   "prob": 0.965
+  },
+  {
+   "word": "stories",
+   "start": 44.68,
+   "end": 45.0,
+   "prob": 0.997
+  },
+  {
+   "word": "on",
+   "start": 45.0,
+   "end": 45.28,
+   "prob": 0.997
+  },
+  {
+   "word": "so",
+   "start": 45.28,
+   "end": 46.12,
+   "prob": 0.144
+  },
+  {
+   "word": "you're",
+   "start": 46.12,
+   "end": 46.92,
+   "prob": 0.93
+  },
+  {
+   "word": "either",
+   "start": 46.92,
+   "end": 47.18,
+   "prob": 0.999
+  },
+  {
+   "word": "have",
+   "start": 47.18,
+   "end": 48.48,
+   "prob": 0.948
+  },
+  {
+   "word": "experienced",
+   "start": 49.35,
+   "end": 50.01,
+   "prob": 0.996
+  },
+  {
+   "word": "a",
+   "start": 50.01,
+   "end": 50.61,
+   "prob": 0.999
+  },
+  {
+   "word": "disposal",
+   "start": 50.61,
+   "end": 51.37,
+   "prob": 0.974
+  },
+  {
+   "word": "issue",
+   "start": 51.37,
+   "end": 52.17,
+   "prob": 0.992
+  },
+  {
+   "word": "in",
+   "start": 52.17,
+   "end": 52.43,
+   "prob": 0.999
+  },
+  {
+   "word": "the",
+   "start": 52.43,
+   "end": 52.51,
+   "prob": 1.0
+  },
+  {
+   "word": "past",
+   "start": 52.51,
+   "end": 52.95,
+   "prob": 0.999
+  },
+  {
+   "word": "or",
+   "start": 52.95,
+   "end": 53.61,
+   "prob": 0.989
+  },
+  {
+   "word": "you're",
+   "start": 53.61,
+   "end": 54.07,
+   "prob": 0.991
+  },
+  {
+   "word": "going",
+   "start": 54.07,
+   "end": 54.35,
+   "prob": 0.996
+  },
+  {
+   "word": "so",
+   "start": 54.35,
+   "end": 54.87,
+   "prob": 0.938
+  },
+  {
+   "word": "whether",
+   "start": 54.87,
+   "end": 55.09,
+   "prob": 0.994
+  },
+  {
+   "word": "you've",
+   "start": 55.09,
+   "end": 55.51,
+   "prob": 0.966
+  },
+  {
+   "word": "so",
+   "start": 55.51,
+   "end": 55.99,
+   "prob": 0.966
+  },
+  {
+   "word": "whether",
+   "start": 55.99,
+   "end": 56.13,
+   "prob": 0.931
+  },
+  {
+   "word": "you're",
+   "start": 56.13,
+   "end": 56.29,
+   "prob": 0.997
+  },
+  {
+   "word": "currently",
+   "start": 56.29,
+   "end": 56.63,
+   "prob": 0.998
+  },
+  {
+   "word": "experiencing",
+   "start": 56.63,
+   "end": 57.31,
+   "prob": 0.998
+  },
+  {
+   "word": "disposal",
+   "start": 57.31,
+   "end": 57.87,
+   "prob": 0.96
+  },
+  {
+   "word": "disposal",
+   "start": 57.87,
+   "end": 58.69,
+   "prob": 0.968
+  },
+  {
+   "word": "problems",
+   "start": 58.69,
+   "end": 59.65,
+   "prob": 0.99
+  },
+  {
+   "word": "or",
+   "start": 59.65,
+   "end": 60.85,
+   "prob": 0.995
+  },
+  {
+   "word": "you're",
+   "start": 60.85,
+   "end": 61.13,
+   "prob": 0.997
+  },
+  {
+   "word": "worried",
+   "start": 61.13,
+   "end": 61.43,
+   "prob": 1.0
+  },
+  {
+   "word": "they",
+   "start": 61.43,
+   "end": 61.59,
+   "prob": 0.999
+  },
+  {
+   "word": "might",
+   "start": 61.59,
+   "end": 61.81,
+   "prob": 1.0
+  },
+  {
+   "word": "come",
+   "start": 61.81,
+   "end": 62.09,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 62.09,
+   "end": 62.29,
+   "prob": 0.999
+  },
+  {
+   "word": "your",
+   "start": 62.29,
+   "end": 62.49,
+   "prob": 0.999
+  },
+  {
+   "word": "area",
+   "start": 62.49,
+   "end": 62.85,
+   "prob": 0.999
+  },
+  {
+   "word": "or",
+   "start": 62.85,
+   "end": 63.41,
+   "prob": 0.998
+  },
+  {
+   "word": "you",
+   "start": 63.41,
+   "end": 63.69,
+   "prob": 0.999
+  },
+  {
+   "word": "just",
+   "start": 63.69,
+   "end": 64.01,
+   "prob": 0.982
+  },
+  {
+   "word": "like",
+   "start": 64.01,
+   "end": 64.31,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 64.31,
+   "end": 64.47,
+   "prob": 1.0
+  },
+  {
+   "word": "get",
+   "start": 64.47,
+   "end": 64.59,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 64.59,
+   "end": 64.73,
+   "prob": 0.997
+  },
+  {
+   "word": "the",
+   "start": 64.73,
+   "end": 64.85,
+   "prob": 0.994
+  },
+  {
+   "word": "place",
+   "start": 64.85,
+   "end": 65.15,
+   "prob": 0.999
+  },
+  {
+   "word": "where",
+   "start": 65.15,
+   "end": 65.51,
+   "prob": 0.999
+  },
+  {
+   "word": "you're",
+   "start": 65.51,
+   "end": 66.65,
+   "prob": 0.956
+  },
+  {
+   "word": "not",
+   "start": 66.65,
+   "end": 66.85,
+   "prob": 0.99
+  },
+  {
+   "word": "your",
+   "start": 66.85,
+   "end": 67.49,
+   "prob": 0.551
+  },
+  {
+   "word": "business",
+   "start": 67.49,
+   "end": 68.01,
+   "prob": 0.997
+  },
+  {
+   "word": "is",
+   "start": 68.01,
+   "end": 68.33,
+   "prob": 0.999
+  },
+  {
+   "word": "not",
+   "start": 68.33,
+   "end": 68.53,
+   "prob": 0.998
+  },
+  {
+   "word": "dependent",
+   "start": 68.53,
+   "end": 68.99,
+   "prob": 0.993
+  },
+  {
+   "word": "on",
+   "start": 68.99,
+   "end": 69.81,
+   "prob": 0.999
+  },
+  {
+   "word": "a",
+   "start": 69.81,
+   "end": 70.51,
+   "prob": 0.998
+  },
+  {
+   "word": "system",
+   "start": 70.51,
+   "end": 70.93,
+   "prob": 0.998
+  },
+  {
+   "word": "and",
+   "start": 70.93,
+   "end": 71.23,
+   "prob": 0.914
+  },
+  {
+   "word": "you're",
+   "start": 71.23,
+   "end": 71.39,
+   "prob": 0.999
+  },
+  {
+   "word": "curious",
+   "start": 71.39,
+   "end": 71.73,
+   "prob": 1.0
+  },
+  {
+   "word": "about",
+   "start": 71.73,
+   "end": 71.95,
+   "prob": 1.0
+  },
+  {
+   "word": "what",
+   "start": 71.95,
+   "end": 72.13,
+   "prob": 1.0
+  },
+  {
+   "word": "it",
+   "start": 72.13,
+   "end": 72.23,
+   "prob": 1.0
+  },
+  {
+   "word": "would",
+   "start": 72.23,
+   "end": 72.35,
+   "prob": 1.0
+  },
+  {
+   "word": "look",
+   "start": 72.35,
+   "end": 72.55,
+   "prob": 1.0
+  },
+  {
+   "word": "like",
+   "start": 72.55,
+   "end": 72.81,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 72.81,
+   "end": 73.09,
+   "prob": 1.0
+  },
+  {
+   "word": "build",
+   "start": 73.09,
+   "end": 73.85,
+   "prob": 1.0
+  },
+  {
+   "word": "your",
+   "start": 73.85,
+   "end": 74.05,
+   "prob": 1.0
+  },
+  {
+   "word": "own",
+   "start": 74.05,
+   "end": 74.51,
+   "prob": 1.0
+  },
+  {
+   "word": "septic",
+   "start": 74.54,
+   "end": 76.2,
+   "prob": 0.682
+  },
+  {
+   "word": "septage",
+   "start": 76.2,
+   "end": 78.6,
+   "prob": 0.678
+  },
+  {
+   "word": "treatment",
+   "start": 78.82,
+   "end": 79.22,
+   "prob": 0.999
+  },
+  {
+   "word": "your",
+   "start": 80.8,
+   "end": 81.32,
+   "prob": 0.617
+  },
+  {
+   "word": "own",
+   "start": 81.32,
+   "end": 81.62,
+   "prob": 0.995
+  },
+  {
+   "word": "septage",
+   "start": 81.62,
+   "end": 82.06,
+   "prob": 0.982
+  },
+  {
+   "word": "treatment",
+   "start": 82.06,
+   "end": 82.52,
+   "prob": 1.0
+  },
+  {
+   "word": "facility",
+   "start": 82.52,
+   "end": 83.1,
+   "prob": 0.988
+  },
+  {
+   "word": "we're",
+   "start": 83.1,
+   "end": 84.26,
+   "prob": 0.963
+  },
+  {
+   "word": "going",
+   "start": 84.58,
+   "end": 84.66,
+   "prob": 0.633
+  },
+  {
+   "word": "to",
+   "start": 84.66,
+   "end": 84.72,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 84.72,
+   "end": 84.9,
+   "prob": 1.0
+  },
+  {
+   "word": "guests",
+   "start": 84.9,
+   "end": 85.2,
+   "prob": 0.999
+  },
+  {
+   "word": "on",
+   "start": 85.2,
+   "end": 85.46,
+   "prob": 0.998
+  },
+  {
+   "word": "that",
+   "start": 85.46,
+   "end": 86.82,
+   "prob": 0.995
+  },
+  {
+   "word": "have",
+   "start": 86.82,
+   "end": 86.98,
+   "prob": 1.0
+  },
+  {
+   "word": "done",
+   "start": 86.98,
+   "end": 87.2,
+   "prob": 0.999
+  },
+  {
+   "word": "that",
+   "start": 87.2,
+   "end": 87.42,
+   "prob": 1.0
+  },
+  {
+   "word": "very",
+   "start": 87.42,
+   "end": 87.68,
+   "prob": 0.999
+  },
+  {
+   "word": "thing",
+   "start": 87.68,
+   "end": 87.96,
+   "prob": 0.997
+  },
+  {
+   "word": "guests",
+   "start": 87.96,
+   "end": 88.32,
+   "prob": 0.972
+  },
+  {
+   "word": "on",
+   "start": 88.32,
+   "end": 88.58,
+   "prob": 0.998
+  },
+  {
+   "word": "from",
+   "start": 88.58,
+   "end": 88.76,
+   "prob": 0.997
+  },
+  {
+   "word": "across",
+   "start": 88.76,
+   "end": 89.12,
+   "prob": 0.991
+  },
+  {
+   "word": "the",
+   "start": 89.12,
+   "end": 89.64,
+   "prob": 0.994
+  },
+  {
+   "word": "country",
+   "start": 89.64,
+   "end": 89.84,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 89.84,
+   "end": 90.04,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 90.04,
+   "end": 90.24,
+   "prob": 0.999
+  },
+  {
+   "word": "done",
+   "start": 90.24,
+   "end": 90.42,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 90.42,
+   "end": 90.64,
+   "prob": 1.0
+  },
+  {
+   "word": "very",
+   "start": 90.64,
+   "end": 90.86,
+   "prob": 1.0
+  },
+  {
+   "word": "thing",
+   "start": 90.86,
+   "end": 91.08,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 91.08,
+   "end": 91.24,
+   "prob": 0.999
+  },
+  {
+   "word": "are",
+   "start": 91.24,
+   "end": 91.34,
+   "prob": 0.999
+  },
+  {
+   "word": "sharing",
+   "start": 91.34,
+   "end": 91.8,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 92.6,
+   "end": 93.12,
+   "prob": 0.999
+  },
+  {
+   "word": "the",
+   "start": 93.12,
+   "end": 93.64,
+   "prob": 0.92
+  },
+  {
+   "word": "struggles",
+   "start": 93.64,
+   "end": 94.0,
+   "prob": 0.998
+  },
+  {
+   "word": "the",
+   "start": 94.0,
+   "end": 94.42,
+   "prob": 0.994
+  },
+  {
+   "word": "challenges",
+   "start": 94.42,
+   "end": 94.82,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 94.82,
+   "end": 95.14,
+   "prob": 0.999
+  },
+  {
+   "word": "the",
+   "start": 95.14,
+   "end": 95.26,
+   "prob": 0.999
+  },
+  {
+   "word": "successes",
+   "start": 95.26,
+   "end": 95.68,
+   "prob": 0.998
+  },
+  {
+   "word": "that",
+   "start": 95.68,
+   "end": 95.98,
+   "prob": 0.995
+  },
+  {
+   "word": "they've",
+   "start": 95.98,
+   "end": 96.48,
+   "prob": 0.986
+  },
+  {
+   "word": "had",
+   "start": 96.48,
+   "end": 96.62,
+   "prob": 0.984
+  },
+  {
+   "word": "doing",
+   "start": 96.62,
+   "end": 96.84,
+   "prob": 0.976
+  },
+  {
+   "word": "so",
+   "start": 96.84,
+   "end": 97.12,
+   "prob": 0.965
+  },
+  {
+   "word": "tune",
+   "start": 97.12,
+   "end": 97.38,
+   "prob": 0.998
+  },
+  {
+   "word": "in",
+   "start": 97.38,
+   "end": 97.6,
+   "prob": 1.0
+  },
+  {
+   "word": "Hey",
+   "start": 97.6,
+   "end": 98.52,
+   "prob": 0.908
+  },
+  {
+   "word": "everyone",
+   "start": 100.56,
+   "end": 100.86,
+   "prob": 0.757
+  },
+  {
+   "word": "and",
+   "start": 100.86,
+   "end": 101.06,
+   "prob": 0.483
+  },
+  {
+   "word": "welcome",
+   "start": 101.06,
+   "end": 101.32,
+   "prob": 1.0
+  },
+  {
+   "word": "back",
+   "start": 101.32,
+   "end": 101.54,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 101.54,
+   "end": 101.72,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 101.72,
+   "end": 101.84,
+   "prob": 0.998
+  },
+  {
+   "word": "number",
+   "start": 101.84,
+   "end": 102.04,
+   "prob": 0.862
+  },
+  {
+   "word": "two",
+   "start": 102.04,
+   "end": 102.34,
+   "prob": 0.955
+  },
+  {
+   "word": "septic",
+   "start": 102.34,
+   "end": 102.82,
+   "prob": 0.966
+  },
+  {
+   "word": "podcast.",
+   "start": 102.82,
+   "end": 103.22,
+   "prob": 0.999
+  },
+  {
+   "word": "You",
+   "start": 103.56,
+   "end": 103.98,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 103.98,
+   "end": 104.18,
+   "prob": 1.0
+  },
+  {
+   "word": "watching",
+   "start": 104.18,
+   "end": 104.64,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 104.64,
+   "end": 104.86,
+   "prob": 0.999
+  },
+  {
+   "word": "septage",
+   "start": 104.86,
+   "end": 105.3,
+   "prob": 0.899
+  },
+  {
+   "word": "disposal",
+   "start": 105.3,
+   "end": 105.7,
+   "prob": 0.999
+  },
+  {
+   "word": "crisis",
+   "start": 105.7,
+   "end": 106.22,
+   "prob": 1.0
+  },
+  {
+   "word": "series",
+   "start": 106.22,
+   "end": 106.62,
+   "prob": 1.0
+  },
+  {
+   "word": "with",
+   "start": 106.62,
+   "end": 106.86,
+   "prob": 1.0
+  },
+  {
+   "word": "my",
+   "start": 106.86,
+   "end": 107.02,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 107.02,
+   "end": 107.3,
+   "prob": 1.0
+  },
+  {
+   "word": "-host",
+   "start": 107.3,
+   "end": 107.62,
+   "prob": 0.999
+  },
+  {
+   "word": "John",
+   "start": 107.62,
+   "end": 108.1,
+   "prob": 0.918
+  },
+  {
+   "word": "Juvenile.",
+   "start": 108.1,
+   "end": 108.6,
+   "prob": 0.741
+  },
+  {
+   "word": "The",
+   "start": 109.54,
+   "end": 110.24,
+   "prob": 1.0
+  },
+  {
+   "word": "septage",
+   "start": 110.24,
+   "end": 110.92,
+   "prob": 0.999
+  },
+  {
+   "word": "crisis,",
+   "start": 110.92,
+   "end": 111.68,
+   "prob": 0.901
+  },
+  {
+   "word": "the",
+   "start": 112.1,
+   "end": 112.5,
+   "prob": 1.0
+  },
+  {
+   "word": "septage",
+   "start": 112.5,
+   "end": 112.86,
+   "prob": 1.0
+  },
+  {
+   "word": "disposal",
+   "start": 112.86,
+   "end": 113.22,
+   "prob": 1.0
+  },
+  {
+   "word": "crisis",
+   "start": 113.22,
+   "end": 113.62,
+   "prob": 1.0
+  },
+  {
+   "word": "is",
+   "start": 113.62,
+   "end": 114.02,
+   "prob": 0.998
+  },
+  {
+   "word": "not",
+   "start": 114.02,
+   "end": 114.28,
+   "prob": 1.0
+  },
+  {
+   "word": "anything",
+   "start": 114.28,
+   "end": 114.72,
+   "prob": 1.0
+  },
+  {
+   "word": "new.",
+   "start": 114.72,
+   "end": 115.08,
+   "prob": 1.0
+  },
+  {
+   "word": "Dating",
+   "start": 115.58,
+   "end": 116.28,
+   "prob": 0.999
+  },
+  {
+   "word": "back",
+   "start": 116.28,
+   "end": 116.54,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 116.54,
+   "end": 116.7,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 116.7,
+   "end": 116.82,
+   "prob": 1.0
+  },
+  {
+   "word": "1990s,",
+   "start": 116.82,
+   "end": 117.84,
+   "prob": 0.999
+  },
+  {
+   "word": "many",
+   "start": 118.1,
+   "end": 118.5,
+   "prob": 1.0
+  },
+  {
+   "word": "states",
+   "start": 118.5,
+   "end": 118.72,
+   "prob": 0.999
+  },
+  {
+   "word": "have",
+   "start": 118.72,
+   "end": 118.92,
+   "prob": 1.0
+  },
+  {
+   "word": "had",
+   "start": 118.92,
+   "end": 119.08,
+   "prob": 1.0
+  },
+  {
+   "word": "issues",
+   "start": 119.08,
+   "end": 119.52,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 119.52,
+   "end": 119.96,
+   "prob": 0.994
+  },
+  {
+   "word": "over",
+   "start": 119.96,
+   "end": 120.32,
+   "prob": 1.0
+  },
+  {
+   "word": "30",
+   "start": 120.32,
+   "end": 120.64,
+   "prob": 1.0
+  },
+  {
+   "word": "states",
+   "start": 120.64,
+   "end": 120.96,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 120.96,
+   "end": 121.12,
+   "prob": 1.0
+  },
+  {
+   "word": "reporting",
+   "start": 121.12,
+   "end": 121.54,
+   "prob": 0.999
+  },
+  {
+   "word": "issues",
+   "start": 121.54,
+   "end": 122.0,
+   "prob": 1.0
+  },
+  {
+   "word": "currently.",
+   "start": 122.0,
+   "end": 122.4,
+   "prob": 0.999
+  },
+  {
+   "word": "Hey",
+   "start": 131.94,
+   "end": 132.54,
+   "prob": 0.999
+  },
+  {
+   "word": "everyone",
+   "start": 132.54,
+   "end": 132.88,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 132.88,
+   "end": 133.18,
+   "prob": 0.998
+  },
+  {
+   "word": "welcome",
+   "start": 133.18,
+   "end": 133.44,
+   "prob": 1.0
+  },
+  {
+   "word": "back",
+   "start": 133.44,
+   "end": 133.64,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 133.64,
+   "end": 133.8,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 133.8,
+   "end": 133.92,
+   "prob": 1.0
+  },
+  {
+   "word": "number",
+   "start": 133.92,
+   "end": 134.1,
+   "prob": 1.0
+  },
+  {
+   "word": "two",
+   "start": 134.1,
+   "end": 134.34,
+   "prob": 1.0
+  },
+  {
+   "word": "septic",
+   "start": 134.34,
+   "end": 134.78,
+   "prob": 0.999
+  },
+  {
+   "word": "podcast.",
+   "start": 134.78,
+   "end": 135.2,
+   "prob": 0.999
+  },
+  {
+   "word": "you",
+   "start": 135.2,
+   "end": 135.58,
+   "prob": 0.511
+  },
+  {
+   "word": "are",
+   "start": 135.58,
+   "end": 135.76,
+   "prob": 0.988
+  },
+  {
+   "word": "watching",
+   "start": 135.76,
+   "end": 136.12,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 136.12,
+   "end": 136.32,
+   "prob": 0.981
+  },
+  {
+   "word": "Septage",
+   "start": 136.32,
+   "end": 136.9,
+   "prob": 0.938
+  },
+  {
+   "word": "Disposal",
+   "start": 136.9,
+   "end": 137.6,
+   "prob": 0.994
+  },
+  {
+   "word": "Crisis",
+   "start": 137.6,
+   "end": 138.02,
+   "prob": 0.997
+  },
+  {
+   "word": "series",
+   "start": 138.02,
+   "end": 138.38,
+   "prob": 0.98
+  },
+  {
+   "word": "with",
+   "start": 138.38,
+   "end": 138.64,
+   "prob": 0.999
+  },
+  {
+   "word": "my",
+   "start": 138.64,
+   "end": 138.8,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 138.8,
+   "end": 139.02,
+   "prob": 1.0
+  },
+  {
+   "word": "-host",
+   "start": 139.02,
+   "end": 139.3,
+   "prob": 0.982
+  },
+  {
+   "word": "John",
+   "start": 139.3,
+   "end": 139.8,
+   "prob": 0.567
+  },
+  {
+   "word": "Juveno.",
+   "start": 139.8,
+   "end": 140.3,
+   "prob": 0.78
+  },
+  {
+   "word": "The",
+   "start": 140.72,
+   "end": 141.3,
+   "prob": 0.999
+  },
+  {
+   "word": "Septage",
+   "start": 141.3,
+   "end": 141.84,
+   "prob": 0.997
+  },
+  {
+   "word": "Disposal",
+   "start": 141.84,
+   "end": 142.42,
+   "prob": 0.999
+  },
+  {
+   "word": "Crisis",
+   "start": 142.42,
+   "end": 142.74,
+   "prob": 0.998
+  },
+  {
+   "word": "is",
+   "start": 142.74,
+   "end": 143.2,
+   "prob": 1.0
+  },
+  {
+   "word": "nothing",
+   "start": 143.2,
+   "end": 143.6,
+   "prob": 1.0
+  },
+  {
+   "word": "new",
+   "start": 143.6,
+   "end": 143.94,
+   "prob": 1.0
+  },
+  {
+   "word": "dating",
+   "start": 143.94,
+   "end": 144.26,
+   "prob": 0.752
+  },
+  {
+   "word": "back",
+   "start": 144.26,
+   "end": 144.6,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 144.6,
+   "end": 144.9,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 144.9,
+   "end": 145.12,
+   "prob": 1.0
+  },
+  {
+   "word": "1990s",
+   "start": 145.12,
+   "end": 146.0,
+   "prob": 0.997
+  },
+  {
+   "word": "when",
+   "start": 146.0,
+   "end": 146.16,
+   "prob": 0.992
+  },
+  {
+   "word": "we",
+   "start": 146.16,
+   "end": 146.28,
+   "prob": 1.0
+  },
+  {
+   "word": "first",
+   "start": 146.28,
+   "end": 146.56,
+   "prob": 1.0
+  },
+  {
+   "word": "started",
+   "start": 146.56,
+   "end": 146.9,
+   "prob": 1.0
+  },
+  {
+   "word": "having",
+   "start": 146.9,
+   "end": 147.14,
+   "prob": 1.0
+  },
+  {
+   "word": "issues",
+   "start": 147.14,
+   "end": 147.68,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 147.68,
+   "end": 148.32,
+   "prob": 0.953
+  },
+  {
+   "word": "currently",
+   "start": 148.32,
+   "end": 148.7,
+   "prob": 1.0
+  },
+  {
+   "word": "affects",
+   "start": 148.7,
+   "end": 149.14,
+   "prob": 1.0
+  },
+  {
+   "word": "over",
+   "start": 149.14,
+   "end": 149.64,
+   "prob": 1.0
+  },
+  {
+   "word": "30",
+   "start": 149.64,
+   "end": 149.98,
+   "prob": 1.0
+  },
+  {
+   "word": "states.",
+   "start": 149.98,
+   "end": 150.4,
+   "prob": 0.995
+  },
+  {
+   "word": "So",
+   "start": 150.82,
+   "end": 151.16,
+   "prob": 0.975
+  },
+  {
+   "word": "whether",
+   "start": 151.16,
+   "end": 151.46,
+   "prob": 0.962
+  },
+  {
+   "word": "you're",
+   "start": 151.46,
+   "end": 151.92,
+   "prob": 0.999
+  },
+  {
+   "word": "dealing",
+   "start": 151.92,
+   "end": 152.28,
+   "prob": 1.0
+  },
+  {
+   "word": "with",
+   "start": 152.28,
+   "end": 152.74,
+   "prob": 1.0
+  },
+  {
+   "word": "a",
+   "start": 152.74,
+   "end": 152.96,
+   "prob": 0.999
+  },
+  {
+   "word": "huge",
+   "start": 152.96,
+   "end": 153.78,
+   "prob": 0.981
+  },
+  {
+   "word": "disposal",
+   "start": 153.78,
+   "end": 154.28,
+   "prob": 0.998
+  },
+  {
+   "word": "issue",
+   "start": 154.28,
+   "end": 154.8,
+   "prob": 1.0
+  },
+  {
+   "word": "in",
+   "start": 154.8,
+   "end": 155.1,
+   "prob": 1.0
+  },
+  {
+   "word": "your",
+   "start": 155.1,
+   "end": 155.34,
+   "prob": 1.0
+  },
+  {
+   "word": "area,",
+   "start": 155.34,
+   "end": 155.78,
+   "prob": 1.0
+  },
+  {
+   "word": "you're",
+   "start": 155.78,
+   "end": 156.34,
+   "prob": 1.0
+  },
+  {
+   "word": "worried",
+   "start": 156.34,
+   "end": 156.7,
+   "prob": 0.999
+  },
+  {
+   "word": "one",
+   "start": 156.7,
+   "end": 157.12,
+   "prob": 0.999
+  },
+  {
+   "word": "might",
+   "start": 157.12,
+   "end": 157.44,
+   "prob": 1.0
+  },
+  {
+   "word": "come,",
+   "start": 157.44,
+   "end": 157.8,
+   "prob": 1.0
+  },
+  {
+   "word": "or",
+   "start": 157.84,
+   "end": 158.52,
+   "prob": 1.0
+  },
+  {
+   "word": "you",
+   "start": 158.52,
+   "end": 158.84,
+   "prob": 1.0
+  },
+  {
+   "word": "just",
+   "start": 158.84,
+   "end": 159.06,
+   "prob": 1.0
+  },
+  {
+   "word": "don't",
+   "start": 159.06,
+   "end": 159.3,
+   "prob": 1.0
+  },
+  {
+   "word": "like",
+   "start": 159.3,
+   "end": 159.5,
+   "prob": 1.0
+  },
+  {
+   "word": "your",
+   "start": 159.5,
+   "end": 159.66,
+   "prob": 1.0
+  },
+  {
+   "word": "business",
+   "start": 159.66,
+   "end": 160.02,
+   "prob": 1.0
+  },
+  {
+   "word": "being",
+   "start": 160.02,
+   "end": 160.3,
+   "prob": 1.0
+  },
+  {
+   "word": "dependent",
+   "start": 160.3,
+   "end": 160.78,
+   "prob": 0.999
+  },
+  {
+   "word": "so",
+   "start": 160.78,
+   "end": 161.68,
+   "prob": 0.921
+  },
+  {
+   "word": "heavily",
+   "start": 161.68,
+   "end": 162.18,
+   "prob": 1.0
+  },
+  {
+   "word": "on",
+   "start": 162.18,
+   "end": 162.72,
+   "prob": 0.999
+  },
+  {
+   "word": "someone",
+   "start": 162.72,
+   "end": 163.22,
+   "prob": 0.993
+  },
+  {
+   "word": "else",
+   "start": 163.22,
+   "end": 163.56,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 163.56,
+   "end": 163.74,
+   "prob": 0.999
+  },
+  {
+   "word": "could",
+   "start": 163.74,
+   "end": 163.88,
+   "prob": 0.905
+  },
+  {
+   "word": "change",
+   "start": 163.88,
+   "end": 164.18,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 164.18,
+   "end": 164.36,
+   "prob": 1.0
+  },
+  {
+   "word": "game",
+   "start": 164.36,
+   "end": 164.52,
+   "prob": 1.0
+  },
+  {
+   "word": "at",
+   "start": 164.52,
+   "end": 164.66,
+   "prob": 0.998
+  },
+  {
+   "word": "any",
+   "start": 164.66,
+   "end": 164.86,
+   "prob": 0.997
+  },
+  {
+   "word": "time",
+   "start": 164.86,
+   "end": 165.24,
+   "prob": 1.0
+  },
+  {
+   "word": "this",
+   "start": 165.24,
+   "end": 166.4,
+   "prob": 0.075
+  },
+  {
+   "word": "series",
+   "start": 166.4,
+   "end": 167.1,
+   "prob": 0.996
+  },
+  {
+   "word": "in",
+   "start": 167.1,
+   "end": 167.58,
+   "prob": 0.983
+  },
+  {
+   "word": "this",
+   "start": 167.58,
+   "end": 167.74,
+   "prob": 1.0
+  },
+  {
+   "word": "series",
+   "start": 167.74,
+   "end": 168.08,
+   "prob": 0.998
+  },
+  {
+   "word": "we",
+   "start": 168.08,
+   "end": 169.34,
+   "prob": 0.995
+  },
+  {
+   "word": "have",
+   "start": 169.47,
+   "end": 169.99,
+   "prob": 1.0
+  },
+  {
+   "word": "owner",
+   "start": 169.99,
+   "end": 170.39,
+   "prob": 0.99
+  },
+  {
+   "word": "operators",
+   "start": 170.39,
+   "end": 170.93,
+   "prob": 0.913
+  },
+  {
+   "word": "from",
+   "start": 170.93,
+   "end": 172.29,
+   "prob": 0.999
+  },
+  {
+   "word": "all",
+   "start": 174.5,
+   "end": 174.8,
+   "prob": 1.0
+  },
+  {
+   "word": "over",
+   "start": 174.8,
+   "end": 175.02,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 175.02,
+   "end": 175.18,
+   "prob": 1.0
+  },
+  {
+   "word": "country",
+   "start": 175.18,
+   "end": 175.5,
+   "prob": 0.999
+  },
+  {
+   "word": "who",
+   "start": 175.5,
+   "end": 175.92,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 175.92,
+   "end": 176.12,
+   "prob": 0.999
+  },
+  {
+   "word": "solved",
+   "start": 176.12,
+   "end": 176.52,
+   "prob": 0.999
+  },
+  {
+   "word": "this",
+   "start": 176.52,
+   "end": 176.78,
+   "prob": 1.0
+  },
+  {
+   "word": "problem",
+   "start": 176.78,
+   "end": 177.1,
+   "prob": 0.999
+  },
+  {
+   "word": "themselves",
+   "start": 177.1,
+   "end": 177.54,
+   "prob": 0.995
+  },
+  {
+   "word": "and",
+   "start": 177.54,
+   "end": 178.06,
+   "prob": 1.0
+  },
+  {
+   "word": "built",
+   "start": 178.06,
+   "end": 178.48,
+   "prob": 0.996
+  },
+  {
+   "word": "a",
+   "start": 178.48,
+   "end": 178.96,
+   "prob": 0.969
+  },
+  {
+   "word": "treatment",
+   "start": 178.96,
+   "end": 179.5,
+   "prob": 0.991
+  },
+  {
+   "word": "and",
+   "start": 179.5,
+   "end": 180.6,
+   "prob": 0.746
+  },
+  {
+   "word": "built",
+   "start": 180.6,
+   "end": 181.16,
+   "prob": 0.992
+  },
+  {
+   "word": "their",
+   "start": 181.16,
+   "end": 181.32,
+   "prob": 0.999
+  },
+  {
+   "word": "own",
+   "start": 181.32,
+   "end": 181.64,
+   "prob": 0.999
+  },
+  {
+   "word": "treatment",
+   "start": 181.64,
+   "end": 182.1,
+   "prob": 0.999
+  },
+  {
+   "word": "solutions",
+   "start": 182.1,
+   "end": 183.54,
+   "prob": 0.998
+  },
+  {
+   "word": "and",
+   "start": 183.54,
+   "end": 184.9,
+   "prob": 0.998
+  },
+  {
+   "word": "built",
+   "start": 186.08,
+   "end": 186.24,
+   "prob": 0.977
+  },
+  {
+   "word": "their",
+   "start": 186.24,
+   "end": 186.4,
+   "prob": 0.998
+  },
+  {
+   "word": "own",
+   "start": 186.4,
+   "end": 186.56,
+   "prob": 0.996
+  },
+  {
+   "word": "treatment",
+   "start": 186.56,
+   "end": 186.86,
+   "prob": 0.998
+  },
+  {
+   "word": "solutions",
+   "start": 186.86,
+   "end": 187.4,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 187.4,
+   "end": 187.8,
+   "prob": 0.985
+  },
+  {
+   "word": "so",
+   "start": 187.8,
+   "end": 187.94,
+   "prob": 0.997
+  },
+  {
+   "word": "we're",
+   "start": 187.94,
+   "end": 188.32,
+   "prob": 0.933
+  },
+  {
+   "word": "we're",
+   "start": 188.32,
+   "end": 188.7,
+   "prob": 0.965
+  },
+  {
+   "word": "interviewing",
+   "start": 188.7,
+   "end": 189.24,
+   "prob": 0.997
+  },
+  {
+   "word": "them",
+   "start": 189.24,
+   "end": 189.54,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 189.54,
+   "end": 189.76,
+   "prob": 1.0
+  },
+  {
+   "word": "hear",
+   "start": 189.76,
+   "end": 189.96,
+   "prob": 0.999
+  },
+  {
+   "word": "about",
+   "start": 189.96,
+   "end": 190.26,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 190.26,
+   "end": 190.84,
+   "prob": 1.0
+  },
+  {
+   "word": "challenges",
+   "start": 190.84,
+   "end": 191.4,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 191.4,
+   "end": 191.76,
+   "prob": 1.0
+  },
+  {
+   "word": "successes",
+   "start": 191.76,
+   "end": 192.2,
+   "prob": 0.998
+  },
+  {
+   "word": "they've",
+   "start": 192.2,
+   "end": 192.68,
+   "prob": 0.84
+  },
+  {
+   "word": "had",
+   "start": 192.68,
+   "end": 193.12,
+   "prob": 1.0
+  },
+  {
+   "word": "if",
+   "start": 193.12,
+   "end": 194.22,
+   "prob": 0.692
+  },
+  {
+   "word": "you're",
+   "start": 194.54,
+   "end": 195.18,
+   "prob": 0.922
+  },
+  {
+   "word": "curious",
+   "start": 195.18,
+   "end": 195.48,
+   "prob": 1.0
+  },
+  {
+   "word": "at",
+   "start": 195.48,
+   "end": 195.66,
+   "prob": 0.806
+  },
+  {
+   "word": "something",
+   "start": 195.66,
+   "end": 195.9,
+   "prob": 1.0
+  },
+  {
+   "word": "you're",
+   "start": 195.9,
+   "end": 196.1,
+   "prob": 0.999
+  },
+  {
+   "word": "doing",
+   "start": 196.1,
+   "end": 196.28,
+   "prob": 1.0
+  },
+  {
+   "word": "yourself.",
+   "start": 196.28,
+   "end": 196.62,
+   "prob": 1.0
+  },
+  {
+   "word": "Hey",
+   "start": 199.83,
+   "end": 200.43,
+   "prob": 0.985
+  },
+  {
+   "word": "everyone,",
+   "start": 200.43,
+   "end": 200.77,
+   "prob": 0.785
+  },
+  {
+   "word": "and",
+   "start": 200.99,
+   "end": 201.07,
+   "prob": 1.0
+  },
+  {
+   "word": "welcome",
+   "start": 201.07,
+   "end": 201.35,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 201.35,
+   "end": 201.57,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 201.57,
+   "end": 201.71,
+   "prob": 0.998
+  },
+  {
+   "word": "number",
+   "start": 201.71,
+   "end": 201.93,
+   "prob": 0.865
+  },
+  {
+   "word": "two",
+   "start": 201.93,
+   "end": 202.23,
+   "prob": 0.985
+  },
+  {
+   "word": "septic",
+   "start": 202.23,
+   "end": 202.71,
+   "prob": 0.886
+  },
+  {
+   "word": "podcast.",
+   "start": 202.71,
+   "end": 203.25,
+   "prob": 1.0
+  },
+  {
+   "word": "You",
+   "start": 203.49,
+   "end": 203.87,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 203.87,
+   "end": 204.05,
+   "prob": 0.999
+  },
+  {
+   "word": "listening",
+   "start": 204.05,
+   "end": 204.43,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 204.43,
+   "end": 204.75,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 204.75,
+   "end": 205.01,
+   "prob": 0.994
+  },
+  {
+   "word": "Septage",
+   "start": 205.01,
+   "end": 205.55,
+   "prob": 0.762
+  },
+  {
+   "word": "Disposal",
+   "start": 205.55,
+   "end": 206.19,
+   "prob": 0.99
+  },
+  {
+   "word": "Crisis",
+   "start": 206.19,
+   "end": 206.57,
+   "prob": 0.997
+  },
+  {
+   "word": "series",
+   "start": 206.57,
+   "end": 206.97,
+   "prob": 0.987
+  },
+  {
+   "word": "with",
+   "start": 206.97,
+   "end": 207.23,
+   "prob": 1.0
+  },
+  {
+   "word": "my",
+   "start": 207.23,
+   "end": 207.39,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 207.39,
+   "end": 207.63,
+   "prob": 1.0
+  },
+  {
+   "word": "-host,",
+   "start": 207.63,
+   "end": 207.91,
+   "prob": 0.997
+  },
+  {
+   "word": "John",
+   "start": 208.17,
+   "end": 208.47,
+   "prob": 0.822
+  },
+  {
+   "word": "Juveno.",
+   "start": 208.47,
+   "end": 208.91,
+   "prob": 0.714
+  },
+  {
+   "word": "The",
+   "start": 209.13,
+   "end": 209.69,
+   "prob": 1.0
+  },
+  {
+   "word": "Septage",
+   "start": 209.69,
+   "end": 210.13,
+   "prob": 0.988
+  },
+  {
+   "word": "Disposal",
+   "start": 210.13,
+   "end": 210.65,
+   "prob": 0.999
+  },
+  {
+   "word": "Crisis",
+   "start": 210.65,
+   "end": 210.93,
+   "prob": 0.998
+  },
+  {
+   "word": "is",
+   "start": 210.93,
+   "end": 211.35,
+   "prob": 1.0
+  },
+  {
+   "word": "nothing",
+   "start": 211.35,
+   "end": 211.69,
+   "prob": 1.0
+  },
+  {
+   "word": "new,",
+   "start": 211.69,
+   "end": 212.05,
+   "prob": 1.0
+  },
+  {
+   "word": "dating",
+   "start": 212.23,
+   "end": 212.39,
+   "prob": 1.0
+  },
+  {
+   "word": "back",
+   "start": 212.39,
+   "end": 212.67,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 212.67,
+   "end": 212.87,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 212.87,
+   "end": 212.99,
+   "prob": 1.0
+  },
+  {
+   "word": "1990s",
+   "start": 212.99,
+   "end": 213.99,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 213.99,
+   "end": 214.47,
+   "prob": 0.891
+  },
+  {
+   "word": "currently",
+   "start": 214.47,
+   "end": 214.83,
+   "prob": 1.0
+  },
+  {
+   "word": "affecting",
+   "start": 214.83,
+   "end": 215.31,
+   "prob": 0.999
+  },
+  {
+   "word": "over",
+   "start": 215.31,
+   "end": 215.83,
+   "prob": 1.0
+  },
+  {
+   "word": "30",
+   "start": 215.83,
+   "end": 216.17,
+   "prob": 1.0
+  },
+  {
+   "word": "states.",
+   "start": 216.17,
+   "end": 216.59,
+   "prob": 0.992
+  },
+  {
+   "word": "So",
+   "start": 216.89,
+   "end": 217.35,
+   "prob": 0.986
+  },
+  {
+   "word": "whether",
+   "start": 217.35,
+   "end": 217.55,
+   "prob": 0.969
+  },
+  {
+   "word": "your",
+   "start": 217.55,
+   "end": 217.73,
+   "prob": 1.0
+  },
+  {
+   "word": "business",
+   "start": 217.73,
+   "end": 218.01,
+   "prob": 1.0
+  },
+  {
+   "word": "is",
+   "start": 218.01,
+   "end": 218.35,
+   "prob": 1.0
+  },
+  {
+   "word": "currently",
+   "start": 218.35,
+   "end": 218.91,
+   "prob": 1.0
+  },
+  {
+   "word": "being",
+   "start": 218.91,
+   "end": 219.29,
+   "prob": 1.0
+  },
+  {
+   "word": "impacted",
+   "start": 219.29,
+   "end": 219.89,
+   "prob": 1.0
+  },
+  {
+   "word": "by",
+   "start": 219.89,
+   "end": 220.21,
+   "prob": 1.0
+  },
+  {
+   "word": "this",
+   "start": 220.21,
+   "end": 220.49,
+   "prob": 1.0
+  },
+  {
+   "word": "crisis,",
+   "start": 220.49,
+   "end": 220.99,
+   "prob": 1.0
+  },
+  {
+   "word": "you're",
+   "start": 221.11,
+   "end": 221.41,
+   "prob": 0.995
+  },
+  {
+   "word": "worried",
+   "start": 221.41,
+   "end": 221.79,
+   "prob": 0.999
+  },
+  {
+   "word": "that",
+   "start": 221.79,
+   "end": 222.01,
+   "prob": 1.0
+  },
+  {
+   "word": "it",
+   "start": 222.01,
+   "end": 222.15,
+   "prob": 1.0
+  },
+  {
+   "word": "could",
+   "start": 222.15,
+   "end": 222.31,
+   "prob": 1.0
+  },
+  {
+   "word": "be",
+   "start": 222.31,
+   "end": 222.49,
+   "prob": 1.0
+  },
+  {
+   "word": "impacted,",
+   "start": 222.49,
+   "end": 222.99,
+   "prob": 0.999
+  },
+  {
+   "word": "or",
+   "start": 223.01,
+   "end": 223.63,
+   "prob": 1.0
+  },
+  {
+   "word": "you",
+   "start": 223.63,
+   "end": 224.15,
+   "prob": 1.0
+  },
+  {
+   "word": "just",
+   "start": 224.15,
+   "end": 224.39,
+   "prob": 1.0
+  },
+  {
+   "word": "don't",
+   "start": 224.39,
+   "end": 224.63,
+   "prob": 1.0
+  },
+  {
+   "word": "like",
+   "start": 224.63,
+   "end": 224.83,
+   "prob": 1.0
+  },
+  {
+   "word": "your",
+   "start": 224.83,
+   "end": 224.99,
+   "prob": 1.0
+  },
+  {
+   "word": "business",
+   "start": 224.99,
+   "end": 225.35,
+   "prob": 1.0
+  },
+  {
+   "word": "being",
+   "start": 225.35,
+   "end": 225.75,
+   "prob": 0.958
+  },
+  {
+   "word": "dependent",
+   "start": 225.75,
+   "end": 226.17,
+   "prob": 1.0
+  },
+  {
+   "word": "on",
+   "start": 226.17,
+   "end": 226.59,
+   "prob": 1.0
+  },
+  {
+   "word": "someone",
+   "start": 226.59,
+   "end": 227.11,
+   "prob": 1.0
+  },
+  {
+   "word": "else",
+   "start": 227.11,
+   "end": 227.33,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 227.33,
+   "end": 227.45,
+   "prob": 1.0
+  },
+  {
+   "word": "can",
+   "start": 227.45,
+   "end": 227.59,
+   "prob": 1.0
+  },
+  {
+   "word": "change",
+   "start": 227.59,
+   "end": 227.85,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 227.85,
+   "end": 227.99,
+   "prob": 1.0
+  },
+  {
+   "word": "game",
+   "start": 227.99,
+   "end": 228.17,
+   "prob": 1.0
+  },
+  {
+   "word": "completely",
+   "start": 228.17,
+   "end": 228.65,
+   "prob": 1.0
+  },
+  {
+   "word": "at",
+   "start": 228.65,
+   "end": 228.89,
+   "prob": 1.0
+  },
+  {
+   "word": "any",
+   "start": 228.89,
+   "end": 229.15,
+   "prob": 0.999
+  },
+  {
+   "word": "time.",
+   "start": 229.15,
+   "end": 229.53,
+   "prob": 1.0
+  },
+  {
+   "word": "Tune",
+   "start": 229.79,
+   "end": 230.29,
+   "prob": 1.0
+  },
+  {
+   "word": "into",
+   "start": 230.29,
+   "end": 230.45,
+   "prob": 0.961
+  },
+  {
+   "word": "this",
+   "start": 230.45,
+   "end": 230.67,
+   "prob": 1.0
+  },
+  {
+   "word": "series",
+   "start": 230.67,
+   "end": 231.01,
+   "prob": 1.0
+  },
+  {
+   "word": "where",
+   "start": 231.01,
+   "end": 231.31,
+   "prob": 0.997
+  },
+  {
+   "word": "we're",
+   "start": 231.31,
+   "end": 231.69,
+   "prob": 0.971
+  },
+  {
+   "word": "interviewing",
+   "start": 231.69,
+   "end": 232.31,
+   "prob": 1.0
+  },
+  {
+   "word": "owner",
+   "start": 232.31,
+   "end": 233.01,
+   "prob": 0.998
+  },
+  {
+   "word": "-operators",
+   "start": 233.01,
+   "end": 233.53,
+   "prob": 0.825
+  },
+  {
+   "word": "from",
+   "start": 233.53,
+   "end": 233.73,
+   "prob": 1.0
+  },
+  {
+   "word": "all",
+   "start": 233.73,
+   "end": 233.93,
+   "prob": 1.0
+  },
+  {
+   "word": "over",
+   "start": 233.93,
+   "end": 234.07,
+   "prob": 0.998
+  },
+  {
+   "word": "the",
+   "start": 234.07,
+   "end": 234.21,
+   "prob": 1.0
+  },
+  {
+   "word": "country",
+   "start": 234.21,
+   "end": 234.51,
+   "prob": 1.0
+  },
+  {
+   "word": "who",
+   "start": 234.51,
+   "end": 234.77,
+   "prob": 0.999
+  },
+  {
+   "word": "have",
+   "start": 234.77,
+   "end": 235.07,
+   "prob": 1.0
+  },
+  {
+   "word": "made",
+   "start": 235.07,
+   "end": 236.11,
+   "prob": 1.0
+  },
+  {
+   "word": "their",
+   "start": 236.11,
+   "end": 236.33,
+   "prob": 1.0
+  },
+  {
+   "word": "own",
+   "start": 236.33,
+   "end": 236.77,
+   "prob": 1.0
+  },
+  {
+   "word": "treatment",
+   "start": 236.77,
+   "end": 237.59,
+   "prob": 1.0
+  },
+  {
+   "word": "solutions",
+   "start": 237.59,
+   "end": 238.35,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 238.35,
+   "end": 238.95,
+   "prob": 0.965
+  },
+  {
+   "word": "systems",
+   "start": 238.95,
+   "end": 239.69,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 239.69,
+   "end": 240.17,
+   "prob": 1.0
+  },
+  {
+   "word": "facilities.",
+   "start": 240.17,
+   "end": 240.79,
+   "prob": 1.0
+  },
+  {
+   "word": "We're",
+   "start": 241.03,
+   "end": 241.53,
+   "prob": 1.0
+  },
+  {
+   "word": "going",
+   "start": 241.53,
+   "end": 241.59,
+   "prob": 0.929
+  },
+  {
+   "word": "to",
+   "start": 241.59,
+   "end": 241.65,
+   "prob": 1.0
+  },
+  {
+   "word": "hear",
+   "start": 241.65,
+   "end": 241.79,
+   "prob": 1.0
+  },
+  {
+   "word": "about",
+   "start": 241.79,
+   "end": 242.01,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 242.01,
+   "end": 242.19,
+   "prob": 1.0
+  },
+  {
+   "word": "joys,",
+   "start": 242.19,
+   "end": 242.65,
+   "prob": 0.999
+  },
+  {
+   "word": "the",
+   "start": 242.91,
+   "end": 242.99,
+   "prob": 1.0
+  },
+  {
+   "word": "challenges,",
+   "start": 242.99,
+   "end": 243.51,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 243.53,
+   "end": 244.07,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 244.07,
+   "end": 244.21,
+   "prob": 1.0
+  },
+  {
+   "word": "successes",
+   "start": 244.21,
+   "end": 244.65,
+   "prob": 1.0
+  },
+  {
+   "word": "that",
+   "start": 244.65,
+   "end": 244.95,
+   "prob": 0.552
+  },
+  {
+   "word": "they've",
+   "start": 244.95,
+   "end": 245.13,
+   "prob": 1.0
+  },
+  {
+   "word": "had.",
+   "start": 245.13,
+   "end": 245.45,
+   "prob": 1.0
+  },
+  {
+   "word": "So",
+   "start": 245.55,
+   "end": 245.99,
+   "prob": 0.913
+  },
+  {
+   "word": "if",
+   "start": 245.99,
+   "end": 246.15,
+   "prob": 0.939
+  },
+  {
+   "word": "it's",
+   "start": 246.15,
+   "end": 246.27,
+   "prob": 1.0
+  },
+  {
+   "word": "something",
+   "start": 246.27,
+   "end": 246.45,
+   "prob": 1.0
+  },
+  {
+   "word": "you're",
+   "start": 246.45,
+   "end": 246.61,
+   "prob": 1.0
+  },
+  {
+   "word": "curious",
+   "start": 246.61,
+   "end": 246.97,
+   "prob": 0.999
+  },
+  {
+   "word": "about",
+   "start": 246.97,
+   "end": 247.23,
+   "prob": 1.0
+  },
+  {
+   "word": "just",
+   "start": 247.23,
+   "end": 247.51,
+   "prob": 0.501
+  },
+  {
+   "word": "learning",
+   "start": 247.51,
+   "end": 247.93,
+   "prob": 1.0
+  },
+  {
+   "word": "more",
+   "start": 247.93,
+   "end": 248.21,
+   "prob": 1.0
+  },
+  {
+   "word": "about",
+   "start": 248.21,
+   "end": 248.51,
+   "prob": 1.0
+  },
+  {
+   "word": "or",
+   "start": 248.51,
+   "end": 248.73,
+   "prob": 0.997
+  },
+  {
+   "word": "doing",
+   "start": 248.73,
+   "end": 248.97,
+   "prob": 0.999
+  },
+  {
+   "word": "yourself,",
+   "start": 248.97,
+   "end": 249.43,
+   "prob": 0.992
+  },
+  {
+   "word": "tune",
+   "start": 249.65,
+   "end": 249.77,
+   "prob": 0.999
+  },
+  {
+   "word": "in.",
+   "start": 249.77,
+   "end": 249.99,
+   "prob": 1.0
+  },
+  {
+   "word": "We're",
+   "start": 250.09,
+   "end": 250.15,
+   "prob": 1.0
+  },
+  {
+   "word": "so",
+   "start": 250.15,
+   "end": 250.29,
+   "prob": 1.0
+  },
+  {
+   "word": "happy",
+   "start": 250.29,
+   "end": 250.53,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 250.53,
+   "end": 250.65,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 250.65,
+   "end": 250.79,
+   "prob": 1.0
+  },
+  {
+   "word": "you",
+   "start": 250.79,
+   "end": 250.93,
+   "prob": 1.0
+  },
+  {
+   "word": "here.",
+   "start": 250.93,
+   "end": 251.15,
+   "prob": 1.0
+  },
+  {
+   "word": "Hey",
+   "start": 251.15,
+   "end": 252.11,
+   "prob": 0.866
+  },
+  {
+   "word": "everyone",
+   "start": 261.78,
+   "end": 262.12,
+   "prob": 0.725
+  },
+  {
+   "word": "and",
+   "start": 262.12,
+   "end": 262.42,
+   "prob": 0.435
+  },
+  {
+   "word": "welcome",
+   "start": 262.42,
+   "end": 262.72,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 262.72,
+   "end": 262.92,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 262.92,
+   "end": 263.04,
+   "prob": 0.995
+  },
+  {
+   "word": "number",
+   "start": 263.04,
+   "end": 263.26,
+   "prob": 0.842
+  },
+  {
+   "word": "two",
+   "start": 263.26,
+   "end": 263.52,
+   "prob": 0.942
+  },
+  {
+   "word": "septic",
+   "start": 263.52,
+   "end": 263.94,
+   "prob": 0.966
+  },
+  {
+   "word": "podcast.",
+   "start": 263.94,
+   "end": 264.34,
+   "prob": 0.999
+  },
+  {
+   "word": "You",
+   "start": 264.72,
+   "end": 265.02,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 265.02,
+   "end": 265.16,
+   "prob": 0.986
+  },
+  {
+   "word": "watching",
+   "start": 265.16,
+   "end": 265.56,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 265.56,
+   "end": 265.76,
+   "prob": 0.998
+  },
+  {
+   "word": "septage",
+   "start": 265.76,
+   "end": 266.24,
+   "prob": 0.894
+  },
+  {
+   "word": "disposal",
+   "start": 266.24,
+   "end": 266.72,
+   "prob": 0.998
+  },
+  {
+   "word": "crisis",
+   "start": 266.72,
+   "end": 267.32,
+   "prob": 1.0
+  },
+  {
+   "word": "series",
+   "start": 267.32,
+   "end": 267.98,
+   "prob": 0.999
+  },
+  {
+   "word": "with",
+   "start": 267.98,
+   "end": 268.3,
+   "prob": 1.0
+  },
+  {
+   "word": "my",
+   "start": 268.3,
+   "end": 268.44,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 268.44,
+   "end": 268.66,
+   "prob": 1.0
+  },
+  {
+   "word": "-host",
+   "start": 268.66,
+   "end": 268.96,
+   "prob": 0.996
+  },
+  {
+   "word": "John",
+   "start": 268.96,
+   "end": 269.42,
+   "prob": 0.896
+  },
+  {
+   "word": "Juveno.",
+   "start": 269.42,
+   "end": 269.9,
+   "prob": 0.828
+  },
+  {
+   "word": "The",
+   "start": 270.14,
+   "end": 270.7,
+   "prob": 1.0
+  },
+  {
+   "word": "septage",
+   "start": 270.7,
+   "end": 271.22,
+   "prob": 1.0
+  },
+  {
+   "word": "disposal",
+   "start": 271.22,
+   "end": 271.6,
+   "prob": 1.0
+  },
+  {
+   "word": "crisis",
+   "start": 271.6,
+   "end": 272.06,
+   "prob": 1.0
+  },
+  {
+   "word": "is",
+   "start": 272.06,
+   "end": 272.46,
+   "prob": 1.0
+  },
+  {
+   "word": "nothing",
+   "start": 272.46,
+   "end": 272.82,
+   "prob": 1.0
+  },
+  {
+   "word": "new",
+   "start": 272.82,
+   "end": 273.28,
+   "prob": 1.0
+  },
+  {
+   "word": "dating",
+   "start": 273.28,
+   "end": 273.9,
+   "prob": 0.826
+  },
+  {
+   "word": "back",
+   "start": 273.9,
+   "end": 274.22,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 274.22,
+   "end": 274.42,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 274.42,
+   "end": 274.56,
+   "prob": 1.0
+  },
+  {
+   "word": "1990s",
+   "start": 274.56,
+   "end": 275.4,
+   "prob": 0.998
+  },
+  {
+   "word": "and",
+   "start": 275.4,
+   "end": 275.62,
+   "prob": 0.999
+  },
+  {
+   "word": "probably",
+   "start": 275.62,
+   "end": 276.16,
+   "prob": 1.0
+  },
+  {
+   "word": "even",
+   "start": 276.16,
+   "end": 276.46,
+   "prob": 1.0
+  },
+  {
+   "word": "earlier",
+   "start": 276.46,
+   "end": 276.92,
+   "prob": 1.0
+  },
+  {
+   "word": "than",
+   "start": 276.92,
+   "end": 277.82,
+   "prob": 0.838
+  },
+  {
+   "word": "that.",
+   "start": 277.82,
+   "end": 278.1,
+   "prob": 1.0
+  },
+  {
+   "word": "Hey",
+   "start": 283.52,
+   "end": 283.86,
+   "prob": 0.997
+  },
+  {
+   "word": "everyone",
+   "start": 283.86,
+   "end": 284.24,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 284.24,
+   "end": 284.52,
+   "prob": 0.999
+  },
+  {
+   "word": "welcome",
+   "start": 284.52,
+   "end": 284.82,
+   "prob": 1.0
+  },
+  {
+   "word": "to",
+   "start": 284.82,
+   "end": 285.02,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 285.02,
+   "end": 285.12,
+   "prob": 1.0
+  },
+  {
+   "word": "number",
+   "start": 285.12,
+   "end": 285.34,
+   "prob": 1.0
+  },
+  {
+   "word": "two",
+   "start": 285.34,
+   "end": 285.58,
+   "prob": 1.0
+  },
+  {
+   "word": "septic",
+   "start": 285.58,
+   "end": 286.04,
+   "prob": 1.0
+  },
+  {
+   "word": "podcast.",
+   "start": 286.04,
+   "end": 286.46,
+   "prob": 1.0
+  },
+  {
+   "word": "You",
+   "start": 286.82,
+   "end": 287.18,
+   "prob": 1.0
+  },
+  {
+   "word": "are",
+   "start": 287.18,
+   "end": 287.34,
+   "prob": 0.989
+  },
+  {
+   "word": "watching",
+   "start": 287.34,
+   "end": 287.8,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 287.8,
+   "end": 288.04,
+   "prob": 1.0
+  },
+  {
+   "word": "septage",
+   "start": 288.04,
+   "end": 288.54,
+   "prob": 1.0
+  },
+  {
+   "word": "disposal",
+   "start": 288.54,
+   "end": 289.08,
+   "prob": 0.999
+  },
+  {
+   "word": "crisis",
+   "start": 289.08,
+   "end": 289.6,
+   "prob": 1.0
+  },
+  {
+   "word": "series",
+   "start": 289.6,
+   "end": 289.98,
+   "prob": 0.999
+  },
+  {
+   "word": "with",
+   "start": 289.98,
+   "end": 290.24,
+   "prob": 1.0
+  },
+  {
+   "word": "my",
+   "start": 290.24,
+   "end": 290.44,
+   "prob": 1.0
+  },
+  {
+   "word": "co",
+   "start": 290.44,
+   "end": 290.68,
+   "prob": 1.0
+  },
+  {
+   "word": "-host",
+   "start": 290.68,
+   "end": 290.96,
+   "prob": 1.0
+  },
+  {
+   "word": "John",
+   "start": 290.96,
+   "end": 291.44,
+   "prob": 0.778
+  },
+  {
+   "word": "Juvenome.",
+   "start": 291.44,
+   "end": 292.04,
+   "prob": 0.687
+  },
+  {
+   "word": "The",
+   "start": 292.36,
+   "end": 292.9,
+   "prob": 0.986
+  },
+  {
+   "word": "septage",
+   "start": 292.9,
+   "end": 293.34,
+   "prob": 0.931
+  },
+  {
+   "word": "disposal",
+   "start": 293.34,
+   "end": 293.74,
+   "prob": 0.993
+  },
+  {
+   "word": "crisis",
+   "start": 293.74,
+   "end": 294.2,
+   "prob": 0.997
+  },
+  {
+   "word": "is",
+   "start": 294.2,
+   "end": 294.6,
+   "prob": 0.998
+  },
+  {
+   "word": "nothing",
+   "start": 294.6,
+   "end": 294.98,
+   "prob": 0.999
+  },
+  {
+   "word": "new,",
+   "start": 294.98,
+   "end": 295.46,
+   "prob": 0.999
+  },
+  {
+   "word": "even",
+   "start": 295.62,
+   "end": 295.8,
+   "prob": 0.999
+  },
+  {
+   "word": "though",
+   "start": 295.8,
+   "end": 295.96,
+   "prob": 0.999
+  },
+  {
+   "word": "there's",
+   "start": 295.96,
+   "end": 296.16,
+   "prob": 0.996
+  },
+  {
+   "word": "been",
+   "start": 296.16,
+   "end": 296.28,
+   "prob": 0.997
+  },
+  {
+   "word": "a",
+   "start": 296.28,
+   "end": 296.44,
+   "prob": 1.0
+  },
+  {
+   "word": "lot",
+   "start": 296.44,
+   "end": 296.54,
+   "prob": 1.0
+  },
+  {
+   "word": "of",
+   "start": 296.54,
+   "end": 296.72,
+   "prob": 0.998
+  },
+  {
+   "word": "news",
+   "start": 296.72,
+   "end": 297.06,
+   "prob": 0.998
+  },
+  {
+   "word": "about",
+   "start": 297.06,
+   "end": 297.34,
+   "prob": 0.999
+  },
+  {
+   "word": "it",
+   "start": 297.34,
+   "end": 297.5,
+   "prob": 0.998
+  },
+  {
+   "word": "lately.",
+   "start": 297.5,
+   "end": 297.84,
+   "prob": 0.996
+  },
+  {
+   "word": "It's",
+   "start": 298.36,
+   "end": 298.98,
+   "prob": 0.997
+  },
+  {
+   "word": "been",
+   "start": 298.98,
+   "end": 299.12,
+   "prob": 0.999
+  },
+  {
+   "word": "an",
+   "start": 299.12,
+   "end": 299.3,
+   "prob": 0.999
+  },
+  {
+   "word": "issue",
+   "start": 299.3,
+   "end": 299.62,
+   "prob": 1.0
+  },
+  {
+   "word": "since",
+   "start": 299.62,
+   "end": 299.98,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 299.98,
+   "end": 300.26,
+   "prob": 0.999
+  },
+  {
+   "word": "early",
+   "start": 300.26,
+   "end": 300.54,
+   "prob": 0.999
+  },
+  {
+   "word": "1990s",
+   "start": 300.54,
+   "end": 301.58,
+   "prob": 0.987
+  },
+  {
+   "word": "and",
+   "start": 301.58,
+   "end": 302.0,
+   "prob": 0.907
+  },
+  {
+   "word": "is",
+   "start": 302.0,
+   "end": 302.16,
+   "prob": 0.991
+  },
+  {
+   "word": "affecting",
+   "start": 302.16,
+   "end": 302.48,
+   "prob": 0.997
+  },
+  {
+   "word": "over",
+   "start": 302.48,
+   "end": 302.96,
+   "prob": 0.999
+  },
+  {
+   "word": "30",
+   "start": 302.96,
+   "end": 303.26,
+   "prob": 0.986
+  },
+  {
+   "word": "states.",
+   "start": 303.26,
+   "end": 303.68,
+   "prob": 0.97
+  },
+  {
+   "word": "So",
+   "start": 304.02,
+   "end": 304.42,
+   "prob": 0.957
+  },
+  {
+   "word": "whether",
+   "start": 304.42,
+   "end": 304.68,
+   "prob": 0.911
+  },
+  {
+   "word": "you're",
+   "start": 304.68,
+   "end": 305.12,
+   "prob": 0.998
+  },
+  {
+   "word": "currently",
+   "start": 305.12,
+   "end": 305.48,
+   "prob": 0.999
+  },
+  {
+   "word": "experiencing",
+   "start": 305.48,
+   "end": 306.12,
+   "prob": 1.0
+  },
+  {
+   "word": "issues",
+   "start": 306.12,
+   "end": 306.72,
+   "prob": 0.999
+  },
+  {
+   "word": "with",
+   "start": 306.72,
+   "end": 307.54,
+   "prob": 0.998
+  },
+  {
+   "word": "your",
+   "start": 307.54,
+   "end": 308.0,
+   "prob": 0.999
+  },
+  {
+   "word": "septage",
+   "start": 308.0,
+   "end": 308.38,
+   "prob": 0.999
+  },
+  {
+   "word": "disposal,",
+   "start": 308.38,
+   "end": 308.82,
+   "prob": 0.999
+  },
+  {
+   "word": "you're",
+   "start": 309.04,
+   "end": 309.2,
+   "prob": 0.997
+  },
+  {
+   "word": "worried",
+   "start": 309.2,
+   "end": 309.5,
+   "prob": 1.0
+  },
+  {
+   "word": "it",
+   "start": 309.5,
+   "end": 309.62,
+   "prob": 0.999
+  },
+  {
+   "word": "could",
+   "start": 309.62,
+   "end": 309.74,
+   "prob": 0.999
+  },
+  {
+   "word": "happen,",
+   "start": 309.74,
+   "end": 310.06,
+   "prob": 0.999
+  },
+  {
+   "word": "or",
+   "start": 310.06,
+   "end": 310.34,
+   "prob": 1.0
+  },
+  {
+   "word": "you're",
+   "start": 310.34,
+   "end": 310.54,
+   "prob": 0.999
+  },
+  {
+   "word": "just",
+   "start": 310.54,
+   "end": 310.74,
+   "prob": 0.999
+  },
+  {
+   "word": "curious",
+   "start": 310.74,
+   "end": 311.06,
+   "prob": 1.0
+  },
+  {
+   "word": "of",
+   "start": 311.06,
+   "end": 311.26,
+   "prob": 0.993
+  },
+  {
+   "word": "what",
+   "start": 311.26,
+   "end": 311.44,
+   "prob": 1.0
+  },
+  {
+   "word": "it",
+   "start": 311.44,
+   "end": 311.58,
+   "prob": 0.999
+  },
+  {
+   "word": "would",
+   "start": 311.58,
+   "end": 311.7,
+   "prob": 0.999
+  },
+  {
+   "word": "look",
+   "start": 311.7,
+   "end": 311.94,
+   "prob": 0.997
+  },
+  {
+   "word": "like",
+   "start": 311.94,
+   "end": 312.16,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 312.16,
+   "end": 312.38,
+   "prob": 1.0
+  },
+  {
+   "word": "build",
+   "start": 312.38,
+   "end": 312.6,
+   "prob": 0.998
+  },
+  {
+   "word": "your",
+   "start": 312.6,
+   "end": 312.8,
+   "prob": 1.0
+  },
+  {
+   "word": "own",
+   "start": 312.8,
+   "end": 313.1,
+   "prob": 0.998
+  },
+  {
+   "word": "facility",
+   "start": 313.1,
+   "end": 314.12,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 314.12,
+   "end": 314.54,
+   "prob": 0.999
+  },
+  {
+   "word": "treatment",
+   "start": 314.54,
+   "end": 314.94,
+   "prob": 0.997
+  },
+  {
+   "word": "center",
+   "start": 314.94,
+   "end": 315.36,
+   "prob": 0.879
+  },
+  {
+   "word": "so",
+   "start": 315.36,
+   "end": 315.6,
+   "prob": 0.712
+  },
+  {
+   "word": "your",
+   "start": 315.6,
+   "end": 315.94,
+   "prob": 0.999
+  },
+  {
+   "word": "business",
+   "start": 315.94,
+   "end": 316.34,
+   "prob": 1.0
+  },
+  {
+   "word": "is",
+   "start": 316.34,
+   "end": 316.58,
+   "prob": 1.0
+  },
+  {
+   "word": "not",
+   "start": 316.58,
+   "end": 316.86,
+   "prob": 1.0
+  },
+  {
+   "word": "so",
+   "start": 316.86,
+   "end": 317.5,
+   "prob": 1.0
+  },
+  {
+   "word": "dependent",
+   "start": 317.5,
+   "end": 317.98,
+   "prob": 1.0
+  },
+  {
+   "word": "upon",
+   "start": 317.98,
+   "end": 318.42,
+   "prob": 0.999
+  },
+  {
+   "word": "somebody",
+   "start": 318.42,
+   "end": 318.92,
+   "prob": 0.999
+  },
+  {
+   "word": "else,",
+   "start": 318.92,
+   "end": 319.28,
+   "prob": 1.0
+  },
+  {
+   "word": "we're",
+   "start": 319.28,
+   "end": 320.08,
+   "prob": 0.959
+  },
+  {
+   "word": "interviewing",
+   "start": 320.08,
+   "end": 320.72,
+   "prob": 1.0
+  },
+  {
+   "word": "owners",
+   "start": 320.72,
+   "end": 321.54,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 321.54,
+   "end": 321.72,
+   "prob": 1.0
+  },
+  {
+   "word": "operators",
+   "start": 321.72,
+   "end": 322.08,
+   "prob": 0.999
+  },
+  {
+   "word": "from",
+   "start": 322.08,
+   "end": 322.36,
+   "prob": 1.0
+  },
+  {
+   "word": "all",
+   "start": 322.36,
+   "end": 322.6,
+   "prob": 1.0
+  },
+  {
+   "word": "over",
+   "start": 322.6,
+   "end": 322.78,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 322.78,
+   "end": 322.94,
+   "prob": 1.0
+  },
+  {
+   "word": "country",
+   "start": 322.94,
+   "end": 323.22,
+   "prob": 1.0
+  },
+  {
+   "word": "who",
+   "start": 323.22,
+   "end": 323.46,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 323.46,
+   "end": 323.66,
+   "prob": 1.0
+  },
+  {
+   "word": "already",
+   "start": 323.66,
+   "end": 324.1,
+   "prob": 1.0
+  },
+  {
+   "word": "solved",
+   "start": 324.1,
+   "end": 324.44,
+   "prob": 1.0
+  },
+  {
+   "word": "this",
+   "start": 324.44,
+   "end": 324.7,
+   "prob": 1.0
+  },
+  {
+   "word": "issue",
+   "start": 324.7,
+   "end": 325.06,
+   "prob": 1.0
+  },
+  {
+   "word": "or",
+   "start": 325.06,
+   "end": 325.42,
+   "prob": 0.997
+  },
+  {
+   "word": "are",
+   "start": 325.42,
+   "end": 325.94,
+   "prob": 1.0
+  },
+  {
+   "word": "in",
+   "start": 325.94,
+   "end": 326.08,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 326.08,
+   "end": 326.18,
+   "prob": 1.0
+  },
+  {
+   "word": "middle",
+   "start": 326.18,
+   "end": 326.42,
+   "prob": 1.0
+  },
+  {
+   "word": "of",
+   "start": 326.42,
+   "end": 326.58,
+   "prob": 1.0
+  },
+  {
+   "word": "doing",
+   "start": 326.58,
+   "end": 326.8,
+   "prob": 0.999
+  },
+  {
+   "word": "it.",
+   "start": 326.8,
+   "end": 327.06,
+   "prob": 1.0
+  },
+  {
+   "word": "We're",
+   "start": 327.18,
+   "end": 327.56,
+   "prob": 1.0
+  },
+  {
+   "word": "going",
+   "start": 327.56,
+   "end": 327.58,
+   "prob": 0.982
+  },
+  {
+   "word": "to",
+   "start": 327.58,
+   "end": 327.66,
+   "prob": 0.996
+  },
+  {
+   "word": "hear",
+   "start": 327.66,
+   "end": 327.8,
+   "prob": 1.0
+  },
+  {
+   "word": "about",
+   "start": 327.8,
+   "end": 328.04,
+   "prob": 1.0
+  },
+  {
+   "word": "their",
+   "start": 328.04,
+   "end": 328.26,
+   "prob": 1.0
+  },
+  {
+   "word": "joys,",
+   "start": 328.26,
+   "end": 328.68,
+   "prob": 0.999
+  },
+  {
+   "word": "their",
+   "start": 328.84,
+   "end": 328.94,
+   "prob": 1.0
+  },
+  {
+   "word": "successes,",
+   "start": 328.94,
+   "end": 329.52,
+   "prob": 1.0
+  },
+  {
+   "word": "their",
+   "start": 329.86,
+   "end": 329.94,
+   "prob": 1.0
+  },
+  {
+   "word": "hardships,",
+   "start": 329.94,
+   "end": 330.38,
+   "prob": 1.0
+  },
+  {
+   "word": "and",
+   "start": 330.4,
+   "end": 330.74,
+   "prob": 1.0
+  },
+  {
+   "word": "everything",
+   "start": 330.74,
+   "end": 331.1,
+   "prob": 1.0
+  },
+  {
+   "word": "they've",
+   "start": 331.1,
+   "end": 331.46,
+   "prob": 1.0
+  },
+  {
+   "word": "learned",
+   "start": 331.46,
+   "end": 331.64,
+   "prob": 1.0
+  },
+  {
+   "word": "along",
+   "start": 331.64,
+   "end": 331.92,
+   "prob": 1.0
+  },
+  {
+   "word": "the",
+   "start": 331.92,
+   "end": 332.12,
+   "prob": 1.0
+  },
+  {
+   "word": "way.",
+   "start": 332.12,
+   "end": 332.34,
+   "prob": 1.0
+  },
+  {
+   "word": "So",
+   "start": 332.44,
+   "end": 332.86,
+   "prob": 0.976
+  },
+  {
+   "word": "tune",
+   "start": 332.86,
+   "end": 333.14,
+   "prob": 0.977
+  },
+  {
+   "word": "in.",
+   "start": 333.14,
+   "end": 333.38,
+   "prob": 1.0
+  },
+  {
+   "word": "We're",
+   "start": 333.48,
+   "end": 333.58,
+   "prob": 1.0
+  },
+  {
+   "word": "happy",
+   "start": 333.58,
+   "end": 333.8,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 333.8,
+   "end": 333.92,
+   "prob": 1.0
+  },
+  {
+   "word": "have",
+   "start": 333.92,
+   "end": 334.08,
+   "prob": 1.0
+  },
+  {
+   "word": "you",
+   "start": 334.08,
+   "end": 334.22,
+   "prob": 1.0
+  },
+  {
+   "word": "here.",
+   "start": 334.22,
+   "end": 334.42,
+   "prob": 1.0
+  }
+ ],
+ "sync_note": "words of ashley-christian moved +0.000 s earlier to match zoom-151049-clean.mov (podcast.avsync); ashley-christian mixed from ashley-clean-151049.wav"
+}

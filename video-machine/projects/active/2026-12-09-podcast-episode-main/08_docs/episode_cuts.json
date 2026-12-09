@@ -1,17 +1,39 @@
 {
- "output_seconds": 3129.92,
- "segments": 1,
+ "output_seconds": 3236.28,
+ "segments": 4,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
   "post": 0.45
  },
  "loudness_in": {
-  "input_i": "-21.86",
+  "input_i": "-21.87",
   "input_tp": "0.21",
   "input_lra": "6.80"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
- "joins": []
+ "joins": [
+  {
+   "at": 51.2,
+   "out_db": -55.2,
+   "in_db": -40.8,
+   "after": "have you here.",
+   "before": "Today we have"
+  },
+  {
+   "at": 1071.35,
+   "out_db": -40.2,
+   "in_db": -56.8,
+   "after": "of playing out.",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1127.16,
+   "out_db": -58.2,
+   "in_db": -43.4,
+   "after": "talk to you",
+   "before": "Yeah, that's great."
+  }
+ ]
 }

@@ -7,6 +7,10 @@ projects/**/*.mxf
 projects/**/*.wav
 projects/**/*.m4a
 projects/**/*.mp3
+# reusable podcast assets (series intro, sponsor read): asset.json is committed, the media stays on the Mini
+assets/**/*.mov
+assets/**/*.mp4
+assets/**/*.wav
 projects/**/*.png
 projects/**/*.jpg
 projects/**/*.jpeg
