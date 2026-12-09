@@ -1,0 +1,1468 @@
+{
+  "source": "/private/tmp/claude-502/s/846900493569/scratchpad/raw/IMG_0530.wav",
+  "start": 0.0,
+  "end": 73.9,
+  "duration": 73.9,
+  "language": "en",
+  "text": "Septic company owners, I know you're not the type to just roll over and take it. So why are you letting that happen with your business this winter? Just because things get cold and the calls slow down doesn't mean you have to just let it happen. There's actually something you can do about it and a way you can take control of your business. And it's called Google Ads. They work really well for septic and excavation companies. And one of our clients, Cobra Septic, is a new company. They're only 13 months old. And their second month in business, last November, 2025, they did $8,000 in revenue. This November, 2026, they did $173,000 in revenue. And the bulk of that was from their Google Ad account. I'm Ashley, CEO of Groundbreaker Marketing. We work only with septic and excavation clients. And so we know exactly the keywords, the settings, the tracking, the negative keywords, exactly what to do so that your Google Ad accounts are super effective. And unlike other marketing agencies, you won't have to gamble with us and just hope and wish and pray that it actually works. What you'll see is real data and real numbers of exactly how much money you're spending and how much money you're making in your business based on that ad spend. So if this is remotely interesting to you, book a call with us. We'd love to talk with you.",
+  "words": [
+    {
+      "word": "Septic",
+      "start": 0.59,
+      "end": 1.25,
+      "prob": 0.865
+    },
+    {
+      "word": "company",
+      "start": 1.25,
+      "end": 1.51,
+      "prob": 0.76
+    },
+    {
+      "word": "owners,",
+      "start": 1.51,
+      "end": 1.83,
+      "prob": 1.0
+    },
+    {
+      "word": "I",
+      "start": 2.03,
+      "end": 2.27,
+      "prob": 1.0
+    },
+    {
+      "word": "know",
+      "start": 2.27,
+      "end": 2.53,
+      "prob": 1.0
+    },
+    {
+      "word": "you're",
+      "start": 2.53,
+      "end": 2.73,
+      "prob": 1.0
+    },
+    {
+      "word": "not",
+      "start": 2.73,
+      "end": 2.87,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 2.87,
+      "end": 3.01,
+      "prob": 1.0
+    },
+    {
+      "word": "type",
+      "start": 3.01,
+      "end": 3.21,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 3.21,
+      "end": 3.37,
+      "prob": 1.0
+    },
+    {
+      "word": "just",
+      "start": 3.37,
+      "end": 3.55,
+      "prob": 1.0
+    },
+    {
+      "word": "roll",
+      "start": 3.55,
+      "end": 3.87,
+      "prob": 0.993
+    },
+    {
+      "word": "over",
+      "start": 3.87,
+      "end": 4.13,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 4.13,
+      "end": 4.29,
+      "prob": 1.0
+    },
+    {
+      "word": "take",
+      "start": 4.29,
+      "end": 4.53,
+      "prob": 1.0
+    },
+    {
+      "word": "it.",
+      "start": 4.53,
+      "end": 4.73,
+      "prob": 1.0
+    },
+    {
+      "word": "So",
+      "start": 4.83,
+      "end": 5.23,
+      "prob": 0.997
+    },
+    {
+      "word": "why",
+      "start": 5.23,
+      "end": 5.53,
+      "prob": 0.988
+    },
+    {
+      "word": "are",
+      "start": 5.53,
+      "end": 5.67,
+      "prob": 1.0
+    },
+    {
+      "word": "you",
+      "start": 5.67,
+      "end": 5.79,
+      "prob": 1.0
+    },
+    {
+      "word": "letting",
+      "start": 5.79,
+      "end": 6.11,
+      "prob": 1.0
+    },
+    {
+      "word": "that",
+      "start": 6.11,
+      "end": 6.33,
+      "prob": 1.0
+    },
+    {
+      "word": "happen",
+      "start": 6.33,
+      "end": 6.61,
+      "prob": 1.0
+    },
+    {
+      "word": "with",
+      "start": 6.61,
+      "end": 6.79,
+      "prob": 1.0
+    },
+    {
+      "word": "your",
+      "start": 6.79,
+      "end": 6.97,
+      "prob": 1.0
+    },
+    {
+      "word": "business",
+      "start": 6.97,
+      "end": 7.33,
+      "prob": 1.0
+    },
+    {
+      "word": "this",
+      "start": 7.33,
+      "end": 7.61,
+      "prob": 0.994
+    },
+    {
+      "word": "winter?",
+      "start": 7.61,
+      "end": 7.85,
+      "prob": 1.0
+    },
+    {
+      "word": "Just",
+      "start": 8.21,
+      "end": 8.65,
+      "prob": 1.0
+    },
+    {
+      "word": "because",
+      "start": 8.65,
+      "end": 8.91,
+      "prob": 1.0
+    },
+    {
+      "word": "things",
+      "start": 8.91,
+      "end": 9.21,
+      "prob": 1.0
+    },
+    {
+      "word": "get",
+      "start": 9.21,
+      "end": 9.45,
+      "prob": 1.0
+    },
+    {
+      "word": "cold",
+      "start": 9.45,
+      "end": 9.87,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 9.87,
+      "end": 10.05,
+      "prob": 0.999
+    },
+    {
+      "word": "the",
+      "start": 10.05,
+      "end": 10.17,
+      "prob": 1.0
+    },
+    {
+      "word": "calls",
+      "start": 10.17,
+      "end": 10.45,
+      "prob": 0.817
+    },
+    {
+      "word": "slow",
+      "start": 10.45,
+      "end": 10.67,
+      "prob": 0.998
+    },
+    {
+      "word": "down",
+      "start": 10.67,
+      "end": 10.91,
+      "prob": 0.999
+    },
+    {
+      "word": "doesn't",
+      "start": 10.91,
+      "end": 11.29,
+      "prob": 0.988
+    },
+    {
+      "word": "mean",
+      "start": 11.29,
+      "end": 11.45,
+      "prob": 1.0
+    },
+    {
+      "word": "you",
+      "start": 11.45,
+      "end": 11.67,
+      "prob": 1.0
+    },
+    {
+      "word": "have",
+      "start": 11.67,
+      "end": 11.83,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 11.83,
+      "end": 11.95,
+      "prob": 1.0
+    },
+    {
+      "word": "just",
+      "start": 11.95,
+      "end": 12.21,
+      "prob": 1.0
+    },
+    {
+      "word": "let",
+      "start": 12.21,
+      "end": 12.69,
+      "prob": 1.0
+    },
+    {
+      "word": "it",
+      "start": 12.69,
+      "end": 12.83,
+      "prob": 1.0
+    },
+    {
+      "word": "happen.",
+      "start": 12.83,
+      "end": 13.13,
+      "prob": 1.0
+    },
+    {
+      "word": "There's",
+      "start": 13.27,
+      "end": 13.43,
+      "prob": 0.998
+    },
+    {
+      "word": "actually",
+      "start": 13.43,
+      "end": 13.71,
+      "prob": 1.0
+    },
+    {
+      "word": "something",
+      "start": 13.71,
+      "end": 14.05,
+      "prob": 1.0
+    },
+    {
+      "word": "you",
+      "start": 14.05,
+      "end": 14.25,
+      "prob": 1.0
+    },
+    {
+      "word": "can",
+      "start": 14.25,
+      "end": 14.37,
+      "prob": 1.0
+    },
+    {
+      "word": "do",
+      "start": 14.37,
+      "end": 14.49,
+      "prob": 1.0
+    },
+    {
+      "word": "about",
+      "start": 14.49,
+      "end": 14.69,
+      "prob": 1.0
+    },
+    {
+      "word": "it",
+      "start": 14.69,
+      "end": 14.89,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 14.89,
+      "end": 15.31,
+      "prob": 0.48
+    },
+    {
+      "word": "a",
+      "start": 15.31,
+      "end": 15.41,
+      "prob": 0.999
+    },
+    {
+      "word": "way",
+      "start": 15.41,
+      "end": 15.55,
+      "prob": 1.0
+    },
+    {
+      "word": "you",
+      "start": 15.55,
+      "end": 15.67,
+      "prob": 1.0
+    },
+    {
+      "word": "can",
+      "start": 15.67,
+      "end": 15.79,
+      "prob": 1.0
+    },
+    {
+      "word": "take",
+      "start": 15.79,
+      "end": 15.95,
+      "prob": 1.0
+    },
+    {
+      "word": "control",
+      "start": 15.95,
+      "end": 16.29,
+      "prob": 1.0
+    },
+    {
+      "word": "of",
+      "start": 16.29,
+      "end": 16.47,
+      "prob": 1.0
+    },
+    {
+      "word": "your",
+      "start": 16.47,
+      "end": 16.55,
+      "prob": 1.0
+    },
+    {
+      "word": "business.",
+      "start": 16.55,
+      "end": 16.91,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 17.07,
+      "end": 17.41,
+      "prob": 0.989
+    },
+    {
+      "word": "it's",
+      "start": 17.41,
+      "end": 17.57,
+      "prob": 1.0
+    },
+    {
+      "word": "called",
+      "start": 17.57,
+      "end": 17.85,
+      "prob": 1.0
+    },
+    {
+      "word": "Google",
+      "start": 17.85,
+      "end": 18.13,
+      "prob": 1.0
+    },
+    {
+      "word": "Ads.",
+      "start": 18.13,
+      "end": 18.49,
+      "prob": 0.529
+    },
+    {
+      "word": "They",
+      "start": 18.67,
+      "end": 19.05,
+      "prob": 1.0
+    },
+    {
+      "word": "work",
+      "start": 19.05,
+      "end": 19.29,
+      "prob": 1.0
+    },
+    {
+      "word": "really",
+      "start": 19.29,
+      "end": 19.67,
+      "prob": 1.0
+    },
+    {
+      "word": "well",
+      "start": 19.67,
+      "end": 20.07,
+      "prob": 1.0
+    },
+    {
+      "word": "for",
+      "start": 20.07,
+      "end": 20.41,
+      "prob": 1.0
+    },
+    {
+      "word": "septic",
+      "start": 20.41,
+      "end": 20.93,
+      "prob": 0.993
+    },
+    {
+      "word": "and",
+      "start": 20.93,
+      "end": 21.05,
+      "prob": 1.0
+    },
+    {
+      "word": "excavation",
+      "start": 21.05,
+      "end": 21.57,
+      "prob": 1.0
+    },
+    {
+      "word": "companies.",
+      "start": 21.57,
+      "end": 21.97,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 22.15,
+      "end": 22.21,
+      "prob": 0.993
+    },
+    {
+      "word": "one",
+      "start": 22.21,
+      "end": 22.35,
+      "prob": 0.999
+    },
+    {
+      "word": "of",
+      "start": 22.35,
+      "end": 22.45,
+      "prob": 1.0
+    },
+    {
+      "word": "our",
+      "start": 22.45,
+      "end": 22.57,
+      "prob": 1.0
+    },
+    {
+      "word": "clients,",
+      "start": 22.57,
+      "end": 22.95,
+      "prob": 1.0
+    },
+    {
+      "word": "Cobra",
+      "start": 23.11,
+      "end": 23.37,
+      "prob": 0.994
+    },
+    {
+      "word": "Septic,",
+      "start": 23.37,
+      "end": 23.83,
+      "prob": 0.981
+    },
+    {
+      "word": "is",
+      "start": 23.91,
+      "end": 24.39,
+      "prob": 1.0
+    },
+    {
+      "word": "a",
+      "start": 24.39,
+      "end": 24.51,
+      "prob": 1.0
+    },
+    {
+      "word": "new",
+      "start": 24.51,
+      "end": 24.69,
+      "prob": 1.0
+    },
+    {
+      "word": "company.",
+      "start": 24.69,
+      "end": 25.05,
+      "prob": 1.0
+    },
+    {
+      "word": "They're",
+      "start": 25.19,
+      "end": 25.27,
+      "prob": 1.0
+    },
+    {
+      "word": "only",
+      "start": 25.27,
+      "end": 25.43,
+      "prob": 0.999
+    },
+    {
+      "word": "13",
+      "start": 25.43,
+      "end": 25.81,
+      "prob": 1.0
+    },
+    {
+      "word": "months",
+      "start": 25.81,
+      "end": 26.05,
+      "prob": 1.0
+    },
+    {
+      "word": "old.",
+      "start": 26.05,
+      "end": 26.33,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 26.33,
+      "end": 26.83,
+      "prob": 0.272
+    },
+    {
+      "word": "their",
+      "start": 26.83,
+      "end": 26.97,
+      "prob": 0.997
+    },
+    {
+      "word": "second",
+      "start": 26.97,
+      "end": 27.21,
+      "prob": 0.999
+    },
+    {
+      "word": "month",
+      "start": 27.21,
+      "end": 27.45,
+      "prob": 1.0
+    },
+    {
+      "word": "in",
+      "start": 27.45,
+      "end": 27.59,
+      "prob": 1.0
+    },
+    {
+      "word": "business,",
+      "start": 27.59,
+      "end": 27.95,
+      "prob": 1.0
+    },
+    {
+      "word": "last",
+      "start": 28.25,
+      "end": 28.45,
+      "prob": 1.0
+    },
+    {
+      "word": "November,",
+      "start": 28.45,
+      "end": 28.85,
+      "prob": 1.0
+    },
+    {
+      "word": "2025,",
+      "start": 29.03,
+      "end": 29.53,
+      "prob": 0.992
+    },
+    {
+      "word": "they",
+      "start": 29.83,
+      "end": 29.93,
+      "prob": 1.0
+    },
+    {
+      "word": "did",
+      "start": 29.93,
+      "end": 30.11,
+      "prob": 1.0
+    },
+    {
+      "word": "$8",
+      "start": 30.11,
+      "end": 30.41,
+      "prob": 0.998
+    },
+    {
+      "word": ",000",
+      "start": 30.41,
+      "end": 30.77,
+      "prob": 1.0
+    },
+    {
+      "word": "in",
+      "start": 30.77,
+      "end": 31.67,
+      "prob": 0.999
+    },
+    {
+      "word": "revenue.",
+      "start": 31.67,
+      "end": 32.09,
+      "prob": 1.0
+    },
+    {
+      "word": "This",
+      "start": 32.31,
+      "end": 32.85,
+      "prob": 1.0
+    },
+    {
+      "word": "November,",
+      "start": 32.85,
+      "end": 33.33,
+      "prob": 1.0
+    },
+    {
+      "word": "2026,",
+      "start": 33.57,
+      "end": 34.25,
+      "prob": 0.998
+    },
+    {
+      "word": "they",
+      "start": 34.43,
+      "end": 34.51,
+      "prob": 1.0
+    },
+    {
+      "word": "did",
+      "start": 34.51,
+      "end": 34.67,
+      "prob": 1.0
+    },
+    {
+      "word": "$173",
+      "start": 34.67,
+      "end": 35.81,
+      "prob": 0.999
+    },
+    {
+      "word": ",000",
+      "start": 35.81,
+      "end": 36.49,
+      "prob": 1.0
+    },
+    {
+      "word": "in",
+      "start": 36.49,
+      "end": 36.91,
+      "prob": 1.0
+    },
+    {
+      "word": "revenue.",
+      "start": 36.91,
+      "end": 37.31,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 37.33,
+      "end": 37.87,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 37.87,
+      "end": 38.05,
+      "prob": 1.0
+    },
+    {
+      "word": "bulk",
+      "start": 38.05,
+      "end": 38.33,
+      "prob": 1.0
+    },
+    {
+      "word": "of",
+      "start": 38.33,
+      "end": 38.47,
+      "prob": 1.0
+    },
+    {
+      "word": "that",
+      "start": 38.47,
+      "end": 38.65,
+      "prob": 1.0
+    },
+    {
+      "word": "was",
+      "start": 38.65,
+      "end": 38.83,
+      "prob": 1.0
+    },
+    {
+      "word": "from",
+      "start": 38.83,
+      "end": 39.03,
+      "prob": 1.0
+    },
+    {
+      "word": "their",
+      "start": 39.03,
+      "end": 39.19,
+      "prob": 1.0
+    },
+    {
+      "word": "Google",
+      "start": 39.19,
+      "end": 39.41,
+      "prob": 1.0
+    },
+    {
+      "word": "Ad",
+      "start": 39.41,
+      "end": 39.67,
+      "prob": 0.083
+    },
+    {
+      "word": "account.",
+      "start": 39.67,
+      "end": 39.89,
+      "prob": 0.998
+    },
+    {
+      "word": "I'm",
+      "start": 40.19,
+      "end": 40.73,
+      "prob": 1.0
+    },
+    {
+      "word": "Ashley,",
+      "start": 40.73,
+      "end": 41.03,
+      "prob": 0.984
+    },
+    {
+      "word": "CEO",
+      "start": 41.19,
+      "end": 41.49,
+      "prob": 0.996
+    },
+    {
+      "word": "of",
+      "start": 41.49,
+      "end": 41.65,
+      "prob": 1.0
+    },
+    {
+      "word": "Groundbreaker",
+      "start": 41.65,
+      "end": 42.09,
+      "prob": 0.986
+    },
+    {
+      "word": "Marketing.",
+      "start": 42.09,
+      "end": 42.45,
+      "prob": 0.998
+    },
+    {
+      "word": "We",
+      "start": 42.45,
+      "end": 42.75,
+      "prob": 1.0
+    },
+    {
+      "word": "work",
+      "start": 42.75,
+      "end": 42.99,
+      "prob": 1.0
+    },
+    {
+      "word": "only",
+      "start": 42.99,
+      "end": 43.37,
+      "prob": 1.0
+    },
+    {
+      "word": "with",
+      "start": 43.37,
+      "end": 43.63,
+      "prob": 1.0
+    },
+    {
+      "word": "septic",
+      "start": 43.63,
+      "end": 43.99,
+      "prob": 0.977
+    },
+    {
+      "word": "and",
+      "start": 43.99,
+      "end": 44.13,
+      "prob": 1.0
+    },
+    {
+      "word": "excavation",
+      "start": 44.13,
+      "end": 44.71,
+      "prob": 1.0
+    },
+    {
+      "word": "clients.",
+      "start": 44.71,
+      "end": 45.15,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 45.15,
+      "end": 45.67,
+      "prob": 1.0
+    },
+    {
+      "word": "so",
+      "start": 45.67,
+      "end": 45.77,
+      "prob": 1.0
+    },
+    {
+      "word": "we",
+      "start": 45.77,
+      "end": 45.93,
+      "prob": 0.985
+    },
+    {
+      "word": "know",
+      "start": 45.93,
+      "end": 46.09,
+      "prob": 0.999
+    },
+    {
+      "word": "exactly",
+      "start": 46.09,
+      "end": 46.57,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 46.57,
+      "end": 46.83,
+      "prob": 1.0
+    },
+    {
+      "word": "keywords,",
+      "start": 46.83,
+      "end": 47.31,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 47.55,
+      "end": 47.85,
+      "prob": 1.0
+    },
+    {
+      "word": "settings,",
+      "start": 47.85,
+      "end": 48.27,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 48.61,
+      "end": 48.73,
+      "prob": 1.0
+    },
+    {
+      "word": "tracking,",
+      "start": 48.73,
+      "end": 49.17,
+      "prob": 1.0
+    },
+    {
+      "word": "the",
+      "start": 49.47,
+      "end": 49.57,
+      "prob": 1.0
+    },
+    {
+      "word": "negative",
+      "start": 49.57,
+      "end": 49.89,
+      "prob": 1.0
+    },
+    {
+      "word": "keywords,",
+      "start": 49.89,
+      "end": 50.45,
+      "prob": 1.0
+    },
+    {
+      "word": "exactly",
+      "start": 51.19,
+      "end": 51.63,
+      "prob": 1.0
+    },
+    {
+      "word": "what",
+      "start": 51.63,
+      "end": 51.87,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 51.87,
+      "end": 52.01,
+      "prob": 1.0
+    },
+    {
+      "word": "do",
+      "start": 52.01,
+      "end": 52.23,
+      "prob": 1.0
+    },
+    {
+      "word": "so",
+      "start": 52.23,
+      "end": 52.47,
+      "prob": 0.997
+    },
+    {
+      "word": "that",
+      "start": 52.47,
+      "end": 52.61,
+      "prob": 1.0
+    },
+    {
+      "word": "your",
+      "start": 52.61,
+      "end": 52.79,
+      "prob": 1.0
+    },
+    {
+      "word": "Google",
+      "start": 52.79,
+      "end": 53.05,
+      "prob": 1.0
+    },
+    {
+      "word": "Ad",
+      "start": 53.05,
+      "end": 53.31,
+      "prob": 0.991
+    },
+    {
+      "word": "accounts",
+      "start": 53.31,
+      "end": 53.63,
+      "prob": 0.999
+    },
+    {
+      "word": "are",
+      "start": 53.63,
+      "end": 53.87,
+      "prob": 1.0
+    },
+    {
+      "word": "super",
+      "start": 53.87,
+      "end": 54.19,
+      "prob": 1.0
+    },
+    {
+      "word": "effective.",
+      "start": 54.19,
+      "end": 54.61,
+      "prob": 1.0
+    },
+    {
+      "word": "And",
+      "start": 54.61,
+      "end": 55.27,
+      "prob": 0.798
+    },
+    {
+      "word": "unlike",
+      "start": 55.27,
+      "end": 55.69,
+      "prob": 0.998
+    },
+    {
+      "word": "other",
+      "start": 55.69,
+      "end": 56.13,
+      "prob": 1.0
+    },
+    {
+      "word": "marketing",
+      "start": 56.13,
+      "end": 56.49,
+      "prob": 1.0
+    },
+    {
+      "word": "agencies,",
+      "start": 56.49,
+      "end": 56.99,
+      "prob": 1.0
+    },
+    {
+      "word": "you",
+      "start": 56.99,
+      "end": 57.35,
+      "prob": 1.0
+    },
+    {
+      "word": "won't",
+      "start": 57.35,
+      "end": 57.55,
+      "prob": 1.0
+    },
+    {
+      "word": "have",
+      "start": 57.55,
+      "end": 57.71,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 57.71,
+      "end": 57.85,
+      "prob": 1.0
+    },
+    {
+      "word": "gamble",
+      "start": 57.85,
+      "end": 58.13,
+      "prob": 1.0
+    },
+    {
+      "word": "with",
+      "start": 58.13,
+      "end": 58.39,
+      "prob": 1.0
+    },
+    {
+      "word": "us",
+      "start": 58.39,
+      "end": 58.67,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 58.67,
+      "end": 59.11,
+      "prob": 0.993
+    },
+    {
+      "word": "just",
+      "start": 59.11,
+      "end": 59.29,
+      "prob": 1.0
+    },
+    {
+      "word": "hope",
+      "start": 59.29,
+      "end": 59.69,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 59.69,
+      "end": 59.81,
+      "prob": 0.997
+    },
+    {
+      "word": "wish",
+      "start": 59.81,
+      "end": 60.07,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 60.07,
+      "end": 60.19,
+      "prob": 1.0
+    },
+    {
+      "word": "pray",
+      "start": 60.19,
+      "end": 60.41,
+      "prob": 0.999
+    },
+    {
+      "word": "that",
+      "start": 60.41,
+      "end": 60.59,
+      "prob": 1.0
+    },
+    {
+      "word": "it",
+      "start": 60.59,
+      "end": 60.73,
+      "prob": 1.0
+    },
+    {
+      "word": "actually",
+      "start": 60.73,
+      "end": 61.05,
+      "prob": 1.0
+    },
+    {
+      "word": "works.",
+      "start": 61.05,
+      "end": 61.37,
+      "prob": 1.0
+    },
+    {
+      "word": "What",
+      "start": 61.51,
+      "end": 61.85,
+      "prob": 1.0
+    },
+    {
+      "word": "you'll",
+      "start": 61.85,
+      "end": 62.01,
+      "prob": 1.0
+    },
+    {
+      "word": "see",
+      "start": 62.01,
+      "end": 62.21,
+      "prob": 1.0
+    },
+    {
+      "word": "is",
+      "start": 62.21,
+      "end": 62.43,
+      "prob": 1.0
+    },
+    {
+      "word": "real",
+      "start": 62.43,
+      "end": 62.67,
+      "prob": 1.0
+    },
+    {
+      "word": "data",
+      "start": 62.67,
+      "end": 63.01,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 63.01,
+      "end": 63.31,
+      "prob": 1.0
+    },
+    {
+      "word": "real",
+      "start": 63.31,
+      "end": 63.49,
+      "prob": 1.0
+    },
+    {
+      "word": "numbers",
+      "start": 63.49,
+      "end": 63.87,
+      "prob": 1.0
+    },
+    {
+      "word": "of",
+      "start": 63.87,
+      "end": 64.13,
+      "prob": 1.0
+    },
+    {
+      "word": "exactly",
+      "start": 64.13,
+      "end": 64.57,
+      "prob": 1.0
+    },
+    {
+      "word": "how",
+      "start": 64.57,
+      "end": 64.77,
+      "prob": 1.0
+    },
+    {
+      "word": "much",
+      "start": 64.77,
+      "end": 64.93,
+      "prob": 1.0
+    },
+    {
+      "word": "money",
+      "start": 64.93,
+      "end": 65.11,
+      "prob": 1.0
+    },
+    {
+      "word": "you're",
+      "start": 65.11,
+      "end": 65.31,
+      "prob": 1.0
+    },
+    {
+      "word": "spending",
+      "start": 65.31,
+      "end": 65.55,
+      "prob": 1.0
+    },
+    {
+      "word": "and",
+      "start": 65.55,
+      "end": 65.75,
+      "prob": 0.999
+    },
+    {
+      "word": "how",
+      "start": 65.75,
+      "end": 65.87,
+      "prob": 1.0
+    },
+    {
+      "word": "much",
+      "start": 65.87,
+      "end": 66.07,
+      "prob": 0.999
+    },
+    {
+      "word": "money",
+      "start": 66.07,
+      "end": 66.33,
+      "prob": 0.999
+    },
+    {
+      "word": "you're",
+      "start": 66.33,
+      "end": 66.53,
+      "prob": 1.0
+    },
+    {
+      "word": "making",
+      "start": 66.53,
+      "end": 66.81,
+      "prob": 1.0
+    },
+    {
+      "word": "in",
+      "start": 66.81,
+      "end": 67.03,
+      "prob": 1.0
+    },
+    {
+      "word": "your",
+      "start": 67.03,
+      "end": 67.15,
+      "prob": 1.0
+    },
+    {
+      "word": "business",
+      "start": 67.15,
+      "end": 67.57,
+      "prob": 1.0
+    },
+    {
+      "word": "based",
+      "start": 67.57,
+      "end": 68.25,
+      "prob": 0.997
+    },
+    {
+      "word": "on",
+      "start": 68.25,
+      "end": 68.45,
+      "prob": 1.0
+    },
+    {
+      "word": "that",
+      "start": 68.45,
+      "end": 68.63,
+      "prob": 1.0
+    },
+    {
+      "word": "ad",
+      "start": 68.63,
+      "end": 68.85,
+      "prob": 0.998
+    },
+    {
+      "word": "spend.",
+      "start": 68.85,
+      "end": 69.09,
+      "prob": 0.954
+    },
+    {
+      "word": "So",
+      "start": 69.27,
+      "end": 69.37,
+      "prob": 0.991
+    },
+    {
+      "word": "if",
+      "start": 69.37,
+      "end": 69.81,
+      "prob": 0.964
+    },
+    {
+      "word": "this",
+      "start": 69.81,
+      "end": 69.99,
+      "prob": 1.0
+    },
+    {
+      "word": "is",
+      "start": 69.99,
+      "end": 70.13,
+      "prob": 1.0
+    },
+    {
+      "word": "remotely",
+      "start": 70.13,
+      "end": 70.53,
+      "prob": 1.0
+    },
+    {
+      "word": "interesting",
+      "start": 70.53,
+      "end": 71.11,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 71.11,
+      "end": 71.35,
+      "prob": 1.0
+    },
+    {
+      "word": "you,",
+      "start": 71.35,
+      "end": 71.47,
+      "prob": 1.0
+    },
+    {
+      "word": "book",
+      "start": 71.57,
+      "end": 71.67,
+      "prob": 0.999
+    },
+    {
+      "word": "a",
+      "start": 71.67,
+      "end": 71.83,
+      "prob": 1.0
+    },
+    {
+      "word": "call",
+      "start": 71.83,
+      "end": 71.97,
+      "prob": 1.0
+    },
+    {
+      "word": "with",
+      "start": 71.97,
+      "end": 72.15,
+      "prob": 1.0
+    },
+    {
+      "word": "us.",
+      "start": 72.15,
+      "end": 72.31,
+      "prob": 1.0
+    },
+    {
+      "word": "We'd",
+      "start": 72.37,
+      "end": 72.55,
+      "prob": 1.0
+    },
+    {
+      "word": "love",
+      "start": 72.55,
+      "end": 72.65,
+      "prob": 1.0
+    },
+    {
+      "word": "to",
+      "start": 72.65,
+      "end": 72.79,
+      "prob": 1.0
+    },
+    {
+      "word": "talk",
+      "start": 72.79,
+      "end": 72.97,
+      "prob": 1.0
+    },
+    {
+      "word": "with",
+      "start": 72.97,
+      "end": 73.13,
+      "prob": 1.0
+    },
+    {
+      "word": "you.",
+      "start": 73.13,
+      "end": 73.27,
+      "prob": 1.0
+    }
+  ]
+}

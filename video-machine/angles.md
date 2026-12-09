@@ -29,5 +29,12 @@ Status: untested | testing | won | killed (kill at 3x target CPA; judge by theme
 - **Customer words:** see `projects/active/2026-11-08-mountainside-testimonial/06_scripts/selects.json` (verbatim, with clip times in `07_notes/REVIEW.md`)
 - **Status:** untested
 
+## bleed-out, lay-off-crew, best-ones-back, take-control (winter slowdown; 2026-12-09, built, not uploaded)
+- **Beliefs:** fear (bleeding cash until spring), fear (laying off the install crew), fear (the best operators not coming back), control (not rolling over and taking a slow winter)
+- **Callout:** septic and excavation company owners in cold-weather states (27 states in the ad set)
+- **Words:** Ashley's own founder takes (IMG_0521, 0524, 0530, 0532), not customer quotes. Proof: Cobra Septic, $8,000 in November 2025 to $173,000 in November 2026 (Meghan, call of 2026-12-02; her OK to publish still pending)
+- **Landing URL:** https://groundbreakermarketing.com/winter/ (CTA: one Zoom call with Ashley)
+- **Status:** untested (`projects/active/2026-12-09-winter-google-ads`, one ad set, $100/day once approved)
+
 ## Ideas not yet backed by customer words
 - (park angles here until a real quote supports them)

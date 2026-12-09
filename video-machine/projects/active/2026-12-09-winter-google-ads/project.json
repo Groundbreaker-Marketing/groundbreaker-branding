@@ -1,0 +1,129 @@
+{
+  "client": "groundbreaker-branding",
+  "name": "winter-google-ads",
+  "created": "2026-12-09",
+  "footage": [
+    "IMG_0521.MOV",
+    "IMG_0524.MOV",
+    "IMG_0530.MOV",
+    "IMG_0532.MOV"
+  ],
+  "offer": "One Zoom call with Ashley (one hour): Google Ads for septic and excavation companies, every call tracked in a live dashboard",
+  "avatar": "Septic and excavation company owners in cold-weather states whose jobs slow down in winter",
+  "angles": [
+    "bleed-out",
+    "lay-off-crew",
+    "best-ones-back",
+    "take-control"
+  ],
+  "status": "build",
+  "meta": {
+    "_how": "Ashley 2026-12-09: $100/day, cold-weather states (her ask: 'target colder weather states'), one ad set for the whole test. Optimizes on the pixel's Schedule event, which only /winter/booked/ sends (after a Zoom call is booked through the Ops survey + info calendar; groundbreaker-website #203, ops-dashboard #283). Pixel 1233993797733750 is shared with the main site, but nothing else on it sends Schedule.",
+    "run_name": "Winter Google Ads Dec 2026",
+    "one_adset": true,
+    "pixel_id": "1233993797733750",
+    "custom_event_type": "SCHEDULE",
+    "daily_budget_cents": 10000,
+    "targeting": {
+      "geo_locations": {
+        "regions": [
+          {
+            "key": "3844"
+          },
+          {
+            "key": "3848"
+          },
+          {
+            "key": "3849"
+          },
+          {
+            "key": "3855"
+          },
+          {
+            "key": "3856"
+          },
+          {
+            "key": "3857"
+          },
+          {
+            "key": "3858"
+          },
+          {
+            "key": "3862"
+          },
+          {
+            "key": "3864"
+          },
+          {
+            "key": "3865"
+          },
+          {
+            "key": "3866"
+          },
+          {
+            "key": "3869"
+          },
+          {
+            "key": "3870"
+          },
+          {
+            "key": "3872"
+          },
+          {
+            "key": "3873"
+          },
+          {
+            "key": "3875"
+          },
+          {
+            "key": "3877"
+          },
+          {
+            "key": "3878"
+          },
+          {
+            "key": "3881"
+          },
+          {
+            "key": "3882"
+          },
+          {
+            "key": "3884"
+          },
+          {
+            "key": "3887"
+          },
+          {
+            "key": "3888"
+          },
+          {
+            "key": "3890"
+          },
+          {
+            "key": "3891"
+          },
+          {
+            "key": "3892"
+          },
+          {
+            "key": "3893"
+          }
+        ],
+        "location_types": [
+          "home",
+          "recent"
+        ]
+      },
+      "age_min": 25,
+      "age_max": 65,
+      "targeting_automation": {
+        "advantage_audience": 1
+      },
+      "publisher_platforms": [
+        "facebook",
+        "instagram"
+      ]
+    },
+    "_regions": "Alaska, Colorado, Connecticut, Idaho, Illinois, Indiana, Iowa, Maine, Massachusetts, Michigan, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, New York, North Dakota, Ohio, Pennsylvania, Rhode Island, South Dakota, Utah, Vermont, Washington, West Virginia, Wisconsin, Wyoming"
+  }
+}

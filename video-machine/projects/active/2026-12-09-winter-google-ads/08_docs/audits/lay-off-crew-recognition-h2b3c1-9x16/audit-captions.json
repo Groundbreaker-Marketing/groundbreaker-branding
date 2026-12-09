@@ -1,0 +1,120 @@
+{
+  "clip": "lay-off-crew-recognition-h2b3c1-9x16.mp4",
+  "duration_s": 47.2,
+  "transcript_words": 0,
+  "caption_chunks": 62,
+  "video_wh": [
+    1080,
+    1920
+  ],
+  "verdict": "PASS",
+  "checks": {
+    "presence": {
+      "pass": true,
+      "caption_chunks": 62,
+      "issues": []
+    },
+    "accuracy": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "timing": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "gaps": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "speaker_color": {
+      "pass": true,
+      "colors": [],
+      "issues": [],
+      "note": "no colour(s) in use; speaker count unknown \u2014 distinctness not enforced"
+    },
+    "positioning": {
+      "pass": true,
+      "issues": [],
+      "note": "no positioning data"
+    },
+    "formatting": {
+      "pass": true,
+      "issues": [
+        {
+          "event": 1,
+          "text": "owners if you Vf AN ,",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 10,
+          "text": "af ae = around that it's \\ fe! olf : Sh ",
+          "problem": "line long (48 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 15,
+          "text": "of vey. i uf . Cobra Septic is a S \\N4 \\",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 15,
+          "text": "of vey. i uf . Cobra Septic is a S ",
+          "problem": "line long (34 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 17,
+          "text": "Cobra Septic is a Seay y = a yy yi \u201c \u2018y",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 18,
+          "text": ". en _ : \u2018new company \u2122 ee i a 7}.",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 18,
+          "text": ". en _ : \u2018new company \u2122 ee i a 7}.",
+          "problem": "line long (34 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 20,
+          "text": "\u00bb / SF a A months old and ~ 7 nS on ) \\",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 23,
+          "text": "iW 7 \\ \\ in business last \u00bb \\ ~ CN Vs 1 ",
+          "problem": "line long (51 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 24,
+          "text": "\u00a9 \u2018november 2025 they Ve ; ZS \u2018 \\",
+          "problem": "line long (33 chars)",
+          "severity": "warn"
+        }
+      ]
+    },
+    "_mode": {
+      "pass": true,
+      "note": "captions audited via OCR of burnt-in pixels (no .ass); similarity=1.0"
+    }
+  },
+  "metadata": {
+    "ass": null,
+    "speakers": null,
+    "expected_colors": null,
+    "resolved_from": "none"
+  },
+  "summary": "All caption checks passed"
+}

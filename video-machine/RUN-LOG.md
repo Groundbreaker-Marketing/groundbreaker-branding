@@ -143,6 +143,34 @@ preview, then a geofenced ad in GBM's own account set up the way VibraWaste's NO
   graph-video.facebook.com worked (fixed in video-machine #53). A video still processing does not
   show in act/advideos, so a re-run right after a manual upload doesn't find it yet.
 
+### 2026-12-09 winter-google-ads (Meta ads, cold-weather states, Zoom-only CTA)
+Ashley's four iPhone takes (IMG_0521, 0524, 0530, 0532) pitching Google Ads to septic owners for
+the winter slowdown, with Cobra Septic as proof. Her ask: Facebook ads at $100/day, ACQ style like
+FnD, colder-weather states, a VSL script, and one Zoom call as the only CTA ("I don't want to do a
+phone call").
+- Worked: one selects.json across all four takes (per-piece `source`, `extra_transcripts`):
+  4 angles (bleed-out, lay-off-crew, best-ones-back, take-control), 6 variants of 29 to 47 s, one
+  ad set, 27 cold-state region keys, pixel 1233993797733750 optimizing for SCHEDULE. Copy lint
+  PASS on all six after rewording two cross-variant repeats. Upload dry run clean: GBM account and
+  Page, 91M to 107M people, every object PAUSED.
+- Funnel built for the Zoom-only ask: groundbreakermarketing.com/winter/ (website PR #203, held)
+  sends to the Ops survey `?from=winter`, which shows a stand-alone "Book your Zoom call" page and
+  returns the booking to /winter/booked/ (ops-dashboard PR #283, live 2026-12-09). The booked page
+  fires Meta Schedule once per booking, for visitors who accept cookies only.
+- VSL script (4:54 plus a 75-second cut, Ashley presents, CTA one Zoom call):
+  https://claude.ai/artifact/9M4XyYMCmwYdDajHAt6nn9
+- Broke: the small whisper model misheard "Septic" (large-v3-turbo fixed it). Take 0524 opens with
+  mouth sounds before the first word, so both lay-off-crew ads failed audit-audio with 480 ms of
+  dead air; fixed with an explicit in-point (0.88 s) on hook h2. Captions wrote the Cobra numbers
+  three ways ("173 000", "$173 ,000", "$173K"); brand.json caption_fixes now forces "$173,000",
+  "$8,000" and "13-month-old".
+- Agent misunderstood: nothing so far.
+- Done by hand: HDR to SDR working copies of all four takes; brand.json brand term "Cobra Septic".
+- Held for Ashley: copy approval; Meghan's OK to name Cobra Septic and the exact November 2025
+  figure ($8,000 was an "I think"); three ads say "we only work with septic and excavation" out
+  loud while non-septic clients remain (written copy, page and VSL say "specialize").
+- For the engine: in SOP (video-machine PR #128).
+
 ### YYYY-MM-DD <project>
 - Worked:
 - Broke:

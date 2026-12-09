@@ -1,0 +1,120 @@
+{
+  "clip": "take-control-recognition-h4b2c1-9x16.mp4",
+  "duration_s": 37.6,
+  "transcript_words": 0,
+  "caption_chunks": 51,
+  "video_wh": [
+    1080,
+    1920
+  ],
+  "verdict": "PASS",
+  "checks": {
+    "presence": {
+      "pass": true,
+      "caption_chunks": 51,
+      "issues": []
+    },
+    "accuracy": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "timing": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "gaps": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "speaker_color": {
+      "pass": true,
+      "colors": [],
+      "issues": [],
+      "note": "no colour(s) in use; speaker count unknown \u2014 distinctness not enforced"
+    },
+    "positioning": {
+      "pass": true,
+      "issues": [],
+      "note": "no positioning data"
+    },
+    "formatting": {
+      "pass": true,
+      "issues": [
+        {
+          "event": 3,
+          "text": "an type to just S wk, \\ \\ \\ st NOL }oak",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 5,
+          "text": "roll over and way \u2122 oN N\\e ok i in",
+          "problem": "line long (34 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 10,
+          "text": "P \"he ro ss Vy / business this K | yy Re",
+          "problem": "line long (43 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 15,
+          "text": "ee F - : . i fe calls slow down SS KN . ",
+          "problem": "line long (48 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 17,
+          "text": "0) a - ae VY \u2018 ree yy 1 & ; doesn't mean",
+          "problem": "line long (47 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 18,
+          "text": "\u201c va have to just\u2122 =.",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 19,
+          "text": "7 oq \u201ca au oo a \u2018 . . let it happen ~ 5",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 20,
+          "text": "ad al 7 \"a - a - let it happen % VA aay ",
+          "problem": "line long (47 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 21,
+          "text": "let it happen x SS ~ \u2018 Sw N&R i",
+          "problem": "line long (31 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 27,
+          "text": "rae A a A aia & \\ you can take ~ af ~ a ",
+          "problem": "line long (43 chars)",
+          "severity": "warn"
+        }
+      ]
+    },
+    "_mode": {
+      "pass": true,
+      "note": "captions audited via OCR of burnt-in pixels (no .ass); similarity=1.0"
+    }
+  },
+  "metadata": {
+    "ass": null,
+    "speakers": null,
+    "expected_colors": null,
+    "resolved_from": "none"
+  },
+  "summary": "All caption checks passed"
+}
