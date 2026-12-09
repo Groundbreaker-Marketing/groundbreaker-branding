@@ -1,22 +1,45 @@
 {
  "slug": "own-septic-disposal",
- "title": "$200,000 a Year in Dump Fees: A Septic Owner Builds Her Own Disposal",
+ "title": "Septage Disposal Crisis: $200,000 a Year in Dump Fees",
  "title_options": [
-  "$200,000 a Year in Dump Fees: A Septic Owner Builds Her Own Disposal",
-  "Septic Haulers Keep Losing Dump Sites. Two Owners Took Back Control.",
-  "What to Do When the Wastewater Plant Stops Taking Your Septage",
-  "She Pays $200,000 a Year to Dump Septage. Now She's Building Her Own Site.",
-  "Own Your Septic Disposal Before the Dump Closes on You"
+  "Septage Disposal Crisis: $200,000 a Year in Dump Fees",
+  "Septage Disposal Crisis: Build Your Own Disposal or Get Capped",
+  "Septage Disposal Crisis: What to Do When the Plant Says No",
+  "Septage Disposal Crisis: Two Owners Who Took Back Control",
+  "Septage Disposal Crisis: Why She's Building Her Own Dump Site"
  ],
  "takes": {
+  "151049": {
+   "source": "../../../assets/podcast/septage-disposal-crisis-intro/take.mov",
+   "words": "../../../assets/podcast/septage-disposal-crisis-intro/words.json"
+  },
   "160230": {
    "source": "01_footage/zoom-160230-clean.mov",
    "words": "02_audio/words/160230-synced.json"
+  },
+  "151647": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
   [
+   582,
+   731,
+   "151049"
+  ],
+  [
    0,
+   3163,
+   "160230"
+  ],
+  [
+   1111,
+   1289,
+   "151647"
+  ],
+  [
+   3164,
    9743,
    "160230"
   ]
@@ -312,7 +335,38 @@
    "216": "Whitehouse,",
    "217": "",
    "253": "Whitehouse.",
-   "254": ""
+   "254": "",
+   "4241": "dry weight",
+   "4501": "",
+   "5126": "",
+   "8004": "",
+   "8120": "Rolodex",
+   "8121": "",
+   "8122": "",
+   "8715": "Rotary",
+   "8824": "",
+   "8851": "",
+   "8852": "",
+   "9159": "",
+   "9160": "",
+   "9161": "",
+   "9186": "yeah,",
+   "9187": ""
+  },
+  "151049": {
+   "602": "co-host",
+   "603": "",
+   "604": "Jon",
+   "605": "Jouvenaux.",
+   "589": "2"
+  },
+  "151647": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
   }
  },
  "fillers": false,
@@ -322,30 +376,33 @@
    {
     "name": "Ashley Christian",
     "org": "Groundbreaker Marketing",
-    "at": 4.0
+    "at": 4.0,
+    "take": "160230"
    },
    {
     "name": "Jon Jouvenaux",
-    "org": "BBB Septic and Portable Toilets",
-    "at": 60.0
+    "org": "VibraWaste",
+    "at": 60.0,
+    "take": "160230"
    },
    {
     "name": "Mandi Mastin",
-    "org": "Mastin Septic & Well Service",
-    "at": 90.0
+    "org": "Mastin Septic Tank, Inc.",
+    "at": 90.0,
+    "take": "160230"
    }
   ]
  },
  "chapters": [
   [
+   582,
+   "151049",
+   "Welcome to the Septage Disposal Crisis series"
+  ],
+  [
    0,
    "160230",
    "Meet Mandi Mastin and Jon Jouvenaux"
-  ],
-  [
-   202,
-   "160230",
-   "Third-generation septic, and why Mandi is looking beyond the dump"
   ],
   [
    1161,
@@ -396,8 +453,8 @@
  "publish": {
   "approved": false,
   "youtube": {
-   "title": "$200,000 a Year in Dump Fees: A Septic Owner Builds Her Own Disposal",
-   "description": "Mandi Mastin runs Mastin Septic & Well Service in Whitehouse, Ohio, a third-generation septic company her grandparents started. Jon Jouvenaux of BBB Septic and Portable Toilets in northwest Arkansas is my co-host for this septage disposal crisis series, and he built his own clean water farm about six years ago.\n\nIf dump sites keep closing on your trucks or raising their fees, this one is for you. You will hear how Mandi is building her own disposal facility on the land beside her office, why her business is capped by where she can dump, how Jon was pushed out of one wastewater plant after another, and what both of them would do first if you want to build your own.\n\nWhat we cover:\n- Meet Mandi Mastin and Jon Jouvenaux\n- Third-generation septic, and why Mandi is looking beyond the dump\n- When your business is capped by where you can dump\n- How Jon got pushed out of one wastewater plant after another\n- Designing a clean water farm with your regulators\n- How to pay for it: funding and grants\n- What dumping really costs: $200,000 a year and 6 cents a gallon\n- Why owning your disposal builds a moat around your business\n- Where to start: ask the health department, then take a tour\n- Mandi's advice: look 5 to 10 years ahead\n\nLinks from our guests:\n- Mastin Septic & Well Service: https://mastinseptic.com\n- BBB Septic and Portable Toilets: https://bbbseptic.com\n",
+   "title": "Septage Disposal Crisis: $200,000 a Year in Dump Fees",
+   "description": "This is the first guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with owner-operators who have solved their disposal problem or are in the middle of solving it.\n\nMandi Mastin runs Mastin Septic Tank, Inc. in Whitehouse, Ohio, a third-generation septic company her grandparents started. She already pays about $200,000 a year in dump fees, and she is building her own disposal facility on the land beside her office. Jon built his own clean water farm in northwest Arkansas about six years ago.\n\nIf dump sites keep closing on your trucks or raising their fees, you will hear how Mandi decided to build her own, why her business is capped by where she can dump, how Jon was pushed out of one wastewater plant after another, and what both of them would do first if you want to build your own.\n\nWhat we cover:\n- Meet Mandi Mastin and Jon Jouvenaux\n- When your business is capped by where you can dump\n- How Jon got pushed out of one wastewater plant after another\n- Designing a clean water farm with your regulators\n- How to pay for it: funding and grants\n- What dumping really costs: $200,000 a year and 6 cents a gallon\n- Why owning your disposal builds a moat around your business\n- Where to start: ask the health department, then take a tour\n- Mandi's advice: look 5 to 10 years ahead\n\nLinks from our guests:\n- Mastin Septic Tank, Inc.: https://mastinseptic.com\n- VibraWaste: https://vibrawaste.com\n- BBB Septic and Portable Toilets: https://bbbseptic.com\n",
    "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
    "category": "EDUCATION",
    "tags": [
@@ -414,35 +471,32 @@
     "Ohio septic",
     "Arkansas septic",
     "septic contractor",
-    "Mastin Septic & Well Service",
-    "BBB Septic and Portable Toilets",
     "Mandi Mastin",
     "Jon Jouvenaux",
-    "The #2 Septic Podcast"
+    "The #2 Septic Podcast",
+    "Mastin Septic Tank, Inc.",
+    "VibraWaste",
+    "BBB Septic and Portable Toilets"
    ]
   },
   "thumbnail": "07_notes/episode/thumbnail.jpg"
  },
  "thumbnail": {
-  "layout": "cutout",
+  "layout": "trio",
   "bg": "black",
   "at": 10.0,
   "source": "01_footage/zoom-160230.mp4",
   "lines": [
    [
-    "$200,000",
+    "SEPTAGE DISPOSAL CRISIS",
+    "small"
+   ],
+   [
+    "$200,000 A YEAR",
     "big"
    ],
    [
-    "A YEAR IN",
-    "small"
-   ],
-   [
-    "SEPTIC",
-    "small"
-   ],
-   [
-    "DUMP FEES",
+    "IN DUMP FEES",
     "box"
    ]
   ],
@@ -452,47 +506,22 @@
    "gamma": 1.2,
    "contrast": 1.05,
    "sharpen": 120,
-   "restore": 1.0,
-   "scale": 0.9
+   "restore": 1.0
+  },
+  "guest2": {
+   "at": 472.0,
+   "brighten": 1.15,
+   "gamma": 1.2,
+   "contrast": 1.05,
+   "sharpen": 120,
+   "restore": 1.0
   },
   "out": "07_notes/episode/thumbnail.jpg",
-  "headline_w": 440,
   "host_restore": 0.0,
   "host_sharpen": 30,
   "host_natural": 0.7,
   "host_edge_clean": true,
   "variants": {
-   "opt1": {
-    "at": 10.0,
-    "guest": {
-     "at": 300.0,
-     "brighten": 1.15,
-     "gamma": 1.2,
-     "contrast": 1.05,
-     "sharpen": 120,
-     "restore": 1.0,
-     "scale": 0.9
-    },
-    "lines": [
-     [
-      "$200,000",
-      "big"
-     ],
-     [
-      "A YEAR IN",
-      "small"
-     ],
-     [
-      "SEPTIC",
-      "small"
-     ],
-     [
-      "DUMP FEES",
-      "box"
-     ]
-    ],
-    "out": "08_docs/thumbnail-options/option-1.jpg"
-   },
    "opt2": {
     "at": 3100.0,
     "guest": {
@@ -501,29 +530,40 @@
      "gamma": 1.2,
      "contrast": 1.05,
      "sharpen": 120,
-     "restore": 1.0,
-     "scale": 0.9
+     "restore": 1.0
+    },
+    "guest2": {
+     "at": 60.0,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0
     },
     "lines": [
      [
-      "$200,000",
+      "SEPTAGE DISPOSAL CRISIS",
+      "small"
+     ],
+     [
+      "$200,000 A YEAR",
       "big"
      ],
      [
-      "A YEAR IN",
-      "small"
-     ],
-     [
-      "SEPTIC",
-      "small"
-     ],
-     [
-      "DUMP FEES",
+      "IN DUMP FEES",
       "box"
      ]
     ],
     "out": "08_docs/thumbnail-options/option-2.jpg"
    }
   }
+ },
+ "series": {
+  "name": "Septage Disposal Crisis",
+  "episode_of_series": 1,
+  "playlist": null,
+  "playlist_note": "create the 'Septage Disposal Crisis' YouTube playlist in Part B after Ashley approves; keep the usual podcast playlist too",
+  "intro": "septage-disposal-crisis-intro",
+  "commercial": "groundbreaker-sponsor-uncle-harry"
  }
 }
