@@ -13,11 +13,25 @@
   "160150": {
    "source": "01_footage/zoom-160150-clean.mov",
    "words": "02_audio/words/160150-synced.json"
+  },
+  "151647": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
   [
    0,
+   3253,
+   "160150"
+  ],
+  [
+   1111,
+   1289,
+   "151647"
+  ],
+  [
+   3254,
    9772,
    "160150"
   ]
@@ -41,6 +55,14 @@
    "8047": "Training",
    "8779": "equiptraining.ca.",
    "8780": ""
+  },
+  "151647": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
   }
  },
  "fillers": false,
