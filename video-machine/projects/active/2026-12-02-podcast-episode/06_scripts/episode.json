@@ -12,11 +12,25 @@
   "210209": {
    "source": "01_footage/zoom-210209-clean.mov",
    "words": "02_audio/words/210209-synced.json"
+  },
+  "sponsor": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
   [
    61,
+   2207,
+   "210209"
+  ],
+  [
+   1111,
+   1289,
+   "sponsor"
+  ],
+  [
+   2208,
    8345,
    "210209"
   ]
@@ -29,6 +43,14 @@
    "3453": "Hormozi",
    "6558": "Facebook",
    "8008": "CRM"
+  },
+  "sponsor": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
   }
  },
  "fillers": false,
@@ -38,12 +60,14 @@
    {
     "name": "Ashley Christian",
     "org": "Groundbreaker Marketing",
-    "at": 35.0
+    "at": 35.0,
+    "take": "210209"
    },
    {
     "name": "Ben Bahler",
     "org": "Drainage Experts LLC",
-    "at": 50.0
+    "at": 50.0,
+    "take": "210209"
    }
   ]
  },

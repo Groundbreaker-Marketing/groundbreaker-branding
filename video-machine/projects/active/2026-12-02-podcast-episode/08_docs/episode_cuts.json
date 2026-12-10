@@ -1,17 +1,32 @@
 {
- "output_seconds": 3011.0,
- "segments": 1,
+ "output_seconds": 3066.84,
+ "segments": 3,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
   "post": 0.45
  },
  "loudness_in": {
-  "input_i": "-20.25",
+  "input_i": "-20.28",
   "input_tp": "1.53",
-  "input_lra": "9.80"
+  "input_lra": "9.70"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
- "joins": []
+ "joins": [
+  {
+   "at": 809.7,
+   "out_db": -64.2,
+   "in_db": -56.8,
+   "after": "good support system.",
+   "before": "This podcast is"
+  },
+  {
+   "at": 865.5,
+   "out_db": -58.2,
+   "in_db": -62.1,
+   "after": "talk to you",
+   "before": "And I really"
+  }
+ ]
 }
