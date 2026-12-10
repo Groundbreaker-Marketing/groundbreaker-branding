@@ -170,6 +170,12 @@ phone call").
   figure ($8,000 was an "I think"); three ads say "we only work with septic and excavation" out
   loud while non-septic clients remain (written copy, page and VSL say "specialize").
 - For the engine: in SOP (video-machine PR #128).
+- 2026-12-10: Meghan said yes to naming Cobra Septic and using its numbers, and corrected them:
+  $15,000 in November 2025 and $168,000 in November 2026 (a drain field job slipped to December
+  for weather). Ashley asked for the copy and the captions to say those numbers, so copy.json and
+  brand.json caption_fixes now carry $15,000 and $168,000, and all six ads were rebuilt. The
+  audio still says "eight thousand" and "173 thousand": captions and sound disagree until those
+  lines are re-recorded or cut.
 
 ### YYYY-MM-DD <project>
 - Worked:

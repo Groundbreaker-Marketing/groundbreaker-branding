@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:49:28+00:00",
+  "generated_at": "2026-12-10T16:30:53+00:00",
   "source": {
     "pipeline": "single",
     "project_dir": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/03_selects/lay-off-crew-recognition-h2b3c1",
@@ -37,7 +37,7 @@
   },
   "observed": {
     "delivered_path": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/lay-off-crew-recognition-h2b3c1-9x16.mp4",
-    "size_bytes": 75042624,
+    "size_bytes": 74864648,
     "duration_seconds": 47.1,
     "width": 1080,
     "height": 1920,

@@ -1,34 +1,34 @@
 {
   "approved": false,
-  "_how": "Draft 2026-12-09 from Ashley's own words in the four takes. Cobra Septic's numbers are Meghan's (2026-12-02 call). Every CTA is one Zoom call with Ashley, never a phone call (Ashley: 'I just want to do a one-call on Zoom with them'). Ashley approves, then flips approved to true. Written copy says 'specialize', not 'only': the client list still has non-septic companies (Ashley decides on the three ads that say 'only' out loud).",
+  "_how": "Draft 2026-12-09 from Ashley's own words in the four takes. Cobra Septic's numbers are Meghan's, by text 2026-12-10 (Ops message 2851): $15,000 in November 2025 and $168,000 in November 2026; she said yes to naming Cobra and using them. Every CTA is one Zoom call with Ashley, never a phone call (Ashley: 'I just want to do a one-call on Zoom with them'). Ashley approves, then flips approved to true. Written copy says 'specialize', not 'only': the client list still has non-septic companies (Ashley decides on the three ads that say 'only' out loud).",
   "variants": {
     "bleed-out-recognition-h1b1c1": {
-      "primary_text": "Septic company owners: winter doesn't have to mean bleeding cash until spring.\n\nCobra Septic, a 13-month-old company whose Google Ads we run, did $8,000 in revenue last November. This November they did $173,000.\n\nWe specialize in septic and excavation companies, so the keywords, settings and negative keywords are already dialed in, and you see every call in a live dashboard.\n\nBook an hour on Zoom with Ashley and see the plan for your area.",
+      "primary_text": "Septic company owners: winter doesn't have to mean bleeding cash until spring.\n\nCobra Septic, a 13-month-old company whose Google Ads we run, did $15,000 in revenue last November. This November they did $168,000.\n\nWe specialize in septic and excavation companies, so the keywords, settings and negative keywords are already dialed in, and you see every call in a live dashboard.\n\nBook an hour on Zoom with Ashley and see the plan for your area.",
       "headline": "Stop Bleeding Cash This Winter",
       "description": "One Zoom call, no phone tag"
     },
     "bleed-out-recognition-h1b2c1": {
-      "primary_text": "Cold weather slows the jobs down. It doesn't have to drain your bank account.\n\nA year ago Cobra Septic brought in $8,000 in November. This year: $173,000, and the bulk of it came through Google Ads.\n\nWant that working for your company this winter? Pick a time to meet Ashley Christian on Zoom.",
-      "headline": "From $8K to $173K in November",
+      "primary_text": "Cold weather slows the jobs down. It doesn't have to drain your bank account.\n\nA year ago Cobra Septic brought in $15,000 in November. This year: $168,000, and the bulk of it came through Google Ads.\n\nWant that working for your company this winter? Pick a time to meet Ashley Christian on Zoom.",
+      "headline": "From $15K to $168K in November",
       "description": "Septic and excavation owners"
     },
     "lay-off-crew-recognition-h2b1c1": {
-      "primary_text": "Septic owners: don't lay off your install crew this winter.\n\nPeople still search for pump-outs, backups and repairs when it's cold. Google Ads puts your company in front of them, so the work keeps coming and your crew keeps getting paid.\n\nThat's how Cobra Septic grew November revenue from $8,000 to $173,000 in a single year.\n\nWe're septic and excavation specialists. Grab a Zoom slot and we'll map out your winter together.",
+      "primary_text": "Septic owners: don't lay off your install crew this winter.\n\nPeople still search for pump-outs, backups and repairs when it's cold. Google Ads puts your company in front of them, so the work keeps coming and your crew keeps getting paid.\n\nThat's how Cobra Septic grew November revenue from $15,000 to $168,000 in a single year.\n\nWe're septic and excavation specialists. Grab a Zoom slot and we'll map out your winter together.",
       "headline": "Keep Your Install Crew Working",
       "description": "Book your Zoom call"
     },
     "lay-off-crew-recognition-h2b3c1": {
-      "primary_text": "Laying off your installers every winter and hoping they come back is a hard way to run a septic company.\n\nI'm Ashley, CEO of Groundbreaker Marketing. Septic and excavation companies are our specialty, and we track each call the ads bring in.\n\nOne of those clients, Cobra Septic, did $173,000 this November. Twelve months earlier it was $8,000.\n\nLet's talk it through on Zoom. One meeting, and you leave with a plan.",
+      "primary_text": "Laying off your installers every winter and hoping they come back is a hard way to run a septic company.\n\nI'm Ashley, CEO of Groundbreaker Marketing. Septic and excavation companies are our specialty, and we track each call the ads bring in.\n\nOne of those clients, Cobra Septic, did $168,000 this November. Twelve months earlier it was $15,000.\n\nLet's talk it through on Zoom. One meeting, and you leave with a plan.",
       "headline": "Built for Septic and Excavation",
       "description": "Meet Ashley on Zoom"
     },
     "best-ones-back-recognition-h3b2c1": {
-      "primary_text": "Lay off your crew for a couple of months and your best operators may not come back.\n\nThere's a better way through the slow season. Cobra Septic is only 13 months old, and Google Ads took their November from $8K last year to $173K this year.\n\nOwners in cold-weather country: schedule a Zoom with Ashley to find out what this could do for your company.",
+      "primary_text": "Lay off your crew for a couple of months and your best operators may not come back.\n\nThere's a better way through the slow season. Cobra Septic is only 13 months old, and Google Ads took their November from $15K last year to $168K this year.\n\nOwners in cold-weather country: schedule a Zoom with Ashley to find out what this could do for your company.",
       "headline": "Keep Your Best Operators",
       "description": "A one-hour Zoom with Ashley"
     },
     "take-control-recognition-h4b2c1": {
-      "primary_text": "You're not the type to roll over and take a slow winter. So don't.\n\nGoogle Ads keeps septic and excavation calls coming after the ground freezes. Ask Cobra Septic: eight thousand dollars last November, one hundred seventy-three thousand this one.\n\nSet up a Zoom call with Ashley. You'll see your account, the plan and the price in one sitting.",
+      "primary_text": "You're not the type to roll over and take a slow winter. So don't.\n\nGoogle Ads keeps septic and excavation calls coming after the ground freezes. Ask Cobra Septic: fifteen thousand dollars last November, one hundred sixty-eight thousand this one.\n\nSet up a Zoom call with Ashley. You'll see your account, the plan and the price in one sitting.",
       "headline": "Take Back the Slow Season",
       "description": "Zoom only, at a time you pick"
     }

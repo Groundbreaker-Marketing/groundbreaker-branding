@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:52:22+00:00",
+  "generated_at": "2026-12-10T16:34:00+00:00",
   "source": {
     "pipeline": "single",
     "project_dir": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/03_selects/best-ones-back-recognition-h3b2c1",
@@ -37,7 +37,7 @@
   },
   "observed": {
     "delivered_path": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/best-ones-back-recognition-h3b2c1-9x16.mp4",
-    "size_bytes": 64417481,
+    "size_bytes": 64413838,
     "duration_seconds": 40.6,
     "width": 1080,
     "height": 1920,

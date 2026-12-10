@@ -2,7 +2,7 @@
   "clip": "bleed-out-recognition-h1b1c1-9x16.mp4",
   "duration_s": 43.3,
   "transcript_words": 0,
-  "caption_chunks": 51,
+  "caption_chunks": 49,
   "video_wh": [
     1080,
     1920
@@ -11,7 +11,7 @@
   "checks": {
     "presence": {
       "pass": true,
-      "caption_chunks": 51,
+      "caption_chunks": 49,
       "issues": []
     },
     "accuracy": {
@@ -45,62 +45,62 @@
       "issues": [
         {
           "event": 0,
-          "text": "{ J Ue - AY > Sd . , . / septic company ",
-          "problem": "line long (44 chars)",
+          "text": "if? ae Ls te 2 \u2018 \u2019 septic company l",
+          "problem": "line long (35 chars)",
           "severity": "warn"
         },
         {
-          "event": 5,
-          "text": "\u2019 weather turns cold \u00e9 iy a \\ nv",
-          "problem": "line long (32 chars)",
+          "event": 6,
+          "text": "andthejobs .",
+          "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
           "event": 12,
-          "text": "PG it ih Wy \u2014\u2014\u2014al \\ nal 7 putton for tha",
-          "problem": "line long (43 chars)",
+          "text": "yi! ; | y ; \u00bb . Vi it's Google Ads *",
+          "problem": "line long (36 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 13,
+          "text": "ned one of our clients :",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 15,
+          "text": "ad /_\u2014 = they're a 13-month-old",
+          "problem": "line long (31 chars)",
           "severity": "warn"
         },
         {
           "event": 16,
-          "text": "ad t Tr they're a 13-month-old",
-          "problem": "line long (30 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 19,
-          "text": "$8,000 in revenue :",
+          "text": "company and last :",
           "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
           "event": 20,
-          "text": "~~ | we this november they :",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 21,
-          "text": "\u00e9 . / f , did $173,000 in Y : |",
-          "problem": "line long (31 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 24,
-          "text": "Po i f that was due ae ;",
-          "problem": "trailing punctuation",
+          "text": "4 ; Ly < did $168,000 in \u00a5 \u2018 aay",
+          "problem": "line long (32 chars)",
           "severity": "warn"
         },
         {
           "event": 25,
-          "text": "ad f Reece to their Ret) :",
+          "text": "a / i Google Ads we're a aw \\",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 29,
+          "text": "i f excavation a? \u201c .",
           "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
-          "event": 26,
-          "text": "POLS / Google Ads we're a af ' . \\",
-          "problem": "line long (34 chars)",
+          "event": 31,
+          "text": "po know the exact a oN yf fl! \\",
+          "problem": "line long (31 chars)",
           "severity": "warn"
         }
       ]

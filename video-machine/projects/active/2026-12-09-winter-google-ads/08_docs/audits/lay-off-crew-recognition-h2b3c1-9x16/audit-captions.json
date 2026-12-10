@@ -2,7 +2,7 @@
   "clip": "lay-off-crew-recognition-h2b3c1-9x16.mp4",
   "duration_s": 47.2,
   "transcript_words": 0,
-  "caption_chunks": 62,
+  "caption_chunks": 57,
   "video_wh": [
     1080,
     1920
@@ -11,7 +11,7 @@
   "checks": {
     "presence": {
       "pass": true,
-      "caption_chunks": 62,
+      "caption_chunks": 57,
       "issues": []
     },
     "accuracy": {
@@ -50,57 +50,57 @@
           "severity": "warn"
         },
         {
-          "event": 10,
-          "text": "af ae = around that it's \\ fe! olf : Sh ",
+          "event": 4,
+          "text": "off your install ao * \u2018 \u2018 Nak",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 9,
+          "text": "af if EE around that it's te oy \\",
+          "problem": "line long (33 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 14,
+          "text": ": Cobra Septic is a . . i ~ . ",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 16,
+          "text": "hat, Z \\ foe they're only 13 . ~ Ne . NK",
           "problem": "line long (48 chars)",
           "severity": "warn"
         },
         {
-          "event": 15,
-          "text": "of vey. i uf . Cobra Septic is a S \\N4 \\",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 15,
-          "text": "of vey. i uf . Cobra Septic is a S ",
-          "problem": "line long (34 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 17,
-          "text": "Cobra Septic is a Seay y = a yy yi \u201c \u2018y",
-          "problem": "line long (39 chars)",
-          "severity": "warn"
-        },
-        {
           "event": 18,
-          "text": ". en _ : \u2018new company \u2122 ee i a 7}.",
-          "problem": "trailing punctuation",
+          "text": "yA fi \u2018 - months old and NN . . - uN ; \\",
+          "problem": "line long (40 chars)",
           "severity": "warn"
         },
         {
-          "event": 18,
-          "text": ". en _ : \u2018new company \u2122 ee i a 7}.",
-          "problem": "line long (34 chars)",
+          "event": 19,
+          "text": "y, a NA, their second month OQ . A \\ Soy",
+          "problem": "line long (44 chars)",
           "severity": "warn"
         },
         {
           "event": 20,
-          "text": "\u00bb / SF a A months old and ~ 7 nS on ) \\",
+          "text": "cule in business last ~S ~ an",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 21,
+          "text": ". november 2025 they . ~S . Nw . \u201c\u2122 AY",
+          "problem": "line long (38 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 22,
+          "text": "fit : \\ : j did $15,000 in \u2018S Ya | a rN",
           "problem": "line long (39 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 23,
-          "text": "iW 7 \\ \\ in business last \u00bb \\ ~ CN Vs 1 ",
-          "problem": "line long (51 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 24,
-          "text": "\u00a9 \u2018november 2025 they Ve ; ZS \u2018 \\",
-          "problem": "line long (33 chars)",
           "severity": "warn"
         }
       ]

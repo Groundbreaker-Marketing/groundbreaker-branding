@@ -140,11 +140,11 @@
     },
     "_brand_terms_how": "Exact spelling -> the ways a transcriber or writer gets it wrong. Captions are corrected and kept in this casing; copy lint fails any other spelling. Include on-camera people's names.",
     "caption_fixes": {
-      "$173,000": [
+      "$168,000": [
         "173 000",
         "173 thousand dollars"
       ],
-      "$8,000": [
+      "$15,000": [
         "8 000",
         "eight thousand dollars"
       ],

@@ -17,7 +17,7 @@
       "seams_checked": 3,
       "content_seams": 3,
       "same_take_seams_gated": 0,
-      "max_seam_dy_pct": 8.13,
+      "max_seam_dy_pct": 8.11,
       "zoom_seams": 0,
       "zoom_moves_within_shots": 0,
       "max_within_shot_dy_pct": 0.21,
@@ -37,8 +37,8 @@
     },
     "framing": {
       "pass": true,
-      "avg_face_size_pct": 9.7,
-      "max_sustained_deviation_pct": 13.3,
+      "avg_face_size_pct": 9.6,
+      "max_sustained_deviation_pct": 12.8,
       "segments": 4,
       "issues": [],
       "note": "OVER-ZOOM now GATES (>20% face area = FAIL \u2014 head cropped); face-size DEVIATION within a shot stays advisory (intentional punch-ins)"
