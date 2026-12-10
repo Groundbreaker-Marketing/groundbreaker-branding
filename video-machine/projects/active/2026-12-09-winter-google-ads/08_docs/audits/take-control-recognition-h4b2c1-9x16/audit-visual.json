@@ -38,7 +38,7 @@
     "framing": {
       "pass": true,
       "avg_face_size_pct": 9.6,
-      "max_sustained_deviation_pct": 9.6,
+      "max_sustained_deviation_pct": 9.8,
       "segments": 4,
       "issues": [],
       "note": "OVER-ZOOM now GATES (>20% face area = FAIL \u2014 head cropped); face-size DEVIATION within a shot stays advisory (intentional punch-ins)"

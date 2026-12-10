@@ -14,10 +14,10 @@
     },
     "crop_stability": {
       "pass": true,
-      "seams_checked": 1,
-      "content_seams": 1,
+      "seams_checked": 2,
+      "content_seams": 2,
       "same_take_seams_gated": 0,
-      "max_seam_dy_pct": 5.47,
+      "max_seam_dy_pct": 5.48,
       "zoom_seams": 0,
       "zoom_moves_within_shots": 0,
       "max_within_shot_dy_pct": 0.22,
@@ -38,8 +38,8 @@
     "framing": {
       "pass": true,
       "avg_face_size_pct": 9.1,
-      "max_sustained_deviation_pct": 11.3,
-      "segments": 2,
+      "max_sustained_deviation_pct": 12.3,
+      "segments": 3,
       "issues": [],
       "note": "OVER-ZOOM now GATES (>20% face area = FAIL \u2014 head cropped); face-size DEVIATION within a shot stays advisory (intentional punch-ins)"
     },
@@ -59,15 +59,15 @@
     },
     "jump_cuts": {
       "pass": true,
-      "detected": 1,
+      "detected": 2,
       "issues": [],
-      "note": "1 cut seams (self-detected; 1 content / 0 same-take) \u2014 content cuts exempt, stability verified by crop_stability"
+      "note": "2 cut seams (self-detected; 2 content / 0 same-take) \u2014 content cuts exempt, stability verified by crop_stability"
     }
   },
   "metadata": {
-    "segments": 2,
+    "segments": 3,
     "seam_source": "self-detected",
-    "content_seams": 1,
+    "content_seams": 2,
     "same_take_seams": 0,
     "loose_thresholds": true,
     "resolved_from": "none"

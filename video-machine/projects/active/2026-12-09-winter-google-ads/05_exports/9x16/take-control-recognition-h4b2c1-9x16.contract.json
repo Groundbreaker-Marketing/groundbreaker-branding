@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:55:01+00:00",
+  "generated_at": "2026-12-10T16:36:41+00:00",
   "source": {
     "pipeline": "single",
     "project_dir": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/03_selects/take-control-recognition-h4b2c1",
@@ -37,7 +37,7 @@
   },
   "observed": {
     "delivered_path": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/take-control-recognition-h4b2c1-9x16.mp4",
-    "size_bytes": 59918448,
+    "size_bytes": 59888110,
     "duration_seconds": 37.5,
     "width": 1080,
     "height": 1920,

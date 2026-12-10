@@ -50,57 +50,57 @@
           "severity": "warn"
         },
         {
-          "event": 5,
-          "text": "roll over and way \u2122 oN N\\e ok i in",
-          "problem": "line long (34 chars)",
+          "event": 7,
+          "text": "Care ie SOOM a \\ Wi \u2019 ; take it so Ge, .",
+          "problem": "line long (48 chars)",
           "severity": "warn"
         },
         {
           "event": 10,
+          "text": "\u2018 \\ Ee ms . 1\" 1 ia Ye es i \\\\ happen wi",
+          "problem": "line long (53 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 11,
           "text": "P \"he ro ss Vy / business this K | yy Re",
           "problem": "line long (43 chars)",
           "severity": "warn"
         },
         {
+          "event": 13,
+          "text": "Yi f ge F VT . j winter just\" = Ww \u2122 LN ",
+          "problem": "line long (50 chars)",
+          "severity": "warn"
+        },
+        {
           "event": 15,
+          "text": ": because things get vA \u2018Ay SOM S",
+          "problem": "line long (33 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 16,
+          "text": "cold and the* Ww. Hl ~ . a . i] SON \\ \u2018",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 17,
           "text": "ee F - : . i fe calls slow down SS KN . ",
           "problem": "line long (48 chars)",
           "severity": "warn"
         },
         {
-          "event": 17,
-          "text": "0) a - ae VY \u2018 ree yy 1 & ; doesn't mean",
-          "problem": "line long (47 chars)",
-          "severity": "warn"
-        },
-        {
           "event": 18,
-          "text": "\u201c va have to just\u2122 =.",
-          "problem": "trailing punctuation",
+          "text": "\u2019 \u2018 yy fl & doesn't mean you x",
+          "problem": "line long (30 chars)",
           "severity": "warn"
         },
         {
           "event": 19,
-          "text": "7 oq \u201ca au oo a \u2018 . . let it happen ~ 5",
-          "problem": "line long (39 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 20,
-          "text": "ad al 7 \"a - a - let it happen % VA aay ",
-          "problem": "line long (47 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 21,
-          "text": "let it happen x SS ~ \u2018 Sw N&R i",
-          "problem": "line long (31 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 27,
-          "text": "rae A a A aia & \\ you can take ~ af ~ a ",
-          "problem": "line long (43 chars)",
+          "text": "ee ce \u201c vA have to just \u2122 =.",
+          "problem": "trailing punctuation",
           "severity": "warn"
         }
       ]

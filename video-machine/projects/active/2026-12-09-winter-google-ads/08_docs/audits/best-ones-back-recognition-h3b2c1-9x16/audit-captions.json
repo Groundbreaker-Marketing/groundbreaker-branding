@@ -2,7 +2,7 @@
   "clip": "best-ones-back-recognition-h3b2c1-9x16.mp4",
   "duration_s": 40.7,
   "transcript_words": 0,
-  "caption_chunks": 60,
+  "caption_chunks": 56,
   "video_wh": [
     1080,
     1920
@@ -11,7 +11,7 @@
   "checks": {
     "presence": {
       "pass": true,
-      "caption_chunks": 60,
+      "caption_chunks": 56,
       "issues": []
     },
     "accuracy": {
@@ -44,63 +44,63 @@
       "pass": true,
       "issues": [
         {
-          "event": 14,
+          "event": 6,
+          "text": "%@ a take it so | Ki uv 7 \u00bb .",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 6,
+          "text": "%@ a take it so | Ki uv 7 \u00bb .",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 7,
+          "text": "fy - f i | yer take it so . ~S",
+          "problem": "line long (30 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 10,
+          "text": "ey a) | ee || - | by , happen in your >",
+          "problem": "line long (39 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 13,
           "text": "esr ww \u00bb af winter time when ; - ba",
           "problem": "line long (35 chars)",
           "severity": "warn"
         },
         {
-          "event": 15,
-          "text": "in }} oS 1 ~\u2014_ :",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 18,
-          "text": "\\4 i fie us u MW J i & something you can",
-          "problem": "line long (46 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 19,
-          "text": "AME \u2018i by 4 do about that an fa < \u00bb",
-          "problem": "line long (35 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 22,
-          "text": "Y \u201cYY \u201cget calls even \u00ab,",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 24,
-          "text": ": \u20184 My \\ ~~ : * MY of \u2018es \u2019 ye ff so yo",
-          "problem": "line long (54 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 27,
-          "text": "| ew a cre a a } : latio yj | | insta",
-          "problem": "line long (37 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 28,
-          "text": "\u201c4\u201d \u2014 installation crew . . a",
+          "event": 17,
+          "text": "Ube | ing yo : )) something u",
           "problem": "line long (29 chars)",
           "severity": "warn"
         },
         {
-          "event": 29,
-          "text": "ys | i for a cou ple.",
+          "event": 18,
+          "text": "1. f do about that an fe \u201c,",
           "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
-          "event": 30,
-          "text": "TT ie\u201d ww be\u2019 months and hope \u2122.",
+          "event": 22,
+          "text": "\u2018a . in the winter Vad SW .",
           "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 23,
+          "text": ": Say \u201c ~~ a \u00a5 * : ey t 4 ms 4 ye ff so ",
+          "problem": "line long (58 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 26,
+          "text": "| ew a cre a a } : latio yj | | insta",
+          "problem": "line long (37 chars)",
           "severity": "warn"
         }
       ]

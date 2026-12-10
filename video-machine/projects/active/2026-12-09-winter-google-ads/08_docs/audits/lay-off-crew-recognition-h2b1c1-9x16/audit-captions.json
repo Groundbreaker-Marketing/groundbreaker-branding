@@ -45,62 +45,62 @@
       "issues": [
         {
           "event": 9,
-          "text": "ai ral Ee around that it's 7 as \\",
-          "problem": "line long (33 chars)",
+          "text": "ai : around that it's gti oo \\",
+          "problem": "line long (30 chars)",
           "severity": "warn"
         },
         {
           "event": 12,
-          "text": "one of our clients : wwf \\ . NN",
-          "problem": "line long (31 chars)",
+          "text": "one of our clients :",
+          "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
           "event": 14,
-          "text": "ad - _ they're a 13-month-old XS",
-          "problem": "line long (32 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 17,
-          "text": "a aes | $8,000 in revenue may ;",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 17,
-          "text": "a aes | $8,000 in revenue may ;",
+          "text": "yy fF \u2018\u2019 they're a 13-month-old",
           "problem": "line long (31 chars)",
           "severity": "warn"
         },
         {
-          "event": 22,
-          "text": "a - \u2014 that was due ;",
+          "event": 18,
+          "text": "this november they ;",
           "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 24,
+          "text": "~~ i ar | f Google Ads we're a",
+          "problem": "line long (30 chars)",
           "severity": "warn"
         },
         {
           "event": 27,
-          "text": "/ 4 with septic and \u2018 \\ ;",
-          "problem": "trailing punctuation",
+          "text": "d ; with septic and ; \u2018 \\ . aw a",
+          "problem": "line long (32 chars)",
           "severity": "warn"
         },
         {
           "event": 28,
-          "text": "~~ ao eel | excavation ; 4 \\ \\ / va",
-          "problem": "line long (35 chars)",
+          "text": "oA / excavation . \\ pe \u2018 .",
+          "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
           "event": 29,
-          "text": "7\" & \u2014\u2014 contractors so we 4 \u201ci \\ | \\ gt ",
-          "problem": "line long (45 chars)",
+          "text": "f . contractors so we 7 , \\, \\ a f a an ",
+          "problem": "line long (43 chars)",
           "severity": "warn"
         },
         {
-          "event": 30,
-          "text": "\u2018 | . . know the exact en / ~ y",
+          "event": 31,
+          "text": "aia fF a keywords settings yh \\",
           "problem": "line long (31 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 34,
+          "text": "yr a ff i. everything that : \\ ah Of",
+          "problem": "line long (36 chars)",
           "severity": "warn"
         }
       ]

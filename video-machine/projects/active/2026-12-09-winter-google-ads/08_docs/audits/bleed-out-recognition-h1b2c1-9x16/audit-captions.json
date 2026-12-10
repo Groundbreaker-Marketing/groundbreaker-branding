@@ -2,7 +2,7 @@
   "clip": "bleed-out-recognition-h1b2c1-9x16.mp4",
   "duration_s": 29.3,
   "transcript_words": 0,
-  "caption_chunks": 33,
+  "caption_chunks": 32,
   "video_wh": [
     1080,
     1920
@@ -11,7 +11,7 @@
   "checks": {
     "presence": {
       "pass": true,
-      "caption_chunks": 33,
+      "caption_chunks": 32,
       "issues": []
     },
     "accuracy": {
@@ -45,62 +45,56 @@
       "issues": [
         {
           "event": 0,
-          "text": "{ J Ue - AY > Sd . , . / septic company ",
-          "problem": "line long (44 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 3,
-          "text": "ee , \u00b0 es | trying not to ' i ae",
-          "problem": "line long (32 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 4,
-          "text": ">? ; bleed out this | yo.",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 6,
-          "text": "\u2019 weather turns cold 4 \u2018i a \\ nv",
-          "problem": "line long (32 chars)",
-          "severity": "warn"
-        },
-        {
-          "event": 19,
-          "text": "$8,000 in revenue :",
-          "problem": "trailing punctuation",
-          "severity": "warn"
-        },
-        {
-          "event": 21,
-          "text": "PF i . j ia *s did $173,000 in \u2018y \u2018",
+          "text": "if? ae Ls te 2 \u2018 \u2019 septic company l",
           "problem": "line long (35 chars)",
           "severity": "warn"
         },
         {
-          "event": 22,
-          "text": "QF eS a revenue and the y 3 .",
-          "problem": "trailing punctuation",
+          "event": 4,
+          "text": "*\u201d winter when the | aa u . aay",
+          "problem": "line long (31 chars)",
           "severity": "warn"
         },
         {
-          "event": 22,
-          "text": "QF eS a revenue and the y 3 .",
+          "event": 7,
+          "text": "Y slow down well l fo ht . LW",
           "problem": "line long (29 chars)",
           "severity": "warn"
         },
         {
-          "event": 26,
-          "text": "\u201cna Google Ads support \\ wo ; \\ .",
+          "event": 12,
+          "text": "\u00a5 ng hy . \\ ~ fp \u2018Google Ads that's\u00ae",
+          "problem": "line long (36 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 13,
+          "text": "one of our clients :",
           "problem": "trailing punctuation",
           "severity": "warn"
         },
         {
-          "event": 26,
-          "text": "\u201cna Google Ads support \\ wo ; \\ .",
-          "problem": "line long (33 chars)",
+          "event": 15,
+          "text": "af la . od . they're a 13-month-old",
+          "problem": "line long (35 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 18,
+          "text": "$15,000 in revenue s i . | Nc",
+          "problem": "line long (29 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 25,
+          "text": "| Google Ads support . \u20184 fi ; \\",
+          "problem": "line long (32 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 28,
+          "text": "Ane interesting to you fi va \\",
+          "problem": "line long (30 chars)",
           "severity": "warn"
         }
       ]
