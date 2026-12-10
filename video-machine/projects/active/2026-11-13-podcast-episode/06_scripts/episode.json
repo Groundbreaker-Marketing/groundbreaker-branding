@@ -12,11 +12,25 @@
   "135607": {
    "source": "01_footage/zoom-135607-synced.mov",
    "words": "02_audio/words/135607-synced.json"
+  },
+  "ad": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
   [
    0,
+   3272,
+   "135607"
+  ],
+  [
+   1111,
+   1289,
+   "ad"
+  ],
+  [
+   3273,
    10610,
    "135607"
   ]
@@ -407,6 +421,14 @@
    "10430": "I",
    "10432": "I",
    "4100": "Gascon,"
+  },
+  "ad": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
   }
  },
  "fillers": false,
@@ -416,12 +438,14 @@
    {
     "name": "Ashley Christian",
     "org": "Groundbreaker Marketing",
-    "at": 12.0
+    "at": 12.0,
+    "take": "135607"
    },
    {
     "name": "Jason Harris",
     "org": "All About Septic Services Inc.",
-    "at": 40.0
+    "at": 40.0,
+    "take": "135607"
    }
   ]
  },
@@ -452,7 +476,7 @@
    "The tank checklist on every invoice"
   ],
   [
-   3265,
+   3273,
    "135607",
    "Running 7 counties from 2 offices"
   ],
@@ -767,5 +791,5 @@
    "scheduled": "2026-12-23T08:00:00"
   }
  },
- "_how": "Recipe for podcast.episode. Guest episode, Jason Harris of All About Septic Services Inc. (allaboutsepticservices.com, Fort Pierce and Sebring, Florida), recorded on Zoom 2026-11-13 (meeting 6620561605, one part, 135607, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, first word to last, no drops, fillers off. Caption fixes: word 4100 Grayson to Gascon (Ryan Gascon, confirmed by Ryan); words 4271 and 4272 (Zoom heard TNJD Watering, unconfirmed) are hidden from captions, the audio still says it. Lowercase Whisper words (I, Florida, Jobber, ChatGPT, county names) fixed in fixes."
+ "_how": "Recipe for podcast.episode. Guest episode, Jason Harris of All About Septic Services Inc. (allaboutsepticservices.com, Fort Pierce and Sebring, Florida), recorded on Zoom 2026-11-13 (meeting 6620561605, one part, 135607, 1280x720 at 25 fps; no AI upscale at 720p). One continuous keep, first word to last, no drops, fillers off. Caption fixes: word 4100 Grayson to Gascon (Ryan Gascon, confirmed by Ryan); words 4271 and 4272 (Zoom heard TNJD Watering, unconfirmed) are hidden from captions, the audio still says it. Lowercase Whisper words (I, Florida, Jobber, ChatGPT, county names) fixed in fixes. Sponsor read (job #320 asset, Uncle Harry take 151647, words 1111-1289) inserted 2026-12-09 at Ashley's yes: between word 3272 ('you know', end of the paper-invoices answer) and 3273 ('are you guys running the seven counties...'), a real 0.5 s pause; insert only, nothing else cut."
 }

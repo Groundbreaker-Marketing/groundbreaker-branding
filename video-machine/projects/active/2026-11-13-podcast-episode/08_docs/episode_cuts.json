@@ -1,17 +1,47 @@
 {
- "output_seconds": 3209.88,
- "segments": 1,
+ "output_seconds": 3265.68,
+ "segments": 3,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
   "post": 0.45
  },
  "loudness_in": {
-  "input_i": "-19.09",
+  "input_i": "-19.13",
   "input_tp": "1.64",
-  "input_lra": "2.90"
+  "input_lra": "3.00"
  },
- "joins_not_in_silence": [],
+ "joins_not_in_silence": [
+  {
+   "at": 974.68,
+   "out_db": -27.6,
+   "in_db": -56.8,
+   "after": "doing you know",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1030.48,
+   "out_db": -58.2,
+   "in_db": -27.6,
+   "after": "talk to you",
+   "before": "are you guys"
+  }
+ ],
  "cut_words": [],
- "joins": []
+ "joins": [
+  {
+   "at": 974.68,
+   "out_db": -27.6,
+   "in_db": -56.8,
+   "after": "doing you know",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1030.48,
+   "out_db": -58.2,
+   "in_db": -27.6,
+   "after": "talk to you",
+   "before": "are you guys"
+  }
+ ]
 }
