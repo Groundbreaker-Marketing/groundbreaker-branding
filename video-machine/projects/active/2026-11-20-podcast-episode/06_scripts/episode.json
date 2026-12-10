@@ -12,11 +12,25 @@
   "160319": {
    "source": "01_footage/zoom-160319-clean.mov",
    "words": "02_audio/words/160319.json"
+  },
+  "ad": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
   [
    54,
+   2099,
+   "160319"
+  ],
+  [
+   1111,
+   1289,
+   "ad"
+  ],
+  [
+   2100,
    4031,
    "160319"
   ],
@@ -68,6 +82,14 @@
    "5836": "Consultants?",
    "5842": "cowastewater.com.",
    "5843": ""
+  },
+  "ad": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
   }
  },
  "fillers": false,
@@ -77,12 +99,14 @@
    {
     "name": "Ashley Christian",
     "org": "Groundbreaker Marketing",
-    "at": 28.0
+    "at": 28.0,
+    "take": "160319"
    },
    {
     "name": "Kate Carney",
     "org": "CHURCH Onsite Wastewater Consultants",
-    "at": 90.0
+    "at": 90.0,
+    "take": "160319"
    }
   ]
  },
@@ -108,7 +132,7 @@
    "The mountain job that needed a crane to set the tanks"
   ],
   [
-   2097,
+   2100,
    "160319",
    "What a great working relationship with an installer looks like"
   ],
@@ -203,5 +227,5 @@
   "headline_w": 470,
   "note": "Ashley at 2005.9 s (smiling, eyes on camera). Kate at 2196.5 s (smiling, still, sharpest hair of 3,286 scanned frames). Headline is the episode title, split in 4 lines (Ashley 2026-11-21); the title itself is unchanged."
  },
- "_how": "Recipe for podcast.episode. Guest episode, Kate Carney, PE, of CHURCH Onsite Wastewater Consultants (cowastewater.com, Golden, Colorado; incoming vice president of NOWRA), recorded on Zoom 2026-11-20 (meeting 6620561605, one part, 160319, 1280x720 at 25 fps; no AI upscale at 720p). Booking email domain is cowc.info; Kate said the website is cowastewater.com and that page names the company 'CHURCH Onsite Wastewater Consultants, LLC' (it does not name Kate). One continuous keep from Ashley's retake ('Hey everyone, welcome', word 54) to the last word; the false start (words 0 to 53) is the only cut. Lip sync measured 2026-11-20: Ashley 27 ms early, Kate 11 ms late, nothing to fix. Source = the recording video with audio remixed from the per-person tracks: Ashley track with late-reverb suppression (her room echo, max 6 dB, 60 ms onset, RT60 0.5 s), Kate's track untouched. Kate's dog break is cut as the only internal join (Ashley, 2026-11-21: take out all of it): words 4032 to 4061 (Kate asking to let her dog out, dead air, 'Okay. You good? Yes. Awesome.'), source about 1483.1 to 1516.4 s; both people's own tracks are silent at both edges. Left of the join: Ashley, 'Probably thousands of ways for it to go wrong.' Right: Ashley, 'So on your website, it says...'."
+ "_how": "Recipe for podcast.episode. Guest episode, Kate Carney, PE, of CHURCH Onsite Wastewater Consultants (cowastewater.com, Golden, Colorado; incoming vice president of NOWRA), recorded on Zoom 2026-11-20 (meeting 6620561605, one part, 160319, 1280x720 at 25 fps; no AI upscale at 720p). Booking email domain is cowc.info; Kate said the website is cowastewater.com and that page names the company 'CHURCH Onsite Wastewater Consultants, LLC' (it does not name Kate). One continuous keep from Ashley's retake ('Hey everyone, welcome', word 54) to the last word; the false start (words 0 to 53) is the only cut. Lip sync measured 2026-11-20: Ashley 27 ms early, Kate 11 ms late, nothing to fix. Source = the recording video with audio remixed from the per-person tracks: Ashley track with late-reverb suppression (her room echo, max 6 dB, 60 ms onset, RT60 0.5 s), Kate's track untouched. Kate's dog break is cut as the only internal join (Ashley, 2026-11-21: take out all of it): words 4032 to 4061 (Kate asking to let her dog out, dead air, 'Okay. You good? Yes. Awesome.'), source about 1483.1 to 1516.4 s; both people's own tracks are silent at both edges. Left of the join: Ashley, 'Probably thousands of ways for it to go wrong.' Right: Ashley, 'So on your website, it says...'. Sponsor read added 2026-12-09 (Ashley; job #320 asset groundbreaker-sponsor-uncle-harry, take 151647 words 1111-1289, 55 s): an insert between words 2099 ('Yeah.') and 2100 ('When you talked about having a great relationship...'), a real pause between an answer and the next question, about a third of the way in. Nothing else changed."
 }
