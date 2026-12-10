@@ -21,17 +21,20 @@
   "220042": {
    "source": "01_footage/zoom-220042-clean.mov",
    "words": "02_audio/words/220042-synced.json"
+  },
+  "sponsor": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
   }
  },
  "keep": [
-  [
-   0,
-   5879,
-   "220042"
-  ]
+  [0, 2072, "220042"],
+  [1111, 1289, "sponsor"],
+  [2073, 5879, "220042"]
  ],
  "drop": {},
  "fixes": {
+  "sponsor": {"1192": "Uncle", "1193": "Harry", "1214": "hard-earned", "1215": "", "1278": "groundbreakermarketing.com", "1279": ""},
   "220042": {
    "3022": "Mitti,",
    "3039": "Mitti,",
@@ -46,12 +49,14 @@
    {
     "name": "Ashley Christian",
     "org": "Groundbreaker Marketing",
-    "at": 5.0
+    "at": 5.0,
+    "take": "220042"
    },
    {
     "name": "Chris Sudano",
     "org": "Sudano Septic and Sanitation",
-    "at": 38.0
+    "at": 38.0,
+    "take": "220042"
    }
   ]
  },

@@ -1,17 +1,32 @@
 {
- "output_seconds": 2014.36,
- "segments": 1,
+ "output_seconds": 2070.36,
+ "segments": 3,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
   "post": 0.45
  },
  "loudness_in": {
-  "input_i": "-20.67",
+  "input_i": "-20.71",
   "input_tp": "4.19",
   "input_lra": "6.00"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
- "joins": []
+ "joins": [
+  {
+   "at": 720.44,
+   "out_db": -58.7,
+   "in_db": -56.8,
+   "after": "yeah yeah yeah",
+   "before": "This podcast is"
+  },
+  {
+   "at": 776.25,
+   "out_db": -58.2,
+   "in_db": -56.3,
+   "after": "talk to you",
+   "before": "well one of"
+  }
+ ]
 }
