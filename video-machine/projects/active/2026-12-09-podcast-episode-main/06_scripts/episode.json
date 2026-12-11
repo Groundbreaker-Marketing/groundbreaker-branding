@@ -451,7 +451,8 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
+  "publish_at": "2026-12-11T08:00:00",
   "youtube": {
    "title": "Septage Disposal Crisis: $200,000 a Year in Dump Fees",
    "description": "This is the first guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with owner-operators who have solved their disposal problem or are in the middle of solving it.\n\nMandi Mastin runs Mastin Septic Tank, Inc. in Whitehouse, Ohio, a third-generation septic company her grandparents started. She already pays about $200,000 a year in dump fees, and she is building her own disposal facility on the land beside her office. Jon built his own clean water farm in northwest Arkansas about six years ago.\n\nIf dump sites keep closing on your trucks or raising their fees, you will hear how Mandi decided to build her own, why her business is capped by where she can dump, how Jon was pushed out of one wastewater plant after another, and what both of them would do first if you want to build your own.\n\nWhat we cover:\n- Meet Mandi Mastin and Jon Jouvenaux\n- When your business is capped by where you can dump\n- How Jon got pushed out of one wastewater plant after another\n- Designing a clean water farm with your regulators\n- How to pay for it: funding and grants\n- What dumping really costs: $200,000 a year and 6 cents a gallon\n- Why owning your disposal builds a moat around your business\n- Where to start: ask the health department, then take a tour\n- Mandi's advice: look 5 to 10 years ahead\n\nLinks from our guests:\n- Mastin Septic Tank, Inc.: https://mastinseptic.com\n- VibraWaste: https://vibrawaste.com\n- BBB Septic and Portable Toilets: https://bbbseptic.com\n",
@@ -479,7 +480,12 @@
     "BBB Septic and Portable Toilets"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "youtube_upload": {
+   "video_id": "14p5nIIk-rU",
+   "url": "https://youtu.be/14p5nIIk-rU",
+   "scheduled": "2026-12-11T08:00:00"
+  }
  },
  "thumbnail": {
   "layout": "trio",
