@@ -1,0 +1,14 @@
+{
+ "name": "music-sting-riding-high-4s",
+ "kind": "music-sting",
+ "seconds": 4,
+ "use": "Every episode with the Groundbreaker sponsor read: right before it and right after it. podcast.episode puts it there by default (podcast/stings.py).",
+ "source": "sting.wav",
+ "music": "'Riding High on the Wind' by Will Harrison, Epidemic Sound, option A (Ashley, 2026-12-10: 'A is great')",
+ "recording_id": "d51c7d7f-3123-4fb4-b66f-5b639d8e20e9",
+ "epidemic_edit": {"approved_by_ashley": "234e9edb-2549-4093-832a-1ba5e5bb68eb", "this_file": "23bac5f3-f2d8-40b1-a2ec-601ec4325290"},
+ "license": "Epidemic Sound recording d51c7d7f-3123-4fb4-b66f-5b639d8e20e9, downloaded 2026-12-10 under Groundbreaker's Business plan (EPIDEMIC_SOUND_API_KEY); Epidemic edit 23bac5f3-f2d8-40b1-a2ec-601ec4325290 cut to 4 s (python -m meta_ad.epidemic edit d51c7d7f-3123-4fb4-b66f-5b639d8e20e9 4 sting.wav). Business plan covers client work and paid ads; re-download under any seat with the recording id.",
+ "made": "meta_ad.epidemic edit <recording> 4: Epidemic cuts the song to exactly 4 s so it ends on the song's own ending. Ashley approved edit 234e9edb; the edit endpoint cannot fetch an old edit by id alone, so this file is a fresh edit of the same recording at the same length (new id above).",
+ "how_used": "Music starts 0.15 s after the last word before it, normalized to -18 LUFS (about 2 dB under the -16.3 LUFS speech), 20 ms fade in, 0.6 s fade out at its end; the next voice starts under its last 0.4 s; the gap is an insert (about 3.75 s longer, nothing cut). Picture: a bumper with the podcast logo and the lime accent bar, no captions.",
+ "why": "Ashley heard options on 2026-12-10 and picked A for the transition before and after the commercial in every episode and after the series intro."
+}
