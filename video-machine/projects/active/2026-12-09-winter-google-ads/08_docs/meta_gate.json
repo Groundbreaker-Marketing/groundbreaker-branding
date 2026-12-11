@@ -148,5 +148,119 @@
     "status": "PASS",
     "fails": [],
     "warns": []
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/bleed-out-recognition-full-9x16.mp4",
+    "format": "9x16",
+    "duration": 68.94,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 68.9s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/4x5/bleed-out-recognition-full-4x5.mp4",
+    "format": "4x5",
+    "duration": 68.94,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 68.9s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/1x1/bleed-out-recognition-full-1x1.mp4",
+    "format": "1x1",
+    "duration": 68.94,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 68.9s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/lay-off-crew-recognition-full-9x16.mp4",
+    "format": "9x16",
+    "duration": 55.84,
+    "status": "PASS",
+    "fails": [],
+    "warns": []
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/4x5/lay-off-crew-recognition-full-4x5.mp4",
+    "format": "4x5",
+    "duration": 55.84,
+    "status": "PASS",
+    "fails": [],
+    "warns": []
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/1x1/lay-off-crew-recognition-full-1x1.mp4",
+    "format": "1x1",
+    "duration": 55.84,
+    "status": "PASS",
+    "fails": [],
+    "warns": []
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/best-ones-back-recognition-full-9x16.mp4",
+    "format": "9x16",
+    "duration": 72.56,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.6s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/4x5/best-ones-back-recognition-full-4x5.mp4",
+    "format": "4x5",
+    "duration": 72.56,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.6s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/1x1/best-ones-back-recognition-full-1x1.mp4",
+    "format": "1x1",
+    "duration": 72.56,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.6s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/9x16/take-control-recognition-full-9x16.mp4",
+    "format": "9x16",
+    "duration": 72.78,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.8s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/4x5/take-control-recognition-full-4x5.mp4",
+    "format": "4x5",
+    "duration": 72.78,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.8s outside the 10 to 60s sweet spot"
+    ]
+  },
+  {
+    "file": "/Users/ashley_1/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-09-winter-google-ads/05_exports/1x1/take-control-recognition-full-1x1.mp4",
+    "format": "1x1",
+    "duration": 72.78,
+    "status": "WARN",
+    "fails": [],
+    "warns": [
+      "duration 72.8s outside the 10 to 60s sweet spot"
+    ]
   }
 ]

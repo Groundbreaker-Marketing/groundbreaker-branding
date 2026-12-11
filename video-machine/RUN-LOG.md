@@ -176,6 +176,11 @@ phone call").
   brand.json caption_fixes now carry $15,000 and $168,000, and all six ads were rebuilt. The
   audio still says "eight thousand" and "173 thousand": captions and sound disagree until those
   lines are re-recorded or cut.
+- 2026-12-10: Ashley: "There should be 4 videos, not 6." The six hook x body remixes were
+  replaced by one ad per take, each take whole from first word to last (IMG_0521 bleed-out,
+  IMG_0524 lay-off-crew, IMG_0532 best-ones-back, IMG_0530 take-control), 56 to 73 seconds.
+  Lesson: when the producer hands over finished takes, ask before remixing them; the default for
+  a founder's complete takes is one ad per take.
 
 ### YYYY-MM-DD <project>
 - Worked:

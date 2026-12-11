@@ -1,0 +1,88 @@
+{
+  "clip": "take-control-recognition-full-9x16.mp4",
+  "duration_s": 72.8,
+  "speech_level_db": -21.8,
+  "verdict": "PASS",
+  "checks": {
+    "word_clipping": {
+      "pass": true,
+      "issues": [],
+      "head_edge_db_below_speech": 37.2,
+      "tail_edge_db_below_speech": 39.2,
+      "total_words": 0,
+      "note": "no transcription available \u2014 edge measurements only"
+    },
+    "pops_clicks": {
+      "pass": true,
+      "issues": []
+    },
+    "clipping_distortion": {
+      "pass": true,
+      "railed_fraction_pct": 0.0,
+      "railed_samples_total": 157,
+      "peak_abs": 1.152,
+      "issues": []
+    },
+    "level_consistency": {
+      "pass": true,
+      "avg_voice_db": -23.7,
+      "range_db": 3.6,
+      "issues": []
+    },
+    "buzz_hum": {
+      "pass": true,
+      "music_declared": false,
+      "top_candidates": [
+        {
+          "freq_hz": 452.6,
+          "grid_hz": 450,
+          "off_grid": true,
+          "prominence_db": 3.9
+        },
+        {
+          "freq_hz": 297.4,
+          "grid_hz": 300,
+          "off_grid": true,
+          "prominence_db": 3.1
+        },
+        {
+          "freq_hz": 297.4,
+          "grid_hz": 300,
+          "off_grid": true,
+          "prominence_db": 3.1
+        }
+      ],
+      "issues": []
+    },
+    "clean_open_close": {
+      "pass": true,
+      "open_onset_ms": 140,
+      "close_tail_ms": 655,
+      "issues": [
+        {
+          "location": "open",
+          "dead_air_ms": 140,
+          "severity": "warn",
+          "problem": "140ms before first voice"
+        },
+        {
+          "location": "close",
+          "tail_ms": 655,
+          "severity": "warn",
+          "problem": "655ms trailing after last voice"
+        }
+      ]
+    },
+    "music_balance": {
+      "pass": true,
+      "issues": [],
+      "note": "no music bed declared"
+    }
+  },
+  "metadata": {
+    "music_declared": false,
+    "segments": 0,
+    "resolved_from": "none"
+  },
+  "summary": "All audio checks passed"
+}

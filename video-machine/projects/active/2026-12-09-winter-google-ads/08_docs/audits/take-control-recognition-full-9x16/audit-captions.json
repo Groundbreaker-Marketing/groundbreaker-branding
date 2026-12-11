@@ -1,0 +1,120 @@
+{
+  "clip": "take-control-recognition-full-9x16.mp4",
+  "duration_s": 72.8,
+  "transcript_words": 0,
+  "caption_chunks": 101,
+  "video_wh": [
+    1080,
+    1920
+  ],
+  "verdict": "PASS",
+  "checks": {
+    "presence": {
+      "pass": true,
+      "caption_chunks": 101,
+      "issues": []
+    },
+    "accuracy": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "timing": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "gaps": {
+      "pass": true,
+      "issues": [],
+      "note": "no transcript \u2014 skipped"
+    },
+    "speaker_color": {
+      "pass": true,
+      "colors": [],
+      "issues": [],
+      "note": "no colour(s) in use; speaker count unknown \u2014 distinctness not enforced"
+    },
+    "positioning": {
+      "pass": true,
+      "issues": [],
+      "note": "no positioning data"
+    },
+    "formatting": {
+      "pass": true,
+      "issues": [
+        {
+          "event": 1,
+          "text": "Pane y i ft AP 4 y NA septic company ~ s",
+          "problem": "line long (41 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 4,
+          "text": "\u201ca 7 \u2018 vo , type to just vA 4 \u2018\\",
+          "problem": "line long (32 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 5,
+          "text": "type to just \\ \u2018 \u2122 oy | ; oN Ql ) oo",
+          "problem": "line long (36 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 7,
+          "text": "y! gf. | roll over and | wx vt ~ y a",
+          "problem": "line long (36 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 8,
+          "text": "we \\ \\ take it so Sy vat \u2122 * . )",
+          "problem": "line long (32 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 11,
+          "text": "aa letting that:",
+          "problem": "trailing punctuation",
+          "severity": "warn"
+        },
+        {
+          "event": 13,
+          "text": "in aye \u201c L 4 . eo \u2018J * business this win",
+          "problem": "line long (44 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 14,
+          "text": "/ business this winter? = . \\S We | SOX ",
+          "problem": "line long (44 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 15,
+          "text": "4 > \\ just because: \u2018 SS , My | Nea ~ aN",
+          "problem": "line long (40 chars)",
+          "severity": "warn"
+        },
+        {
+          "event": 17,
+          "text": "things get cold \u201c yO! NOY . \" %",
+          "problem": "line long (31 chars)",
+          "severity": "warn"
+        }
+      ]
+    },
+    "_mode": {
+      "pass": true,
+      "note": "captions audited via OCR of burnt-in pixels (no .ass); similarity=1.0"
+    }
+  },
+  "metadata": {
+    "ass": null,
+    "speakers": null,
+    "expected_colors": null,
+    "resolved_from": "none"
+  },
+  "summary": "All caption checks passed"
+}

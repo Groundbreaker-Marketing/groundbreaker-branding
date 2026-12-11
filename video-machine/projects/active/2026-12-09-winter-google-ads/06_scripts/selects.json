@@ -1,5 +1,5 @@
 {
-  "_note": "Ashley's four iPhone takes, 2026-12-09 (Groundbreaker's own ads, septic owners, Cobra Septic proof). Every piece is a continuous stretch of one take. Cobra numbers: Meghan on the 2026-12-02 call, 'just under 175... 173... 500' this November and 'like 2,000 or like 8,000, I think' last November; her text of 2026-12-10 corrected them to $15,000 (November 2025) and $168,000 (November 2026). Ashley still says 'eight thousand' and '173 thousand' in these takes; brand.json caption_fixes put the corrected numbers in the captions.",
+  "_note": "Ashley's four iPhone takes, 2026-12-09 (Groundbreaker's own ads, septic owners, Cobra Septic proof). One ad per take (Ashley 2026-12-10: 'There should be 4 videos, not 6'): each ad is its whole take, first word to last, no hook/body swaps. Cobra numbers: Meghan on the 2026-12-02 call, 'just under 175... 173... 500' this November and 'like 2,000 or like 8,000, I think' last November; her text of 2026-12-10 corrected them to $15,000 (November 2025) and $168,000 (November 2026). Ashley still says 'eight thousand' and '173 thousand' in these takes; brand.json caption_fixes put the corrected numbers in the captions.",
   "source": "01_footage/IMG_0524-sdr.mp4",
   "transcript": "02_audio/IMG_0524.words.json",
   "extra_transcripts": {
@@ -12,27 +12,12 @@
       "belief": "fear: bleeding cash all winter when the weather turns and the jobs slow down",
       "landing_url": "https://groundbreakermarketing.com/winter/",
       "role": "recognition",
+      "take": "IMG_0521",
       "hooks": [
         {
-          "id": "h1",
+          "id": "full",
           "source": "01_footage/IMG_0521-sdr.mp4",
-          "text": "Septic Company owners, are you trying not to bleed out this winter when the weather turns cold and the jobs slow down? Well, did you know there's actually an easy button for that? It's Google Ads."
-        }
-      ],
-      "bodies": [
-        {
-          "id": "b1",
-          "text": "one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads we're a marketing agency that only works with septic and excavation contractors so we know the exact keywords settings negative keywords tracking everything that you need for your business to be successful keep those jobs flowing even through the winter time"
-        },
-        {
-          "id": "b2",
-          "text": "one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads"
-        }
-      ],
-      "ctas": [
-        {
-          "id": "c1",
-          "text": "so if any of this sounds interesting to you book a time and we'd love to chat with you"
+          "text": "Septic Company owners, are you trying not to bleed out this winter when the weather turns cold and the jobs slow down? Well, did you know there's actually an easy button for that? It's Google Ads. One of our clients, Cobra Septic, worked with us and this is their 13th month in business, so they're a brand new business. Their first November, which was 2025, they did $8,000 in revenue, which is awesome for their second month. This past November, 2026, they did $173,000 in revenue, which is insane for a 13-month-old company. And one of the main drivers of their success was their Google Ads that we ran for them. But we're not like other marketing agencies because we only work with septic and excavation companies, so we have a ton of data on what actually works. And when you work with us, it's not like just putting your cash in a dumpster and lighting it on fire and just hoping that you're going to get a return, because we actually track everything that we do, so we can give you an exact number of how much money you're making from your ads so that you don't have to just guess and hope. If you're interested and curious and learning more, grab a time with us on our calendar. We'd love to talk to you about your options, and we have options for people at all budget levels."
         }
       ]
     },
@@ -40,29 +25,14 @@
       "belief": "fear: laying off the install crew for the winter",
       "landing_url": "https://groundbreakermarketing.com/winter/",
       "role": "recognition",
+      "take": "IMG_0524",
       "hooks": [
         {
-          "id": "h2",
-          "text": "septic company owners if you don't want to have to lay off your install crew this winter when the jobs slow down there's actually a way around that it's an easy button called google ads",
+          "id": "full",
+          "source": "01_footage/IMG_0524-sdr.mp4",
+          "text": "septic company owners if you don't want to have to lay off your install crew this winter when the jobs slow down there's actually a way around that it's an easy button called google ads one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads we're a marketing agency that only works with septic and excavation contractors so we know the exact keywords settings negative keywords tracking everything that you need for your business to be successful keep those jobs flowing even through the winter time and unlike other marketing agencies where you just sort of are gambling away your money and hoping that it's going to work we actually track everything that we do so that you can see exactly how much money your marketing dollars are working at any time in a real-time dashboard so if any of this sounds interesting to you book a time and we'd love to chat with you",
           "in": 0.88,
-          "out": 9.99
-        }
-      ],
-      "bodies": [
-        {
-          "id": "b1",
-          "text": "one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads we're a marketing agency that only works with septic and excavation contractors so we know the exact keywords settings negative keywords tracking everything that you need for your business to be successful keep those jobs flowing even through the winter time"
-        },
-        {
-          "id": "b3",
-          "source": "01_footage/IMG_0530-sdr.mp4",
-          "text": "And one of our clients, Cobra Septic, is a new company. They're only 13 months old. And their second month in business, last November, 2025, they did $8,000 in revenue. This November, 2026, they did $173,000 in revenue. And the bulk of that was from their Google Ad account. I'm Ashley, CEO of Groundbreaker Marketing. We work only with septic and excavation clients. And so we know exactly the keywords, the settings, the tracking, the negative keywords, exactly what to do so that your Google Ad accounts are super effective."
-        }
-      ],
-      "ctas": [
-        {
-          "id": "c1",
-          "text": "so if any of this sounds interesting to you book a time and we'd love to chat with you"
+          "out": 56.64
         }
       ]
     },
@@ -70,23 +40,12 @@
       "belief": "fear: laying the crew off for a couple months and losing the best operators for good",
       "landing_url": "https://groundbreakermarketing.com/winter/",
       "role": "recognition",
+      "take": "IMG_0532",
       "hooks": [
         {
-          "id": "h3",
+          "id": "full",
           "source": "01_footage/IMG_0532-sdr.mp4",
-          "text": "septic company owners i know you're not the type to just roll over and take it so why are you letting that happen in your business in the winter time when things slow down did you know there's actually something you can do about that in a way that you can get calls even in the winter so you don't have to lay off your installation crew for a couple months and hope if the best ones come back it's called google ads and it's super effective"
-        }
-      ],
-      "bodies": [
-        {
-          "id": "b2",
-          "text": "one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads"
-        }
-      ],
-      "ctas": [
-        {
-          "id": "c1",
-          "text": "so if any of this sounds interesting to you book a time and we'd love to chat with you"
+          "text": "septic company owners i know you're not the type to just roll over and take it so why are you letting that happen in your business in the winter time when things slow down did you know there's actually something you can do about that in a way that you can get calls even in the winter so you don't have to lay off your installation crew for a couple months and hope if the best ones come back it's called google ads and it's super effective one of our clients cobra septic they're a new company about 13 months old they did their first november last year in 2025 they did eight thousand dollars in revenue this past november 2026 they did 173 000 in revenue and the bulk of that was from their google ad accounts that we expertly run for them because we only work with septic and excavation companies we know the exact settings the tracking the keywords to use so that we get our clients the best results and unlike other marketing agencies we track and measure everything that we do you have access to that data at all times so you will know exactly how much money you're spending on marketing and exactly how much you're making in your business from that so there'll be no guessing there'll be none of this gambling with marketing money happening if this is interesting to you book a call with us we'd love to talk to you about your options"
         }
       ]
     },
@@ -94,23 +53,12 @@
       "belief": "identity: owners who refuse to just take the slow season",
       "landing_url": "https://groundbreakermarketing.com/winter/",
       "role": "recognition",
+      "take": "IMG_0530",
       "hooks": [
         {
-          "id": "h4",
+          "id": "full",
           "source": "01_footage/IMG_0530-sdr.mp4",
-          "text": "Septic company owners, I know you're not the type to just roll over and take it. So why are you letting that happen with your business this winter? Just because things get cold and the calls slow down doesn't mean you have to just let it happen. There's actually something you can do about it and a way you can take control of your business. And it's called Google Ads."
-        }
-      ],
-      "bodies": [
-        {
-          "id": "b2",
-          "text": "one of our clients cobra septic they're a 13 month old company and last november they did eight thousand dollars in revenue this november they did 173 thousand dollars in revenue and the vast majority of that was due to their google ads"
-        }
-      ],
-      "ctas": [
-        {
-          "id": "c1",
-          "text": "so if any of this sounds interesting to you book a time and we'd love to chat with you"
+          "text": "Septic company owners, I know you're not the type to just roll over and take it. So why are you letting that happen with your business this winter? Just because things get cold and the calls slow down doesn't mean you have to just let it happen. There's actually something you can do about it and a way you can take control of your business. And it's called Google Ads. They work really well for septic and excavation companies. And one of our clients, Cobra Septic, is a new company. They're only 13 months old. And their second month in business, last November, 2025, they did $8,000 in revenue. This November, 2026, they did $173,000 in revenue. And the bulk of that was from their Google Ad account. I'm Ashley, CEO of Groundbreaker Marketing. We work only with septic and excavation clients. And so we know exactly the keywords, the settings, the tracking, the negative keywords, exactly what to do so that your Google Ad accounts are super effective. And unlike other marketing agencies, you won't have to gamble with us and just hope and wish and pray that it actually works. What you'll see is real data and real numbers of exactly how much money you're spending and how much money you're making in your business based on that ad spend. So if this is remotely interesting to you, book a call with us. We'd love to talk with you."
         }
       ]
     }
