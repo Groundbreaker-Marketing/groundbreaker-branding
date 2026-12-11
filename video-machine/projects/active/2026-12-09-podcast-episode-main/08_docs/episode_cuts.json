@@ -1,6 +1,6 @@
 {
- "output_seconds": 3236.36,
- "segments": 4,
+ "output_seconds": 3247.72,
+ "segments": 7,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -15,21 +15,21 @@
  "cut_words": [],
  "joins": [
   {
-   "at": 51.2,
+   "at": 56.32,
    "out_db": -55.2,
    "in_db": -45.5,
    "after": "have you here.",
    "before": "Today we have"
   },
   {
-   "at": 1071.4,
+   "at": 1079.68,
    "out_db": -51.0,
    "in_db": -56.8,
    "after": "of playing out.",
    "before": "This podcast is"
   },
   {
-   "at": 1127.2,
+   "at": 1138.56,
    "out_db": -58.2,
    "in_db": -54.7,
    "after": "talk to you",

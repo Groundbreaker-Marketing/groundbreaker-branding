@@ -1,0 +1,14 @@
+{
+ "name": "music-sting-riding-high-6s",
+ "kind": "music-sting",
+ "seconds": 6,
+ "use": "Septage Disposal Crisis series only: the transition between the end of the series intro ('...we're happy to have you here.') and the start of the interview. podcast.episode puts it there by default (podcast/stings.py).",
+ "source": "sting.wav",
+ "music": "'Riding High on the Wind' by Will Harrison, Epidemic Sound, option A (Ashley, 2026-12-10: 'A is great')",
+ "recording_id": "d51c7d7f-3123-4fb4-b66f-5b639d8e20e9",
+ "epidemic_edit": {"approved_by_ashley": "18eee3a8-affc-47e5-ab71-81668c809315", "this_file": "c58a12e0-3e8e-4694-9a26-b7db2f1939e7"},
+ "license": "Epidemic Sound recording d51c7d7f-3123-4fb4-b66f-5b639d8e20e9, downloaded 2026-12-10 under Groundbreaker's Business plan (EPIDEMIC_SOUND_API_KEY); Epidemic edit c58a12e0-3e8e-4694-9a26-b7db2f1939e7 cut to 6 s (python -m meta_ad.epidemic edit d51c7d7f-3123-4fb4-b66f-5b639d8e20e9 6 sting.wav). Business plan covers client work and paid ads; re-download under any seat with the recording id.",
+ "made": "meta_ad.epidemic edit <recording> 6: Epidemic cuts the song to exactly 6 s so it ends on the song's own ending. Ashley approved edit 18eee3a8; the edit endpoint cannot fetch an old edit by id alone, so this file is a fresh edit of the same recording at the same length (new id above).",
+ "how_used": "Music starts 0.15 s after the last word of the intro, normalized to -18 LUFS (speech is -16.3, so about 2 dB under it), 20 ms fade in, 0.6 s fade out at its end; the interview's first word starts under its last 0.4 s; the gap is an insert (about 5.75 s longer, nothing cut). Picture: a bumper with the show logo and the series title, no captions.",
+ "why": "Ashley heard options on 2026-12-10 and picked A for the transition before and after the commercial in every episode and after the series intro."
+}

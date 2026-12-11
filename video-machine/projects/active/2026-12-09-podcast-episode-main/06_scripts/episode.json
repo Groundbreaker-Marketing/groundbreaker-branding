@@ -501,7 +501,7 @@
    ]
   ],
   "guest": {
-   "at": 1910.5,
+   "at": 2410.0,
    "brighten": 1.15,
    "gamma": 1.2,
    "contrast": 1.05,
@@ -509,7 +509,7 @@
    "restore": 1.0
   },
   "guest2": {
-   "at": 1913.5,
+   "at": 1914.0,
    "brighten": 1.15,
    "gamma": 1.2,
    "contrast": 1.05,
@@ -556,10 +556,10 @@
     ],
     "out": "08_docs/thumbnail-options/option-2.jpg"
    },
-   "opt1": {
+   "opt3": {
     "at": 10.0,
     "guest": {
-     "at": 2410.0,
+     "at": 1910.5,
      "brighten": 1.15,
      "gamma": 1.2,
      "contrast": 1.05,
@@ -567,7 +567,7 @@
      "restore": 1.0
     },
     "guest2": {
-     "at": 1914.0,
+     "at": 1913.5,
      "brighten": 1.15,
      "gamma": 1.2,
      "contrast": 1.05,
@@ -588,11 +588,11 @@
       "box"
      ]
     ],
-    "out": "08_docs/thumbnail-options/option-1.jpg"
+    "out": "08_docs/thumbnail-options/option-3.jpg"
    }
   },
   "headline_pos": "bottom",
-  "options_note": "2026-12-10 (Ashley: more pleasant faces for Mandi and Jon, title lower so it doesn't cover Mandi). Ashley's frame unchanged (10.0 s). Main = option 3: Mandi 1910.5 s (laughing), Jon 1913.5 s (smiling). Option 1: Mandi 2410.0 s, Jon 1914.0 s. Option 2: Mandi 47.0 s, Jon 1908.5 s. Seconds into the Zoom recording (zoom-160230.mp4)."
+  "options_note": "2026-12-10: Ashley picked option 1 ('Let's use this thumbnail'): Mandi 2410.0 s, Jon 1914.0 s, Ashley's frame 10.0 s (unchanged), headline at the bottom. This is the main thumbnail (07_notes/episode/thumbnail.jpg = option-1.jpg). Other options kept: option 2 (Mandi 47.0 s, Jon 1908.5 s), option 3 (Mandi 1910.5 s, Jon 1913.5 s). Seconds into the Zoom recording (zoom-160230.mp4)."
  },
  "series": {
   "name": "Septage Disposal Crisis",
