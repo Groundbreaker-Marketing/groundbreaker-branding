@@ -361,7 +361,8 @@
    "contrast": 1.05,
    "sharpen": 120,
    "restore": 1.0,
-   "scale": 0.85
+   "scale": 0.85,
+   "halo_clamp": true
   },
   "out": "07_notes/episode/thumbnail.jpg",
   "headline_w": 440,
@@ -400,7 +401,7 @@
      ]
     ],
     "host_natural": 1.0,
-    "out": "08_docs/thumbnail-options/option-3.jpg"
+    "out": "08_docs/thumbnail-options/round-1/option-3.jpg"
    },
    "opt1": {
     "at": 2482.4,
@@ -431,7 +432,23 @@
       "box"
      ]
     ],
-    "out": "08_docs/thumbnail-options/option-1.jpg"
+    "out": "08_docs/thumbnail-options/round-1/option-1.jpg"
+   },
+   "r2opt2": {
+    "at": 1547.875,
+    "out": "08_docs/thumbnail-options/option-2.jpg"
+   },
+   "r2opt3": {
+    "at": 23.125,
+    "out": "08_docs/thumbnail-options/option-3.jpg"
+   },
+   "r2opt4": {
+    "at": 411.5,
+    "out": "08_docs/thumbnail-options/option-4.jpg"
+   },
+   "r2opt5": {
+    "at": 1212.0,
+    "out": "08_docs/thumbnail-options/option-5.jpg"
    }
   }
  }
