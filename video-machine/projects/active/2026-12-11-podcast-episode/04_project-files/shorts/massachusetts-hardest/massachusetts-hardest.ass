@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:25.44,Title,,0,0,0,,{\an5\pos(540,250)}The hardest state to get\Na {\c&H0060ECCD}septic{\c&H00FFFFFF&} product into
+Dialogue: 1,0:00:00.00,0:00:00.56,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}what{\c&H00FFFFFF&} state do you
+Dialogue: 1,0:00:00.56,0:00:01.04,Cap,,0,0,0,,{\pos(540,1400)}what {\c&H0060ECCD}state{\c&H00FFFFFF&} do you
+Dialogue: 1,0:00:01.04,0:00:01.34,Cap,,0,0,0,,{\pos(540,1400)}what state {\c&H0060ECCD}do{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:01.34,0:00:01.46,Cap,,0,0,0,,{\pos(540,1400)}what state do {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.46,0:00:01.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}think{\c&H00FFFFFF&} in your
+Dialogue: 1,0:00:01.86,0:00:02.50,Cap,,0,0,0,,{\pos(540,1400)}think {\c&H0060ECCD}in{\c&H00FFFFFF&} your
+Dialogue: 1,0:00:02.50,0:00:02.74,Cap,,0,0,0,,{\pos(540,1400)}think in {\c&H0060ECCD}your{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.74,0:00:03.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}experience{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:03.16,0:00:03.44,Cap,,0,0,0,,{\pos(540,1400)}experience {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.44,0:00:03.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} most
+Dialogue: 1,0:00:03.60,0:00:03.90,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}most{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.90,0:00:04.48,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}challenging{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:04.48,0:00:04.80,Cap,,0,0,0,,{\pos(540,1400)}challenging {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.80,0:00:05.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}work{\c&H00FFFFFF&} within their
+Dialogue: 1,0:00:05.12,0:00:05.48,Cap,,0,0,0,,{\pos(540,1400)}work {\c&H0060ECCD}within{\c&H00FFFFFF&} their
+Dialogue: 1,0:00:05.48,0:00:05.74,Cap,,0,0,0,,{\pos(540,1400)}work within {\c&H0060ECCD}their{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.74,0:00:06.49,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}regulations{\c&H00FFFFFF&} Mass
+Dialogue: 1,0:00:06.49,0:00:07.13,Cap,,0,0,0,,{\pos(540,1400)}regulations {\c&H0060ECCD}Mass{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.13,0:00:07.77,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}Massachusetts{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.77,0:00:08.43,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} they get the
+Dialogue: 1,0:00:08.43,0:00:09.34,Cap,,0,0,0,,{\pos(540,1400)}yeah {\c&H0060ECCD}they{\c&H00FFFFFF&} get the
+Dialogue: 1,0:00:09.34,0:00:09.44,Cap,,0,0,0,,{\pos(540,1400)}yeah they {\c&H0060ECCD}get{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:09.44,0:00:09.54,Cap,,0,0,0,,{\pos(540,1400)}yeah they get {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.54,0:00:09.91,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}award{\c&H00FFFFFF&} but then
+Dialogue: 1,0:00:09.91,0:00:10.73,Cap,,0,0,0,,{\pos(540,1400)}award {\c&H0060ECCD}but{\c&H00FFFFFF&} then
+Dialogue: 1,0:00:10.73,0:00:10.87,Cap,,0,0,0,,{\pos(540,1400)}award but {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.87,0:00:10.99,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} go to like
+Dialogue: 1,0:00:10.99,0:00:11.15,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}go{\c&H00FFFFFF&} to like
+Dialogue: 1,0:00:11.15,0:00:11.27,Cap,,0,0,0,,{\pos(540,1400)}you go {\c&H0060ECCD}to{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:11.27,0:00:11.51,Cap,,0,0,0,,{\pos(540,1400)}you go to {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.51,0:00:12.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}California{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.51,0:00:13.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}California{\c&H00FFFFFF&} is by
+Dialogue: 1,0:00:13.35,0:00:13.45,Cap,,0,0,0,,{\pos(540,1400)}California {\c&H0060ECCD}is{\c&H00FFFFFF&} by
+Dialogue: 1,0:00:13.45,0:00:13.61,Cap,,0,0,0,,{\pos(540,1400)}California is {\c&H0060ECCD}by{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.61,0:00:13.99,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}county{\c&H00FFFFFF&} so every
+Dialogue: 1,0:00:13.99,0:00:14.79,Cap,,0,0,0,,{\pos(540,1400)}county {\c&H0060ECCD}so{\c&H00FFFFFF&} every
+Dialogue: 1,0:00:14.79,0:00:15.29,Cap,,0,0,0,,{\pos(540,1400)}county so {\c&H0060ECCD}every{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.29,0:00:15.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}county{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:15.93,0:00:16.31,Cap,,0,0,0,,{\pos(540,1400)}county {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.31,0:00:17.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}California{\c&H00FFFFFF&} has a
+Dialogue: 1,0:00:17.17,0:00:17.55,Cap,,0,0,0,,{\pos(540,1400)}California {\c&H0060ECCD}has{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:17.55,0:00:17.71,Cap,,0,0,0,,{\pos(540,1400)}California has {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.71,0:00:18.03,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}different{\c&H00FFFFFF&} set of
+Dialogue: 1,0:00:18.03,0:00:18.33,Cap,,0,0,0,,{\pos(540,1400)}different {\c&H0060ECCD}set{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:18.33,0:00:18.51,Cap,,0,0,0,,{\pos(540,1400)}different set {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.51,0:00:18.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}rules{\c&H00FFFFFF&} and you're
+Dialogue: 1,0:00:18.93,0:00:19.41,Cap,,0,0,0,,{\pos(540,1400)}rules {\c&H0060ECCD}and{\c&H00FFFFFF&} you're
+Dialogue: 1,0:00:19.41,0:00:20.19,Cap,,0,0,0,,{\pos(540,1400)}rules and {\c&H0060ECCD}you're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.19,0:00:20.41,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} like why are
+Dialogue: 1,0:00:20.41,0:00:20.71,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}like{\c&H00FFFFFF&} why are
+Dialogue: 1,0:00:20.71,0:00:21.63,Cap,,0,0,0,,{\pos(540,1400)}just like {\c&H0060ECCD}why{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:21.63,0:00:22.17,Cap,,0,0,0,,{\pos(540,1400)}just like why {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.17,0:00:22.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} just why are
+Dialogue: 1,0:00:22.35,0:00:22.63,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}just{\c&H00FFFFFF&} why are
+Dialogue: 1,0:00:22.63,0:00:23.07,Cap,,0,0,0,,{\pos(540,1400)}we just {\c&H0060ECCD}why{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:23.07,0:00:23.21,Cap,,0,0,0,,{\pos(540,1400)}we just why {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.21,0:00:23.29,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} micromanaging
+Dialogue: 1,0:00:23.29,0:00:24.11,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}micromanaging{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.11,0:00:24.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}down{\c&H00FFFFFF&} this far
+Dialogue: 1,0:00:24.53,0:00:24.89,Cap,,0,0,0,,{\pos(540,1400)}down {\c&H0060ECCD}this{\c&H00FFFFFF&} far
+Dialogue: 1,0:00:24.89,0:00:25.43,Cap,,0,0,0,,{\pos(540,1400)}down this {\c&H0060ECCD}far{\c&H00FFFFFF&}

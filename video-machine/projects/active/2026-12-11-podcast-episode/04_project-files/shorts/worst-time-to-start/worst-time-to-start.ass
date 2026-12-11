@@ -1,0 +1,88 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:30.45,Title,,0,0,0,,{\an5\pos(540,250)}{\c&H0060ECCD}Worst{\c&H00FFFFFF&} time to start\Nseptic inspections
+Dialogue: 1,0:00:00.04,0:00:00.26,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}COVID{\c&H00FFFFFF&} hit and
+Dialogue: 1,0:00:00.26,0:00:00.66,Cap,,0,0,0,,{\pos(540,1400)}COVID {\c&H0060ECCD}hit{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:00.66,0:00:00.94,Cap,,0,0,0,,{\pos(540,1400)}COVID hit {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.94,0:00:01.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}then{\c&H00FFFFFF&} the housing
+Dialogue: 1,0:00:01.68,0:00:02.06,Cap,,0,0,0,,{\pos(540,1400)}then {\c&H0060ECCD}the{\c&H00FFFFFF&} housing
+Dialogue: 1,0:00:02.06,0:00:02.44,Cap,,0,0,0,,{\pos(540,1400)}then the {\c&H0060ECCD}housing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.44,0:00:02.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}market{\c&H00FFFFFF&} went
+Dialogue: 1,0:00:02.82,0:00:03.14,Cap,,0,0,0,,{\pos(540,1400)}market {\c&H0060ECCD}went{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.14,0:00:03.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}absolutely{\c&H00FFFFFF&} crazy
+Dialogue: 1,0:00:03.90,0:00:04.48,Cap,,0,0,0,,{\pos(540,1400)}absolutely {\c&H0060ECCD}crazy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.50,0:00:04.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}The{\c&H00FFFFFF&} worst time to
+Dialogue: 1,0:00:04.58,0:00:04.88,Cap,,0,0,0,,{\pos(540,1400)}The {\c&H0060ECCD}worst{\c&H00FFFFFF&} time to
+Dialogue: 1,0:00:04.88,0:00:05.24,Cap,,0,0,0,,{\pos(540,1400)}The worst {\c&H0060ECCD}time{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:05.24,0:00:05.58,Cap,,0,0,0,,{\pos(540,1400)}The worst time {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.58,0:00:06.72,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}actually{\c&H00FFFFFF&} start a
+Dialogue: 1,0:00:06.72,0:00:07.30,Cap,,0,0,0,,{\pos(540,1400)}actually {\c&H0060ECCD}start{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:07.30,0:00:07.70,Cap,,0,0,0,,{\pos(540,1400)}actually start {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.70,0:00:08.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}septic{\c&H00FFFFFF&} inspection
+Dialogue: 1,0:00:08.10,0:00:08.54,Cap,,0,0,0,,{\pos(540,1400)}septic {\c&H0060ECCD}inspection{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.54,0:00:08.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}business{\c&H00FFFFFF&} because
+Dialogue: 1,0:00:08.96,0:00:09.28,Cap,,0,0,0,,{\pos(540,1400)}business {\c&H0060ECCD}because{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.28,0:00:09.78,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everybody{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:09.78,0:00:10.20,Cap,,0,0,0,,{\pos(540,1400)}everybody {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.20,0:00:10.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}buying{\c&H00FFFFFF&} houses
+Dialogue: 1,0:00:10.58,0:00:11.20,Cap,,0,0,0,,{\pos(540,1400)}buying {\c&H0060ECCD}houses{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.66,0:00:12.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}no{\c&H00FFFFFF&} inspections
+Dialogue: 1,0:00:12.16,0:00:12.82,Cap,,0,0,0,,{\pos(540,1400)}no {\c&H0060ECCD}inspections{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.20,0:00:13.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}nothing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.58,0:00:14.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}whatsoever{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.54,0:00:15.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:15.18,0:00:15.94,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:15.94,0:00:16.04,Cap,,0,0,0,,{\pos(540,1400)}So in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.04,0:00:16.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}beginning{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.32,0:00:16.48,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&} was a little
+Dialogue: 1,0:00:16.48,0:00:16.60,Cap,,0,0,0,,{\pos(540,1400)}it {\c&H0060ECCD}was{\c&H00FFFFFF&} a little
+Dialogue: 1,0:00:16.60,0:00:16.74,Cap,,0,0,0,,{\pos(540,1400)}it was {\c&H0060ECCD}a{\c&H00FFFFFF&} little
+Dialogue: 1,0:00:16.74,0:00:16.86,Cap,,0,0,0,,{\pos(540,1400)}it was a {\c&H0060ECCD}little{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.86,0:00:17.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}slow{\c&H00FFFFFF&} and I have
+Dialogue: 1,0:00:17.32,0:00:17.60,Cap,,0,0,0,,{\pos(540,1400)}slow {\c&H0060ECCD}and{\c&H00FFFFFF&} I have
+Dialogue: 1,0:00:17.60,0:00:18.30,Cap,,0,0,0,,{\pos(540,1400)}slow and {\c&H0060ECCD}I{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:18.30,0:00:18.58,Cap,,0,0,0,,{\pos(540,1400)}slow and I {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.58,0:00:19.02,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}some{\c&H00FFFFFF&} real estate
+Dialogue: 1,0:00:19.02,0:00:19.54,Cap,,0,0,0,,{\pos(540,1400)}some {\c&H0060ECCD}real{\c&H00FFFFFF&} estate
+Dialogue: 1,0:00:19.54,0:00:19.78,Cap,,0,0,0,,{\pos(540,1400)}some real {\c&H0060ECCD}estate{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.78,0:00:20.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}friends{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.52,0:00:20.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}And{\c&H00FFFFFF&} so it just
+Dialogue: 1,0:00:20.64,0:00:22.10,Cap,,0,0,0,,{\pos(540,1400)}And {\c&H0060ECCD}so{\c&H00FFFFFF&} it just
+Dialogue: 1,0:00:22.10,0:00:22.40,Cap,,0,0,0,,{\pos(540,1400)}And so {\c&H0060ECCD}it{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:22.40,0:00:22.90,Cap,,0,0,0,,{\pos(540,1400)}And so it {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.90,0:00:23.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}kind{\c&H00FFFFFF&} of led one
+Dialogue: 1,0:00:23.14,0:00:23.36,Cap,,0,0,0,,{\pos(540,1400)}kind {\c&H0060ECCD}of{\c&H00FFFFFF&} led one
+Dialogue: 1,0:00:23.36,0:00:23.78,Cap,,0,0,0,,{\pos(540,1400)}kind of {\c&H0060ECCD}led{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:23.78,0:00:24.02,Cap,,0,0,0,,{\pos(540,1400)}kind of led {\c&H0060ECCD}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.02,0:00:24.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}thing{\c&H00FFFFFF&} led to
+Dialogue: 1,0:00:24.22,0:00:24.44,Cap,,0,0,0,,{\pos(540,1400)}thing {\c&H0060ECCD}led{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:24.44,0:00:24.60,Cap,,0,0,0,,{\pos(540,1400)}thing led {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.60,0:00:24.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}another{\c&H00FFFFFF&} and word
+Dialogue: 1,0:00:24.94,0:00:25.28,Cap,,0,0,0,,{\pos(540,1400)}another {\c&H0060ECCD}and{\c&H00FFFFFF&} word
+Dialogue: 1,0:00:25.28,0:00:25.66,Cap,,0,0,0,,{\pos(540,1400)}another and {\c&H0060ECCD}word{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.66,0:00:25.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}of{\c&H00FFFFFF&} mouth more
+Dialogue: 1,0:00:25.80,0:00:26.02,Cap,,0,0,0,,{\pos(540,1400)}of {\c&H0060ECCD}mouth{\c&H00FFFFFF&} more
+Dialogue: 1,0:00:26.02,0:00:26.22,Cap,,0,0,0,,{\pos(540,1400)}of mouth {\c&H0060ECCD}more{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.22,0:00:26.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}than{\c&H00FFFFFF&} anything of
+Dialogue: 1,0:00:26.36,0:00:26.76,Cap,,0,0,0,,{\pos(540,1400)}than {\c&H0060ECCD}anything{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:26.76,0:00:27.48,Cap,,0,0,0,,{\pos(540,1400)}than anything {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.48,0:00:28.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}being{\c&H00FFFFFF&} out there
+Dialogue: 1,0:00:28.14,0:00:28.42,Cap,,0,0,0,,{\pos(540,1400)}being {\c&H0060ECCD}out{\c&H00FFFFFF&} there
+Dialogue: 1,0:00:28.42,0:00:28.70,Cap,,0,0,0,,{\pos(540,1400)}being out {\c&H0060ECCD}there{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.70,0:00:28.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} doing septic
+Dialogue: 1,0:00:28.90,0:00:29.14,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}doing{\c&H00FFFFFF&} septic
+Dialogue: 1,0:00:29.14,0:00:29.56,Cap,,0,0,0,,{\pos(540,1400)}and doing {\c&H0060ECCD}septic{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.56,0:00:30.26,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}inspections{\c&H00FFFFFF&}

@@ -1,0 +1,110 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:37.38,Title,,0,0,0,,{\an5\pos(540,250)}Why I still do every\Nseptic job {\c&H0060ECCD}myself{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:01.30,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I've{\c&H00FFFFFF&} seen big
+Dialogue: 1,0:00:01.30,0:00:01.48,Cap,,0,0,0,,{\pos(540,1400)}I've {\c&H0060ECCD}seen{\c&H00FFFFFF&} big
+Dialogue: 1,0:00:01.48,0:00:01.92,Cap,,0,0,0,,{\pos(540,1400)}I've seen {\c&H0060ECCD}big{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.92,0:00:02.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}businesses{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:02.46,0:00:03.42,Cap,,0,0,0,,{\pos(540,1400)}businesses {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.42,0:00:04.20,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}they{\c&H00FFFFFF&} send out
+Dialogue: 1,0:00:04.20,0:00:04.58,Cap,,0,0,0,,{\pos(540,1400)}they {\c&H0060ECCD}send{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:04.58,0:00:05.04,Cap,,0,0,0,,{\pos(540,1400)}they send {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.04,0:00:05.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}like{\c&H00FFFFFF&} one person
+Dialogue: 1,0:00:05.64,0:00:06.40,Cap,,0,0,0,,{\pos(540,1400)}like {\c&H0060ECCD}one{\c&H00FFFFFF&} person
+Dialogue: 1,0:00:06.40,0:00:06.80,Cap,,0,0,0,,{\pos(540,1400)}like one {\c&H0060ECCD}person{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.80,0:00:07.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} look at the
+Dialogue: 1,0:00:07.04,0:00:07.60,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}look{\c&H00FFFFFF&} at the
+Dialogue: 1,0:00:07.60,0:00:07.74,Cap,,0,0,0,,{\pos(540,1400)}to look {\c&H0060ECCD}at{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:07.74,0:00:07.86,Cap,,0,0,0,,{\pos(540,1400)}to look at {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.86,0:00:08.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}job{\c&H00FFFFFF&} and then
+Dialogue: 1,0:00:08.16,0:00:08.34,Cap,,0,0,0,,{\pos(540,1400)}job {\c&H0060ECCD}and{\c&H00FFFFFF&} then
+Dialogue: 1,0:00:08.34,0:00:08.46,Cap,,0,0,0,,{\pos(540,1400)}job and {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.46,0:00:08.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}another{\c&H00FFFFFF&} person to
+Dialogue: 1,0:00:08.80,0:00:09.24,Cap,,0,0,0,,{\pos(540,1400)}another {\c&H0060ECCD}person{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:09.24,0:00:09.62,Cap,,0,0,0,,{\pos(540,1400)}another person {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.62,0:00:10.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}do{\c&H00FFFFFF&} the job and
+Dialogue: 1,0:00:10.46,0:00:10.68,Cap,,0,0,0,,{\pos(540,1400)}do {\c&H0060ECCD}the{\c&H00FFFFFF&} job and
+Dialogue: 1,0:00:10.68,0:00:11.12,Cap,,0,0,0,,{\pos(540,1400)}do the {\c&H0060ECCD}job{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:11.12,0:00:11.58,Cap,,0,0,0,,{\pos(540,1400)}do the job {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.58,0:00:12.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there's{\c&H00FFFFFF&} no like
+Dialogue: 1,0:00:12.24,0:00:12.46,Cap,,0,0,0,,{\pos(540,1400)}there's {\c&H0060ECCD}no{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:12.46,0:00:12.98,Cap,,0,0,0,,{\pos(540,1400)}there's no {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.00,0:00:14.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}personal{\c&H00FFFFFF&} in it or
+Dialogue: 1,0:00:14.28,0:00:15.42,Cap,,0,0,0,,{\pos(540,1400)}personal {\c&H0060ECCD}in{\c&H00FFFFFF&} it or
+Dialogue: 1,0:00:15.42,0:00:15.62,Cap,,0,0,0,,{\pos(540,1400)}personal in {\c&H0060ECCD}it{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:15.62,0:00:15.88,Cap,,0,0,0,,{\pos(540,1400)}personal in it {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.88,0:00:16.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} I don't know
+Dialogue: 1,0:00:16.24,0:00:16.44,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}I{\c&H00FFFFFF&} don't know
+Dialogue: 1,0:00:16.44,0:00:16.76,Cap,,0,0,0,,{\pos(540,1400)}I I {\c&H0060ECCD}don't{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:16.76,0:00:16.84,Cap,,0,0,0,,{\pos(540,1400)}I I don't {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.84,0:00:16.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}how{\c&H00FFFFFF&} to explain
+Dialogue: 1,0:00:16.98,0:00:17.10,Cap,,0,0,0,,{\pos(540,1400)}how {\c&H0060ECCD}to{\c&H00FFFFFF&} explain
+Dialogue: 1,0:00:17.10,0:00:17.50,Cap,,0,0,0,,{\pos(540,1400)}how to {\c&H0060ECCD}explain{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.50,0:00:18.76,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} I guess no
+Dialogue: 1,0:00:18.76,0:00:20.74,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}I{\c&H00FFFFFF&} guess no
+Dialogue: 1,0:00:20.74,0:00:20.90,Cap,,0,0,0,,{\pos(540,1400)}that I {\c&H0060ECCD}guess{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:20.90,0:00:21.06,Cap,,0,0,0,,{\pos(540,1400)}that I guess {\c&H0060ECCD}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.06,0:00:21.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}love{\c&H00FFFFFF&} in it so
+Dialogue: 1,0:00:21.32,0:00:21.44,Cap,,0,0,0,,{\pos(540,1400)}love {\c&H0060ECCD}in{\c&H00FFFFFF&} it so
+Dialogue: 1,0:00:21.44,0:00:21.64,Cap,,0,0,0,,{\pos(540,1400)}love in {\c&H0060ECCD}it{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:21.64,0:00:22.14,Cap,,0,0,0,,{\pos(540,1400)}love in it {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.14,0:00:22.56,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} like to go
+Dialogue: 1,0:00:22.56,0:00:22.82,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}like{\c&H00FFFFFF&} to go
+Dialogue: 1,0:00:22.82,0:00:22.96,Cap,,0,0,0,,{\pos(540,1400)}I like {\c&H0060ECCD}to{\c&H00FFFFFF&} go
+Dialogue: 1,0:00:22.96,0:00:23.12,Cap,,0,0,0,,{\pos(540,1400)}I like to {\c&H0060ECCD}go{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.12,0:00:23.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}out{\c&H00FFFFFF&} and help
+Dialogue: 1,0:00:23.36,0:00:23.62,Cap,,0,0,0,,{\pos(540,1400)}out {\c&H0060ECCD}and{\c&H00FFFFFF&} help
+Dialogue: 1,0:00:23.62,0:00:24.10,Cap,,0,0,0,,{\pos(540,1400)}out and {\c&H0060ECCD}help{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.10,0:00:24.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}people{\c&H00FFFFFF&} with their
+Dialogue: 1,0:00:24.54,0:00:25.18,Cap,,0,0,0,,{\pos(540,1400)}people {\c&H0060ECCD}with{\c&H00FFFFFF&} their
+Dialogue: 1,0:00:25.18,0:00:25.32,Cap,,0,0,0,,{\pos(540,1400)}people with {\c&H0060ECCD}their{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.32,0:00:25.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}problems{\c&H00FFFFFF&} they had
+Dialogue: 1,0:00:25.74,0:00:26.08,Cap,,0,0,0,,{\pos(540,1400)}problems {\c&H0060ECCD}they{\c&H00FFFFFF&} had
+Dialogue: 1,0:00:26.08,0:00:26.34,Cap,,0,0,0,,{\pos(540,1400)}problems they {\c&H0060ECCD}had{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.34,0:00:26.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}they{\c&H00FFFFFF&} call me they
+Dialogue: 1,0:00:26.52,0:00:26.82,Cap,,0,0,0,,{\pos(540,1400)}they {\c&H0060ECCD}call{\c&H00FFFFFF&} me they
+Dialogue: 1,0:00:26.82,0:00:27.04,Cap,,0,0,0,,{\pos(540,1400)}they call {\c&H0060ECCD}me{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:27.04,0:00:27.58,Cap,,0,0,0,,{\pos(540,1400)}they call me {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.58,0:00:27.84,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}talk{\c&H00FFFFFF&} to me and
+Dialogue: 1,0:00:27.84,0:00:27.98,Cap,,0,0,0,,{\pos(540,1400)}talk {\c&H0060ECCD}to{\c&H00FFFFFF&} me and
+Dialogue: 1,0:00:27.98,0:00:28.14,Cap,,0,0,0,,{\pos(540,1400)}talk to {\c&H0060ECCD}me{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:28.14,0:00:28.34,Cap,,0,0,0,,{\pos(540,1400)}talk to me {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.34,0:00:28.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}then{\c&H00FFFFFF&} I I show
+Dialogue: 1,0:00:28.46,0:00:28.62,Cap,,0,0,0,,{\pos(540,1400)}then {\c&H0060ECCD}I{\c&H00FFFFFF&} I show
+Dialogue: 1,0:00:28.62,0:00:28.98,Cap,,0,0,0,,{\pos(540,1400)}then I {\c&H0060ECCD}I{\c&H00FFFFFF&} show
+Dialogue: 1,0:00:28.98,0:00:29.28,Cap,,0,0,0,,{\pos(540,1400)}then I I {\c&H0060ECCD}show{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.28,0:00:29.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}up{\c&H00FFFFFF&} I'm the one
+Dialogue: 1,0:00:29.98,0:00:30.52,Cap,,0,0,0,,{\pos(540,1400)}up {\c&H0060ECCD}I'm{\c&H00FFFFFF&} the one
+Dialogue: 1,0:00:30.52,0:00:30.64,Cap,,0,0,0,,{\pos(540,1400)}up I'm {\c&H0060ECCD}the{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:30.64,0:00:30.78,Cap,,0,0,0,,{\pos(540,1400)}up I'm the {\c&H0060ECCD}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.78,0:00:31.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} doing the
+Dialogue: 1,0:00:31.04,0:00:31.26,Cap,,0,0,0,,{\pos(540,1400)}that's {\c&H0060ECCD}doing{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:31.26,0:00:31.44,Cap,,0,0,0,,{\pos(540,1400)}that's doing {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.44,0:00:32.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}work{\c&H00FFFFFF&} if they have
+Dialogue: 1,0:00:32.36,0:00:33.08,Cap,,0,0,0,,{\pos(540,1400)}work {\c&H0060ECCD}if{\c&H00FFFFFF&} they have
+Dialogue: 1,0:00:33.08,0:00:33.18,Cap,,0,0,0,,{\pos(540,1400)}work if {\c&H0060ECCD}they{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:33.18,0:00:33.38,Cap,,0,0,0,,{\pos(540,1400)}work if they {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.38,0:00:33.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}questions{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:33.88,0:00:34.22,Cap,,0,0,0,,{\pos(540,1400)}questions {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.22,0:00:34.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}they{\c&H00FFFFFF&} ask me
+Dialogue: 1,0:00:34.80,0:00:35.22,Cap,,0,0,0,,{\pos(540,1400)}they {\c&H0060ECCD}ask{\c&H00FFFFFF&} me
+Dialogue: 1,0:00:35.22,0:00:35.52,Cap,,0,0,0,,{\pos(540,1400)}they ask {\c&H0060ECCD}me{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.52,0:00:36.02,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}personally{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.02,0:00:36.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:36.24,0:00:36.36,Cap,,0,0,0,,{\pos(540,1400)}they're {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.36,0:00:36.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}asking{\c&H00FFFFFF&} somebody
+Dialogue: 1,0:00:36.74,0:00:37.08,Cap,,0,0,0,,{\pos(540,1400)}asking {\c&H0060ECCD}somebody{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.08,0:00:37.50,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}else{\c&H00FFFFFF&}
