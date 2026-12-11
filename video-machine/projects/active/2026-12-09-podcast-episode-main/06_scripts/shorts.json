@@ -74,7 +74,7 @@
    "layout": "crop",
    "crop_x": 0.5,
    "end_pad": 0.1,
-   "trim_start": -0.06,
+   "trim_start": 0.74,
    "publish_at": "2026-12-11T10:00:00",
    "networks": [
     "youtube",
@@ -107,7 +107,8 @@
     "description": "{mandi} of {mastin} says her septic business is capped by where she can dump. After a rainy weekend she was dumping trucks herself on Monday morning so her crew could keep pumping.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "It rained all weekend, so we could work but we couldn't dump anywhere. {mandi} of {mastin} says that Monday morning she dumped trucks herself while her guys pumped tanks, so the trucks wouldn't sit full. Her time is money, but she didn't want to tell a customer they were booked because of a dump run. Capped by disposal, not by customers. Sound familiar?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "It rained all weekend, so we could work but we couldn't dump anywhere. {mandi} of {mastin} says that Monday morning she dumped trucks herself while her guys pumped tanks, so the trucks wouldn't sit full. Her time is money, but she didn't want to tell a customer they were booked because of a dump run. Capped by disposal, not by customers. Sound familiar?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "facebook": "It rained all weekend, so {mandi} of {mastin} had plenty of work but nowhere to dump. Monday morning she dumped trucks herself while her guys pumped tanks, so the trucks wouldn't sit full. She says it's cheaper for her to do it, but her time is money too, and she didn't want to tell a customer they were booked out because of a dump run. If you haul septage, when did disposal last cap your week?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -117,7 +118,8 @@
    "publish_at": "2026-12-11T15:00:00",
    "networks": [
     "youtube",
-    "tiktok"
+    "tiktok",
+    "facebook"
    ],
    "cover_at": 392.0,
    "fixes": {
@@ -380,7 +382,7 @@
    "layout": "crop",
    "crop_x": 0.5,
    "end_pad": 0.1,
-   "trim_start": -0.06,
+   "trim_start": 0.94,
    "publish_at": "2026-12-15T10:00:00",
    "networks": [
     "youtube",
@@ -459,7 +461,6 @@
    },
    "captions": {
     "tiktok": "\"Is there any reason this wouldn't pass?\" That's the question {mandi} of {mastin} took to her local health department inspector, the same person she sends her septic designs to. His answer was \"nothing.\" He'd run it as a small flow commercial system. Sometimes it's that simple to start. Have you asked yours? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Nothing.\" That's what the health inspector told {mandi} of {mastin} when she asked if there was any reason her own treatment site wouldn't pass. She sends him her septic designs, and he said he'd run it as a small flow commercial system. Before you spend a dollar, ask the person who'd say yes or no. Have you?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
     "facebook": "When {mandi} of {mastin} decided to build her own disposal site, she didn't hire anyone first. She went to her local health department inspector, the person she already sends her septic designs to, and asked if there was any reason it wouldn't pass. He said no. He'd run it as a small flow commercial system. A second person told her the same thing. If you're thinking about something big, who is the first person you could just ask?\n\n#septic #septage"
    },
    "approved": false,
@@ -471,7 +472,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 2445.0,
@@ -494,7 +494,9 @@
     "description": "{jon} of {bbb} says when a plant raises its fee, you're stuck calling customers and changing prices. When you control your own disposal costs, you decide when to pass anything on.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "When the plant goes up 10 cents a gallon next month, you're calling customers to change their price, and nobody likes that call. {jon} of {bbb} says now he controls his expenses and when to pass anything on, instead of a knee-jerk reaction to the wastewater plant. Who's controlling your costs? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "When the plant goes up 10 cents a gallon next month, you're calling customers to change their price, and nobody likes that call. {jon} of {bbb} says now he controls his expenses and when to pass anything on, instead of a knee-jerk reaction to the wastewater plant. Who's controlling your costs? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Now we control our expenses.\" {jon} of {bbb} says when a plant raises its dump fee 10 cents a gallon next month, you're the one calling customers to change their price. Owning your disposal means you decide when to pass a cost on, not the plant. Who's controlling your costs? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Picture the call: the wastewater plant is going up 10 cents a gallon next month, and you already have people on your books. Now you have to tell a customer the price changed because somebody else raised theirs. {jon} of {bbb} told me that nobody enjoys that call, and that owning his own disposal means he controls his expenses and decides when to pass anything on. If you haul septage, who controls your costs?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -504,7 +506,9 @@
    "publish_at": "2026-12-16T15:00:00",
    "networks": [
     "youtube",
-    "tiktok"
+    "tiktok",
+    "instagram",
+    "facebook"
    ],
    "cover_at": 1525.0,
    "fixes": {
@@ -532,7 +536,6 @@
    },
    "captions": {
     "tiktok": "\"Why do you want this turd herder to come talk to your fancy Rotary Club?\" {jon} of {bbb} gets asked to speak anyway, and he says it's been great for marketing. People who may not even be on septic leave saying, have you heard what BBB's doing? Your name being spoken where you're not is gold. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Why do you want this turd herder to come talk to your Rotary Club?\" That's what {jon} of {bbb} asks when he's invited to speak. He says it's been great for marketing: people who aren't even on septic leave talking about what his company is doing. Your name being spoken where you're not is gold. Would you speak?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
     "facebook": "{jon} of {bbb} gets invited to speak at Rotary Club meetings, and he asks why they'd want a self-described turd herder in front of a room of professionals. Then he explains why he goes: people who may not even be on septic leave talking about what his company is doing, and some of that gets back to the regulators. He says your name being spoken in places you're not is exciting. Where is your name being spoken?\n\n#septic #septage"
    },
    "approved": false,
@@ -544,7 +547,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 2800.0,
@@ -565,6 +567,10 @@
    "source": "01_footage/zoom-160230-clean.mov",
    "words": "02_audio/words/160230-synced.json",
    "keep": [
+    [
+     9696,
+     9714
+    ],
     [
      9643,
      9714
@@ -589,7 +595,10 @@
     "tiktok"
    ],
    "cover_at": 3103.0,
-   "fixes": {},
+   "fixes": {
+    "9696": "We're",
+    "9714": "needs."
+   },
    "cover": "07_notes/shorts/covers/blockbuster-time-bomb.jpg"
   }
  ]
