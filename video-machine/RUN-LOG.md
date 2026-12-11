@@ -181,6 +181,13 @@ phone call").
   IMG_0524 lay-off-crew, IMG_0532 best-ones-back, IMG_0530 take-control), 56 to 73 seconds.
   Lesson: when the producer hands over finished takes, ask before remixing them; the default for
   a founder's complete takes is one ad per take.
+- 2026-12-11: Ashley: "upload them paused as they are." She approved the copy as written and the
+  takes as recorded, so they keep the spoken old numbers, the spoken "only," and the 69 to 73
+  second lengths. All four were uploaded PAUSED to act_500271296306142: campaign
+  120253285834030374, one $100/day ad set 120253285834440374 (Facebook and Instagram only,
+  Schedule pixel event, 9:16 files), and four ads with multi-advertiser ads opted out. Read back
+  from Meta: every object PAUSED; two ads pending review, two still processing video. IDs are in
+  08_docs/upload_manifest.json. Going live waits for Ashley to say so by name.
 
 ### YYYY-MM-DD <project>
 - Worked:
