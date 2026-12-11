@@ -1,0 +1,43 @@
+{
+  "account": "act_500271296306142",
+  "format": "9x16",
+  "created": "2026-12-11",
+  "campaign_id": "120253285834030374",
+  "adsets": {
+    "Winter Google Ads Dec 2026 | all angles": "120253285834440374"
+  },
+  "ads": {
+    "bleed-out-recognition-full": {
+      "ad_id": "120253285841050374",
+      "creative_id": "1871676863836680",
+      "video_id": "1506414361663993",
+      "adset_id": "120253285834440374",
+      "name": "bleed-out-recognition-full-9x16",
+      "landing_url": "https://groundbreakermarketing.com/winter/"
+    },
+    "lay-off-crew-recognition-full": {
+      "ad_id": "120253285852710374",
+      "creative_id": "1831665891435530",
+      "video_id": "1908688013907711",
+      "adset_id": "120253285834440374",
+      "name": "lay-off-crew-recognition-full-9x16",
+      "landing_url": "https://groundbreakermarketing.com/winter/"
+    },
+    "best-ones-back-recognition-full": {
+      "ad_id": "120253285890960374",
+      "creative_id": "1481383334179906",
+      "video_id": "968217812895889",
+      "adset_id": "120253285834440374",
+      "name": "best-ones-back-recognition-full-9x16",
+      "landing_url": "https://groundbreakermarketing.com/winter/"
+    },
+    "take-control-recognition-full": {
+      "ad_id": "120253285915420374",
+      "creative_id": "2607626419739964",
+      "video_id": "4524415561154084",
+      "adset_id": "120253285834440374",
+      "name": "take-control-recognition-full-9x16",
+      "landing_url": "https://groundbreakermarketing.com/winter/"
+    }
+  }
+}

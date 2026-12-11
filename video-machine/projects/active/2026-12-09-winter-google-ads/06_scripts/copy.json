@@ -1,5 +1,5 @@
 {
-  "approved": false,
+  "approved": true,
   "_how": "Draft 2026-12-09 from Ashley's own words in the four takes. Cobra Septic's numbers are Meghan's, by text 2026-12-10 (Ops message 2851): $15,000 in November 2025 and $168,000 in November 2026; she said yes to naming Cobra and using them. Every CTA is one Zoom call with Ashley, never a phone call (Ashley: 'I just want to do a one-call on Zoom with them'). Ashley approves, then flips approved to true. Written copy says 'specialize', not 'only': the client list still has non-septic companies (all four takes say 'only' out loud: Ashley's call). One ad per take, 2026-12-10..",
   "variants": {
     "bleed-out-recognition-full": {
@@ -22,5 +22,6 @@
       "headline": "Take Back the Slow Season",
       "description": "Zoom only, at a time you pick"
     }
-  }
+  },
+  "approved_by": "Ashley, 2026-12-11 in chat: \"upload them paused as they are\""
 }
