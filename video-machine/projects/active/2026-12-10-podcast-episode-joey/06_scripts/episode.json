@@ -149,14 +149,269 @@
   "bg": "black",
   "at": 3222.5,
   "source": "01_footage/zoom-200003.mp4",
-  "lines": [["1 PUMP TRUCK", "small"], ["38 PEOPLE", "big"], ["4 RULES", "box"]],
-  "guest": {"at": 1493.4, "brighten": 1.3, "gamma": 1.35, "contrast": 1.1, "sharpen": 90, "restore": 1.0, "scale": 0.85},
+  "lines": [
+   [
+    "1 PUMP TRUCK",
+    "small"
+   ],
+   [
+    "38 PEOPLE",
+    "big"
+   ],
+   [
+    "4 RULES",
+    "box"
+   ]
+  ],
+  "guest": {
+   "at": 1493.4,
+   "brighten": 1.3,
+   "gamma": 1.35,
+   "contrast": 1.1,
+   "sharpen": 90,
+   "restore": 1.0,
+   "scale": 0.85,
+   "halo_clamp": true,
+   "matte_cut": [
+    [
+     [
+      828,
+      505
+     ],
+     [
+      930,
+      505
+     ],
+     [
+      948,
+      520
+     ],
+     [
+      952,
+      560
+     ],
+     [
+      948,
+      585
+     ],
+     [
+      940,
+      594
+     ],
+     [
+      910,
+      608
+     ],
+     [
+      875,
+      637
+     ],
+     [
+      840,
+      672
+     ],
+     [
+      826,
+      672
+     ]
+    ]
+   ]
+  },
   "out": "07_notes/episode/thumbnail.jpg",
   "headline_w": 440,
   "host_restore": 0.0,
   "host_sharpen": 30,
   "host_natural": 0.7,
-  "host_edge_clean": true
+  "host_edge_clean": true,
+  "variants": {
+   "r2opt2": {
+    "at": 65.875,
+    "out": "08_docs/thumbnail-options/option-2.jpg",
+    "guest": {
+     "at": 2834.5,
+     "matte_cut": [
+      [
+       [
+        850,
+        505
+       ],
+       [
+        945,
+        505
+       ],
+       [
+        945,
+        520
+       ],
+       [
+        935,
+        527
+       ],
+       [
+        910,
+        537
+       ],
+       [
+        885,
+        543
+       ],
+       [
+        865,
+        550
+       ],
+       [
+        855,
+        560
+       ],
+       [
+        848,
+        560
+       ]
+      ]
+     ]
+    }
+   },
+   "r2opt3": {
+    "at": 317.375,
+    "out": "08_docs/thumbnail-options/option-3.jpg",
+    "guest": {
+     "at": 848.0,
+     "matte_cut": [
+      [
+       [
+        850,
+        495
+       ],
+       [
+        940,
+        495
+       ],
+       [
+        940,
+        508
+       ],
+       [
+        930,
+        515
+       ],
+       [
+        915,
+        528
+       ],
+       [
+        900,
+        538
+       ],
+       [
+        880,
+        545
+       ],
+       [
+        865,
+        552
+       ],
+       [
+        850,
+        560
+       ]
+      ]
+     ]
+    }
+   },
+   "r2opt4": {
+    "at": 403.875,
+    "out": "08_docs/thumbnail-options/option-4.jpg",
+    "guest": {
+     "at": 2888.75,
+     "matte_cut": [
+      [
+       [
+        800,
+        490
+       ],
+       [
+        930,
+        490
+       ],
+       [
+        930,
+        530
+       ],
+       [
+        900,
+        542
+       ],
+       [
+        870,
+        552
+       ],
+       [
+        848,
+        566
+       ],
+       [
+        836,
+        586
+       ],
+       [
+        826,
+        604
+       ],
+       [
+        800,
+        612
+       ]
+      ]
+     ]
+    }
+   },
+   "r2opt5": {
+    "at": 1683.25,
+    "out": "08_docs/thumbnail-options/option-5.jpg",
+    "guest": {
+     "at": 322.5,
+     "brighten": 1.05,
+     "gamma": 1.1,
+     "contrast": 1.05,
+     "matte_cut": [
+      [
+       [
+        1100,
+        495
+       ],
+       [
+        1215,
+        495
+       ],
+       [
+        1215,
+        595
+       ],
+       [
+        1180,
+        590
+       ],
+       [
+        1150,
+        588
+       ],
+       [
+        1120,
+        590
+       ],
+       [
+        1101,
+        592
+       ],
+       [
+        1097,
+        550
+       ]
+      ]
+     ]
+    }
+   }
+  }
  },
  "lower_third": {
   "y": 970,
