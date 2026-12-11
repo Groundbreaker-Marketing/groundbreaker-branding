@@ -1,0 +1,113 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:40.23,Title,,0,0,0,,{\an5\pos(540,250)}Know your cash\N{\c&H0060ECCD}12{\c&H00FFFFFF&} months out
+Dialogue: 1,0:00:00.00,0:00:00.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}then{\c&H00FFFFFF&} we created a
+Dialogue: 1,0:00:00.96,0:00:01.48,Cap,,0,0,0,,{\pos(540,1400)}then {\c&H0060ECCD}we{\c&H00FFFFFF&} created a
+Dialogue: 1,0:00:01.48,0:00:01.78,Cap,,0,0,0,,{\pos(540,1400)}then we {\c&H0060ECCD}created{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:01.78,0:00:02.00,Cap,,0,0,0,,{\pos(540,1400)}then we created {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.00,0:00:02.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}monthly{\c&H00FFFFFF&} close
+Dialogue: 1,0:00:02.38,0:00:03.04,Cap,,0,0,0,,{\pos(540,1400)}monthly {\c&H0060ECCD}close{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.04,0:00:03.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}process{\c&H00FFFFFF&} which I
+Dialogue: 1,0:00:03.58,0:00:03.88,Cap,,0,0,0,,{\pos(540,1400)}process {\c&H0060ECCD}which{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:03.88,0:00:03.98,Cap,,0,0,0,,{\pos(540,1400)}process which {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.98,0:00:04.08,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}have{\c&H00FFFFFF&} a meeting
+Dialogue: 1,0:00:04.08,0:00:04.16,Cap,,0,0,0,,{\pos(540,1400)}have {\c&H0060ECCD}a{\c&H00FFFFFF&} meeting
+Dialogue: 1,0:00:04.16,0:00:04.30,Cap,,0,0,0,,{\pos(540,1400)}have a {\c&H0060ECCD}meeting{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.30,0:00:04.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}with{\c&H00FFFFFF&} them this
+Dialogue: 1,0:00:04.52,0:00:04.78,Cap,,0,0,0,,{\pos(540,1400)}with {\c&H0060ECCD}them{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:04.78,0:00:05.42,Cap,,0,0,0,,{\pos(540,1400)}with them {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.42,0:00:05.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}afternoon{\c&H00FFFFFF&} to go
+Dialogue: 1,0:00:05.82,0:00:06.42,Cap,,0,0,0,,{\pos(540,1400)}afternoon {\c&H0060ECCD}to{\c&H00FFFFFF&} go
+Dialogue: 1,0:00:06.42,0:00:06.60,Cap,,0,0,0,,{\pos(540,1400)}afternoon to {\c&H0060ECCD}go{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.60,0:00:06.78,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}through{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:06.78,0:00:07.06,Cap,,0,0,0,,{\pos(540,1400)}through {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.06,0:00:07.84,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}November{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.22,0:00:08.36,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}in{\c&H00FFFFFF&} the first
+Dialogue: 1,0:00:08.36,0:00:08.46,Cap,,0,0,0,,{\pos(540,1400)}So in {\c&H0060ECCD}the{\c&H00FFFFFF&} first
+Dialogue: 1,0:00:08.46,0:00:08.82,Cap,,0,0,0,,{\pos(540,1400)}So in the {\c&H0060ECCD}first{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.82,0:00:09.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}week{\c&H00FFFFFF&} or so of
+Dialogue: 1,0:00:09.58,0:00:09.72,Cap,,0,0,0,,{\pos(540,1400)}week {\c&H0060ECCD}or{\c&H00FFFFFF&} so of
+Dialogue: 1,0:00:09.72,0:00:09.86,Cap,,0,0,0,,{\pos(540,1400)}week or {\c&H0060ECCD}so{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:09.86,0:00:09.98,Cap,,0,0,0,,{\pos(540,1400)}week or so {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.98,0:00:10.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}every{\c&H00FFFFFF&} month
+Dialogue: 1,0:00:10.16,0:00:10.54,Cap,,0,0,0,,{\pos(540,1400)}every {\c&H0060ECCD}month{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.54,0:00:12.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we{\c&H00FFFFFF&} are having a
+Dialogue: 1,0:00:12.16,0:00:12.42,Cap,,0,0,0,,{\pos(540,1400)}we {\c&H0060ECCD}are{\c&H00FFFFFF&} having a
+Dialogue: 1,0:00:12.42,0:00:13.62,Cap,,0,0,0,,{\pos(540,1400)}we are {\c&H0060ECCD}having{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:13.62,0:00:13.90,Cap,,0,0,0,,{\pos(540,1400)}we are having {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.90,0:00:14.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}financial{\c&H00FFFFFF&} review
+Dialogue: 1,0:00:14.32,0:00:14.60,Cap,,0,0,0,,{\pos(540,1400)}financial {\c&H0060ECCD}review{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.60,0:00:14.84,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}meeting{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:14.84,0:00:15.16,Cap,,0,0,0,,{\pos(540,1400)}meeting {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.16,0:00:15.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}basically{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.82,0:00:17.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}solidifies{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:17.04,0:00:17.22,Cap,,0,0,0,,{\pos(540,1400)}solidifies {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.22,0:00:17.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}previous{\c&H00FFFFFF&} month
+Dialogue: 1,0:00:17.52,0:00:18.04,Cap,,0,0,0,,{\pos(540,1400)}previous {\c&H0060ECCD}month{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.06,0:00:18.62,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}And{\c&H00FFFFFF&} then we can
+Dialogue: 1,0:00:18.62,0:00:18.72,Cap,,0,0,0,,{\pos(540,1400)}And {\c&H0060ECCD}then{\c&H00FFFFFF&} we can
+Dialogue: 1,0:00:18.72,0:00:18.88,Cap,,0,0,0,,{\pos(540,1400)}And then {\c&H0060ECCD}we{\c&H00FFFFFF&} can
+Dialogue: 1,0:00:18.88,0:00:19.12,Cap,,0,0,0,,{\pos(540,1400)}And then we {\c&H0060ECCD}can{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.12,0:00:20.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}forecast{\c&H00FFFFFF&} into the
+Dialogue: 1,0:00:20.16,0:00:20.48,Cap,,0,0,0,,{\pos(540,1400)}forecast {\c&H0060ECCD}into{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:20.48,0:00:20.62,Cap,,0,0,0,,{\pos(540,1400)}forecast into {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.62,0:00:20.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}next{\c&H00FFFFFF&} month
+Dialogue: 1,0:00:20.82,0:00:21.28,Cap,,0,0,0,,{\pos(540,1400)}next {\c&H0060ECCD}month{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.88,0:00:22.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}They{\c&H00FFFFFF&} also helped
+Dialogue: 1,0:00:22.44,0:00:22.76,Cap,,0,0,0,,{\pos(540,1400)}They {\c&H0060ECCD}also{\c&H00FFFFFF&} helped
+Dialogue: 1,0:00:22.76,0:00:23.06,Cap,,0,0,0,,{\pos(540,1400)}They also {\c&H0060ECCD}helped{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.06,0:00:23.20,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}me{\c&H00FFFFFF&} create a
+Dialogue: 1,0:00:23.20,0:00:23.50,Cap,,0,0,0,,{\pos(540,1400)}me {\c&H0060ECCD}create{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:23.50,0:00:23.80,Cap,,0,0,0,,{\pos(540,1400)}me create {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.80,0:00:25.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}long-term{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.22,0:00:25.76,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cashflow{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.76,0:00:26.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}projection{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:26.32,0:00:27.28,Cap,,0,0,0,,{\pos(540,1400)}projection {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.36,0:00:29.66,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:29.66,0:00:29.80,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.80,0:00:29.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} further out
+Dialogue: 1,0:00:29.86,0:00:30.10,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}further{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:30.10,0:00:30.26,Cap,,0,0,0,,{\pos(540,1400)}the further {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.26,0:00:30.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} get
+Dialogue: 1,0:00:30.38,0:00:30.56,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}get{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.56,0:00:30.72,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} less reliable
+Dialogue: 1,0:00:30.72,0:00:31.00,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}less{\c&H00FFFFFF&} reliable
+Dialogue: 1,0:00:31.00,0:00:31.72,Cap,,0,0,0,,{\pos(540,1400)}the less {\c&H0060ECCD}reliable{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.72,0:00:32.30,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} our cash flow
+Dialogue: 1,0:00:32.30,0:00:32.68,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}our{\c&H00FFFFFF&} cash flow
+Dialogue: 1,0:00:32.68,0:00:32.96,Cap,,0,0,0,,{\pos(540,1400)}but our {\c&H0060ECCD}cash{\c&H00FFFFFF&} flow
+Dialogue: 1,0:00:32.96,0:00:33.24,Cap,,0,0,0,,{\pos(540,1400)}but our cash {\c&H0060ECCD}flow{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.24,0:00:33.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}projection{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:33.94,0:00:34.18,Cap,,0,0,0,,{\pos(540,1400)}projection {\c&H0060ECCD}is{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.18,0:00:34.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}always{\c&H00FFFFFF&} 12 months
+Dialogue: 1,0:00:34.44,0:00:34.68,Cap,,0,0,0,,{\pos(540,1400)}always {\c&H0060ECCD}12{\c&H00FFFFFF&} months
+Dialogue: 1,0:00:34.68,0:00:34.92,Cap,,0,0,0,,{\pos(540,1400)}always 12 {\c&H0060ECCD}months{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.92,0:00:35.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}up{\c&H00FFFFFF&} so I know
+Dialogue: 1,0:00:35.16,0:00:36.40,Cap,,0,0,0,,{\pos(540,1400)}up {\c&H0060ECCD}so{\c&H00FFFFFF&} I know
+Dialogue: 1,0:00:36.40,0:00:36.60,Cap,,0,0,0,,{\pos(540,1400)}up so {\c&H0060ECCD}I{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:36.60,0:00:36.88,Cap,,0,0,0,,{\pos(540,1400)}up so I {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.88,0:00:37.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} year from now
+Dialogue: 1,0:00:37.58,0:00:37.72,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}year{\c&H00FFFFFF&} from now
+Dialogue: 1,0:00:37.72,0:00:37.90,Cap,,0,0,0,,{\pos(540,1400)}a year {\c&H0060ECCD}from{\c&H00FFFFFF&} now
+Dialogue: 1,0:00:37.90,0:00:38.18,Cap,,0,0,0,,{\pos(540,1400)}a year from {\c&H0060ECCD}now{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.18,0:00:38.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}roughly{\c&H00FFFFFF&} where my
+Dialogue: 1,0:00:38.90,0:00:39.12,Cap,,0,0,0,,{\pos(540,1400)}roughly {\c&H0060ECCD}where{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:39.12,0:00:39.28,Cap,,0,0,0,,{\pos(540,1400)}roughly where {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.28,0:00:39.56,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cash{\c&H00FFFFFF&} is going to
+Dialogue: 1,0:00:39.56,0:00:39.70,Cap,,0,0,0,,{\pos(540,1400)}cash {\c&H0060ECCD}is{\c&H00FFFFFF&} going to
+Dialogue: 1,0:00:39.70,0:00:39.82,Cap,,0,0,0,,{\pos(540,1400)}cash is {\c&H0060ECCD}going{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:39.82,0:00:39.88,Cap,,0,0,0,,{\pos(540,1400)}cash is going {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.88,0:00:40.20,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}be{\c&H00FFFFFF&}

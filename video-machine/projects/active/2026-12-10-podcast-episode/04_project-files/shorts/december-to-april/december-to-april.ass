@@ -1,0 +1,174 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:52.38,Title,,0,0,0,,{\an5\pos(540,250)}Can you make it from\N{\c&H0060ECCD}December{\c&H00FFFFFF&} to April?
+Dialogue: 1,0:00:00.00,0:00:00.34,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}if{\c&H00FFFFFF&} you had to
+Dialogue: 1,0:00:00.34,0:00:00.50,Cap,,0,0,0,,{\pos(540,1400)}if {\c&H0060ECCD}you{\c&H00FFFFFF&} had to
+Dialogue: 1,0:00:00.50,0:00:00.74,Cap,,0,0,0,,{\pos(540,1400)}if you {\c&H0060ECCD}had{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:00.74,0:00:00.86,Cap,,0,0,0,,{\pos(540,1400)}if you had {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.86,0:00:01.08,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}not{\c&H00FFFFFF&} work for four
+Dialogue: 1,0:00:01.08,0:00:01.36,Cap,,0,0,0,,{\pos(540,1400)}not {\c&H0060ECCD}work{\c&H00FFFFFF&} for four
+Dialogue: 1,0:00:01.36,0:00:01.56,Cap,,0,0,0,,{\pos(540,1400)}not work {\c&H0060ECCD}for{\c&H00FFFFFF&} four
+Dialogue: 1,0:00:01.56,0:00:01.84,Cap,,0,0,0,,{\pos(540,1400)}not work for {\c&H0060ECCD}four{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.84,0:00:02.34,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}months{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.34,0:00:03.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}how{\c&H00FFFFFF&} would you pay
+Dialogue: 1,0:00:03.22,0:00:03.38,Cap,,0,0,0,,{\pos(540,1400)}how {\c&H0060ECCD}would{\c&H00FFFFFF&} you pay
+Dialogue: 1,0:00:03.38,0:00:03.48,Cap,,0,0,0,,{\pos(540,1400)}how would {\c&H0060ECCD}you{\c&H00FFFFFF&} pay
+Dialogue: 1,0:00:03.48,0:00:03.62,Cap,,0,0,0,,{\pos(540,1400)}how would you {\c&H0060ECCD}pay{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.62,0:00:03.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}your{\c&H00FFFFFF&} bills?
+Dialogue: 1,0:00:03.74,0:00:04.18,Cap,,0,0,0,,{\pos(540,1400)}your {\c&H0060ECCD}bills?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.56,0:00:04.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}Yeah{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.88,0:00:05.36,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}You{\c&H00FFFFFF&} would
+Dialogue: 1,0:00:05.36,0:00:05.52,Cap,,0,0,0,,{\pos(540,1400)}You {\c&H0060ECCD}would{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.52,0:00:05.82,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}probably{\c&H00FFFFFF&} spend
+Dialogue: 1,0:00:05.82,0:00:06.06,Cap,,0,0,0,,{\pos(540,1400)}probably {\c&H0060ECCD}spend{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.06,0:00:06.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} time to like
+Dialogue: 1,0:00:06.18,0:00:06.42,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}time{\c&H00FFFFFF&} to like
+Dialogue: 1,0:00:06.42,0:00:06.62,Cap,,0,0,0,,{\pos(540,1400)}the time {\c&H0060ECCD}to{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:06.62,0:00:06.78,Cap,,0,0,0,,{\pos(540,1400)}the time to {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.78,0:00:07.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}pencil{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:07.18,0:00:07.54,Cap,,0,0,0,,{\pos(540,1400)}pencil {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.54,0:00:08.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}make{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:08.32,0:00:08.44,Cap,,0,0,0,,{\pos(540,1400)}make {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.44,0:00:08.84,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}spreadsheet{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.84,0:00:09.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}here's{\c&H00FFFFFF&} my monthly
+Dialogue: 1,0:00:09.22,0:00:09.34,Cap,,0,0,0,,{\pos(540,1400)}here's {\c&H0060ECCD}my{\c&H00FFFFFF&} monthly
+Dialogue: 1,0:00:09.34,0:00:09.60,Cap,,0,0,0,,{\pos(540,1400)}here's my {\c&H0060ECCD}monthly{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.60,0:00:10.08,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}expenses{\c&H00FFFFFF&} okay
+Dialogue: 1,0:00:10.08,0:00:11.26,Cap,,0,0,0,,{\pos(540,1400)}expenses {\c&H0060ECCD}okay{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.26,0:00:11.48,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} going to
+Dialogue: 1,0:00:11.48,0:00:11.56,Cap,,0,0,0,,{\pos(540,1400)}it's {\c&H0060ECCD}going{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:11.56,0:00:11.62,Cap,,0,0,0,,{\pos(540,1400)}it's going {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.62,0:00:11.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cost{\c&H00FFFFFF&} me five
+Dialogue: 1,0:00:11.90,0:00:12.18,Cap,,0,0,0,,{\pos(540,1400)}cost {\c&H0060ECCD}me{\c&H00FFFFFF&} five
+Dialogue: 1,0:00:12.18,0:00:13.02,Cap,,0,0,0,,{\pos(540,1400)}cost me {\c&H0060ECCD}five{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.02,0:00:13.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}thousand{\c&H00FFFFFF&} a month
+Dialogue: 1,0:00:13.40,0:00:13.56,Cap,,0,0,0,,{\pos(540,1400)}thousand {\c&H0060ECCD}a{\c&H00FFFFFF&} month
+Dialogue: 1,0:00:13.56,0:00:13.74,Cap,,0,0,0,,{\pos(540,1400)}thousand a {\c&H0060ECCD}month{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.74,0:00:13.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}ten{\c&H00FFFFFF&} thousand a
+Dialogue: 1,0:00:13.96,0:00:14.24,Cap,,0,0,0,,{\pos(540,1400)}ten {\c&H0060ECCD}thousand{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:14.24,0:00:14.44,Cap,,0,0,0,,{\pos(540,1400)}ten thousand {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.44,0:00:14.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}month{\c&H00FFFFFF&} so I need
+Dialogue: 1,0:00:14.68,0:00:15.66,Cap,,0,0,0,,{\pos(540,1400)}month {\c&H0060ECCD}so{\c&H00FFFFFF&} I need
+Dialogue: 1,0:00:15.66,0:00:15.84,Cap,,0,0,0,,{\pos(540,1400)}month so {\c&H0060ECCD}I{\c&H00FFFFFF&} need
+Dialogue: 1,0:00:15.84,0:00:16.00,Cap,,0,0,0,,{\pos(540,1400)}month so I {\c&H0060ECCD}need{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.00,0:00:16.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} have 40 grand
+Dialogue: 1,0:00:16.12,0:00:16.81,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}have{\c&H00FFFFFF&} 40 grand
+Dialogue: 1,0:00:16.81,0:00:17.93,Cap,,0,0,0,,{\pos(540,1400)}to have {\c&H0060ECCD}40{\c&H00FFFFFF&} grand
+Dialogue: 1,0:00:17.93,0:00:18.27,Cap,,0,0,0,,{\pos(540,1400)}to have 40 {\c&H0060ECCD}grand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.27,0:00:18.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sitting{\c&H00FFFFFF&} around to
+Dialogue: 1,0:00:18.63,0:00:18.97,Cap,,0,0,0,,{\pos(540,1400)}sitting {\c&H0060ECCD}around{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:18.97,0:00:19.23,Cap,,0,0,0,,{\pos(540,1400)}sitting around {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.23,0:00:19.45,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}at{\c&H00FFFFFF&} least cover my
+Dialogue: 1,0:00:19.45,0:00:19.63,Cap,,0,0,0,,{\pos(540,1400)}at {\c&H0060ECCD}least{\c&H00FFFFFF&} cover my
+Dialogue: 1,0:00:19.63,0:00:19.93,Cap,,0,0,0,,{\pos(540,1400)}at least {\c&H0060ECCD}cover{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:19.93,0:00:20.13,Cap,,0,0,0,,{\pos(540,1400)}at least cover {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.13,0:00:20.55,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}expenses{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:20.55,0:00:20.81,Cap,,0,0,0,,{\pos(540,1400)}expenses {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.81,0:00:21.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}maybe{\c&H00FFFFFF&} a little
+Dialogue: 1,0:00:21.01,0:00:21.15,Cap,,0,0,0,,{\pos(540,1400)}maybe {\c&H0060ECCD}a{\c&H00FFFFFF&} little
+Dialogue: 1,0:00:21.15,0:00:21.25,Cap,,0,0,0,,{\pos(540,1400)}maybe a {\c&H0060ECCD}little{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.25,0:00:21.47,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}more{\c&H00FFFFFF&} for cushion
+Dialogue: 1,0:00:21.47,0:00:21.67,Cap,,0,0,0,,{\pos(540,1400)}more {\c&H0060ECCD}for{\c&H00FFFFFF&} cushion
+Dialogue: 1,0:00:21.67,0:00:23.15,Cap,,0,0,0,,{\pos(540,1400)}more for {\c&H0060ECCD}cushion{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.15,0:00:24.29,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} really no
+Dialogue: 1,0:00:24.29,0:00:24.49,Cap,,0,0,0,,{\pos(540,1400)}it's {\c&H0060ECCD}really{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:24.49,0:00:24.63,Cap,,0,0,0,,{\pos(540,1400)}it's really {\c&H0060ECCD}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.63,0:00:24.95,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}different{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:24.95,0:00:25.19,Cap,,0,0,0,,{\pos(540,1400)}different {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.19,0:00:25.39,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} it just
+Dialogue: 1,0:00:25.39,0:00:25.59,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}it{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:25.59,0:00:25.75,Cap,,0,0,0,,{\pos(540,1400)}just it {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.75,0:00:26.07,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}feels{\c&H00FFFFFF&} scary and
+Dialogue: 1,0:00:26.07,0:00:26.39,Cap,,0,0,0,,{\pos(540,1400)}feels {\c&H0060ECCD}scary{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:26.39,0:00:26.57,Cap,,0,0,0,,{\pos(540,1400)}feels scary {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.57,0:00:26.75,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}bigger{\c&H00FFFFFF&} because
+Dialogue: 1,0:00:26.75,0:00:27.13,Cap,,0,0,0,,{\pos(540,1400)}bigger {\c&H0060ECCD}because{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.13,0:00:27.55,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} just there's
+Dialogue: 1,0:00:27.55,0:00:27.69,Cap,,0,0,0,,{\pos(540,1400)}it's {\c&H0060ECCD}just{\c&H00FFFFFF&} there's
+Dialogue: 1,0:00:27.69,0:00:28.05,Cap,,0,0,0,,{\pos(540,1400)}it's just {\c&H0060ECCD}there's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.05,0:00:28.25,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}more{\c&H00FFFFFF&} to it or
+Dialogue: 1,0:00:28.25,0:00:28.47,Cap,,0,0,0,,{\pos(540,1400)}more {\c&H0060ECCD}to{\c&H00FFFFFF&} it or
+Dialogue: 1,0:00:28.47,0:00:28.71,Cap,,0,0,0,,{\pos(540,1400)}more to {\c&H0060ECCD}it{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:28.71,0:00:29.01,Cap,,0,0,0,,{\pos(540,1400)}more to it {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.01,0:00:29.19,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there's{\c&H00FFFFFF&} more in
+Dialogue: 1,0:00:29.19,0:00:29.35,Cap,,0,0,0,,{\pos(540,1400)}there's {\c&H0060ECCD}more{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:29.35,0:00:29.55,Cap,,0,0,0,,{\pos(540,1400)}there's more {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.55,0:00:29.77,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there{\c&H00FFFFFF&} in a
+Dialogue: 1,0:00:29.77,0:00:30.15,Cap,,0,0,0,,{\pos(540,1400)}there {\c&H0060ECCD}in{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:30.15,0:00:30.23,Cap,,0,0,0,,{\pos(540,1400)}there in {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.23,0:00:30.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}business{\c&H00FFFFFF&} but just
+Dialogue: 1,0:00:30.53,0:00:33.02,Cap,,0,0,0,,{\pos(540,1400)}business {\c&H0060ECCD}but{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:33.02,0:00:34.40,Cap,,0,0,0,,{\pos(540,1400)}business but {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.40,0:00:34.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} try to not
+Dialogue: 1,0:00:34.54,0:00:34.70,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}try{\c&H00FFFFFF&} to not
+Dialogue: 1,0:00:34.70,0:00:34.82,Cap,,0,0,0,,{\pos(540,1400)}to try {\c&H0060ECCD}to{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:34.82,0:00:34.96,Cap,,0,0,0,,{\pos(540,1400)}to try to {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.96,0:00:35.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}make{\c&H00FFFFFF&} it super
+Dialogue: 1,0:00:35.16,0:00:35.26,Cap,,0,0,0,,{\pos(540,1400)}make {\c&H0060ECCD}it{\c&H00FFFFFF&} super
+Dialogue: 1,0:00:35.26,0:00:35.52,Cap,,0,0,0,,{\pos(540,1400)}make it {\c&H0060ECCD}super{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.52,0:00:36.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}complicated{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:36.12,0:00:36.34,Cap,,0,0,0,,{\pos(540,1400)}complicated {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.34,0:00:36.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} start with
+Dialogue: 1,0:00:36.52,0:00:36.74,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}start{\c&H00FFFFFF&} with
+Dialogue: 1,0:00:36.74,0:00:36.90,Cap,,0,0,0,,{\pos(540,1400)}just start {\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.90,0:00:37.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} like if you
+Dialogue: 1,0:00:37.10,0:00:37.32,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}like{\c&H00FFFFFF&} if you
+Dialogue: 1,0:00:37.32,0:00:37.48,Cap,,0,0,0,,{\pos(540,1400)}that like {\c&H0060ECCD}if{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:37.48,0:00:37.56,Cap,,0,0,0,,{\pos(540,1400)}that like if {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.56,0:00:38.08,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}spend{\c&H00FFFFFF&} a few days
+Dialogue: 1,0:00:38.08,0:00:38.24,Cap,,0,0,0,,{\pos(540,1400)}spend {\c&H0060ECCD}a{\c&H00FFFFFF&} few days
+Dialogue: 1,0:00:38.24,0:00:38.34,Cap,,0,0,0,,{\pos(540,1400)}spend a {\c&H0060ECCD}few{\c&H00FFFFFF&} days
+Dialogue: 1,0:00:38.34,0:00:38.70,Cap,,0,0,0,,{\pos(540,1400)}spend a few {\c&H0060ECCD}days{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.70,0:00:39.54,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} can probably
+Dialogue: 1,0:00:39.54,0:00:39.74,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}can{\c&H00FFFFFF&} probably
+Dialogue: 1,0:00:39.74,0:00:40.06,Cap,,0,0,0,,{\pos(540,1400)}you can {\c&H0060ECCD}probably{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.06,0:00:41.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}wrestle{\c&H00FFFFFF&} together
+Dialogue: 1,0:00:41.32,0:00:41.70,Cap,,0,0,0,,{\pos(540,1400)}wrestle {\c&H0060ECCD}together{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.70,0:00:41.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}all{\c&H00FFFFFF&} your costs
+Dialogue: 1,0:00:41.96,0:00:42.16,Cap,,0,0,0,,{\pos(540,1400)}all {\c&H0060ECCD}your{\c&H00FFFFFF&} costs
+Dialogue: 1,0:00:42.16,0:00:42.58,Cap,,0,0,0,,{\pos(540,1400)}all your {\c&H0060ECCD}costs{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.58,0:00:42.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} are going to
+Dialogue: 1,0:00:42.80,0:00:42.92,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}are{\c&H00FFFFFF&} going to
+Dialogue: 1,0:00:42.92,0:00:43.02,Cap,,0,0,0,,{\pos(540,1400)}that are {\c&H0060ECCD}going{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:43.02,0:00:43.08,Cap,,0,0,0,,{\pos(540,1400)}that are going {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.08,0:00:43.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}be{\c&H00FFFFFF&} happening
+Dialogue: 1,0:00:43.18,0:00:43.46,Cap,,0,0,0,,{\pos(540,1400)}be {\c&H0060ECCD}happening{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.46,0:00:43.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}every{\c&H00FFFFFF&} month and
+Dialogue: 1,0:00:43.68,0:00:44.02,Cap,,0,0,0,,{\pos(540,1400)}every {\c&H0060ECCD}month{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:44.02,0:00:44.52,Cap,,0,0,0,,{\pos(540,1400)}every month {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.52,0:00:45.94,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}make{\c&H00FFFFFF&} sure you do
+Dialogue: 1,0:00:45.94,0:00:46.12,Cap,,0,0,0,,{\pos(540,1400)}make {\c&H0060ECCD}sure{\c&H00FFFFFF&} you do
+Dialogue: 1,0:00:46.12,0:00:46.34,Cap,,0,0,0,,{\pos(540,1400)}make sure {\c&H0060ECCD}you{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:46.34,0:00:46.46,Cap,,0,0,0,,{\pos(540,1400)}make sure you {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.46,0:00:46.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} math to
+Dialogue: 1,0:00:46.58,0:00:46.82,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}math{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:46.82,0:00:47.02,Cap,,0,0,0,,{\pos(540,1400)}the math {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.02,0:00:47.20,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}figure{\c&H00FFFFFF&} out do I
+Dialogue: 1,0:00:47.20,0:00:47.36,Cap,,0,0,0,,{\pos(540,1400)}figure {\c&H0060ECCD}out{\c&H00FFFFFF&} do I
+Dialogue: 1,0:00:47.36,0:00:47.48,Cap,,0,0,0,,{\pos(540,1400)}figure out {\c&H0060ECCD}do{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:47.48,0:00:47.60,Cap,,0,0,0,,{\pos(540,1400)}figure out do {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.60,0:00:47.70,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}have{\c&H00FFFFFF&} enough cash
+Dialogue: 1,0:00:47.70,0:00:47.84,Cap,,0,0,0,,{\pos(540,1400)}have {\c&H0060ECCD}enough{\c&H00FFFFFF&} cash
+Dialogue: 1,0:00:47.84,0:00:48.18,Cap,,0,0,0,,{\pos(540,1400)}have enough {\c&H0060ECCD}cash{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.18,0:00:48.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}on{\c&H00FFFFFF&} hand in
+Dialogue: 1,0:00:48.44,0:00:48.72,Cap,,0,0,0,,{\pos(540,1400)}on {\c&H0060ECCD}hand{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:48.72,0:00:49.02,Cap,,0,0,0,,{\pos(540,1400)}on hand {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.02,0:00:50.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}December{\c&H00FFFFFF&} to make
+Dialogue: 1,0:00:50.18,0:00:50.64,Cap,,0,0,0,,{\pos(540,1400)}December {\c&H0060ECCD}to{\c&H00FFFFFF&} make
+Dialogue: 1,0:00:50.64,0:00:50.84,Cap,,0,0,0,,{\pos(540,1400)}December to {\c&H0060ECCD}make{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.84,0:00:51.00,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&} to April
+Dialogue: 1,0:00:51.00,0:00:51.30,Cap,,0,0,0,,{\pos(540,1400)}it {\c&H0060ECCD}to{\c&H00FFFFFF&} April
+Dialogue: 1,0:00:51.30,0:00:52.18,Cap,,0,0,0,,{\pos(540,1400)}it to {\c&H0060ECCD}April{\c&H00FFFFFF&}
