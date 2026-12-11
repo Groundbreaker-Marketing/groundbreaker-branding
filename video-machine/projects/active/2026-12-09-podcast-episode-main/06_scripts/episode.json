@@ -501,7 +501,7 @@
    ]
   ],
   "guest": {
-   "at": 300.0,
+   "at": 1910.5,
    "brighten": 1.15,
    "gamma": 1.2,
    "contrast": 1.05,
@@ -509,7 +509,7 @@
    "restore": 1.0
   },
   "guest2": {
-   "at": 472.0,
+   "at": 1913.5,
    "brighten": 1.15,
    "gamma": 1.2,
    "contrast": 1.05,
@@ -523,9 +523,9 @@
   "host_edge_clean": true,
   "variants": {
    "opt2": {
-    "at": 3100.0,
+    "at": 10.0,
     "guest": {
-     "at": 3030.0,
+     "at": 47.0,
      "brighten": 1.15,
      "gamma": 1.2,
      "contrast": 1.05,
@@ -533,7 +533,7 @@
      "restore": 1.0
     },
     "guest2": {
-     "at": 60.0,
+     "at": 1908.5,
      "brighten": 1.15,
      "gamma": 1.2,
      "contrast": 1.05,
@@ -555,8 +555,44 @@
      ]
     ],
     "out": "08_docs/thumbnail-options/option-2.jpg"
+   },
+   "opt1": {
+    "at": 10.0,
+    "guest": {
+     "at": 2410.0,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0
+    },
+    "guest2": {
+     "at": 1914.0,
+     "brighten": 1.15,
+     "gamma": 1.2,
+     "contrast": 1.05,
+     "sharpen": 120,
+     "restore": 1.0
+    },
+    "lines": [
+     [
+      "SEPTAGE DISPOSAL CRISIS",
+      "small"
+     ],
+     [
+      "$200,000 A YEAR",
+      "big"
+     ],
+     [
+      "IN DUMP FEES",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-1.jpg"
    }
-  }
+  },
+  "headline_pos": "bottom",
+  "options_note": "2026-12-10 (Ashley: more pleasant faces for Mandi and Jon, title lower so it doesn't cover Mandi). Ashley's frame unchanged (10.0 s). Main = option 3: Mandi 1910.5 s (laughing), Jon 1913.5 s (smiling). Option 1: Mandi 2410.0 s, Jon 1914.0 s. Option 2: Mandi 47.0 s, Jon 1908.5 s. Seconds into the Zoom recording (zoom-160230.mp4)."
  },
  "series": {
   "name": "Septage Disposal Crisis",
