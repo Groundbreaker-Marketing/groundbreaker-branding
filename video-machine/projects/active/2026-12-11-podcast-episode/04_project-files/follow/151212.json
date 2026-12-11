@@ -1,0 +1,1817 @@
+{
+ "take": "151212",
+ "fps": "25",
+ "frames": 71176,
+ "lag_frames": 0,
+ "people": [
+  "ashley-christian",
+  "john-vlk"
+ ],
+ "talk_from": "words",
+ "names_from": "timeline",
+ "layouts": [
+  {
+   "from": 0.0,
+   "to": 2848.061333,
+   "tiles": [
+    [
+     0,
+     180,
+     640,
+     360
+    ],
+    [
+     640,
+     180,
+     640,
+     360
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "john-vlk"
+   ]
+  }
+ ],
+ "wrong_seconds": 318.4,
+ "fixed_seconds": 298.6,
+ "unmatched_seconds": 0.2,
+ "fixes": [
+  {
+   "from": 15.72,
+   "to": 18.52,
+   "frames": [
+    393,
+    463
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 143.2,
+   "to": 146.0,
+   "frames": [
+    3580,
+    3650
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 187.12,
+   "to": 189.96,
+   "frames": [
+    4678,
+    4749
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 203.92,
+   "to": 207.2,
+   "frames": [
+    5098,
+    5180
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 228.44,
+   "to": 231.2,
+   "frames": [
+    5711,
+    5780
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 235.2,
+   "to": 237.96,
+   "frames": [
+    5880,
+    5949
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 272.44,
+   "to": 275.2,
+   "frames": [
+    6811,
+    6880
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 291.8,
+   "to": 294.8,
+   "frames": [
+    7295,
+    7370
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 314.0,
+   "to": 316.2,
+   "frames": [
+    7850,
+    7905
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 323.44,
+   "to": 326.2,
+   "frames": [
+    8086,
+    8155
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 347.24,
+   "to": 349.92,
+   "frames": [
+    8681,
+    8748
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 353.48,
+   "to": 356.2,
+   "frames": [
+    8837,
+    8905
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 357.16,
+   "to": 358.88,
+   "frames": [
+    8929,
+    8972
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 443.2,
+   "to": 446.2,
+   "frames": [
+    11080,
+    11155
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 470.2,
+   "to": 473.0,
+   "frames": [
+    11755,
+    11825
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 536.16,
+   "to": 538.96,
+   "frames": [
+    13404,
+    13474
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 577.04,
+   "to": 581.24,
+   "frames": [
+    14426,
+    14531
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 601.16,
+   "to": 604.48,
+   "frames": [
+    15029,
+    15112
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 618.24,
+   "to": 620.96,
+   "frames": [
+    15456,
+    15524
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 625.72,
+   "to": 628.72,
+   "frames": [
+    15643,
+    15718
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 659.24,
+   "to": 662.24,
+   "frames": [
+    16481,
+    16556
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 663.88,
+   "to": 665.0,
+   "frames": [
+    16597,
+    16625
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 670.96,
+   "to": 673.6,
+   "frames": [
+    16774,
+    16840
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 673.68,
+   "to": 676.4,
+   "frames": [
+    16842,
+    16910
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 680.48,
+   "to": 683.16,
+   "frames": [
+    17012,
+    17079
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 689.68,
+   "to": 692.44,
+   "frames": [
+    17242,
+    17311
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 734.76,
+   "to": 737.48,
+   "frames": [
+    18369,
+    18437
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 818.88,
+   "to": 821.72,
+   "frames": [
+    20472,
+    20543
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 834.96,
+   "to": 837.72,
+   "frames": [
+    20874,
+    20943
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 867.0,
+   "to": 869.88,
+   "frames": [
+    21675,
+    21747
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 871.64,
+   "to": 874.48,
+   "frames": [
+    21791,
+    21862
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 922.68,
+   "to": 925.48,
+   "frames": [
+    23067,
+    23137
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 929.76,
+   "to": 932.48,
+   "frames": [
+    23244,
+    23312
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 960.2,
+   "to": 963.0,
+   "frames": [
+    24005,
+    24075
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1015.8,
+   "to": 1018.52,
+   "frames": [
+    25395,
+    25463
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1034.68,
+   "to": 1037.48,
+   "frames": [
+    25867,
+    25937
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1046.48,
+   "to": 1049.56,
+   "frames": [
+    26162,
+    26239
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1091.76,
+   "to": 1094.44,
+   "frames": [
+    27294,
+    27361
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1103.16,
+   "to": 1106.04,
+   "frames": [
+    27579,
+    27651
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1231.0,
+   "to": 1233.72,
+   "frames": [
+    30775,
+    30843
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1242.96,
+   "to": 1245.72,
+   "frames": [
+    31074,
+    31143
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1266.76,
+   "to": 1269.56,
+   "frames": [
+    31669,
+    31739
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1272.24,
+   "to": 1274.92,
+   "frames": [
+    31806,
+    31873
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1288.96,
+   "to": 1291.2,
+   "frames": [
+    32224,
+    32280
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1327.2,
+   "to": 1330.0,
+   "frames": [
+    33180,
+    33250
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1368.44,
+   "to": 1371.28,
+   "frames": [
+    34211,
+    34282
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1374.04,
+   "to": 1376.68,
+   "frames": [
+    34351,
+    34417
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1394.68,
+   "to": 1397.52,
+   "frames": [
+    34867,
+    34938
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1409.16,
+   "to": 1411.96,
+   "frames": [
+    35229,
+    35299
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1442.64,
+   "to": 1445.52,
+   "frames": [
+    36066,
+    36138
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1512.28,
+   "to": 1515.0,
+   "frames": [
+    37807,
+    37875
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1530.64,
+   "to": 1533.48,
+   "frames": [
+    38266,
+    38337
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1567.48,
+   "to": 1570.24,
+   "frames": [
+    39187,
+    39256
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1597.92,
+   "to": 1600.76,
+   "frames": [
+    39948,
+    40019
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1634.44,
+   "to": 1637.24,
+   "frames": [
+    40861,
+    40931
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1664.96,
+   "to": 1667.72,
+   "frames": [
+    41624,
+    41693
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1674.44,
+   "to": 1677.24,
+   "frames": [
+    41861,
+    41931
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1690.72,
+   "to": 1694.0,
+   "frames": [
+    42268,
+    42350
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1715.96,
+   "to": 1718.72,
+   "frames": [
+    42899,
+    42968
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1742.44,
+   "to": 1745.72,
+   "frames": [
+    43561,
+    43643
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1760.44,
+   "to": 1763.2,
+   "frames": [
+    44011,
+    44080
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1767.2,
+   "to": 1770.44,
+   "frames": [
+    44180,
+    44261
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1777.16,
+   "to": 1779.96,
+   "frames": [
+    44429,
+    44499
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1781.64,
+   "to": 1782.8,
+   "frames": [
+    44541,
+    44570
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1784.32,
+   "to": 1785.44,
+   "frames": [
+    44608,
+    44636
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1804.28,
+   "to": 1807.0,
+   "frames": [
+    45107,
+    45175
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1831.24,
+   "to": 1833.92,
+   "frames": [
+    45781,
+    45848
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1863.52,
+   "to": 1866.52,
+   "frames": [
+    46588,
+    46663
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1900.96,
+   "to": 1903.72,
+   "frames": [
+    47524,
+    47593
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1921.76,
+   "to": 1924.48,
+   "frames": [
+    48044,
+    48112
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1940.16,
+   "to": 1942.96,
+   "frames": [
+    48504,
+    48574
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1958.44,
+   "to": 1961.2,
+   "frames": [
+    48961,
+    49030
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1967.16,
+   "to": 1970.0,
+   "frames": [
+    49179,
+    49250
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1989.16,
+   "to": 1992.0,
+   "frames": [
+    49729,
+    49800
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2010.48,
+   "to": 2013.24,
+   "frames": [
+    50262,
+    50331
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2016.68,
+   "to": 2019.48,
+   "frames": [
+    50417,
+    50487
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2150.44,
+   "to": 2153.24,
+   "frames": [
+    53761,
+    53831
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2183.68,
+   "to": 2186.52,
+   "frames": [
+    54592,
+    54663
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2187.24,
+   "to": 2189.16,
+   "frames": [
+    54681,
+    54729
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2192.2,
+   "to": 2195.16,
+   "frames": [
+    54805,
+    54879
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2199.96,
+   "to": 2202.76,
+   "frames": [
+    54999,
+    55069
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2231.92,
+   "to": 2234.68,
+   "frames": [
+    55798,
+    55867
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2264.4,
+   "to": 2267.2,
+   "frames": [
+    56610,
+    56680
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2277.4,
+   "to": 2280.2,
+   "frames": [
+    56935,
+    57005
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2283.68,
+   "to": 2286.48,
+   "frames": [
+    57092,
+    57162
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2293.16,
+   "to": 2295.16,
+   "frames": [
+    57329,
+    57379
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2335.72,
+   "to": 2338.52,
+   "frames": [
+    58393,
+    58463
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2444.96,
+   "to": 2447.76,
+   "frames": [
+    61124,
+    61194
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2453.44,
+   "to": 2456.2,
+   "frames": [
+    61336,
+    61405
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2495.92,
+   "to": 2498.68,
+   "frames": [
+    62398,
+    62467
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2528.88,
+   "to": 2531.72,
+   "frames": [
+    63222,
+    63293
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2532.16,
+   "to": 2534.44,
+   "frames": [
+    63304,
+    63361
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2537.28,
+   "to": 2539.04,
+   "frames": [
+    63432,
+    63476
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2559.24,
+   "to": 2561.76,
+   "frames": [
+    63981,
+    64044
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2564.88,
+   "to": 2566.4,
+   "frames": [
+    64122,
+    64160
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2567.32,
+   "to": 2569.28,
+   "frames": [
+    64183,
+    64232
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2573.68,
+   "to": 2576.44,
+   "frames": [
+    64342,
+    64411
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2592.28,
+   "to": 2595.0,
+   "frames": [
+    64807,
+    64875
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2620.0,
+   "to": 2621.16,
+   "frames": [
+    65500,
+    65529
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2626.44,
+   "to": 2629.2,
+   "frames": [
+    65661,
+    65730
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2634.56,
+   "to": 2636.36,
+   "frames": [
+    65864,
+    65909
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2643.16,
+   "to": 2645.96,
+   "frames": [
+    66079,
+    66149
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2652.72,
+   "to": 2655.4,
+   "frames": [
+    66318,
+    66385
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2677.2,
+   "to": 2680.0,
+   "frames": [
+    66930,
+    67000
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2698.44,
+   "to": 2701.24,
+   "frames": [
+    67461,
+    67531
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2709.44,
+   "to": 2712.48,
+   "frames": [
+    67736,
+    67812
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2715.16,
+   "to": 2717.96,
+   "frames": [
+    67879,
+    67949
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2747.76,
+   "to": 2750.44,
+   "frames": [
+    68694,
+    68761
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2755.76,
+   "to": 2758.44,
+   "frames": [
+    68894,
+    68961
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "john-vlk",
+   "tile": [
+    12,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2780.16,
+   "to": 2782.92,
+   "frames": [
+    69504,
+    69573
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2832.44,
+   "to": 2835.32,
+   "frames": [
+    70811,
+    70883
+   ],
+   "person": "john-vlk",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    186,
+    614,
+    346
+   ]
+  }
+ ]
+}

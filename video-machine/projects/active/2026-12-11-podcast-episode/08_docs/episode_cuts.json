@@ -1,0 +1,32 @@
+{
+ "output_seconds": 2901.88,
+ "segments": 5,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-20.78",
+  "input_tp": "1.37",
+  "input_lra": "4.10"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 856.85,
+   "out_db": -79.3,
+   "in_db": -56.8,
+   "after": "me into that",
+   "before": "This podcast is"
+  },
+  {
+   "at": 915.7,
+   "out_db": -58.2,
+   "in_db": -76.8,
+   "after": "talk to you",
+   "before": "what state do"
+  }
+ ]
+}
