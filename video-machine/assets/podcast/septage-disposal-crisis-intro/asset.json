@@ -10,6 +10,20 @@
  "recorded": "2026-12-09, Zoom room 6620561605, part 1 of the 15:03 UTC recording (start 15:10:49 UTC), take at 4:43 to 5:34 of that part",
  "originals": "groundbreaker-branding video-machine/projects/active/2026-12-09-podcast-episode/01_footage/zoom-151049.mp4 (+ zoom-people/151049-ashley-christian.m4a); transcript 02_audio/words/151049.json",
  "made": "take.mov = the part's picture with Ashley's own Zoom track de-reverbed (podcast.avsync apply, no shift); words.json = Whisper words, same indexes",
+ "cutaway": {
+  "clip": "cutaway-jon-slate-clap.mp4",
+  "i": 600,
+  "take": "151049",
+  "ss": 1.0,
+  "dur": 3.7,
+  "muted": true,
+  "anchor_text": "with (my co-host Jon Jouvenaux)",
+  "source": "OOWA booth camera file 'Jon 1.MP4' (Sony, recorded 2026-09-15), 0:20.5 to 0:26.0; the clip is 5.5 s, 1920x1080, 29.97 fps, H.264 CRF 12 (md5 ab2cc23c018aae5de12f0124ac6c4260), used from 1.0 s for 3.7 s = 21.5 to 25.2 s of Jon 1",
+  "original": "Groundbreaker Marketing Shared Drive > Sales and Marketing > Podcast > Interview with Jon Jouvenaux (Part 1) > raw > Jon 1.MP4 (rebuild: ffmpeg -ss 20.5 -t 5.5 -i 'Jon 1.MP4' -c:v libx264 -crf 12 -c:a aac cutaway-jon-slate-clap.mp4)",
+  "what": "Jon turns to Ashley (1.0 s), claps his forearms together like a film slate, the pretend scene cut (1.2 to 2.3 s), and both laugh (2.0 s on). Ashley finishing 'I can't say septic' before it and starting the intro over after it are left out.",
+  "reason": "Ashley, 2026-12-10 (email to Josh): 'I want a few seconds of the blooper where Jon does a pretend scene cut with his hands and I'm laughing, for the Septage Disposal Crisis series intro. It never made it into the episode.' Josh asked for it to sit on 'with my co-host Jon Jouvenaux' in the intro asset so every series episode gets it.",
+  "how_used": "podcast.episode lays it over the picture as a muted cutaway starting on that word: Ashley's intro voice, the captions and the length do not change. The clip's 29.97 fps is conformed to the episode's 25 fps. The 10 s opening rule for interview B-roll does not apply to it."
+ },
  "text": "Hey everyone and welcome to the number 2 Septic Podcast. You are watching the Septage Disposal Crisis series with my co-host Jon Jouvenaux. The septage disposal crisis is nothing new, even though there's been a lot of news about it lately. It's been an issue since the early 1990s and is affecting over 30 states. So whether you're currently experiencing issues with your septage disposal, you're worried it could happen, or you're just curious of what it would look like to build your own facility and treatment center so your business is not so dependent upon somebody else, we're interviewing owners and operators from all over the country who have already solved this issue or are in the middle of doing it. We're going to hear about their joys, their successes, their hardships and everything they've learned along the way. So tune in. We're happy to have you here.",
  "why": "About 20 takes in part 1. Takes at 0:03, 0:15, 1:40, 1:49, 2:12 and 4:21 stop or stumble partway (restarts, 'John Juvenot' run-ons, dropped lines). Two takes are complete: 3:20 to 4:11 ('listening to', one low-confidence word mid-take) and the LAST one, 4:43 to 5:34, which has no restart, no low-confidence word and no dead air, and carries the 1990s and 'lately in the news' lines. Picked the last one. Whisper hears the co-host's name as 'Juvenome'; the caption is 'Jon Jouvenaux' (his site, vibrawaste.com)."
 }
