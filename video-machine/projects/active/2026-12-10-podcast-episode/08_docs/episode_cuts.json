@@ -1,0 +1,32 @@
+{
+ "output_seconds": 3000.28,
+ "segments": 5,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-20.32",
+  "input_tp": "-0.03",
+  "input_lra": "5.70"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 1024.36,
+   "out_db": -76.0,
+   "in_db": -56.8,
+   "after": "and what doesn't.",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1083.25,
+   "out_db": -58.2,
+   "in_db": -63.6,
+   "after": "talk to you",
+   "before": "So in working"
+  }
+ ]
+}

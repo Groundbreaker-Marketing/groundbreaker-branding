@@ -1,0 +1,20 @@
+[
+ {
+  "label": "before the sponsor read",
+  "kind": "commercial",
+  "music_start": 1020.94,
+  "music_end": 1024.94,
+  "gap_start": 1021.24,
+  "gap_seconds": 3.12,
+  "next_voice": 1024.54
+ },
+ {
+  "label": "after the sponsor read",
+  "kind": "commercial",
+  "music_start": 1079.82,
+  "music_end": 1083.82,
+  "gap_start": 1080.17,
+  "gap_seconds": 3.08,
+  "next_voice": 1083.44
+ }
+]

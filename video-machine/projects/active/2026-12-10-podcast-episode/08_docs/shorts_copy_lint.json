@@ -1,0 +1,16 @@
+{
+  "own-septage-facility": {
+    "fails": [],
+    "warns": []
+  },
+  "no-distributions": {
+    "fails": [],
+    "warns": []
+  },
+  "bigger-challenge-bigger-opportunity": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  }
+}

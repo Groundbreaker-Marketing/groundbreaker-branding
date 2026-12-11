@@ -1,0 +1,133 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:53.98,Title,,0,0,0,,{\an5\pos(540,250)}A solid septic profit?\N{\c&H0060ECCD}15 to 20%{\c&H00FFFFFF&} EBITDA
+Dialogue: 1,0:00:00.00,0:00:00.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}so{\c&H00FFFFFF&} if I look
+Dialogue: 1,0:00:00.12,0:00:00.32,Cap,,0,0,0,,{\pos(540,1400)}so {\c&H0060ECCD}if{\c&H00FFFFFF&} I look
+Dialogue: 1,0:00:00.32,0:00:00.40,Cap,,0,0,0,,{\pos(540,1400)}so if {\c&H0060ECCD}I{\c&H00FFFFFF&} look
+Dialogue: 1,0:00:00.40,0:00:00.60,Cap,,0,0,0,,{\pos(540,1400)}so if I {\c&H0060ECCD}look{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.60,0:00:00.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}at{\c&H00FFFFFF&} what EBITDA or
+Dialogue: 1,0:00:00.86,0:00:01.54,Cap,,0,0,0,,{\pos(540,1400)}at {\c&H0060ECCD}what{\c&H00FFFFFF&} EBITDA or
+Dialogue: 1,0:00:01.54,0:00:02.34,Cap,,0,0,0,,{\pos(540,1400)}at what {\c&H0060ECCD}EBITDA{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:02.34,0:00:03.62,Cap,,0,0,0,,{\pos(540,1400)}at what EBITDA {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.62,0:00:04.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}operating{\c&H00FFFFFF&} profit
+Dialogue: 1,0:00:04.04,0:00:04.46,Cap,,0,0,0,,{\pos(540,1400)}operating {\c&H0060ECCD}profit{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.46,0:00:05.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}before{\c&H00FFFFFF&} taxes
+Dialogue: 1,0:00:05.32,0:00:06.42,Cap,,0,0,0,,{\pos(540,1400)}before {\c&H0060ECCD}taxes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.42,0:00:07.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}depreciation{\c&H00FFFFFF&} all
+Dialogue: 1,0:00:07.10,0:00:07.28,Cap,,0,0,0,,{\pos(540,1400)}depreciation {\c&H0060ECCD}all{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.28,0:00:07.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} which is
+Dialogue: 1,0:00:07.46,0:00:07.68,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}which{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:07.68,0:00:07.82,Cap,,0,0,0,,{\pos(540,1400)}that which {\c&H0060ECCD}is{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.82,0:00:07.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}kind{\c&H00FFFFFF&} of the
+Dialogue: 1,0:00:07.98,0:00:08.08,Cap,,0,0,0,,{\pos(540,1400)}kind {\c&H0060ECCD}of{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:08.08,0:00:08.16,Cap,,0,0,0,,{\pos(540,1400)}kind of {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.16,0:00:08.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}metric{\c&H00FFFFFF&} you use
+Dialogue: 1,0:00:08.40,0:00:08.58,Cap,,0,0,0,,{\pos(540,1400)}metric {\c&H0060ECCD}you{\c&H00FFFFFF&} use
+Dialogue: 1,0:00:08.58,0:00:08.70,Cap,,0,0,0,,{\pos(540,1400)}metric you {\c&H0060ECCD}use{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.70,0:00:08.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} value of
+Dialogue: 1,0:00:08.80,0:00:09.06,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}value{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:09.06,0:00:09.20,Cap,,0,0,0,,{\pos(540,1400)}the value {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.20,0:00:10.58,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}business{\c&H00FFFFFF&} our goal
+Dialogue: 1,0:00:10.58,0:00:11.68,Cap,,0,0,0,,{\pos(540,1400)}business {\c&H0060ECCD}our{\c&H00FFFFFF&} goal
+Dialogue: 1,0:00:11.68,0:00:11.92,Cap,,0,0,0,,{\pos(540,1400)}business our {\c&H0060ECCD}goal{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.92,0:00:13.06,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}is{\c&H00FFFFFF&} 18 to 20
+Dialogue: 1,0:00:13.06,0:00:14.26,Cap,,0,0,0,,{\pos(540,1400)}is {\c&H0060ECCD}18{\c&H00FFFFFF&} to 20
+Dialogue: 1,0:00:14.26,0:00:14.44,Cap,,0,0,0,,{\pos(540,1400)}is 18 {\c&H0060ECCD}to{\c&H00FFFFFF&} 20
+Dialogue: 1,0:00:14.44,0:00:14.68,Cap,,0,0,0,,{\pos(540,1400)}is 18 to {\c&H0060ECCD}20{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.68,0:00:15.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}percent{\c&H00FFFFFF&} which
+Dialogue: 1,0:00:15.64,0:00:17.60,Cap,,0,0,0,,{\pos(540,1400)}percent {\c&H0060ECCD}which{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.60,0:00:18.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}again{\c&H00FFFFFF&} depending
+Dialogue: 1,0:00:18.10,0:00:18.48,Cap,,0,0,0,,{\pos(540,1400)}again {\c&H0060ECCD}depending{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.48,0:00:18.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}on{\c&H00FFFFFF&} size scale
+Dialogue: 1,0:00:18.88,0:00:19.82,Cap,,0,0,0,,{\pos(540,1400)}on {\c&H0060ECCD}size{\c&H00FFFFFF&} scale
+Dialogue: 1,0:00:19.82,0:00:20.14,Cap,,0,0,0,,{\pos(540,1400)}on size {\c&H0060ECCD}scale{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.14,0:00:20.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everything{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.52,0:00:21.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sometimes{\c&H00FFFFFF&} if
+Dialogue: 1,0:00:21.10,0:00:21.44,Cap,,0,0,0,,{\pos(540,1400)}sometimes {\c&H0060ECCD}if{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.44,0:00:21.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you're{\c&H00FFFFFF&} on more on
+Dialogue: 1,0:00:21.68,0:00:21.84,Cap,,0,0,0,,{\pos(540,1400)}you're {\c&H0060ECCD}on{\c&H00FFFFFF&} more on
+Dialogue: 1,0:00:21.84,0:00:22.06,Cap,,0,0,0,,{\pos(540,1400)}you're on {\c&H0060ECCD}more{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:22.06,0:00:22.22,Cap,,0,0,0,,{\pos(540,1400)}you're on more {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.22,0:00:22.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} smaller end
+Dialogue: 1,0:00:22.46,0:00:23.66,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}smaller{\c&H00FFFFFF&} end
+Dialogue: 1,0:00:23.66,0:00:24.00,Cap,,0,0,0,,{\pos(540,1400)}the smaller {\c&H0060ECCD}end{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.00,0:00:24.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} it's dad and
+Dialogue: 1,0:00:24.28,0:00:24.80,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}it's{\c&H00FFFFFF&} dad and
+Dialogue: 1,0:00:24.80,0:00:25.46,Cap,,0,0,0,,{\pos(540,1400)}and it's {\c&H0060ECCD}dad{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:25.46,0:00:25.68,Cap,,0,0,0,,{\pos(540,1400)}and it's dad {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.68,0:00:26.00,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}son{\c&H00FFFFFF&} and you guys
+Dialogue: 1,0:00:26.00,0:00:26.40,Cap,,0,0,0,,{\pos(540,1400)}son {\c&H0060ECCD}and{\c&H00FFFFFF&} you guys
+Dialogue: 1,0:00:26.40,0:00:26.52,Cap,,0,0,0,,{\pos(540,1400)}son and {\c&H0060ECCD}you{\c&H00FFFFFF&} guys
+Dialogue: 1,0:00:26.52,0:00:26.74,Cap,,0,0,0,,{\pos(540,1400)}son and you {\c&H0060ECCD}guys{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.74,0:00:27.02,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}are{\c&H00FFFFFF&} animals like
+Dialogue: 1,0:00:27.02,0:00:27.66,Cap,,0,0,0,,{\pos(540,1400)}are {\c&H0060ECCD}animals{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:27.66,0:00:29.22,Cap,,0,0,0,,{\pos(540,1400)}are animals {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.22,0:00:29.62,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} grinding it
+Dialogue: 1,0:00:29.62,0:00:30.18,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}grinding{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:30.18,0:00:30.40,Cap,,0,0,0,,{\pos(540,1400)}just grinding {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.40,0:00:30.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}out{\c&H00FFFFFF&} like you can
+Dialogue: 1,0:00:30.60,0:00:31.14,Cap,,0,0,0,,{\pos(540,1400)}out {\c&H0060ECCD}like{\c&H00FFFFFF&} you can
+Dialogue: 1,0:00:31.14,0:00:31.32,Cap,,0,0,0,,{\pos(540,1400)}out like {\c&H0060ECCD}you{\c&H00FFFFFF&} can
+Dialogue: 1,0:00:31.32,0:00:31.54,Cap,,0,0,0,,{\pos(540,1400)}out like you {\c&H0060ECCD}can{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.54,0:00:32.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}do{\c&H00FFFFFF&} better than
+Dialogue: 1,0:00:32.32,0:00:32.56,Cap,,0,0,0,,{\pos(540,1400)}do {\c&H0060ECCD}better{\c&H00FFFFFF&} than
+Dialogue: 1,0:00:32.56,0:00:32.72,Cap,,0,0,0,,{\pos(540,1400)}do better {\c&H0060ECCD}than{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.72,0:00:33.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} Yeah
+Dialogue: 1,0:00:33.22,0:00:33.78,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}Yeah{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.82,0:00:34.46,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}But{\c&H00FFFFFF&} I think as
+Dialogue: 1,0:00:34.46,0:00:34.58,Cap,,0,0,0,,{\pos(540,1400)}But {\c&H0060ECCD}I{\c&H00FFFFFF&} think as
+Dialogue: 1,0:00:34.58,0:00:34.76,Cap,,0,0,0,,{\pos(540,1400)}But I {\c&H0060ECCD}think{\c&H00FFFFFF&} as
+Dialogue: 1,0:00:34.76,0:00:35.02,Cap,,0,0,0,,{\pos(540,1400)}But I think {\c&H0060ECCD}as{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.02,0:00:35.30,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} add employees
+Dialogue: 1,0:00:35.30,0:00:35.80,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}add{\c&H00FFFFFF&} employees
+Dialogue: 1,0:00:35.80,0:00:36.20,Cap,,0,0,0,,{\pos(540,1400)}you add {\c&H0060ECCD}employees{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.20,0:00:36.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} aren't
+Dialogue: 1,0:00:36.44,0:00:36.61,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}aren't{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.61,0:00:36.92,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}owners{\c&H00FFFFFF&} and you
+Dialogue: 1,0:00:36.92,0:00:37.32,Cap,,0,0,0,,{\pos(540,1400)}owners {\c&H0060ECCD}and{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:37.32,0:00:37.76,Cap,,0,0,0,,{\pos(540,1400)}owners and {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.76,0:00:37.96,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}get{\c&H00FFFFFF&} larger and
+Dialogue: 1,0:00:37.96,0:00:38.68,Cap,,0,0,0,,{\pos(540,1400)}get {\c&H0060ECCD}larger{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:38.68,0:00:38.98,Cap,,0,0,0,,{\pos(540,1400)}get larger {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.98,0:00:39.48,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everything{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.11,0:00:40.59,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}somewhere{\c&H00FFFFFF&} in that
+Dialogue: 1,0:00:40.59,0:00:40.72,Cap,,0,0,0,,{\pos(540,1400)}somewhere {\c&H0060ECCD}in{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:40.72,0:00:40.92,Cap,,0,0,0,,{\pos(540,1400)}somewhere in {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.92,0:00:42.09,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}15{\c&H00FFFFFF&} to 20 percent
+Dialogue: 1,0:00:42.09,0:00:42.24,Cap,,0,0,0,,{\pos(540,1400)}15 {\c&H0060ECCD}to{\c&H00FFFFFF&} 20 percent
+Dialogue: 1,0:00:42.24,0:00:42.48,Cap,,0,0,0,,{\pos(540,1400)}15 to {\c&H0060ECCD}20{\c&H00FFFFFF&} percent
+Dialogue: 1,0:00:42.48,0:00:42.78,Cap,,0,0,0,,{\pos(540,1400)}15 to 20 {\c&H0060ECCD}percent{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.78,0:00:43.26,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}EBITDA{\c&H00FFFFFF&} is pretty
+Dialogue: 1,0:00:43.26,0:00:44.11,Cap,,0,0,0,,{\pos(540,1400)}EBITDA {\c&H0060ECCD}is{\c&H00FFFFFF&} pretty
+Dialogue: 1,0:00:44.11,0:00:45.72,Cap,,0,0,0,,{\pos(540,1400)}EBITDA is {\c&H0060ECCD}pretty{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.72,0:00:46.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}solid{\c&H00FFFFFF&} and you're
+Dialogue: 1,0:00:46.14,0:00:46.74,Cap,,0,0,0,,{\pos(540,1400)}solid {\c&H0060ECCD}and{\c&H00FFFFFF&} you're
+Dialogue: 1,0:00:46.74,0:00:48.90,Cap,,0,0,0,,{\pos(540,1400)}solid and {\c&H0060ECCD}you're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.90,0:00:49.34,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}kind{\c&H00FFFFFF&} of in the
+Dialogue: 1,0:00:49.34,0:00:49.46,Cap,,0,0,0,,{\pos(540,1400)}kind {\c&H0060ECCD}of{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:49.46,0:00:49.64,Cap,,0,0,0,,{\pos(540,1400)}kind of {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:49.64,0:00:49.90,Cap,,0,0,0,,{\pos(540,1400)}kind of in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.90,0:00:50.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}top{\c&H00FFFFFF&} 5 percent
+Dialogue: 1,0:00:50.51,0:00:51.59,Cap,,0,0,0,,{\pos(540,1400)}top {\c&H0060ECCD}5{\c&H00FFFFFF&} percent
+Dialogue: 1,0:00:51.59,0:00:52.09,Cap,,0,0,0,,{\pos(540,1400)}top 5 {\c&H0060ECCD}percent{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.15,0:00:52.27,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}1{\c&H00FFFFFF&} percent of most
+Dialogue: 1,0:00:52.27,0:00:52.59,Cap,,0,0,0,,{\pos(540,1400)}1 {\c&H0060ECCD}percent{\c&H00FFFFFF&} of most
+Dialogue: 1,0:00:52.59,0:00:52.71,Cap,,0,0,0,,{\pos(540,1400)}1 percent {\c&H0060ECCD}of{\c&H00FFFFFF&} most
+Dialogue: 1,0:00:52.71,0:00:52.91,Cap,,0,0,0,,{\pos(540,1400)}1 percent of {\c&H0060ECCD}most{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.91,0:00:53.29,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}businesses{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:53.29,0:00:53.55,Cap,,0,0,0,,{\pos(540,1400)}businesses {\c&H0060ECCD}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:53.55,0:00:53.71,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} point
+Dialogue: 1,0:00:53.71,0:00:54.09,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}point{\c&H00FFFFFF&}
