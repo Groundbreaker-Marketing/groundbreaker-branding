@@ -1,6 +1,6 @@
 {
- "output_seconds": 2192.28,
- "segments": 4,
+ "output_seconds": 2198.4,
+ "segments": 6,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -9,27 +9,27 @@
  "loudness_in": {
   "input_i": "-19.25",
   "input_tp": "1.50",
-  "input_lra": "7.60"
+  "input_lra": "7.50"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
  "joins": [
   {
-   "at": 758.28,
+   "at": 761.32,
    "out_db": -63.4,
    "in_db": -56.8,
    "after": "those solutions. Yeah.",
    "before": "This podcast is"
   },
   {
-   "at": 814.09,
+   "at": 820.21,
    "out_db": -58.2,
    "in_db": -63.4,
    "after": "talk to you",
    "before": "When you talked"
   },
   {
-   "at": 1514.91,
+   "at": 1521.03,
    "out_db": -58.6,
    "in_db": -52.6,
    "after": "to go wrong.",
