@@ -89,7 +89,43 @@
     "2054": "I",
     "2056": "Dave"
    },
-   "cover": "07_notes/shorts/covers/thursday-new-pipe.jpg"
+   "cover": "07_notes/shorts/covers/thursday-new-pipe.jpg",
+   "metricool": {
+    "post_id": 463972606,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463972606
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463972625
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 463972638
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/f53dfa5de2074ceb.mp4",
+    "scheduled": "2026-12-11T10:00:00",
+    "caption_sha": "db2ddd90f6b8895d",
+    "render_sha": "9bcf295041c1084a",
+    "cover": "https://static.metricool.com/video/4530374/202612/ce6f2c66dd5a497f.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/b18c79ff5bf84bf9.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "SILUTCdhPhE",
+    "url": "https://youtu.be/SILUTCdhPhE",
+    "scheduled": "2026-12-11T10:00:00",
+    "caption_sha": "db2ddd90f6b8895d",
+    "render_sha": "9bcf295041c1084a"
+   }
   },
   {
    "id": "rained-all-weekend",
@@ -135,7 +171,37 @@
     "1294": "I",
     "1311": "I"
    },
-   "cover": "07_notes/shorts/covers/rained-all-weekend.jpg"
+   "cover": "07_notes/shorts/covers/rained-all-weekend.jpg",
+   "metricool": {
+    "post_id": 463972788,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463972788
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463972807
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/74b4c4636a0048af.mp4",
+    "scheduled": "2026-12-11T15:00:00",
+    "caption_sha": "a6c6cddf0681f383",
+    "render_sha": "60911d383aab1625",
+    "cover": "https://static.metricool.com/video/4530374/202612/ab573e58e85a4782.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/43592ccb72a34526.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "sBTgTTHY62E",
+    "url": "https://youtu.be/sBTgTTHY62E",
+    "scheduled": "2026-12-11T15:00:00",
+    "caption_sha": "a6c6cddf0681f383",
+    "render_sha": "60911d383aab1625"
+   }
   },
   {
    "id": "one-bad-apple",
@@ -171,7 +237,31 @@
     "5294": "co-op",
     "5295": ""
    },
-   "cover": "07_notes/shorts/covers/one-bad-apple.jpg"
+   "cover": "07_notes/shorts/covers/one-bad-apple.jpg",
+   "metricool": {
+    "post_id": 463972927,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463972927
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/d0503e0bc9184bf0.mp4",
+    "scheduled": "2026-12-12T10:00:00",
+    "caption_sha": "d548181fdf4b396a",
+    "render_sha": "85079d7e1a0a04f4",
+    "cover": "https://static.metricool.com/video/4530374/202612/b97b5a2725ff4f11.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/7286a7e3db23443c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "EDtGjRiYefE",
+    "url": "https://youtu.be/EDtGjRiYefE",
+    "scheduled": "2026-12-12T10:00:00",
+    "caption_sha": "d548181fdf4b396a",
+    "render_sha": "85079d7e1a0a04f4"
+   }
   },
   {
    "id": "dilution-solution",
@@ -208,7 +298,31 @@
     "6019": "4,000",
     "6020": ""
    },
-   "cover": "07_notes/shorts/covers/dilution-solution.jpg"
+   "cover": "07_notes/shorts/covers/dilution-solution.jpg",
+   "metricool": {
+    "post_id": 463973053,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973053
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/2695a1791be441e6.mp4",
+    "scheduled": "2026-12-12T15:00:00",
+    "caption_sha": "bc264e77a1097b7c",
+    "render_sha": "1115cd711151bd5e",
+    "cover": "https://static.metricool.com/video/4530374/202612/216a9d393fdd47a7.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/37f232842f9148d1.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "lX4P6oFdJO0",
+    "url": "https://youtu.be/lX4P6oFdJO0",
+    "scheduled": "2026-12-12T15:00:00",
+    "caption_sha": "bc264e77a1097b7c",
+    "render_sha": "1115cd711151bd5e"
+   }
   },
   {
    "id": "drive-home-crickets",
@@ -245,7 +359,31 @@
     "8121": "",
     "8122": ""
    },
-   "cover": "07_notes/shorts/covers/drive-home-crickets.jpg"
+   "cover": "07_notes/shorts/covers/drive-home-crickets.jpg",
+   "metricool": {
+    "post_id": 463973173,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973173
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/2570b9d09130489f.mp4",
+    "scheduled": "2026-12-13T10:00:00",
+    "caption_sha": "6a7f113857ccd1e0",
+    "render_sha": "76d9fc7497a614a8",
+    "cover": "https://static.metricool.com/video/4530374/202612/cd091f7b744b4a5a.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/de21960d7b484bff.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "HcehzTTlT2Q",
+    "url": "https://youtu.be/HcehzTTlT2Q",
+    "scheduled": "2026-12-13T10:00:00",
+    "caption_sha": "6a7f113857ccd1e0",
+    "render_sha": "76d9fc7497a614a8"
+   }
   },
   {
    "id": "cattle-field-image",
@@ -283,7 +421,31 @@
     "9186": "yeah,",
     "9187": ""
    },
-   "cover": "07_notes/shorts/covers/cattle-field-image.jpg"
+   "cover": "07_notes/shorts/covers/cattle-field-image.jpg",
+   "metricool": {
+    "post_id": 463973329,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973329
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/26b554ed46ad4179.mp4",
+    "scheduled": "2026-12-13T15:00:00",
+    "caption_sha": "21d6a9256a5a5728",
+    "render_sha": "99571b0597f7fbe2",
+    "cover": "https://static.metricool.com/video/4530374/202612/7cfdd3e76abc412d.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/74a7a779e5ba485c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "Fo3uc38mPD0",
+    "url": "https://youtu.be/Fo3uc38mPD0",
+    "scheduled": "2026-12-13T15:00:00",
+    "caption_sha": "21d6a9256a5a5728",
+    "render_sha": "99571b0597f7fbe2"
+   }
   },
   {
    "id": "200k-dump-fees",
@@ -324,7 +486,43 @@
     "4215": "",
     "4241": "dry weight"
    },
-   "cover": "07_notes/shorts/covers/200k-dump-fees.jpg"
+   "cover": "07_notes/shorts/covers/200k-dump-fees.jpg",
+   "metricool": {
+    "post_id": 463973441,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463973441
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973462
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 463973484
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/6a507fc95d154a61.mp4",
+    "scheduled": "2026-12-14T10:00:00",
+    "caption_sha": "e9a6b31965267e39",
+    "render_sha": "560bec9d58e1a596",
+    "cover": "https://static.metricool.com/video/4530374/202612/c46513741e034dc1.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ac483b2be5e84cea.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "diM247EpJsI",
+    "url": "https://youtu.be/diM247EpJsI",
+    "scheduled": "2026-12-14T10:00:00",
+    "caption_sha": "e9a6b31965267e39",
+    "render_sha": "560bec9d58e1a596"
+   }
   },
   {
    "id": "half-a-million-gallons",
@@ -356,7 +554,31 @@
    ],
    "cover_at": 598.0,
    "fixes": {},
-   "cover": "07_notes/shorts/covers/half-a-million-gallons.jpg"
+   "cover": "07_notes/shorts/covers/half-a-million-gallons.jpg",
+   "metricool": {
+    "post_id": 463973633,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973633
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/13cd2cf37da644c0.mp4",
+    "scheduled": "2026-12-14T15:00:00",
+    "caption_sha": "9df6096925e47fbc",
+    "render_sha": "33904802dde0f2d8",
+    "cover": "https://static.metricool.com/video/4530374/202612/4255c348c02446bd.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/910bcdaee933410f.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "dEH0VIIZCOY",
+    "url": "https://youtu.be/dEH0VIIZCOY",
+    "scheduled": "2026-12-14T15:00:00",
+    "caption_sha": "9df6096925e47fbc",
+    "render_sha": "33904802dde0f2d8"
+   }
   },
   {
    "id": "build-a-moat",
@@ -394,7 +616,43 @@
    "fixes": {
     "5126": ""
    },
-   "cover": "07_notes/shorts/covers/build-a-moat.jpg"
+   "cover": "07_notes/shorts/covers/build-a-moat.jpg",
+   "metricool": {
+    "post_id": 463973759,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463973759
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463973775
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 463973821
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/5d04b558acad4ed4.mp4",
+    "scheduled": "2026-12-15T10:00:00",
+    "caption_sha": "2dcb479761c9e902",
+    "render_sha": "062176789676a86a",
+    "cover": "https://static.metricool.com/video/4530374/202612/4005c8d768c64dca.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5bb61f554f6447f4.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "FzFexgXu0ek",
+    "url": "https://youtu.be/FzFexgXu0ek",
+    "scheduled": "2026-12-15T10:00:00",
+    "caption_sha": "2dcb479761c9e902",
+    "render_sha": "062176789676a86a"
+   }
   },
   {
    "id": "six-cents-a-gallon",
@@ -442,7 +700,31 @@
     "4659": "",
     "4501": ""
    },
-   "cover": "07_notes/shorts/covers/six-cents-a-gallon.jpg"
+   "cover": "07_notes/shorts/covers/six-cents-a-gallon.jpg",
+   "metricool": {
+    "post_id": 463974012,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463974012
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/33177d6692fe4df3.mp4",
+    "scheduled": "2026-12-15T15:00:00",
+    "caption_sha": "c46febf7e79763d4",
+    "render_sha": "c868971e27c82846",
+    "cover": "https://static.metricool.com/video/4530374/202612/86e6bbf4cd99453b.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/2a4c24c28661436f.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "Snb3CRmOkPM",
+    "url": "https://youtu.be/Snb3CRmOkPM",
+    "scheduled": "2026-12-15T15:00:00",
+    "caption_sha": "c46febf7e79763d4",
+    "render_sha": "c868971e27c82846"
+   }
   },
   {
    "id": "health-inspector-nothing",
@@ -476,7 +758,37 @@
    ],
    "cover_at": 2445.0,
    "fixes": {},
-   "cover": "07_notes/shorts/covers/health-inspector-nothing.jpg"
+   "cover": "07_notes/shorts/covers/health-inspector-nothing.jpg",
+   "metricool": {
+    "post_id": 463974221,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463974221
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463974239
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/5afa3a7f6c274328.mp4",
+    "scheduled": "2026-12-16T10:00:00",
+    "caption_sha": "32c906c2acd4b651",
+    "render_sha": "8cf568d2cd4f342f",
+    "cover": "https://static.metricool.com/video/4530374/202612/9c28075b1250428f.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/36babb9c0d4544f1.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "C_hVeLrh-zI",
+    "url": "https://youtu.be/C_hVeLrh-zI",
+    "scheduled": "2026-12-16T10:00:00",
+    "caption_sha": "32c906c2acd4b651",
+    "render_sha": "8cf568d2cd4f342f"
+   }
   },
   {
    "id": "own-your-price",
@@ -517,7 +829,43 @@
     "4733": "knee-jerk",
     "4734": ""
    },
-   "cover": "07_notes/shorts/covers/own-your-price.jpg"
+   "cover": "07_notes/shorts/covers/own-your-price.jpg",
+   "metricool": {
+    "post_id": 463974415,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463974415
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463974442
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 463974456
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/4d2d79f988044497.mp4",
+    "scheduled": "2026-12-16T15:00:00",
+    "caption_sha": "230b13b964a57eb8",
+    "render_sha": "821581168d8e0b70",
+    "cover": "https://static.metricool.com/video/4530374/202612/24b670b3f39d4b58.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/494033532b2b4666.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "fMGBUqr_Tiw",
+    "url": "https://youtu.be/fMGBUqr_Tiw",
+    "scheduled": "2026-12-16T15:00:00",
+    "caption_sha": "230b13b964a57eb8",
+    "render_sha": "821581168d8e0b70"
+   }
   },
   {
    "id": "turd-herder-rotary",
@@ -560,7 +908,37 @@
     "8851": "",
     "8852": ""
    },
-   "cover": "07_notes/shorts/covers/turd-herder-rotary.jpg"
+   "cover": "07_notes/shorts/covers/turd-herder-rotary.jpg",
+   "metricool": {
+    "post_id": 463974621,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 463974621
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463974641
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/fd7033e3186b446a.mp4",
+    "scheduled": "2026-12-17T10:00:00",
+    "caption_sha": "b987575b75187497",
+    "render_sha": "f2ee1e755216afb2",
+    "cover": "https://static.metricool.com/video/4530374/202612/283021cdb1874bbb.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/37d147f13ad24833.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "63eZtLSdag0",
+    "url": "https://youtu.be/63eZtLSdag0",
+    "scheduled": "2026-12-17T10:00:00",
+    "caption_sha": "b987575b75187497",
+    "render_sha": "f2ee1e755216afb2"
+   }
   },
   {
    "id": "blockbuster-time-bomb",
@@ -599,7 +977,31 @@
     "9696": "We're",
     "9714": "needs."
    },
-   "cover": "07_notes/shorts/covers/blockbuster-time-bomb.jpg"
+   "cover": "07_notes/shorts/covers/blockbuster-time-bomb.jpg",
+   "metricool": {
+    "post_id": 463974793,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 463974793
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/7fb581fb602848f7.mp4",
+    "scheduled": "2026-12-17T15:00:00",
+    "caption_sha": "f8eb601156dfd887",
+    "render_sha": "647ca824b322209c",
+    "cover": "https://static.metricool.com/video/4530374/202612/7663bf8af5e64624.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/cfecaa2a8f0d4978.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "i6jX5qkkHKo",
+    "url": "https://youtu.be/i6jX5qkkHKo",
+    "scheduled": "2026-12-17T15:00:00",
+    "caption_sha": "f8eb601156dfd887",
+    "render_sha": "647ca824b322209c"
+   }
   }
  ]
 }

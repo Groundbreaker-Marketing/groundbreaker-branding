@@ -3,59 +3,11 @@
     "fails": [],
     "warns": []
   },
-  "rained-all-weekend": {
-    "fails": [],
-    "warns": []
-  },
-  "one-bad-apple": {
-    "fails": [],
-    "warns": []
-  },
-  "dilution-solution": {
-    "fails": [],
-    "warns": []
-  },
-  "drive-home-crickets": {
-    "fails": [],
-    "warns": []
-  },
-  "cattle-field-image": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
-  "200k-dump-fees": {
-    "fails": [],
-    "warns": []
-  },
-  "half-a-million-gallons": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
   "build-a-moat": {
     "fails": [],
     "warns": [
       "on-screen title line over 24 chars; it may wrap"
     ]
-  },
-  "six-cents-a-gallon": {
-    "fails": [],
-    "warns": []
-  },
-  "health-inspector-nothing": {
-    "fails": [],
-    "warns": []
-  },
-  "own-your-price": {
-    "fails": [],
-    "warns": []
-  },
-  "turd-herder-rotary": {
-    "fails": [],
-    "warns": []
   },
   "blockbuster-time-bomb": {
     "fails": [],
