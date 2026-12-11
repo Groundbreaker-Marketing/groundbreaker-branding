@@ -1,6 +1,6 @@
 {
- "output_seconds": 3590.84,
- "segments": 3,
+ "output_seconds": 3596.96,
+ "segments": 5,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -9,20 +9,20 @@
  "loudness_in": {
   "input_i": "-21.09",
   "input_tp": "0.84",
-  "input_lra": "3.90"
+  "input_lra": "3.80"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
  "joins": [
   {
-   "at": 1214.21,
+   "at": 1217.25,
    "out_db": -81.6,
    "in_db": -56.8,
    "after": "surfacing groundwater quality.",
    "before": "This podcast is"
   },
   {
-   "at": 1270.02,
+   "at": 1276.14,
    "out_db": -58.2,
    "in_db": -68.2,
    "after": "talk to you",
