@@ -1,0 +1,105 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:36.56,Title,,0,0,0,,{\an5\pos(540,250)}2 to 3 cents a gallon.\NNow {\c&H0060ECCD}11 to 15{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.70,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}disposal{\c&H00FFFFFF&} fees for
+Dialogue: 1,0:00:00.70,0:00:01.24,Cap,,0,0,0,,{\pos(540,1560)}disposal {\c&H0060ECCD}fees{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:01.24,0:00:01.52,Cap,,0,0,0,,{\pos(540,1560)}disposal fees {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.52,0:00:02.02,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}septage{\c&H00FFFFFF&} is off
+Dialogue: 1,0:00:02.02,0:00:03.24,Cap,,0,0,0,,{\pos(540,1560)}septage {\c&H0060ECCD}is{\c&H00FFFFFF&} off
+Dialogue: 1,0:00:03.24,0:00:04.26,Cap,,0,0,0,,{\pos(540,1560)}septage is {\c&H0060ECCD}off{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.26,0:00:04.56,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} off the chain
+Dialogue: 1,0:00:04.56,0:00:05.28,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}off{\c&H00FFFFFF&} the chain
+Dialogue: 1,0:00:05.28,0:00:05.44,Cap,,0,0,0,,{\pos(540,1560)}the off {\c&H0060ECCD}the{\c&H00FFFFFF&} chain
+Dialogue: 1,0:00:05.44,0:00:05.80,Cap,,0,0,0,,{\pos(540,1560)}the off the {\c&H0060ECCD}chain{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.80,0:00:06.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} it's getting
+Dialogue: 1,0:00:06.62,0:00:07.50,Cap,,0,0,0,,{\pos(540,1560)}yeah {\c&H0060ECCD}it's{\c&H00FFFFFF&} getting
+Dialogue: 1,0:00:07.50,0:00:07.76,Cap,,0,0,0,,{\pos(540,1560)}yeah it's {\c&H0060ECCD}getting{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.76,0:00:08.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}more{\c&H00FFFFFF&} expensive
+Dialogue: 1,0:00:08.52,0:00:08.92,Cap,,0,0,0,,{\pos(540,1560)}more {\c&H0060ECCD}expensive{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.92,0:00:09.14,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}and{\c&H00FFFFFF&} more
+Dialogue: 1,0:00:09.14,0:00:09.30,Cap,,0,0,0,,{\pos(540,1560)}and {\c&H0060ECCD}more{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.30,0:00:09.66,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}expensive{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:09.66,0:00:09.88,Cap,,0,0,0,,{\pos(540,1560)}expensive {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.88,0:00:10.06,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}more{\c&H00FFFFFF&} expensive
+Dialogue: 1,0:00:10.06,0:00:11.04,Cap,,0,0,0,,{\pos(540,1560)}more {\c&H0060ECCD}expensive{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.04,0:00:11.40,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}when{\c&H00FFFFFF&} I first
+Dialogue: 1,0:00:11.40,0:00:11.52,Cap,,0,0,0,,{\pos(540,1560)}when {\c&H0060ECCD}I{\c&H00FFFFFF&} first
+Dialogue: 1,0:00:11.52,0:00:11.82,Cap,,0,0,0,,{\pos(540,1560)}when I {\c&H0060ECCD}first{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.82,0:00:12.10,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}started{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:12.10,0:00:12.30,Cap,,0,0,0,,{\pos(540,1560)}started {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.30,0:00:12.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}started{\c&H00FFFFFF&} in this
+Dialogue: 1,0:00:12.80,0:00:12.98,Cap,,0,0,0,,{\pos(540,1560)}started {\c&H0060ECCD}in{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:12.98,0:00:13.14,Cap,,0,0,0,,{\pos(540,1560)}started in {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.14,0:00:13.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}industry{\c&H00FFFFFF&} it was a
+Dialogue: 1,0:00:13.52,0:00:14.26,Cap,,0,0,0,,{\pos(540,1560)}industry {\c&H0060ECCD}it{\c&H00FFFFFF&} was a
+Dialogue: 1,0:00:14.26,0:00:14.48,Cap,,0,0,0,,{\pos(540,1560)}industry it {\c&H0060ECCD}was{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:14.48,0:00:14.70,Cap,,0,0,0,,{\pos(540,1560)}industry it was {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.70,0:00:14.90,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}two{\c&H00FFFFFF&} to three
+Dialogue: 1,0:00:14.90,0:00:15.06,Cap,,0,0,0,,{\pos(540,1560)}two {\c&H0060ECCD}to{\c&H00FFFFFF&} three
+Dialogue: 1,0:00:15.06,0:00:15.24,Cap,,0,0,0,,{\pos(540,1560)}two to {\c&H0060ECCD}three{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.24,0:00:15.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}cents{\c&H00FFFFFF&} a gallon to
+Dialogue: 1,0:00:15.52,0:00:15.68,Cap,,0,0,0,,{\pos(540,1560)}cents {\c&H0060ECCD}a{\c&H00FFFFFF&} gallon to
+Dialogue: 1,0:00:15.68,0:00:15.98,Cap,,0,0,0,,{\pos(540,1560)}cents a {\c&H0060ECCD}gallon{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:15.98,0:00:16.20,Cap,,0,0,0,,{\pos(540,1560)}cents a gallon {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.20,0:00:16.64,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}dispose{\c&H00FFFFFF&} of now
+Dialogue: 1,0:00:16.64,0:00:17.08,Cap,,0,0,0,,{\pos(540,1560)}dispose {\c&H0060ECCD}of{\c&H00FFFFFF&} now
+Dialogue: 1,0:00:17.08,0:00:18.10,Cap,,0,0,0,,{\pos(540,1560)}dispose of {\c&H0060ECCD}now{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.10,0:00:18.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} 11 to 15
+Dialogue: 1,0:00:18.52,0:00:19.30,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}11{\c&H00FFFFFF&} to 15
+Dialogue: 1,0:00:19.30,0:00:19.52,Cap,,0,0,0,,{\pos(540,1560)}it's 11 {\c&H0060ECCD}to{\c&H00FFFFFF&} 15
+Dialogue: 1,0:00:19.52,0:00:19.92,Cap,,0,0,0,,{\pos(540,1560)}it's 11 to {\c&H0060ECCD}15{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.92,0:00:20.57,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}cents{\c&H00FFFFFF&} oh wow that
+Dialogue: 1,0:00:20.57,0:00:20.91,Cap,,0,0,0,,{\pos(540,1560)}cents {\c&H0060ECCD}oh{\c&H00FFFFFF&} wow that
+Dialogue: 1,0:00:20.91,0:00:21.21,Cap,,0,0,0,,{\pos(540,1560)}cents oh {\c&H0060ECCD}wow{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:21.21,0:00:21.79,Cap,,0,0,0,,{\pos(540,1560)}cents oh wow {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.79,0:00:21.84,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}is{\c&H00FFFFFF&} so that's
+Dialogue: 1,0:00:21.84,0:00:22.16,Cap,,0,0,0,,{\pos(540,1560)}is {\c&H0060ECCD}so{\c&H00FFFFFF&} that's
+Dialogue: 1,0:00:22.16,0:00:23.28,Cap,,0,0,0,,{\pos(540,1560)}is so {\c&H0060ECCD}that's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.28,0:00:23.56,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}really{\c&H00FFFFFF&} high and
+Dialogue: 1,0:00:23.56,0:00:23.88,Cap,,0,0,0,,{\pos(540,1560)}really {\c&H0060ECCD}high{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:23.88,0:00:24.28,Cap,,0,0,0,,{\pos(540,1560)}really high {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.28,0:00:24.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} you know a
+Dialogue: 1,0:00:24.60,0:00:24.94,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}you{\c&H00FFFFFF&} know a
+Dialogue: 1,0:00:24.94,0:00:25.25,Cap,,0,0,0,,{\pos(540,1560)}it's you {\c&H0060ECCD}know{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:25.25,0:00:25.89,Cap,,0,0,0,,{\pos(540,1560)}it's you know {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.89,0:00:26.53,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}company{\c&H00FFFFFF&} no matter
+Dialogue: 1,0:00:26.53,0:00:26.93,Cap,,0,0,0,,{\pos(540,1560)}company {\c&H0060ECCD}no{\c&H00FFFFFF&} matter
+Dialogue: 1,0:00:26.93,0:00:27.19,Cap,,0,0,0,,{\pos(540,1560)}company no {\c&H0060ECCD}matter{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.19,0:00:27.41,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} size whether
+Dialogue: 1,0:00:27.41,0:00:27.85,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}size{\c&H00FFFFFF&} whether
+Dialogue: 1,0:00:27.85,0:00:28.19,Cap,,0,0,0,,{\pos(540,1560)}the size {\c&H0060ECCD}whether{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.19,0:00:28.49,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} one guy in
+Dialogue: 1,0:00:28.49,0:00:28.85,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}one{\c&H00FFFFFF&} guy in
+Dialogue: 1,0:00:28.85,0:00:29.09,Cap,,0,0,0,,{\pos(540,1560)}it's one {\c&H0060ECCD}guy{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:29.09,0:00:29.25,Cap,,0,0,0,,{\pos(540,1560)}it's one guy {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.25,0:00:29.33,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} pump truck or
+Dialogue: 1,0:00:29.33,0:00:29.53,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}pump{\c&H00FFFFFF&} truck or
+Dialogue: 1,0:00:29.53,0:00:29.89,Cap,,0,0,0,,{\pos(540,1560)}a pump {\c&H0060ECCD}truck{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:29.89,0:00:30.77,Cap,,0,0,0,,{\pos(540,1560)}a pump truck {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.91,0:00:32.15,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}50{\c&H00FFFFFF&} guys with 50
+Dialogue: 1,0:00:32.15,0:00:32.59,Cap,,0,0,0,,{\pos(540,1560)}50 {\c&H0060ECCD}guys{\c&H00FFFFFF&} with 50
+Dialogue: 1,0:00:32.59,0:00:32.91,Cap,,0,0,0,,{\pos(540,1560)}50 guys {\c&H0060ECCD}with{\c&H00FFFFFF&} 50
+Dialogue: 1,0:00:32.91,0:00:33.23,Cap,,0,0,0,,{\pos(540,1560)}50 guys with {\c&H0060ECCD}50{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.23,0:00:33.57,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}trucks{\c&H00FFFFFF&} yeah those
+Dialogue: 1,0:00:33.57,0:00:34.29,Cap,,0,0,0,,{\pos(540,1560)}trucks {\c&H0060ECCD}yeah{\c&H00FFFFFF&} those
+Dialogue: 1,0:00:34.29,0:00:34.83,Cap,,0,0,0,,{\pos(540,1560)}trucks yeah {\c&H0060ECCD}those{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.83,0:00:35.31,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}expenses{\c&H00FFFFFF&} have got
+Dialogue: 1,0:00:35.31,0:00:35.63,Cap,,0,0,0,,{\pos(540,1560)}expenses {\c&H0060ECCD}have{\c&H00FFFFFF&} got
+Dialogue: 1,0:00:35.63,0:00:35.79,Cap,,0,0,0,,{\pos(540,1560)}expenses have {\c&H0060ECCD}got{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.79,0:00:35.91,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}to{\c&H00FFFFFF&} be passed on
+Dialogue: 1,0:00:35.91,0:00:36.03,Cap,,0,0,0,,{\pos(540,1560)}to {\c&H0060ECCD}be{\c&H00FFFFFF&} passed on
+Dialogue: 1,0:00:36.03,0:00:36.33,Cap,,0,0,0,,{\pos(540,1560)}to be {\c&H0060ECCD}passed{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:36.33,0:00:36.67,Cap,,0,0,0,,{\pos(540,1560)}to be passed {\c&H0060ECCD}on{\c&H00FFFFFF&}

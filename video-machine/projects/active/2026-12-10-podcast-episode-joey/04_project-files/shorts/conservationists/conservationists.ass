@@ -1,0 +1,113 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:43.22,Title,,0,0,0,,{\an5\pos(540,250)}Septic pros are\N{\c&H0060ECCD}conservationists{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.24,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} not just
+Dialogue: 1,0:00:00.24,0:00:00.48,Cap,,0,0,0,,{\pos(540,1560)}we're {\c&H0060ECCD}not{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:00.48,0:00:00.82,Cap,,0,0,0,,{\pos(540,1560)}we're not {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.82,0:00:01.58,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}installers{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:01.58,0:00:01.74,Cap,,0,0,0,,{\pos(540,1560)}installers {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.74,0:00:02.02,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}maintenance{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.02,0:00:02.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}providers{\c&H00FFFFFF&} pumpers
+Dialogue: 1,0:00:02.60,0:00:03.30,Cap,,0,0,0,,{\pos(540,1560)}providers {\c&H0060ECCD}pumpers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.30,0:00:04.10,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}or{\c&H00FFFFFF&} repairman or
+Dialogue: 1,0:00:04.10,0:00:04.88,Cap,,0,0,0,,{\pos(540,1560)}or {\c&H0060ECCD}repairman{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:04.88,0:00:05.28,Cap,,0,0,0,,{\pos(540,1560)}or repairman {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.28,0:00:05.91,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}repairmen{\c&H00FFFFFF&} we are
+Dialogue: 1,0:00:05.91,0:00:07.03,Cap,,0,0,0,,{\pos(540,1560)}repairmen {\c&H0060ECCD}we{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:07.03,0:00:07.43,Cap,,0,0,0,,{\pos(540,1560)}repairmen we {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.43,0:00:08.70,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}conservationists{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.70,0:00:10.18,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}at{\c&H00FFFFFF&} the very at
+Dialogue: 1,0:00:10.18,0:00:10.28,Cap,,0,0,0,,{\pos(540,1560)}at {\c&H0060ECCD}the{\c&H00FFFFFF&} very at
+Dialogue: 1,0:00:10.28,0:00:10.52,Cap,,0,0,0,,{\pos(540,1560)}at the {\c&H0060ECCD}very{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:10.52,0:00:10.84,Cap,,0,0,0,,{\pos(540,1560)}at the very {\c&H0060ECCD}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.84,0:00:11.02,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} very root of
+Dialogue: 1,0:00:11.02,0:00:12.21,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}very{\c&H00FFFFFF&} root of
+Dialogue: 1,0:00:12.21,0:00:13.55,Cap,,0,0,0,,{\pos(540,1560)}the very {\c&H0060ECCD}root{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:13.55,0:00:13.75,Cap,,0,0,0,,{\pos(540,1560)}the very root {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.75,0:00:14.01,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}all{\c&H00FFFFFF&} of it
+Dialogue: 1,0:00:14.01,0:00:14.17,Cap,,0,0,0,,{\pos(540,1560)}all {\c&H0060ECCD}of{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:14.17,0:00:14.35,Cap,,0,0,0,,{\pos(540,1560)}all of {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.35,0:00:14.41,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}we{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:14.41,0:00:14.53,Cap,,0,0,0,,{\pos(540,1560)}we {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.53,0:00:15.57,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}conservationists{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.28,0:00:16.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}We're{\c&H00FFFFFF&} legacy
+Dialogue: 1,0:00:16.80,0:00:17.24,Cap,,0,0,0,,{\pos(540,1560)}We're {\c&H0060ECCD}legacy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.24,0:00:17.82,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}builders{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.94,0:00:18.02,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} educators
+Dialogue: 1,0:00:18.02,0:00:18.60,Cap,,0,0,0,,{\pos(540,1560)}we're {\c&H0060ECCD}educators{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.60,0:00:18.86,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we're
+Dialogue: 1,0:00:18.86,0:00:19.00,Cap,,0,0,0,,{\pos(540,1560)}and {\c&H0060ECCD}we're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.00,0:00:19.50,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}teachers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.72,0:00:20.24,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}Knowing{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:20.24,0:00:20.50,Cap,,0,0,0,,{\pos(540,1560)}Knowing {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.50,0:00:20.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}going{\c&H00FFFFFF&} in makes
+Dialogue: 1,0:00:20.80,0:00:21.06,Cap,,0,0,0,,{\pos(540,1560)}going {\c&H0060ECCD}in{\c&H00FFFFFF&} makes
+Dialogue: 1,0:00:21.06,0:00:21.34,Cap,,0,0,0,,{\pos(540,1560)}going in {\c&H0060ECCD}makes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.34,0:00:21.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}all{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:21.52,0:00:21.66,Cap,,0,0,0,,{\pos(540,1560)}all {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.66,0:00:22.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}difference{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.28,0:00:22.44,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}You're{\c&H00FFFFFF&} not just a
+Dialogue: 1,0:00:22.44,0:00:22.64,Cap,,0,0,0,,{\pos(540,1560)}You're {\c&H0060ECCD}not{\c&H00FFFFFF&} just a
+Dialogue: 1,0:00:22.64,0:00:22.96,Cap,,0,0,0,,{\pos(540,1560)}You're not {\c&H0060ECCD}just{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:22.96,0:00:23.14,Cap,,0,0,0,,{\pos(540,1560)}You're not just {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.14,0:00:23.36,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}guy{\c&H00FFFFFF&} or a gal
+Dialogue: 1,0:00:23.36,0:00:23.56,Cap,,0,0,0,,{\pos(540,1560)}guy {\c&H0060ECCD}or{\c&H00FFFFFF&} a gal
+Dialogue: 1,0:00:23.56,0:00:23.68,Cap,,0,0,0,,{\pos(540,1560)}guy or {\c&H0060ECCD}a{\c&H00FFFFFF&} gal
+Dialogue: 1,0:00:23.68,0:00:23.82,Cap,,0,0,0,,{\pos(540,1560)}guy or a {\c&H0060ECCD}gal{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.82,0:00:24.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}with{\c&H00FFFFFF&} a backhoe
+Dialogue: 1,0:00:24.04,0:00:24.12,Cap,,0,0,0,,{\pos(540,1560)}with {\c&H0060ECCD}a{\c&H00FFFFFF&} backhoe
+Dialogue: 1,0:00:24.12,0:00:24.62,Cap,,0,0,0,,{\pos(540,1560)}with a {\c&H0060ECCD}backhoe{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.62,0:00:25.48,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}digging{\c&H00FFFFFF&} hose
+Dialogue: 1,0:00:25.48,0:00:26.16,Cap,,0,0,0,,{\pos(540,1560)}digging {\c&H0060ECCD}hose{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.30,0:00:26.90,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}but{\c&H00FFFFFF&} we are
+Dialogue: 1,0:00:26.90,0:00:27.16,Cap,,0,0,0,,{\pos(540,1560)}but {\c&H0060ECCD}we{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:27.16,0:00:27.40,Cap,,0,0,0,,{\pos(540,1560)}but we {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.40,0:00:28.48,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}conservationists{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.48,0:00:28.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}What{\c&H00FFFFFF&} we do is
+Dialogue: 1,0:00:28.62,0:00:28.76,Cap,,0,0,0,,{\pos(540,1560)}What {\c&H0060ECCD}we{\c&H00FFFFFF&} do is
+Dialogue: 1,0:00:28.76,0:00:28.98,Cap,,0,0,0,,{\pos(540,1560)}What we {\c&H0060ECCD}do{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:28.98,0:00:29.18,Cap,,0,0,0,,{\pos(540,1560)}What we do {\c&H0060ECCD}is{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.18,0:00:29.74,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}vital{\c&H00FFFFFF&} to public
+Dialogue: 1,0:00:29.74,0:00:29.94,Cap,,0,0,0,,{\pos(540,1560)}vital {\c&H0060ECCD}to{\c&H00FFFFFF&} public
+Dialogue: 1,0:00:29.94,0:00:30.28,Cap,,0,0,0,,{\pos(540,1560)}vital to {\c&H0060ECCD}public{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.28,0:00:30.76,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}health{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.82,0:00:31.34,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}It's{\c&H00FFFFFF&} not just to
+Dialogue: 1,0:00:31.34,0:00:31.54,Cap,,0,0,0,,{\pos(540,1560)}It's {\c&H0060ECCD}not{\c&H00FFFFFF&} just to
+Dialogue: 1,0:00:31.54,0:00:31.90,Cap,,0,0,0,,{\pos(540,1560)}It's not {\c&H0060ECCD}just{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:31.90,0:00:32.44,Cap,,0,0,0,,{\pos(540,1560)}It's not just {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.44,0:00:32.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}let{\c&H00FFFFFF&} the toilets
+Dialogue: 1,0:00:32.60,0:00:32.76,Cap,,0,0,0,,{\pos(540,1560)}let {\c&H0060ECCD}the{\c&H00FFFFFF&} toilets
+Dialogue: 1,0:00:32.76,0:00:33.14,Cap,,0,0,0,,{\pos(540,1560)}let the {\c&H0060ECCD}toilets{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.14,0:00:33.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}flush{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.88,0:00:34.00,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}but{\c&H00FFFFFF&} ensuring the
+Dialogue: 1,0:00:34.00,0:00:34.36,Cap,,0,0,0,,{\pos(540,1560)}but {\c&H0060ECCD}ensuring{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:34.36,0:00:34.56,Cap,,0,0,0,,{\pos(540,1560)}but ensuring {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.56,0:00:34.98,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}environment{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:34.98,0:00:35.18,Cap,,0,0,0,,{\pos(540,1560)}environment {\c&H0060ECCD}is{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.18,0:00:35.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}protected{\c&H00FFFFFF&} against
+Dialogue: 1,0:00:35.62,0:00:36.54,Cap,,0,0,0,,{\pos(540,1560)}protected {\c&H0060ECCD}against{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.54,0:00:37.00,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} contamination
+Dialogue: 1,0:00:37.00,0:00:37.54,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}contamination{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.54,0:00:37.98,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}of{\c&H00FFFFFF&} waterborne
+Dialogue: 1,0:00:37.98,0:00:38.72,Cap,,0,0,0,,{\pos(540,1560)}of {\c&H0060ECCD}waterborne{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.72,0:00:39.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}pathogens{\c&H00FFFFFF&} that's
+Dialogue: 1,0:00:39.60,0:00:41.12,Cap,,0,0,0,,{\pos(540,1560)}pathogens {\c&H0060ECCD}that's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.86,0:00:42.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}why{\c&H00FFFFFF&} we do what
+Dialogue: 1,0:00:42.04,0:00:42.22,Cap,,0,0,0,,{\pos(540,1560)}why {\c&H0060ECCD}we{\c&H00FFFFFF&} do what
+Dialogue: 1,0:00:42.22,0:00:42.38,Cap,,0,0,0,,{\pos(540,1560)}why we {\c&H0060ECCD}do{\c&H00FFFFFF&} what
+Dialogue: 1,0:00:42.38,0:00:42.58,Cap,,0,0,0,,{\pos(540,1560)}why we do {\c&H0060ECCD}what{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.58,0:00:42.70,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}we{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:42.70,0:00:43.08,Cap,,0,0,0,,{\pos(540,1560)}we {\c&H0060ECCD}do{\c&H00FFFFFF&}

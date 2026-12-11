@@ -1,0 +1,261 @@
+{
+ "slug": "septic-four-principles",
+ "title": "30 Years in Septic: 4 Rules That Grew One Pump Truck Into 38 People",
+ "title_options": [
+  "30 Years in Septic: 4 Rules That Grew One Pump Truck Into 38 People",
+  "From One Pump Truck to 38 People: 4 Rules for Your Septic Business",
+  "He Built a 38-Person Septic Company With 4 Rules. #1: Answer the Phone.",
+  "Working With Your Spouse and Family in a Septic Business: 30 Years of Lessons",
+  "We Are Conservationists: Why Septic Work Protects Public Health"
+ ],
+ "takes": {
+  "200003": {
+   "source": "01_footage/zoom-200003-clean.mov",
+   "words": "02_audio/words/200003-synced.json"
+  },
+  "sponsor": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
+  }
+ },
+ "keep": [
+  [
+   1039,
+   3136,
+   "200003"
+  ],
+  [
+   1111,
+   1289,
+   "sponsor"
+  ],
+  [
+   3137,
+   8318,
+   "200003"
+  ]
+ ],
+ "drop": {},
+ "fixes": {
+  "200003": {
+   "1123": "Joey",
+   "1135": "JRSS",
+   "1153": "JRSS",
+   "1157": "East",
+   "1158": "Texas",
+   "1162": "Athens",
+   "1164": "Tyler",
+   "1313": "East",
+   "1314": "Texas",
+   "1317": "I",
+   "1484": "I",
+   "1515": "I",
+   "1533": "I",
+   "1537": "I",
+   "1543": "I",
+   "1551": "I",
+   "1669": "I",
+   "1684": "I",
+   "1718": "I",
+   "2327": "I",
+   "2344": "I",
+   "2352": "I",
+   "2372": "I",
+   "2712": "I",
+   "2721": "I",
+   "2727": "I",
+   "2993": "I",
+   "2995": "I",
+   "3292": "I",
+   "3355": "I",
+   "3502": "I",
+   "3509": "I",
+   "3800": "I'm",
+   "4065": "I've",
+   "4069": "I've",
+   "4082": "East",
+   "4083": "Texas",
+   "4089": "I",
+   "4090": "I",
+   "4107": "I'm",
+   "4115": "I",
+   "4127": "I'm",
+   "4387": "Google",
+   "4396": "Hibu",
+   "4402": "Hibu",
+   "4417": "I've",
+   "4420": "I've",
+   "4448": "I",
+   "4479": "I",
+   "4486": "I",
+   "4498": "I",
+   "4585": "I",
+   "4779": "I",
+   "4865": "I've",
+   "4904": "I",
+   "4907": "I",
+   "4989": "I",
+   "5379": "I",
+   "5410": "I",
+   "5489": "I'm",
+   "5651": "I'm",
+   "5652": "I",
+   "5659": "Pam",
+   "5675": "I",
+   "5694": "I'm",
+   "5835": "I",
+   "5837": "I'm",
+   "5844": "I",
+   "5850": "I",
+   "5852": "I",
+   "6369": "I",
+   "6393": "I",
+   "6402": "I",
+   "6792": "I",
+   "6793": "I",
+   "6852": "I",
+   "7239": "I",
+   "7276": "I",
+   "7288": "AI",
+   "7367": "I",
+   "7369": "I",
+   "7379": "I",
+   "7382": "I",
+   "7391": "I",
+   "7459": "I've",
+   "7476": "Texas",
+   "7813": "I",
+   "1039": "Hey everyone",
+   "1054": "Ridgle.",
+   "1059": "Ridgle's",
+   "1060": "Septic",
+   "1062": "Sanitation",
+   "1124": "Ridgle",
+   "1125": "Septic",
+   "1127": "Sanitation"
+  },
+  "sponsor": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
+  }
+ },
+ "fillers": false,
+ "thumbnail": {
+  "layout": "cutout",
+  "bg": "black",
+  "at": 3222.5,
+  "source": "01_footage/zoom-200003.mp4",
+  "lines": [["1 PUMP TRUCK", "small"], ["38 PEOPLE", "big"], ["4 RULES", "box"]],
+  "guest": {"at": 1493.4, "brighten": 1.3, "gamma": 1.35, "contrast": 1.1, "sharpen": 90, "restore": 1.0, "scale": 0.85},
+  "out": "07_notes/episode/thumbnail.jpg",
+  "headline_w": 440,
+  "host_restore": 0.0,
+  "host_sharpen": 30,
+  "host_natural": 0.7,
+  "host_edge_clean": true
+ },
+ "lower_third": {
+  "y": 970,
+  "people": [
+   {
+    "name": "Ashley Christian",
+    "org": "Groundbreaker Marketing",
+    "at": 30.0,
+    "take": "200003"
+   },
+   {
+    "name": "Joey Ridgle",
+    "org": "Joey Ridgle Septic & Sanitation",
+    "at": 37.0,
+    "take": "200003"
+   }
+  ]
+ },
+ "chapters": [
+  [
+   1039,
+   "200003",
+   "Meet Joey Ridgle: from one pump truck to 38 team members"
+  ],
+  [
+   1700,
+   "200003",
+   "The four principles behind a customer-first business plan"
+  ],
+  [
+   2473,
+   "200003",
+   "How to hire for culture: ask about short and long-term goals"
+  ],
+  [
+   2670,
+   "200003",
+   "Why he started a pump truck business and his biggest early mistake"
+  ],
+  [
+   3304,
+   "200003",
+   "What customer first looks like and how to handle an upset customer"
+  ],
+  [
+   4284,
+   "200003",
+   "Getting reviews, setting prices and the cost of septage disposal"
+  ],
+  [
+   4987,
+   "200003",
+   "Working with your spouse and family"
+  ],
+  [
+   6425,
+   "200003",
+   "Know your why: we are conservationists"
+  ],
+  [
+   6928,
+   "200003",
+   "Don't be a know-it-all: change, AI and drip irrigation"
+  ],
+  [
+   8114,
+   "200003",
+   "The four principles, one more time"
+  ]
+ ],
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "publish": {
+  "approved": false,
+  "youtube": {
+   "title": "30 Years in Septic: 4 Rules That Grew One Pump Truck Into 38 People",
+   "description": "Joey Ridgle is the owner of Joey Ridgle Septic and Sanitation (JRSS) in East Texas, between Athens and Tyler. He started 30 years ago with one pump truck and a back room in his house, and today the company has 38 team members, including eight family members, and runs install, pumping, repair and maintenance crews plus roll-off dumpsters and portable toilets.\n\nIf you run a septic business, you will hear the four customer-first principles Joey built his company on, how he trains and hires for culture, and what he learned from early mistakes. He also shares how he asks for reviews, how fuel and septage disposal fees affect his prices, what it is like to work with his wife and family, and why he says septic professionals are conservationists.\n\nWhat we cover:\n- Meet Joey Ridgle: from one pump truck to 38 team members\n- The four principles behind a customer-first business plan\n- How to hire for culture: ask about short and long-term goals\n- Why he started a pump truck business and his biggest early mistake\n- What customer first looks like and how to handle an upset customer\n- Getting reviews, setting prices and the cost of septage disposal\n- Working with your spouse and family\n- Know your why: we are conservationists\n- Don't be a know-it-all: change, AI and drip irrigation\n- The four principles, one more time\n\nLinks from Joey:\n- Joey Ridgle Septic & Sanitation: https://www.joeyridglessepticservice.com\n",
+   "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
+   "category": "EDUCATION",
+   "tags": [
+    "septic",
+    "septic business",
+    "septic company growth",
+    "customer service",
+    "septic pumping",
+    "family business",
+    "septic employees",
+    "septic reviews",
+    "septage disposal",
+    "East Texas septic",
+    "septic contractor",
+    "Joey Ridgle",
+    "Joey Ridgle Septic and Sanitation",
+    "The #2 Septic Podcast"
+   ]
+  },
+  "thumbnail": "07_notes/episode/thumbnail.jpg"
+ }
+}
