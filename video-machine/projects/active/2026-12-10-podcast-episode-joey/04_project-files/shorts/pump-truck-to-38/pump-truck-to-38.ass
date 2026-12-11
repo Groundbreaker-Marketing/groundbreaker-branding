@@ -1,0 +1,108 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:44.17,Title,,0,0,0,,{\an5\pos(540,250)}From one pump truck\Nto {\c&H0060ECCD}38{\c&H00FFFFFF&} people
+Dialogue: 1,0:00:00.00,0:00:00.26,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}we've{\c&H00FFFFFF&} been in the
+Dialogue: 1,0:00:00.26,0:00:00.54,Cap,,0,0,0,,{\pos(540,1560)}we've {\c&H0060ECCD}been{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:00.54,0:00:01.64,Cap,,0,0,0,,{\pos(540,1560)}we've been {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:01.64,0:00:02.18,Cap,,0,0,0,,{\pos(540,1560)}we've been in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.18,0:00:02.58,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}septic{\c&H00FFFFFF&} industry
+Dialogue: 1,0:00:02.58,0:00:03.00,Cap,,0,0,0,,{\pos(540,1560)}septic {\c&H0060ECCD}industry{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.00,0:00:03.20,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}or{\c&H00FFFFFF&} the wastewater
+Dialogue: 1,0:00:03.20,0:00:03.30,Cap,,0,0,0,,{\pos(540,1560)}or {\c&H0060ECCD}the{\c&H00FFFFFF&} wastewater
+Dialogue: 1,0:00:03.30,0:00:03.62,Cap,,0,0,0,,{\pos(540,1560)}or the {\c&H0060ECCD}wastewater{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.62,0:00:04.14,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}industry{\c&H00FFFFFF&} for 30
+Dialogue: 1,0:00:04.14,0:00:04.56,Cap,,0,0,0,,{\pos(540,1560)}industry {\c&H0060ECCD}for{\c&H00FFFFFF&} 30
+Dialogue: 1,0:00:04.56,0:00:05.66,Cap,,0,0,0,,{\pos(540,1560)}industry for {\c&H0060ECCD}30{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.66,0:00:06.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}years{\c&H00FFFFFF&} now and
+Dialogue: 1,0:00:06.16,0:00:06.86,Cap,,0,0,0,,{\pos(540,1560)}years {\c&H0060ECCD}now{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:06.86,0:00:08.30,Cap,,0,0,0,,{\pos(540,1560)}years now {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.30,0:00:08.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}from{\c&H00FFFFFF&} humble
+Dialogue: 1,0:00:08.60,0:00:08.88,Cap,,0,0,0,,{\pos(540,1560)}from {\c&H0060ECCD}humble{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.88,0:00:09.36,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}beginnings{\c&H00FFFFFF&} with
+Dialogue: 1,0:00:09.36,0:00:09.68,Cap,,0,0,0,,{\pos(540,1560)}beginnings {\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.68,0:00:10.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}just{\c&H00FFFFFF&} me and my
+Dialogue: 1,0:00:10.62,0:00:11.46,Cap,,0,0,0,,{\pos(540,1560)}just {\c&H0060ECCD}me{\c&H00FFFFFF&} and my
+Dialogue: 1,0:00:11.46,0:00:11.60,Cap,,0,0,0,,{\pos(540,1560)}just me {\c&H0060ECCD}and{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:11.60,0:00:11.74,Cap,,0,0,0,,{\pos(540,1560)}just me and {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.74,0:00:12.14,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}wife{\c&H00FFFFFF&} starting a
+Dialogue: 1,0:00:12.14,0:00:12.62,Cap,,0,0,0,,{\pos(540,1560)}wife {\c&H0060ECCD}starting{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:12.62,0:00:13.18,Cap,,0,0,0,,{\pos(540,1560)}wife starting {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.18,0:00:13.48,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}business{\c&H00FFFFFF&} from a
+Dialogue: 1,0:00:13.48,0:00:13.70,Cap,,0,0,0,,{\pos(540,1560)}business {\c&H0060ECCD}from{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:13.70,0:00:13.82,Cap,,0,0,0,,{\pos(540,1560)}business from {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.82,0:00:14.10,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}back{\c&H00FFFFFF&} room of our
+Dialogue: 1,0:00:14.10,0:00:14.48,Cap,,0,0,0,,{\pos(540,1560)}back {\c&H0060ECCD}room{\c&H00FFFFFF&} of our
+Dialogue: 1,0:00:14.48,0:00:15.74,Cap,,0,0,0,,{\pos(540,1560)}back room {\c&H0060ECCD}of{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:15.74,0:00:15.92,Cap,,0,0,0,,{\pos(540,1560)}back room of {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.92,0:00:16.38,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}house{\c&H00FFFFFF&} and a pump
+Dialogue: 1,0:00:16.38,0:00:16.60,Cap,,0,0,0,,{\pos(540,1560)}house {\c&H0060ECCD}and{\c&H00FFFFFF&} a pump
+Dialogue: 1,0:00:16.60,0:00:16.68,Cap,,0,0,0,,{\pos(540,1560)}house and {\c&H0060ECCD}a{\c&H00FFFFFF&} pump
+Dialogue: 1,0:00:16.68,0:00:16.88,Cap,,0,0,0,,{\pos(540,1560)}house and a {\c&H0060ECCD}pump{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.88,0:00:17.20,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}truck{\c&H00FFFFFF&} so it was
+Dialogue: 1,0:00:17.20,0:00:17.52,Cap,,0,0,0,,{\pos(540,1560)}truck {\c&H0060ECCD}so{\c&H00FFFFFF&} it was
+Dialogue: 1,0:00:17.52,0:00:17.74,Cap,,0,0,0,,{\pos(540,1560)}truck so {\c&H0060ECCD}it{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:17.74,0:00:17.82,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} man in a
+Dialogue: 1,0:00:17.82,0:00:18.06,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}man{\c&H00FFFFFF&} in a
+Dialogue: 1,0:00:18.06,0:00:18.20,Cap,,0,0,0,,{\pos(540,1560)}a man {\c&H0060ECCD}in{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:18.20,0:00:18.30,Cap,,0,0,0,,{\pos(540,1560)}a man in {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.30,0:00:18.46,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}pump{\c&H00FFFFFF&} truck and it
+Dialogue: 1,0:00:18.46,0:00:18.74,Cap,,0,0,0,,{\pos(540,1560)}pump {\c&H0060ECCD}truck{\c&H00FFFFFF&} and it
+Dialogue: 1,0:00:18.74,0:00:19.04,Cap,,0,0,0,,{\pos(540,1560)}pump truck {\c&H0060ECCD}and{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:19.04,0:00:19.18,Cap,,0,0,0,,{\pos(540,1560)}pump truck and {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.18,0:00:19.50,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}has{\c&H00FFFFFF&} evolved into
+Dialogue: 1,0:00:19.50,0:00:20.74,Cap,,0,0,0,,{\pos(540,1560)}has {\c&H0060ECCD}evolved{\c&H00FFFFFF&} into
+Dialogue: 1,0:00:20.74,0:00:22.42,Cap,,0,0,0,,{\pos(540,1560)}has evolved {\c&H0060ECCD}into{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.42,0:00:23.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}38{\c&H00FFFFFF&} of us total
+Dialogue: 1,0:00:23.04,0:00:23.78,Cap,,0,0,0,,{\pos(540,1560)}38 {\c&H0060ECCD}of{\c&H00FFFFFF&} us total
+Dialogue: 1,0:00:23.78,0:00:23.94,Cap,,0,0,0,,{\pos(540,1560)}38 of {\c&H0060ECCD}us{\c&H00FFFFFF&} total
+Dialogue: 1,0:00:23.94,0:00:24.36,Cap,,0,0,0,,{\pos(540,1560)}38 of us {\c&H0060ECCD}total{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.36,0:00:25.58,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}with{\c&H00FFFFFF&} a front
+Dialogue: 1,0:00:25.58,0:00:26.16,Cap,,0,0,0,,{\pos(540,1560)}with {\c&H0060ECCD}a{\c&H00FFFFFF&} front
+Dialogue: 1,0:00:26.16,0:00:26.90,Cap,,0,0,0,,{\pos(540,1560)}with a {\c&H0060ECCD}front{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.90,0:00:27.46,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}office{\c&H00FFFFFF&} and back
+Dialogue: 1,0:00:27.46,0:00:28.12,Cap,,0,0,0,,{\pos(540,1560)}office {\c&H0060ECCD}and{\c&H00FFFFFF&} back
+Dialogue: 1,0:00:28.12,0:00:28.88,Cap,,0,0,0,,{\pos(540,1560)}office and {\c&H0060ECCD}back{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.88,0:00:29.42,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}office{\c&H00FFFFFF&} and and
+Dialogue: 1,0:00:29.42,0:00:29.96,Cap,,0,0,0,,{\pos(540,1560)}office {\c&H0060ECCD}and{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:29.96,0:00:30.82,Cap,,0,0,0,,{\pos(540,1560)}office and {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.82,0:00:31.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} guys in the
+Dialogue: 1,0:00:31.04,0:00:31.34,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}guys{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:31.34,0:00:31.56,Cap,,0,0,0,,{\pos(540,1560)}the guys {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:31.56,0:00:31.66,Cap,,0,0,0,,{\pos(540,1560)}the guys in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.66,0:00:32.06,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}field{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:32.06,0:00:32.28,Cap,,0,0,0,,{\pos(540,1560)}field {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.28,0:00:32.98,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}installers{\c&H00FFFFFF&} we we
+Dialogue: 1,0:00:32.98,0:00:33.18,Cap,,0,0,0,,{\pos(540,1560)}installers {\c&H0060ECCD}we{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:33.18,0:00:33.52,Cap,,0,0,0,,{\pos(540,1560)}installers we {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.52,0:00:33.68,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}do{\c&H00FFFFFF&} everything we
+Dialogue: 1,0:00:33.68,0:00:34.12,Cap,,0,0,0,,{\pos(540,1560)}do {\c&H0060ECCD}everything{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:34.12,0:00:34.34,Cap,,0,0,0,,{\pos(540,1560)}do everything {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.34,0:00:34.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}have{\c&H00FFFFFF&} install
+Dialogue: 1,0:00:34.62,0:00:35.68,Cap,,0,0,0,,{\pos(540,1560)}have {\c&H0060ECCD}install{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.68,0:00:36.22,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}crews{\c&H00FFFFFF&} pumping
+Dialogue: 1,0:00:36.22,0:00:36.82,Cap,,0,0,0,,{\pos(540,1560)}crews {\c&H0060ECCD}pumping{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.82,0:00:37.50,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}crews{\c&H00FFFFFF&} repair
+Dialogue: 1,0:00:37.50,0:00:38.48,Cap,,0,0,0,,{\pos(540,1560)}crews {\c&H0060ECCD}repair{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.48,0:00:40.06,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}crews{\c&H00FFFFFF&} maintenance
+Dialogue: 1,0:00:40.06,0:00:40.76,Cap,,0,0,0,,{\pos(540,1560)}crews {\c&H0060ECCD}maintenance{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.76,0:00:41.32,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}crews{\c&H00FFFFFF&} we have
+Dialogue: 1,0:00:41.32,0:00:42.02,Cap,,0,0,0,,{\pos(540,1560)}crews {\c&H0060ECCD}we{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:42.02,0:00:42.18,Cap,,0,0,0,,{\pos(540,1560)}crews we {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.18,0:00:42.44,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}roll{\c&H00FFFFFF&} off
+Dialogue: 1,0:00:42.44,0:00:42.66,Cap,,0,0,0,,{\pos(540,1560)}roll {\c&H0060ECCD}off{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.66,0:00:43.22,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}dumpsters{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.22,0:00:43.66,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}portable{\c&H00FFFFFF&} toilets
+Dialogue: 1,0:00:43.66,0:00:44.28,Cap,,0,0,0,,{\pos(540,1560)}portable {\c&H0060ECCD}toilets{\c&H00FFFFFF&}

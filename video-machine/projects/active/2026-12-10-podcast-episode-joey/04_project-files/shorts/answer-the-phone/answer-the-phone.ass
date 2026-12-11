@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:28.94,Title,,0,0,0,,{\an5\pos(540,250)}Rule #1 in my business:\N{\c&H0060ECCD}answer{\c&H00FFFFFF&} the phone
+Dialogue: 1,0:00:00.00,0:00:00.19,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}so{\c&H00FFFFFF&} the first
+Dialogue: 1,0:00:00.19,0:00:00.61,Cap,,0,0,0,,{\pos(540,1560)}so {\c&H0060ECCD}the{\c&H00FFFFFF&} first
+Dialogue: 1,0:00:00.61,0:00:00.83,Cap,,0,0,0,,{\pos(540,1560)}so the {\c&H0060ECCD}first{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.83,0:00:01.01,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}thing{\c&H00FFFFFF&} is always
+Dialogue: 1,0:00:01.01,0:00:01.15,Cap,,0,0,0,,{\pos(540,1560)}thing {\c&H0060ECCD}is{\c&H00FFFFFF&} always
+Dialogue: 1,0:00:01.15,0:00:01.45,Cap,,0,0,0,,{\pos(540,1560)}thing is {\c&H0060ECCD}always{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.45,0:00:01.81,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}answer{\c&H00FFFFFF&} the phone
+Dialogue: 1,0:00:01.81,0:00:01.95,Cap,,0,0,0,,{\pos(540,1560)}answer {\c&H0060ECCD}the{\c&H00FFFFFF&} phone
+Dialogue: 1,0:00:01.95,0:00:02.23,Cap,,0,0,0,,{\pos(540,1560)}answer the {\c&H0060ECCD}phone{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.23,0:00:03.51,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}always{\c&H00FFFFFF&} answer the
+Dialogue: 1,0:00:03.51,0:00:04.97,Cap,,0,0,0,,{\pos(540,1560)}always {\c&H0060ECCD}answer{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:04.97,0:00:05.41,Cap,,0,0,0,,{\pos(540,1560)}always answer {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.41,0:00:05.79,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}phone{\c&H00FFFFFF&} whether
+Dialogue: 1,0:00:05.79,0:00:06.61,Cap,,0,0,0,,{\pos(540,1560)}phone {\c&H0060ECCD}whether{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.61,0:00:07.11,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} whether it's
+Dialogue: 1,0:00:07.11,0:00:07.89,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}whether{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:07.89,0:00:08.21,Cap,,0,0,0,,{\pos(540,1560)}it's whether {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.21,0:00:08.33,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} new call that
+Dialogue: 1,0:00:08.33,0:00:08.59,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}new{\c&H00FFFFFF&} call that
+Dialogue: 1,0:00:08.59,0:00:08.97,Cap,,0,0,0,,{\pos(540,1560)}a new {\c&H0060ECCD}call{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:08.97,0:00:09.45,Cap,,0,0,0,,{\pos(540,1560)}a new call {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.45,0:00:09.63,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} do not
+Dialogue: 1,0:00:09.63,0:00:09.79,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}do{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:09.79,0:00:10.01,Cap,,0,0,0,,{\pos(540,1560)}you do {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.01,0:00:10.45,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}recognize{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:10.45,0:00:10.67,Cap,,0,0,0,,{\pos(540,1560)}recognize {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.67,0:00:10.99,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}number{\c&H00FFFFFF&} or if it's
+Dialogue: 1,0:00:10.99,0:00:11.83,Cap,,0,0,0,,{\pos(540,1560)}number {\c&H0060ECCD}or{\c&H00FFFFFF&} if it's
+Dialogue: 1,0:00:11.83,0:00:12.21,Cap,,0,0,0,,{\pos(540,1560)}number or {\c&H0060ECCD}if{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:12.21,0:00:12.45,Cap,,0,0,0,,{\pos(540,1560)}number or if {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.45,0:00:12.53,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} client that you
+Dialogue: 1,0:00:12.53,0:00:12.85,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}client{\c&H00FFFFFF&} that you
+Dialogue: 1,0:00:12.85,0:00:13.13,Cap,,0,0,0,,{\pos(540,1560)}a client {\c&H0060ECCD}that{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:13.13,0:00:13.33,Cap,,0,0,0,,{\pos(540,1560)}a client that {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.33,0:00:13.47,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}have{\c&H00FFFFFF&} done work
+Dialogue: 1,0:00:13.47,0:00:13.61,Cap,,0,0,0,,{\pos(540,1560)}have {\c&H0060ECCD}done{\c&H00FFFFFF&} work
+Dialogue: 1,0:00:13.61,0:00:13.83,Cap,,0,0,0,,{\pos(540,1560)}have done {\c&H0060ECCD}work{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.83,0:00:15.44,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}before{\c&H00FFFFFF&} or if it's
+Dialogue: 1,0:00:15.44,0:00:16.08,Cap,,0,0,0,,{\pos(540,1560)}before {\c&H0060ECCD}or{\c&H00FFFFFF&} if it's
+Dialogue: 1,0:00:16.08,0:00:16.34,Cap,,0,0,0,,{\pos(540,1560)}before or {\c&H0060ECCD}if{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:16.34,0:00:16.58,Cap,,0,0,0,,{\pos(540,1560)}before or if {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.58,0:00:16.82,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} a client
+Dialogue: 1,0:00:16.82,0:00:16.90,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}a{\c&H00FFFFFF&} client
+Dialogue: 1,0:00:16.90,0:00:17.12,Cap,,0,0,0,,{\pos(540,1560)}it's a {\c&H0060ECCD}client{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.12,0:00:17.28,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}that{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:17.28,0:00:17.40,Cap,,0,0,0,,{\pos(540,1560)}that {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:17.40,0:00:17.52,Cap,,0,0,0,,{\pos(540,1560)}that you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.52,0:00:17.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you've{\c&H00FFFFFF&} done work
+Dialogue: 1,0:00:17.80,0:00:17.86,Cap,,0,0,0,,{\pos(540,1560)}you've {\c&H0060ECCD}done{\c&H00FFFFFF&} work
+Dialogue: 1,0:00:17.86,0:00:18.10,Cap,,0,0,0,,{\pos(540,1560)}you've done {\c&H0060ECCD}work{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.10,0:00:18.46,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}before{\c&H00FFFFFF&} and they
+Dialogue: 1,0:00:18.46,0:00:18.70,Cap,,0,0,0,,{\pos(540,1560)}before {\c&H0060ECCD}and{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:18.70,0:00:18.84,Cap,,0,0,0,,{\pos(540,1560)}before and {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.84,0:00:19.12,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}haven't{\c&H00FFFFFF&} been
+Dialogue: 1,0:00:19.12,0:00:19.26,Cap,,0,0,0,,{\pos(540,1560)}haven't {\c&H0060ECCD}been{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.26,0:00:19.64,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}happy{\c&H00FFFFFF&} and they're
+Dialogue: 1,0:00:19.64,0:00:20.14,Cap,,0,0,0,,{\pos(540,1560)}happy {\c&H0060ECCD}and{\c&H00FFFFFF&} they're
+Dialogue: 1,0:00:20.14,0:00:20.30,Cap,,0,0,0,,{\pos(540,1560)}happy and {\c&H0060ECCD}they're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.30,0:00:20.54,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}calling{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:20.54,0:00:20.70,Cap,,0,0,0,,{\pos(540,1560)}calling {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.70,0:00:21.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}complain{\c&H00FFFFFF&} about
+Dialogue: 1,0:00:21.16,0:00:21.84,Cap,,0,0,0,,{\pos(540,1560)}complain {\c&H0060ECCD}about{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.84,0:00:22.36,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}something{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.50,0:00:22.90,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} always answer
+Dialogue: 1,0:00:22.90,0:00:23.56,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}always{\c&H00FFFFFF&} answer
+Dialogue: 1,0:00:23.56,0:00:24.52,Cap,,0,0,0,,{\pos(540,1560)}you always {\c&H0060ECCD}answer{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.52,0:00:25.12,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}the{\c&H00FFFFFF&} phone
+Dialogue: 1,0:00:25.12,0:00:25.56,Cap,,0,0,0,,{\pos(540,1560)}the {\c&H0060ECCD}phone{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.68,0:00:26.08,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}Bottom{\c&H00FFFFFF&} line
+Dialogue: 1,0:00:26.08,0:00:26.56,Cap,,0,0,0,,{\pos(540,1560)}Bottom {\c&H0060ECCD}line{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.86,0:00:27.64,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}regardless{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:27.64,0:00:28.18,Cap,,0,0,0,,{\pos(540,1560)}regardless {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.18,0:00:28.36,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}what{\c&H00FFFFFF&} it is
+Dialogue: 1,0:00:28.36,0:00:28.48,Cap,,0,0,0,,{\pos(540,1560)}what {\c&H0060ECCD}it{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:28.48,0:00:28.88,Cap,,0,0,0,,{\pos(540,1560)}what it {\c&H0060ECCD}is{\c&H00FFFFFF&}

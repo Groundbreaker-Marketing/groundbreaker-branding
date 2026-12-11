@@ -1,0 +1,95 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:24.92,Title,,0,0,0,,{\an5\pos(540,250)}Grandma used 25 gallons.\NNow it's {\c&H0060ECCD}150{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.25,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}people{\c&H00FFFFFF&} use more
+Dialogue: 1,0:00:00.25,0:00:00.61,Cap,,0,0,0,,{\pos(540,1560)}people {\c&H0060ECCD}use{\c&H00FFFFFF&} more
+Dialogue: 1,0:00:00.61,0:00:00.83,Cap,,0,0,0,,{\pos(540,1560)}people use {\c&H0060ECCD}more{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.83,0:00:01.17,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}water{\c&H00FFFFFF&} than they
+Dialogue: 1,0:00:01.17,0:00:01.37,Cap,,0,0,0,,{\pos(540,1560)}water {\c&H0060ECCD}than{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:01.37,0:00:01.57,Cap,,0,0,0,,{\pos(540,1560)}water than {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.57,0:00:01.79,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}used{\c&H00FFFFFF&} 30 years ago
+Dialogue: 1,0:00:01.79,0:00:02.01,Cap,,0,0,0,,{\pos(540,1560)}used {\c&H0060ECCD}30{\c&H00FFFFFF&} years ago
+Dialogue: 1,0:00:02.01,0:00:02.27,Cap,,0,0,0,,{\pos(540,1560)}used 30 {\c&H0060ECCD}years{\c&H00FFFFFF&} ago
+Dialogue: 1,0:00:02.27,0:00:02.55,Cap,,0,0,0,,{\pos(540,1560)}used 30 years {\c&H0060ECCD}ago{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.55,0:00:03.47,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}on{\c&H00FFFFFF&} a daily basis
+Dialogue: 1,0:00:03.47,0:00:03.59,Cap,,0,0,0,,{\pos(540,1560)}on {\c&H0060ECCD}a{\c&H00FFFFFF&} daily basis
+Dialogue: 1,0:00:03.59,0:00:03.79,Cap,,0,0,0,,{\pos(540,1560)}on a {\c&H0060ECCD}daily{\c&H00FFFFFF&} basis
+Dialogue: 1,0:00:03.79,0:00:04.32,Cap,,0,0,0,,{\pos(540,1560)}on a daily {\c&H0060ECCD}basis{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.32,0:00:04.82,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} interesting
+Dialogue: 1,0:00:04.82,0:00:05.40,Cap,,0,0,0,,{\pos(540,1560)}it's {\c&H0060ECCD}interesting{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.61,0:00:06.91,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}grandma{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:06.91,0:00:07.37,Cap,,0,0,0,,{\pos(540,1560)}grandma {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:07.37,0:00:07.49,Cap,,0,0,0,,{\pos(540,1560)}grandma you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.49,0:00:07.65,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}I{\c&H00FFFFFF&} hear all time
+Dialogue: 1,0:00:07.65,0:00:07.79,Cap,,0,0,0,,{\pos(540,1560)}I {\c&H0060ECCD}hear{\c&H00FFFFFF&} all time
+Dialogue: 1,0:00:07.79,0:00:07.99,Cap,,0,0,0,,{\pos(540,1560)}I hear {\c&H0060ECCD}all{\c&H00FFFFFF&} time
+Dialogue: 1,0:00:07.99,0:00:08.23,Cap,,0,0,0,,{\pos(540,1560)}I hear all {\c&H0060ECCD}time{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.23,0:00:08.57,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}grandma{\c&H00FFFFFF&} lived in
+Dialogue: 1,0:00:08.57,0:00:08.87,Cap,,0,0,0,,{\pos(540,1560)}grandma {\c&H0060ECCD}lived{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:08.87,0:00:09.01,Cap,,0,0,0,,{\pos(540,1560)}grandma lived {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.01,0:00:09.15,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}this{\c&H00FFFFFF&} house for
+Dialogue: 1,0:00:09.15,0:00:09.41,Cap,,0,0,0,,{\pos(540,1560)}this {\c&H0060ECCD}house{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:09.41,0:00:09.67,Cap,,0,0,0,,{\pos(540,1560)}this house {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.67,0:00:10.27,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know it was
+Dialogue: 1,0:00:10.27,0:00:10.33,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}know{\c&H00FFFFFF&} it was
+Dialogue: 1,0:00:10.33,0:00:10.43,Cap,,0,0,0,,{\pos(540,1560)}you know {\c&H0060ECCD}it{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:10.43,0:00:10.53,Cap,,0,0,0,,{\pos(540,1560)}you know it {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.53,0:00:10.71,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}built{\c&H00FFFFFF&} in the 50s
+Dialogue: 1,0:00:10.71,0:00:10.85,Cap,,0,0,0,,{\pos(540,1560)}built {\c&H0060ECCD}in{\c&H00FFFFFF&} the 50s
+Dialogue: 1,0:00:10.85,0:00:10.95,Cap,,0,0,0,,{\pos(540,1560)}built in {\c&H0060ECCD}the{\c&H00FFFFFF&} 50s
+Dialogue: 1,0:00:10.95,0:00:11.43,Cap,,0,0,0,,{\pos(540,1560)}built in the {\c&H0060ECCD}50s{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.43,0:00:11.55,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}and{\c&H00FFFFFF&} she lived
+Dialogue: 1,0:00:11.55,0:00:11.71,Cap,,0,0,0,,{\pos(540,1560)}and {\c&H0060ECCD}she{\c&H00FFFFFF&} lived
+Dialogue: 1,0:00:11.71,0:00:11.97,Cap,,0,0,0,,{\pos(540,1560)}and she {\c&H0060ECCD}lived{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.97,0:00:12.11,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}here{\c&H00FFFFFF&} forever and
+Dialogue: 1,0:00:12.11,0:00:12.55,Cap,,0,0,0,,{\pos(540,1560)}here {\c&H0060ECCD}forever{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:12.55,0:00:13.77,Cap,,0,0,0,,{\pos(540,1560)}here forever {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.77,0:00:14.03,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}she{\c&H00FFFFFF&} never had no
+Dialogue: 1,0:00:14.03,0:00:14.29,Cap,,0,0,0,,{\pos(540,1560)}she {\c&H0060ECCD}never{\c&H00FFFFFF&} had no
+Dialogue: 1,0:00:14.29,0:00:14.49,Cap,,0,0,0,,{\pos(540,1560)}she never {\c&H0060ECCD}had{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:14.49,0:00:14.67,Cap,,0,0,0,,{\pos(540,1560)}she never had {\c&H0060ECCD}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.67,0:00:15.01,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}issues{\c&H00FFFFFF&} with her
+Dialogue: 1,0:00:15.01,0:00:15.27,Cap,,0,0,0,,{\pos(540,1560)}issues {\c&H0060ECCD}with{\c&H00FFFFFF&} her
+Dialogue: 1,0:00:15.27,0:00:15.47,Cap,,0,0,0,,{\pos(540,1560)}issues with {\c&H0060ECCD}her{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.47,0:00:15.95,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}septic{\c&H00FFFFFF&} system
+Dialogue: 1,0:00:15.95,0:00:16.36,Cap,,0,0,0,,{\pos(540,1560)}septic {\c&H0060ECCD}system{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.36,0:00:17.34,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}well{\c&H00FFFFFF&} yeah grandma
+Dialogue: 1,0:00:17.34,0:00:17.50,Cap,,0,0,0,,{\pos(540,1560)}well {\c&H0060ECCD}yeah{\c&H00FFFFFF&} grandma
+Dialogue: 1,0:00:17.50,0:00:17.86,Cap,,0,0,0,,{\pos(540,1560)}well yeah {\c&H0060ECCD}grandma{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.86,0:00:18.18,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}used{\c&H00FFFFFF&} about 25
+Dialogue: 1,0:00:18.18,0:00:18.38,Cap,,0,0,0,,{\pos(540,1560)}used {\c&H0060ECCD}about{\c&H00FFFFFF&} 25
+Dialogue: 1,0:00:18.38,0:00:18.76,Cap,,0,0,0,,{\pos(540,1560)}used about {\c&H0060ECCD}25{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.76,0:00:19.12,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}gallons{\c&H00FFFFFF&} of water
+Dialogue: 1,0:00:19.12,0:00:19.32,Cap,,0,0,0,,{\pos(540,1560)}gallons {\c&H0060ECCD}of{\c&H00FFFFFF&} water
+Dialogue: 1,0:00:19.32,0:00:19.44,Cap,,0,0,0,,{\pos(540,1560)}gallons of {\c&H0060ECCD}water{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.44,0:00:19.62,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} day and now
+Dialogue: 1,0:00:19.62,0:00:19.88,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}day{\c&H00FFFFFF&} and now
+Dialogue: 1,0:00:19.88,0:00:20.32,Cap,,0,0,0,,{\pos(540,1560)}a day {\c&H0060ECCD}and{\c&H00FFFFFF&} now
+Dialogue: 1,0:00:20.32,0:00:20.48,Cap,,0,0,0,,{\pos(540,1560)}a day and {\c&H0060ECCD}now{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.48,0:00:20.82,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you've{\c&H00FFFFFF&} moved in
+Dialogue: 1,0:00:20.82,0:00:20.92,Cap,,0,0,0,,{\pos(540,1560)}you've {\c&H0060ECCD}moved{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:20.92,0:00:21.04,Cap,,0,0,0,,{\pos(540,1560)}you've moved {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.04,0:00:21.20,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}here{\c&H00FFFFFF&} you're using
+Dialogue: 1,0:00:21.20,0:00:21.66,Cap,,0,0,0,,{\pos(540,1560)}here {\c&H0060ECCD}you're{\c&H00FFFFFF&} using
+Dialogue: 1,0:00:21.66,0:00:21.76,Cap,,0,0,0,,{\pos(540,1560)}here you're {\c&H0060ECCD}using{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.76,0:00:22.48,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}150{\c&H00FFFFFF&} 180 it's just
+Dialogue: 1,0:00:22.48,0:00:23.12,Cap,,0,0,0,,{\pos(540,1560)}150 {\c&H0060ECCD}180{\c&H00FFFFFF&} it's just
+Dialogue: 1,0:00:23.12,0:00:23.46,Cap,,0,0,0,,{\pos(540,1560)}150 180 {\c&H0060ECCD}it's{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:23.46,0:00:23.60,Cap,,0,0,0,,{\pos(540,1560)}150 180 it's {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.60,0:00:23.90,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}not{\c&H00FFFFFF&} it's not
+Dialogue: 1,0:00:23.90,0:00:24.40,Cap,,0,0,0,,{\pos(540,1560)}not {\c&H0060ECCD}it's{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:24.40,0:00:24.54,Cap,,0,0,0,,{\pos(540,1560)}not it's {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.54,0:00:25.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}working{\c&H00FFFFFF&}
