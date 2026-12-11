@@ -14,86 +14,86 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 2,0:00:00.00,0:00:30.15,Title,,0,0,0,,{\an5\pos(540,250)}My biggest early\N{\c&H0060ECCD}mistake{\c&H00FFFFFF&} with my crew
-Dialogue: 1,0:00:00.11,0:00:00.21,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}I{\c&H00FFFFFF&} expected them
-Dialogue: 1,0:00:00.21,0:00:00.67,Cap,,0,0,0,,{\pos(540,1560)}I {\c&H0060ECCD}expected{\c&H00FFFFFF&} them
-Dialogue: 1,0:00:00.67,0:00:00.99,Cap,,0,0,0,,{\pos(540,1560)}I expected {\c&H0060ECCD}them{\c&H00FFFFFF&}
-Dialogue: 1,0:00:00.99,0:00:01.87,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}to{\c&H00FFFFFF&} know it
-Dialogue: 1,0:00:01.87,0:00:02.21,Cap,,0,0,0,,{\pos(540,1560)}to {\c&H0060ECCD}know{\c&H00FFFFFF&} it
-Dialogue: 1,0:00:02.21,0:00:02.43,Cap,,0,0,0,,{\pos(540,1560)}to know {\c&H0060ECCD}it{\c&H00FFFFFF&}
-Dialogue: 1,0:00:02.43,0:00:03.23,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}already{\c&H00FFFFFF&}
-Dialogue: 1,0:00:03.43,0:00:03.85,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
-Dialogue: 1,0:00:03.85,0:00:04.19,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
-Dialogue: 1,0:00:04.49,0:00:04.95,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}with{\c&H00FFFFFF&}
-Dialogue: 1,0:00:04.95,0:00:05.33,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
-Dialogue: 1,0:00:05.33,0:00:05.53,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
-Dialogue: 1,0:00:05.53,0:00:05.75,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}very{\c&H00FFFFFF&} little
-Dialogue: 1,0:00:05.75,0:00:05.99,Cap,,0,0,0,,{\pos(540,1560)}very {\c&H0060ECCD}little{\c&H00FFFFFF&}
-Dialogue: 1,0:00:05.99,0:00:06.37,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}training{\c&H00FFFFFF&} throwing
-Dialogue: 1,0:00:06.37,0:00:06.65,Cap,,0,0,0,,{\pos(540,1560)}training {\c&H0060ECCD}throwing{\c&H00FFFFFF&}
-Dialogue: 1,0:00:06.65,0:00:06.79,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}them{\c&H00FFFFFF&} to the
-Dialogue: 1,0:00:06.79,0:00:06.91,Cap,,0,0,0,,{\pos(540,1560)}them {\c&H0060ECCD}to{\c&H00FFFFFF&} the
-Dialogue: 1,0:00:06.91,0:00:07.03,Cap,,0,0,0,,{\pos(540,1560)}them to {\c&H0060ECCD}the{\c&H00FFFFFF&}
-Dialogue: 1,0:00:07.03,0:00:07.43,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}wolves{\c&H00FFFFFF&} and then
-Dialogue: 1,0:00:07.43,0:00:08.35,Cap,,0,0,0,,{\pos(540,1560)}wolves {\c&H0060ECCD}and{\c&H00FFFFFF&} then
-Dialogue: 1,0:00:08.35,0:00:08.55,Cap,,0,0,0,,{\pos(540,1560)}wolves and {\c&H0060ECCD}then{\c&H00FFFFFF&}
-Dialogue: 1,0:00:08.55,0:00:09.13,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}expecting{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.19,0:00:09.31,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}oh{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.31,0:00:09.55,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}why{\c&H00FFFFFF&} didn't you
-Dialogue: 1,0:00:09.55,0:00:09.73,Cap,,0,0,0,,{\pos(540,1560)}why {\c&H0060ECCD}didn't{\c&H00FFFFFF&} you
-Dialogue: 1,0:00:09.73,0:00:09.83,Cap,,0,0,0,,{\pos(540,1560)}why didn't {\c&H0060ECCD}you{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.83,0:00:10.03,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}know{\c&H00FFFFFF&} this?
-Dialogue: 1,0:00:10.03,0:00:10.31,Cap,,0,0,0,,{\pos(540,1560)}know {\c&H0060ECCD}this?{\c&H00FFFFFF&}
-Dialogue: 1,0:00:10.31,0:00:10.39,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}Why{\c&H00FFFFFF&} didn't you do
-Dialogue: 1,0:00:10.39,0:00:10.55,Cap,,0,0,0,,{\pos(540,1560)}Why {\c&H0060ECCD}didn't{\c&H00FFFFFF&} you do
-Dialogue: 1,0:00:10.55,0:00:10.63,Cap,,0,0,0,,{\pos(540,1560)}Why didn't {\c&H0060ECCD}you{\c&H00FFFFFF&} do
-Dialogue: 1,0:00:10.63,0:00:10.75,Cap,,0,0,0,,{\pos(540,1560)}Why didn't you {\c&H0060ECCD}do{\c&H00FFFFFF&}
-Dialogue: 1,0:00:10.75,0:00:10.95,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}that?{\c&H00FFFFFF&}
-Dialogue: 1,0:00:10.95,0:00:11.45,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}That{\c&H00FFFFFF&} was early
-Dialogue: 1,0:00:11.45,0:00:11.75,Cap,,0,0,0,,{\pos(540,1560)}That {\c&H0060ECCD}was{\c&H00FFFFFF&} early
-Dialogue: 1,0:00:11.75,0:00:13.65,Cap,,0,0,0,,{\pos(540,1560)}That was {\c&H0060ECCD}early{\c&H00FFFFFF&}
-Dialogue: 1,0:00:13.65,0:00:14.31,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}mistakes{\c&H00FFFFFF&}
-Dialogue: 1,0:00:14.31,0:00:14.79,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}which{\c&H00FFFFFF&} we did
-Dialogue: 1,0:00:14.79,0:00:15.11,Cap,,0,0,0,,{\pos(540,1560)}which {\c&H0060ECCD}we{\c&H00FFFFFF&} did
-Dialogue: 1,0:00:15.11,0:00:15.35,Cap,,0,0,0,,{\pos(540,1560)}which we {\c&H0060ECCD}did{\c&H00FFFFFF&}
-Dialogue: 1,0:00:15.35,0:00:15.69,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}correct{\c&H00FFFFFF&}
-Dialogue: 1,0:00:15.69,0:00:15.95,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we took a
-Dialogue: 1,0:00:15.95,0:00:16.11,Cap,,0,0,0,,{\pos(540,1560)}and {\c&H0060ECCD}we{\c&H00FFFFFF&} took a
-Dialogue: 1,0:00:16.11,0:00:17.29,Cap,,0,0,0,,{\pos(540,1560)}and we {\c&H0060ECCD}took{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:17.29,0:00:17.47,Cap,,0,0,0,,{\pos(540,1560)}and we took {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:17.47,0:00:17.65,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}lot{\c&H00FFFFFF&} more time in
-Dialogue: 1,0:00:17.65,0:00:17.89,Cap,,0,0,0,,{\pos(540,1560)}lot {\c&H0060ECCD}more{\c&H00FFFFFF&} time in
-Dialogue: 1,0:00:17.89,0:00:18.31,Cap,,0,0,0,,{\pos(540,1560)}lot more {\c&H0060ECCD}time{\c&H00FFFFFF&} in
-Dialogue: 1,0:00:18.31,0:00:19.17,Cap,,0,0,0,,{\pos(540,1560)}lot more time {\c&H0060ECCD}in{\c&H00FFFFFF&}
-Dialogue: 1,0:00:19.17,0:00:19.65,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}training{\c&H00FFFFFF&} and
-Dialogue: 1,0:00:19.65,0:00:20.01,Cap,,0,0,0,,{\pos(540,1560)}training {\c&H0060ECCD}and{\c&H00FFFFFF&}
-Dialogue: 1,0:00:20.01,0:00:20.39,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}teaching{\c&H00FFFFFF&} and
-Dialogue: 1,0:00:20.39,0:00:20.69,Cap,,0,0,0,,{\pos(540,1560)}teaching {\c&H0060ECCD}and{\c&H00FFFFFF&}
-Dialogue: 1,0:00:20.69,0:00:21.27,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}educating{\c&H00FFFFFF&} our
-Dialogue: 1,0:00:21.27,0:00:22.59,Cap,,0,0,0,,{\pos(540,1560)}educating {\c&H0060ECCD}our{\c&H00FFFFFF&}
-Dialogue: 1,0:00:23.04,0:00:23.30,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}team{\c&H00FFFFFF&} members
-Dialogue: 1,0:00:23.30,0:00:23.88,Cap,,0,0,0,,{\pos(540,1560)}team {\c&H0060ECCD}members{\c&H00FFFFFF&}
-Dialogue: 1,0:00:23.94,0:00:24.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}Hey{\c&H00FFFFFF&}
-Dialogue: 1,0:00:24.16,0:00:24.30,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}this{\c&H00FFFFFF&} is how we
-Dialogue: 1,0:00:24.30,0:00:24.42,Cap,,0,0,0,,{\pos(540,1560)}this {\c&H0060ECCD}is{\c&H00FFFFFF&} how we
-Dialogue: 1,0:00:24.42,0:00:24.58,Cap,,0,0,0,,{\pos(540,1560)}this is {\c&H0060ECCD}how{\c&H00FFFFFF&} we
-Dialogue: 1,0:00:24.58,0:00:24.94,Cap,,0,0,0,,{\pos(540,1560)}this is how {\c&H0060ECCD}we{\c&H00FFFFFF&}
-Dialogue: 1,0:00:24.94,0:00:25.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}this{\c&H00FFFFFF&} is what we
-Dialogue: 1,0:00:25.52,0:00:25.62,Cap,,0,0,0,,{\pos(540,1560)}this {\c&H0060ECCD}is{\c&H00FFFFFF&} what we
-Dialogue: 1,0:00:25.62,0:00:25.80,Cap,,0,0,0,,{\pos(540,1560)}this is {\c&H0060ECCD}what{\c&H00FFFFFF&} we
-Dialogue: 1,0:00:25.80,0:00:25.94,Cap,,0,0,0,,{\pos(540,1560)}this is what {\c&H0060ECCD}we{\c&H00FFFFFF&}
-Dialogue: 1,0:00:25.94,0:00:26.30,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}do{\c&H00FFFFFF&}
-Dialogue: 1,0:00:26.40,0:00:26.68,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}This{\c&H00FFFFFF&} is how we
-Dialogue: 1,0:00:26.68,0:00:26.80,Cap,,0,0,0,,{\pos(540,1560)}This {\c&H0060ECCD}is{\c&H00FFFFFF&} how we
-Dialogue: 1,0:00:26.80,0:00:26.96,Cap,,0,0,0,,{\pos(540,1560)}This is {\c&H0060ECCD}how{\c&H00FFFFFF&} we
-Dialogue: 1,0:00:26.96,0:00:27.14,Cap,,0,0,0,,{\pos(540,1560)}This is how {\c&H0060ECCD}we{\c&H00FFFFFF&}
-Dialogue: 1,0:00:27.14,0:00:27.34,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}do{\c&H00FFFFFF&} it
-Dialogue: 1,0:00:27.34,0:00:27.68,Cap,,0,0,0,,{\pos(540,1560)}do {\c&H0060ECCD}it{\c&H00FFFFFF&}
-Dialogue: 1,0:00:27.78,0:00:28.26,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}And{\c&H00FFFFFF&} these are the
-Dialogue: 1,0:00:28.26,0:00:28.46,Cap,,0,0,0,,{\pos(540,1560)}And {\c&H0060ECCD}these{\c&H00FFFFFF&} are the
-Dialogue: 1,0:00:28.46,0:00:28.58,Cap,,0,0,0,,{\pos(540,1560)}And these {\c&H0060ECCD}are{\c&H00FFFFFF&} the
-Dialogue: 1,0:00:28.58,0:00:28.70,Cap,,0,0,0,,{\pos(540,1560)}And these are {\c&H0060ECCD}the{\c&H00FFFFFF&}
-Dialogue: 1,0:00:28.70,0:00:29.04,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}reasons{\c&H00FFFFFF&} why we do
-Dialogue: 1,0:00:29.04,0:00:29.44,Cap,,0,0,0,,{\pos(540,1560)}reasons {\c&H0060ECCD}why{\c&H00FFFFFF&} we do
-Dialogue: 1,0:00:29.44,0:00:29.66,Cap,,0,0,0,,{\pos(540,1560)}reasons why {\c&H0060ECCD}we{\c&H00FFFFFF&} do
-Dialogue: 1,0:00:29.66,0:00:29.84,Cap,,0,0,0,,{\pos(540,1560)}reasons why we {\c&H0060ECCD}do{\c&H00FFFFFF&}
-Dialogue: 1,0:00:29.84,0:00:30.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.11,0:00:00.21,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}I{\c&H00FFFFFF&} expected them
+Dialogue: 1,0:00:00.21,0:00:00.67,Cap,,0,0,0,,{\pos(540,385)}I {\c&H0060ECCD}expected{\c&H00FFFFFF&} them
+Dialogue: 1,0:00:00.67,0:00:00.99,Cap,,0,0,0,,{\pos(540,385)}I expected {\c&H0060ECCD}them{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.99,0:00:01.87,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}to{\c&H00FFFFFF&} know it
+Dialogue: 1,0:00:01.87,0:00:02.21,Cap,,0,0,0,,{\pos(540,385)}to {\c&H0060ECCD}know{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:02.21,0:00:02.43,Cap,,0,0,0,,{\pos(540,385)}to know {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.43,0:00:03.23,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}already{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.43,0:00:03.85,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:03.85,0:00:04.19,Cap,,0,0,0,,{\pos(540,385)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.49,0:00:04.95,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.95,0:00:05.33,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:05.33,0:00:05.53,Cap,,0,0,0,,{\pos(540,385)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.53,0:00:05.75,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}very{\c&H00FFFFFF&} little
+Dialogue: 1,0:00:05.75,0:00:05.99,Cap,,0,0,0,,{\pos(540,385)}very {\c&H0060ECCD}little{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.99,0:00:06.37,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}training{\c&H00FFFFFF&} throwing
+Dialogue: 1,0:00:06.37,0:00:06.65,Cap,,0,0,0,,{\pos(540,385)}training {\c&H0060ECCD}throwing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.65,0:00:06.79,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}them{\c&H00FFFFFF&} to the
+Dialogue: 1,0:00:06.79,0:00:06.91,Cap,,0,0,0,,{\pos(540,385)}them {\c&H0060ECCD}to{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:06.91,0:00:07.03,Cap,,0,0,0,,{\pos(540,385)}them to {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.03,0:00:07.43,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}wolves{\c&H00FFFFFF&} and then
+Dialogue: 1,0:00:07.43,0:00:08.35,Cap,,0,0,0,,{\pos(540,385)}wolves {\c&H0060ECCD}and{\c&H00FFFFFF&} then
+Dialogue: 1,0:00:08.35,0:00:08.55,Cap,,0,0,0,,{\pos(540,385)}wolves and {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.55,0:00:09.13,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}expecting{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.19,0:00:09.31,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}oh{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.31,0:00:09.55,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}why{\c&H00FFFFFF&} didn't you
+Dialogue: 1,0:00:09.55,0:00:09.73,Cap,,0,0,0,,{\pos(540,385)}why {\c&H0060ECCD}didn't{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:09.73,0:00:09.83,Cap,,0,0,0,,{\pos(540,385)}why didn't {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.83,0:00:10.03,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}know{\c&H00FFFFFF&} this?
+Dialogue: 1,0:00:10.03,0:00:10.31,Cap,,0,0,0,,{\pos(540,385)}know {\c&H0060ECCD}this?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.31,0:00:10.39,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}Why{\c&H00FFFFFF&} didn't you do
+Dialogue: 1,0:00:10.39,0:00:10.55,Cap,,0,0,0,,{\pos(540,385)}Why {\c&H0060ECCD}didn't{\c&H00FFFFFF&} you do
+Dialogue: 1,0:00:10.55,0:00:10.63,Cap,,0,0,0,,{\pos(540,385)}Why didn't {\c&H0060ECCD}you{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:10.63,0:00:10.75,Cap,,0,0,0,,{\pos(540,385)}Why didn't you {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.75,0:00:10.95,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}that?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.95,0:00:11.45,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}That{\c&H00FFFFFF&} was early
+Dialogue: 1,0:00:11.45,0:00:11.75,Cap,,0,0,0,,{\pos(540,385)}That {\c&H0060ECCD}was{\c&H00FFFFFF&} early
+Dialogue: 1,0:00:11.75,0:00:13.65,Cap,,0,0,0,,{\pos(540,385)}That was {\c&H0060ECCD}early{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.65,0:00:14.31,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}mistakes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.31,0:00:14.79,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}which{\c&H00FFFFFF&} we did
+Dialogue: 1,0:00:14.79,0:00:15.11,Cap,,0,0,0,,{\pos(540,385)}which {\c&H0060ECCD}we{\c&H00FFFFFF&} did
+Dialogue: 1,0:00:15.11,0:00:15.35,Cap,,0,0,0,,{\pos(540,385)}which we {\c&H0060ECCD}did{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.35,0:00:15.69,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}correct{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.69,0:00:15.95,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we took a
+Dialogue: 1,0:00:15.95,0:00:16.11,Cap,,0,0,0,,{\pos(540,385)}and {\c&H0060ECCD}we{\c&H00FFFFFF&} took a
+Dialogue: 1,0:00:16.11,0:00:17.29,Cap,,0,0,0,,{\pos(540,385)}and we {\c&H0060ECCD}took{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:17.29,0:00:17.47,Cap,,0,0,0,,{\pos(540,385)}and we took {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.47,0:00:17.65,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}lot{\c&H00FFFFFF&} more time in
+Dialogue: 1,0:00:17.65,0:00:17.89,Cap,,0,0,0,,{\pos(540,385)}lot {\c&H0060ECCD}more{\c&H00FFFFFF&} time in
+Dialogue: 1,0:00:17.89,0:00:18.31,Cap,,0,0,0,,{\pos(540,385)}lot more {\c&H0060ECCD}time{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:18.31,0:00:19.17,Cap,,0,0,0,,{\pos(540,385)}lot more time {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.17,0:00:19.65,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}training{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:19.65,0:00:20.01,Cap,,0,0,0,,{\pos(540,385)}training {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.01,0:00:20.39,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}teaching{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:20.39,0:00:20.69,Cap,,0,0,0,,{\pos(540,385)}teaching {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.69,0:00:21.27,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}educating{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:21.27,0:00:22.59,Cap,,0,0,0,,{\pos(540,385)}educating {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.04,0:00:23.30,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}team{\c&H00FFFFFF&} members
+Dialogue: 1,0:00:23.30,0:00:23.88,Cap,,0,0,0,,{\pos(540,385)}team {\c&H0060ECCD}members{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.94,0:00:24.16,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}Hey{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.16,0:00:24.30,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}this{\c&H00FFFFFF&} is how we
+Dialogue: 1,0:00:24.30,0:00:24.42,Cap,,0,0,0,,{\pos(540,385)}this {\c&H0060ECCD}is{\c&H00FFFFFF&} how we
+Dialogue: 1,0:00:24.42,0:00:24.58,Cap,,0,0,0,,{\pos(540,385)}this is {\c&H0060ECCD}how{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:24.58,0:00:24.94,Cap,,0,0,0,,{\pos(540,385)}this is how {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.94,0:00:25.52,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}this{\c&H00FFFFFF&} is what we
+Dialogue: 1,0:00:25.52,0:00:25.62,Cap,,0,0,0,,{\pos(540,385)}this {\c&H0060ECCD}is{\c&H00FFFFFF&} what we
+Dialogue: 1,0:00:25.62,0:00:25.80,Cap,,0,0,0,,{\pos(540,385)}this is {\c&H0060ECCD}what{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:25.80,0:00:25.94,Cap,,0,0,0,,{\pos(540,385)}this is what {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.94,0:00:26.30,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.40,0:00:26.68,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}This{\c&H00FFFFFF&} is how we
+Dialogue: 1,0:00:26.68,0:00:26.80,Cap,,0,0,0,,{\pos(540,385)}This {\c&H0060ECCD}is{\c&H00FFFFFF&} how we
+Dialogue: 1,0:00:26.80,0:00:26.96,Cap,,0,0,0,,{\pos(540,385)}This is {\c&H0060ECCD}how{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:26.96,0:00:27.14,Cap,,0,0,0,,{\pos(540,385)}This is how {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.14,0:00:27.34,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}do{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:27.34,0:00:27.68,Cap,,0,0,0,,{\pos(540,385)}do {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.78,0:00:28.26,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}And{\c&H00FFFFFF&} these are the
+Dialogue: 1,0:00:28.26,0:00:28.46,Cap,,0,0,0,,{\pos(540,385)}And {\c&H0060ECCD}these{\c&H00FFFFFF&} are the
+Dialogue: 1,0:00:28.46,0:00:28.58,Cap,,0,0,0,,{\pos(540,385)}And these {\c&H0060ECCD}are{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:28.58,0:00:28.70,Cap,,0,0,0,,{\pos(540,385)}And these are {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.70,0:00:29.04,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}reasons{\c&H00FFFFFF&} why we do
+Dialogue: 1,0:00:29.04,0:00:29.44,Cap,,0,0,0,,{\pos(540,385)}reasons {\c&H0060ECCD}why{\c&H00FFFFFF&} we do
+Dialogue: 1,0:00:29.44,0:00:29.66,Cap,,0,0,0,,{\pos(540,385)}reasons why {\c&H0060ECCD}we{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:29.66,0:00:29.84,Cap,,0,0,0,,{\pos(540,385)}reasons why we {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.84,0:00:30.16,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}it{\c&H00FFFFFF&}

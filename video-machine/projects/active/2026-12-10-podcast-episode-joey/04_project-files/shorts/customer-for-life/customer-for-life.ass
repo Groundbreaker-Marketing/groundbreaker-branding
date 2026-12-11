@@ -14,117 +14,117 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 2,0:00:00.00,0:00:34.55,Title,,0,0,0,,{\an5\pos(540,250)}An upset customer can be\Na {\c&H0060ECCD}lifetime{\c&H00FFFFFF&} customer
-Dialogue: 1,0:00:00.00,0:00:00.32,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}just{\c&H00FFFFFF&} because
-Dialogue: 1,0:00:00.32,0:00:00.64,Cap,,0,0,0,,{\pos(540,1560)}just {\c&H0060ECCD}because{\c&H00FFFFFF&}
-Dialogue: 1,0:00:00.64,0:00:00.84,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} upset
-Dialogue: 1,0:00:00.84,0:00:01.16,Cap,,0,0,0,,{\pos(540,1560)}they're {\c&H0060ECCD}upset{\c&H00FFFFFF&}
-Dialogue: 1,0:00:01.16,0:00:01.52,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}doesn't{\c&H00FFFFFF&} mean that
-Dialogue: 1,0:00:01.52,0:00:01.66,Cap,,0,0,0,,{\pos(540,1560)}doesn't {\c&H0060ECCD}mean{\c&H00FFFFFF&} that
-Dialogue: 1,0:00:01.66,0:00:01.84,Cap,,0,0,0,,{\pos(540,1560)}doesn't mean {\c&H0060ECCD}that{\c&H00FFFFFF&}
-Dialogue: 1,0:00:01.84,0:00:02.70,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}that{\c&H00FFFFFF&} they're not
-Dialogue: 1,0:00:02.70,0:00:03.50,Cap,,0,0,0,,{\pos(540,1560)}that {\c&H0060ECCD}they're{\c&H00FFFFFF&} not
-Dialogue: 1,0:00:03.50,0:00:03.66,Cap,,0,0,0,,{\pos(540,1560)}that they're {\c&H0060ECCD}not{\c&H00FFFFFF&}
-Dialogue: 1,0:00:03.66,0:00:03.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}going{\c&H00FFFFFF&} to be a
-Dialogue: 1,0:00:03.80,0:00:03.86,Cap,,0,0,0,,{\pos(540,1560)}going {\c&H0060ECCD}to{\c&H00FFFFFF&} be a
-Dialogue: 1,0:00:03.86,0:00:03.94,Cap,,0,0,0,,{\pos(540,1560)}going to {\c&H0060ECCD}be{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:03.94,0:00:04.06,Cap,,0,0,0,,{\pos(540,1560)}going to be {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:04.06,0:00:04.32,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} for a
-Dialogue: 1,0:00:04.32,0:00:04.56,Cap,,0,0,0,,{\pos(540,1560)}customer {\c&H0060ECCD}for{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:04.56,0:00:04.72,Cap,,0,0,0,,{\pos(540,1560)}customer for {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:04.72,0:00:04.94,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}life{\c&H00FFFFFF&} for a
-Dialogue: 1,0:00:04.94,0:00:05.16,Cap,,0,0,0,,{\pos(540,1560)}life {\c&H0060ECCD}for{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:05.16,0:00:05.28,Cap,,0,0,0,,{\pos(540,1560)}life for {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:05.28,0:00:05.56,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}lifetime{\c&H00FFFFFF&} and that
-Dialogue: 1,0:00:05.56,0:00:06.10,Cap,,0,0,0,,{\pos(540,1560)}lifetime {\c&H0060ECCD}and{\c&H00FFFFFF&} that
-Dialogue: 1,0:00:06.10,0:00:06.30,Cap,,0,0,0,,{\pos(540,1560)}lifetime and {\c&H0060ECCD}that{\c&H00FFFFFF&}
-Dialogue: 1,0:00:06.30,0:00:06.66,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} the whole
-Dialogue: 1,0:00:06.66,0:00:06.74,Cap,,0,0,0,,{\pos(540,1560)}that's {\c&H0060ECCD}the{\c&H00FFFFFF&} whole
-Dialogue: 1,0:00:06.74,0:00:06.90,Cap,,0,0,0,,{\pos(540,1560)}that's the {\c&H0060ECCD}whole{\c&H00FFFFFF&}
-Dialogue: 1,0:00:06.90,0:00:07.24,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}mindset{\c&H00FFFFFF&} is is not
-Dialogue: 1,0:00:07.24,0:00:07.88,Cap,,0,0,0,,{\pos(540,1560)}mindset {\c&H0060ECCD}is{\c&H00FFFFFF&} is not
-Dialogue: 1,0:00:07.88,0:00:08.68,Cap,,0,0,0,,{\pos(540,1560)}mindset is {\c&H0060ECCD}is{\c&H00FFFFFF&} not
-Dialogue: 1,0:00:08.68,0:00:09.14,Cap,,0,0,0,,{\pos(540,1560)}mindset is is {\c&H0060ECCD}not{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.14,0:00:09.40,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}just{\c&H00FFFFFF&} having a
-Dialogue: 1,0:00:09.40,0:00:09.66,Cap,,0,0,0,,{\pos(540,1560)}just {\c&H0060ECCD}having{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:09.66,0:00:09.80,Cap,,0,0,0,,{\pos(540,1560)}just having {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.80,0:00:10.24,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} one time
-Dialogue: 1,0:00:10.24,0:00:10.96,Cap,,0,0,0,,{\pos(540,1560)}customer {\c&H0060ECCD}one{\c&H00FFFFFF&} time
-Dialogue: 1,0:00:10.96,0:00:11.32,Cap,,0,0,0,,{\pos(540,1560)}customer one {\c&H0060ECCD}time{\c&H00FFFFFF&}
-Dialogue: 1,0:00:11.32,0:00:12.00,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}but{\c&H00FFFFFF&} having a
-Dialogue: 1,0:00:12.00,0:00:12.28,Cap,,0,0,0,,{\pos(540,1560)}but {\c&H0060ECCD}having{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:12.28,0:00:12.44,Cap,,0,0,0,,{\pos(540,1560)}but having {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:12.44,0:00:12.76,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} for a
-Dialogue: 1,0:00:12.76,0:00:13.04,Cap,,0,0,0,,{\pos(540,1560)}customer {\c&H0060ECCD}for{\c&H00FFFFFF&} a
-Dialogue: 1,0:00:13.04,0:00:13.20,Cap,,0,0,0,,{\pos(540,1560)}customer for {\c&H0060ECCD}a{\c&H00FFFFFF&}
-Dialogue: 1,0:00:13.20,0:00:13.56,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}lifetime{\c&H00FFFFFF&} so and
-Dialogue: 1,0:00:13.56,0:00:14.90,Cap,,0,0,0,,{\pos(540,1560)}lifetime {\c&H0060ECCD}so{\c&H00FFFFFF&} and
-Dialogue: 1,0:00:14.90,0:00:15.82,Cap,,0,0,0,,{\pos(540,1560)}lifetime so {\c&H0060ECCD}and{\c&H00FFFFFF&}
-Dialogue: 1,0:00:15.82,0:00:15.96,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}they{\c&H00FFFFFF&} may not live
-Dialogue: 1,0:00:15.96,0:00:16.10,Cap,,0,0,0,,{\pos(540,1560)}they {\c&H0060ECCD}may{\c&H00FFFFFF&} not live
-Dialogue: 1,0:00:16.10,0:00:16.24,Cap,,0,0,0,,{\pos(540,1560)}they may {\c&H0060ECCD}not{\c&H00FFFFFF&} live
-Dialogue: 1,0:00:16.24,0:00:16.38,Cap,,0,0,0,,{\pos(540,1560)}they may not {\c&H0060ECCD}live{\c&H00FFFFFF&}
-Dialogue: 1,0:00:16.38,0:00:16.50,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}in{\c&H00FFFFFF&} the same house
-Dialogue: 1,0:00:16.50,0:00:16.58,Cap,,0,0,0,,{\pos(540,1560)}in {\c&H0060ECCD}the{\c&H00FFFFFF&} same house
-Dialogue: 1,0:00:16.58,0:00:16.76,Cap,,0,0,0,,{\pos(540,1560)}in the {\c&H0060ECCD}same{\c&H00FFFFFF&} house
-Dialogue: 1,0:00:16.76,0:00:17.02,Cap,,0,0,0,,{\pos(540,1560)}in the same {\c&H0060ECCD}house{\c&H00FFFFFF&}
-Dialogue: 1,0:00:17.02,0:00:17.18,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}they{\c&H00FFFFFF&} may move to
-Dialogue: 1,0:00:17.18,0:00:17.34,Cap,,0,0,0,,{\pos(540,1560)}they {\c&H0060ECCD}may{\c&H00FFFFFF&} move to
-Dialogue: 1,0:00:17.34,0:00:17.60,Cap,,0,0,0,,{\pos(540,1560)}they may {\c&H0060ECCD}move{\c&H00FFFFFF&} to
-Dialogue: 1,0:00:17.60,0:00:17.74,Cap,,0,0,0,,{\pos(540,1560)}they may move {\c&H0060ECCD}to{\c&H00FFFFFF&}
-Dialogue: 1,0:00:17.74,0:00:17.88,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}a{\c&H00FFFFFF&} different
-Dialogue: 1,0:00:17.88,0:00:18.06,Cap,,0,0,0,,{\pos(540,1560)}a {\c&H0060ECCD}different{\c&H00FFFFFF&}
-Dialogue: 1,0:00:18.06,0:00:18.46,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}neighborhood{\c&H00FFFFFF&} they
-Dialogue: 1,0:00:18.46,0:00:19.28,Cap,,0,0,0,,{\pos(540,1560)}neighborhood {\c&H0060ECCD}they{\c&H00FFFFFF&}
-Dialogue: 1,0:00:19.28,0:00:19.48,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}may{\c&H00FFFFFF&} move one town
-Dialogue: 1,0:00:19.48,0:00:19.76,Cap,,0,0,0,,{\pos(540,1560)}may {\c&H0060ECCD}move{\c&H00FFFFFF&} one town
-Dialogue: 1,0:00:19.76,0:00:19.96,Cap,,0,0,0,,{\pos(540,1560)}may move {\c&H0060ECCD}one{\c&H00FFFFFF&} town
-Dialogue: 1,0:00:19.96,0:00:20.22,Cap,,0,0,0,,{\pos(540,1560)}may move one {\c&H0060ECCD}town{\c&H00FFFFFF&}
-Dialogue: 1,0:00:20.22,0:00:20.58,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}over{\c&H00FFFFFF&} and but
-Dialogue: 1,0:00:20.58,0:00:21.58,Cap,,0,0,0,,{\pos(540,1560)}over {\c&H0060ECCD}and{\c&H00FFFFFF&} but
-Dialogue: 1,0:00:21.58,0:00:22.06,Cap,,0,0,0,,{\pos(540,1560)}over and {\c&H0060ECCD}but{\c&H00FFFFFF&}
-Dialogue: 1,0:00:22.06,0:00:22.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} probably
-Dialogue: 1,0:00:22.60,0:00:22.82,Cap,,0,0,0,,{\pos(540,1560)}they're {\c&H0060ECCD}probably{\c&H00FFFFFF&}
-Dialogue: 1,0:00:22.82,0:00:23.02,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}still{\c&H00FFFFFF&} going to be
-Dialogue: 1,0:00:23.02,0:00:23.16,Cap,,0,0,0,,{\pos(540,1560)}still {\c&H0060ECCD}going{\c&H00FFFFFF&} to be
-Dialogue: 1,0:00:23.16,0:00:23.22,Cap,,0,0,0,,{\pos(540,1560)}still going {\c&H0060ECCD}to{\c&H00FFFFFF&} be
-Dialogue: 1,0:00:23.22,0:00:23.30,Cap,,0,0,0,,{\pos(540,1560)}still going to {\c&H0060ECCD}be{\c&H00FFFFFF&}
-Dialogue: 1,0:00:23.30,0:00:23.38,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}on{\c&H00FFFFFF&} a septic
-Dialogue: 1,0:00:23.38,0:00:23.48,Cap,,0,0,0,,{\pos(540,1560)}on {\c&H0060ECCD}a{\c&H00FFFFFF&} septic
-Dialogue: 1,0:00:23.48,0:00:23.78,Cap,,0,0,0,,{\pos(540,1560)}on a {\c&H0060ECCD}septic{\c&H00FFFFFF&}
-Dialogue: 1,0:00:23.78,0:00:24.16,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}system{\c&H00FFFFFF&} and then
-Dialogue: 1,0:00:24.16,0:00:24.98,Cap,,0,0,0,,{\pos(540,1560)}system {\c&H0060ECCD}and{\c&H00FFFFFF&} then
-Dialogue: 1,0:00:24.98,0:00:25.14,Cap,,0,0,0,,{\pos(540,1560)}system and {\c&H0060ECCD}then{\c&H00FFFFFF&}
-Dialogue: 1,0:00:25.14,0:00:25.38,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}if{\c&H00FFFFFF&} they are you
-Dialogue: 1,0:00:25.38,0:00:25.54,Cap,,0,0,0,,{\pos(540,1560)}if {\c&H0060ECCD}they{\c&H00FFFFFF&} are you
-Dialogue: 1,0:00:25.54,0:00:25.86,Cap,,0,0,0,,{\pos(540,1560)}if they {\c&H0060ECCD}are{\c&H00FFFFFF&} you
-Dialogue: 1,0:00:25.86,0:00:26.44,Cap,,0,0,0,,{\pos(540,1560)}if they are {\c&H0060ECCD}you{\c&H00FFFFFF&}
-Dialogue: 1,0:00:26.44,0:00:26.60,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}want{\c&H00FFFFFF&} them to call
-Dialogue: 1,0:00:26.60,0:00:26.74,Cap,,0,0,0,,{\pos(540,1560)}want {\c&H0060ECCD}them{\c&H00FFFFFF&} to call
-Dialogue: 1,0:00:26.74,0:00:26.88,Cap,,0,0,0,,{\pos(540,1560)}want them {\c&H0060ECCD}to{\c&H00FFFFFF&} call
-Dialogue: 1,0:00:26.88,0:00:27.08,Cap,,0,0,0,,{\pos(540,1560)}want them to {\c&H0060ECCD}call{\c&H00FFFFFF&}
-Dialogue: 1,0:00:27.08,0:00:27.22,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}you{\c&H00FFFFFF&} for that one
-Dialogue: 1,0:00:27.22,0:00:27.38,Cap,,0,0,0,,{\pos(540,1560)}you {\c&H0060ECCD}for{\c&H00FFFFFF&} that one
-Dialogue: 1,0:00:27.38,0:00:27.54,Cap,,0,0,0,,{\pos(540,1560)}you for {\c&H0060ECCD}that{\c&H00FFFFFF&} one
-Dialogue: 1,0:00:27.54,0:00:27.70,Cap,,0,0,0,,{\pos(540,1560)}you for that {\c&H0060ECCD}one{\c&H00FFFFFF&}
-Dialogue: 1,0:00:27.70,0:00:27.90,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}too{\c&H00FFFFFF&} so and I've
-Dialogue: 1,0:00:27.90,0:00:28.22,Cap,,0,0,0,,{\pos(540,1560)}too {\c&H0060ECCD}so{\c&H00FFFFFF&} and I've
-Dialogue: 1,0:00:28.22,0:00:29.46,Cap,,0,0,0,,{\pos(540,1560)}too so {\c&H0060ECCD}and{\c&H00FFFFFF&} I've
-Dialogue: 1,0:00:29.46,0:00:29.66,Cap,,0,0,0,,{\pos(540,1560)}too so and {\c&H0060ECCD}I've{\c&H00FFFFFF&}
-Dialogue: 1,0:00:29.66,0:00:29.80,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}had{\c&H00FFFFFF&} customers
-Dialogue: 1,0:00:29.80,0:00:30.22,Cap,,0,0,0,,{\pos(540,1560)}had {\c&H0060ECCD}customers{\c&H00FFFFFF&}
-Dialogue: 1,0:00:30.22,0:00:30.44,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}that{\c&H00FFFFFF&} I've been
-Dialogue: 1,0:00:30.44,0:00:30.58,Cap,,0,0,0,,{\pos(540,1560)}that {\c&H0060ECCD}I've{\c&H00FFFFFF&} been
-Dialogue: 1,0:00:30.58,0:00:30.74,Cap,,0,0,0,,{\pos(540,1560)}that I've {\c&H0060ECCD}been{\c&H00FFFFFF&}
-Dialogue: 1,0:00:30.74,0:00:30.96,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}dealing{\c&H00FFFFFF&} with for
-Dialogue: 1,0:00:30.96,0:00:31.16,Cap,,0,0,0,,{\pos(540,1560)}dealing {\c&H0060ECCD}with{\c&H00FFFFFF&} for
-Dialogue: 1,0:00:31.16,0:00:31.34,Cap,,0,0,0,,{\pos(540,1560)}dealing with {\c&H0060ECCD}for{\c&H00FFFFFF&}
-Dialogue: 1,0:00:31.34,0:00:31.58,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}30{\c&H00FFFFFF&} years now and
-Dialogue: 1,0:00:31.58,0:00:31.86,Cap,,0,0,0,,{\pos(540,1560)}30 {\c&H0060ECCD}years{\c&H00FFFFFF&} now and
-Dialogue: 1,0:00:31.86,0:00:32.25,Cap,,0,0,0,,{\pos(540,1560)}30 years {\c&H0060ECCD}now{\c&H00FFFFFF&} and
-Dialogue: 1,0:00:32.25,0:00:32.77,Cap,,0,0,0,,{\pos(540,1560)}30 years now {\c&H0060ECCD}and{\c&H00FFFFFF&}
-Dialogue: 1,0:00:32.77,0:00:33.13,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}followed{\c&H00FFFFFF&} them all
-Dialogue: 1,0:00:33.13,0:00:33.27,Cap,,0,0,0,,{\pos(540,1560)}followed {\c&H0060ECCD}them{\c&H00FFFFFF&} all
-Dialogue: 1,0:00:33.27,0:00:33.47,Cap,,0,0,0,,{\pos(540,1560)}followed them {\c&H0060ECCD}all{\c&H00FFFFFF&}
-Dialogue: 1,0:00:33.47,0:00:33.73,Cap,,0,0,0,,{\pos(540,1560)}{\c&H0060ECCD}over{\c&H00FFFFFF&} East Texas
-Dialogue: 1,0:00:33.73,0:00:33.91,Cap,,0,0,0,,{\pos(540,1560)}over {\c&H0060ECCD}East{\c&H00FFFFFF&} Texas
-Dialogue: 1,0:00:33.91,0:00:34.51,Cap,,0,0,0,,{\pos(540,1560)}over East {\c&H0060ECCD}Texas{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.32,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}just{\c&H00FFFFFF&} because
+Dialogue: 1,0:00:00.32,0:00:00.64,Cap,,0,0,0,,{\pos(540,385)}just {\c&H0060ECCD}because{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.64,0:00:00.84,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} upset
+Dialogue: 1,0:00:00.84,0:00:01.16,Cap,,0,0,0,,{\pos(540,385)}they're {\c&H0060ECCD}upset{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.16,0:00:01.52,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}doesn't{\c&H00FFFFFF&} mean that
+Dialogue: 1,0:00:01.52,0:00:01.66,Cap,,0,0,0,,{\pos(540,385)}doesn't {\c&H0060ECCD}mean{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:01.66,0:00:01.84,Cap,,0,0,0,,{\pos(540,385)}doesn't mean {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.84,0:00:02.70,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}that{\c&H00FFFFFF&} they're not
+Dialogue: 1,0:00:02.70,0:00:03.50,Cap,,0,0,0,,{\pos(540,385)}that {\c&H0060ECCD}they're{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:03.50,0:00:03.66,Cap,,0,0,0,,{\pos(540,385)}that they're {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.66,0:00:03.80,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}going{\c&H00FFFFFF&} to be a
+Dialogue: 1,0:00:03.80,0:00:03.86,Cap,,0,0,0,,{\pos(540,385)}going {\c&H0060ECCD}to{\c&H00FFFFFF&} be a
+Dialogue: 1,0:00:03.86,0:00:03.94,Cap,,0,0,0,,{\pos(540,385)}going to {\c&H0060ECCD}be{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:03.94,0:00:04.06,Cap,,0,0,0,,{\pos(540,385)}going to be {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.06,0:00:04.32,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} for a
+Dialogue: 1,0:00:04.32,0:00:04.56,Cap,,0,0,0,,{\pos(540,385)}customer {\c&H0060ECCD}for{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:04.56,0:00:04.72,Cap,,0,0,0,,{\pos(540,385)}customer for {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.72,0:00:04.94,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}life{\c&H00FFFFFF&} for a
+Dialogue: 1,0:00:04.94,0:00:05.16,Cap,,0,0,0,,{\pos(540,385)}life {\c&H0060ECCD}for{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:05.16,0:00:05.28,Cap,,0,0,0,,{\pos(540,385)}life for {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.28,0:00:05.56,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}lifetime{\c&H00FFFFFF&} and that
+Dialogue: 1,0:00:05.56,0:00:06.10,Cap,,0,0,0,,{\pos(540,385)}lifetime {\c&H0060ECCD}and{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:06.10,0:00:06.30,Cap,,0,0,0,,{\pos(540,385)}lifetime and {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.30,0:00:06.66,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} the whole
+Dialogue: 1,0:00:06.66,0:00:06.74,Cap,,0,0,0,,{\pos(540,385)}that's {\c&H0060ECCD}the{\c&H00FFFFFF&} whole
+Dialogue: 1,0:00:06.74,0:00:06.90,Cap,,0,0,0,,{\pos(540,385)}that's the {\c&H0060ECCD}whole{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.90,0:00:07.24,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}mindset{\c&H00FFFFFF&} is is not
+Dialogue: 1,0:00:07.24,0:00:07.88,Cap,,0,0,0,,{\pos(540,385)}mindset {\c&H0060ECCD}is{\c&H00FFFFFF&} is not
+Dialogue: 1,0:00:07.88,0:00:08.68,Cap,,0,0,0,,{\pos(540,385)}mindset is {\c&H0060ECCD}is{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:08.68,0:00:09.14,Cap,,0,0,0,,{\pos(540,385)}mindset is is {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.14,0:00:09.40,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}just{\c&H00FFFFFF&} having a
+Dialogue: 1,0:00:09.40,0:00:09.66,Cap,,0,0,0,,{\pos(540,385)}just {\c&H0060ECCD}having{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:09.66,0:00:09.80,Cap,,0,0,0,,{\pos(540,385)}just having {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.80,0:00:10.24,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} one time
+Dialogue: 1,0:00:10.24,0:00:10.96,Cap,,0,0,0,,{\pos(540,385)}customer {\c&H0060ECCD}one{\c&H00FFFFFF&} time
+Dialogue: 1,0:00:10.96,0:00:11.32,Cap,,0,0,0,,{\pos(540,385)}customer one {\c&H0060ECCD}time{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.32,0:00:12.00,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}but{\c&H00FFFFFF&} having a
+Dialogue: 1,0:00:12.00,0:00:12.28,Cap,,0,0,0,,{\pos(540,385)}but {\c&H0060ECCD}having{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:12.28,0:00:12.44,Cap,,0,0,0,,{\pos(540,385)}but having {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.44,0:00:12.76,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}customer{\c&H00FFFFFF&} for a
+Dialogue: 1,0:00:12.76,0:00:13.04,Cap,,0,0,0,,{\pos(540,385)}customer {\c&H0060ECCD}for{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:13.04,0:00:13.20,Cap,,0,0,0,,{\pos(540,385)}customer for {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.20,0:00:13.56,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}lifetime{\c&H00FFFFFF&} so and
+Dialogue: 1,0:00:13.56,0:00:14.90,Cap,,0,0,0,,{\pos(540,385)}lifetime {\c&H0060ECCD}so{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:14.90,0:00:15.82,Cap,,0,0,0,,{\pos(540,385)}lifetime so {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.82,0:00:15.96,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}they{\c&H00FFFFFF&} may not live
+Dialogue: 1,0:00:15.96,0:00:16.10,Cap,,0,0,0,,{\pos(540,385)}they {\c&H0060ECCD}may{\c&H00FFFFFF&} not live
+Dialogue: 1,0:00:16.10,0:00:16.24,Cap,,0,0,0,,{\pos(540,385)}they may {\c&H0060ECCD}not{\c&H00FFFFFF&} live
+Dialogue: 1,0:00:16.24,0:00:16.38,Cap,,0,0,0,,{\pos(540,385)}they may not {\c&H0060ECCD}live{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.38,0:00:16.50,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}in{\c&H00FFFFFF&} the same house
+Dialogue: 1,0:00:16.50,0:00:16.58,Cap,,0,0,0,,{\pos(540,385)}in {\c&H0060ECCD}the{\c&H00FFFFFF&} same house
+Dialogue: 1,0:00:16.58,0:00:16.76,Cap,,0,0,0,,{\pos(540,385)}in the {\c&H0060ECCD}same{\c&H00FFFFFF&} house
+Dialogue: 1,0:00:16.76,0:00:17.02,Cap,,0,0,0,,{\pos(540,385)}in the same {\c&H0060ECCD}house{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.02,0:00:17.18,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}they{\c&H00FFFFFF&} may move to
+Dialogue: 1,0:00:17.18,0:00:17.34,Cap,,0,0,0,,{\pos(540,385)}they {\c&H0060ECCD}may{\c&H00FFFFFF&} move to
+Dialogue: 1,0:00:17.34,0:00:17.60,Cap,,0,0,0,,{\pos(540,385)}they may {\c&H0060ECCD}move{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:17.60,0:00:17.74,Cap,,0,0,0,,{\pos(540,385)}they may move {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.74,0:00:17.88,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}a{\c&H00FFFFFF&} different
+Dialogue: 1,0:00:17.88,0:00:18.06,Cap,,0,0,0,,{\pos(540,385)}a {\c&H0060ECCD}different{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.06,0:00:18.46,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}neighborhood{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:18.46,0:00:19.28,Cap,,0,0,0,,{\pos(540,385)}neighborhood {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.28,0:00:19.48,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}may{\c&H00FFFFFF&} move one town
+Dialogue: 1,0:00:19.48,0:00:19.76,Cap,,0,0,0,,{\pos(540,385)}may {\c&H0060ECCD}move{\c&H00FFFFFF&} one town
+Dialogue: 1,0:00:19.76,0:00:19.96,Cap,,0,0,0,,{\pos(540,385)}may move {\c&H0060ECCD}one{\c&H00FFFFFF&} town
+Dialogue: 1,0:00:19.96,0:00:20.22,Cap,,0,0,0,,{\pos(540,385)}may move one {\c&H0060ECCD}town{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.22,0:00:20.58,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}over{\c&H00FFFFFF&} and but
+Dialogue: 1,0:00:20.58,0:00:21.58,Cap,,0,0,0,,{\pos(540,385)}over {\c&H0060ECCD}and{\c&H00FFFFFF&} but
+Dialogue: 1,0:00:21.58,0:00:22.06,Cap,,0,0,0,,{\pos(540,385)}over and {\c&H0060ECCD}but{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.06,0:00:22.60,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} probably
+Dialogue: 1,0:00:22.60,0:00:22.82,Cap,,0,0,0,,{\pos(540,385)}they're {\c&H0060ECCD}probably{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.82,0:00:23.02,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}still{\c&H00FFFFFF&} going to be
+Dialogue: 1,0:00:23.02,0:00:23.16,Cap,,0,0,0,,{\pos(540,385)}still {\c&H0060ECCD}going{\c&H00FFFFFF&} to be
+Dialogue: 1,0:00:23.16,0:00:23.22,Cap,,0,0,0,,{\pos(540,385)}still going {\c&H0060ECCD}to{\c&H00FFFFFF&} be
+Dialogue: 1,0:00:23.22,0:00:23.30,Cap,,0,0,0,,{\pos(540,385)}still going to {\c&H0060ECCD}be{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.30,0:00:23.38,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}on{\c&H00FFFFFF&} a septic
+Dialogue: 1,0:00:23.38,0:00:23.48,Cap,,0,0,0,,{\pos(540,385)}on {\c&H0060ECCD}a{\c&H00FFFFFF&} septic
+Dialogue: 1,0:00:23.48,0:00:23.78,Cap,,0,0,0,,{\pos(540,385)}on a {\c&H0060ECCD}septic{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.78,0:00:24.16,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}system{\c&H00FFFFFF&} and then
+Dialogue: 1,0:00:24.16,0:00:24.98,Cap,,0,0,0,,{\pos(540,385)}system {\c&H0060ECCD}and{\c&H00FFFFFF&} then
+Dialogue: 1,0:00:24.98,0:00:25.14,Cap,,0,0,0,,{\pos(540,385)}system and {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.14,0:00:25.38,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}if{\c&H00FFFFFF&} they are you
+Dialogue: 1,0:00:25.38,0:00:25.54,Cap,,0,0,0,,{\pos(540,385)}if {\c&H0060ECCD}they{\c&H00FFFFFF&} are you
+Dialogue: 1,0:00:25.54,0:00:25.86,Cap,,0,0,0,,{\pos(540,385)}if they {\c&H0060ECCD}are{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:25.86,0:00:26.44,Cap,,0,0,0,,{\pos(540,385)}if they are {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.44,0:00:26.60,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}want{\c&H00FFFFFF&} them to call
+Dialogue: 1,0:00:26.60,0:00:26.74,Cap,,0,0,0,,{\pos(540,385)}want {\c&H0060ECCD}them{\c&H00FFFFFF&} to call
+Dialogue: 1,0:00:26.74,0:00:26.88,Cap,,0,0,0,,{\pos(540,385)}want them {\c&H0060ECCD}to{\c&H00FFFFFF&} call
+Dialogue: 1,0:00:26.88,0:00:27.08,Cap,,0,0,0,,{\pos(540,385)}want them to {\c&H0060ECCD}call{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.08,0:00:27.22,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}you{\c&H00FFFFFF&} for that one
+Dialogue: 1,0:00:27.22,0:00:27.38,Cap,,0,0,0,,{\pos(540,385)}you {\c&H0060ECCD}for{\c&H00FFFFFF&} that one
+Dialogue: 1,0:00:27.38,0:00:27.54,Cap,,0,0,0,,{\pos(540,385)}you for {\c&H0060ECCD}that{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:27.54,0:00:27.70,Cap,,0,0,0,,{\pos(540,385)}you for that {\c&H0060ECCD}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.70,0:00:27.90,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}too{\c&H00FFFFFF&} so and I've
+Dialogue: 1,0:00:27.90,0:00:28.22,Cap,,0,0,0,,{\pos(540,385)}too {\c&H0060ECCD}so{\c&H00FFFFFF&} and I've
+Dialogue: 1,0:00:28.22,0:00:29.46,Cap,,0,0,0,,{\pos(540,385)}too so {\c&H0060ECCD}and{\c&H00FFFFFF&} I've
+Dialogue: 1,0:00:29.46,0:00:29.66,Cap,,0,0,0,,{\pos(540,385)}too so and {\c&H0060ECCD}I've{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.66,0:00:29.80,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}had{\c&H00FFFFFF&} customers
+Dialogue: 1,0:00:29.80,0:00:30.22,Cap,,0,0,0,,{\pos(540,385)}had {\c&H0060ECCD}customers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.22,0:00:30.44,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}that{\c&H00FFFFFF&} I've been
+Dialogue: 1,0:00:30.44,0:00:30.58,Cap,,0,0,0,,{\pos(540,385)}that {\c&H0060ECCD}I've{\c&H00FFFFFF&} been
+Dialogue: 1,0:00:30.58,0:00:30.74,Cap,,0,0,0,,{\pos(540,385)}that I've {\c&H0060ECCD}been{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.74,0:00:30.96,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}dealing{\c&H00FFFFFF&} with for
+Dialogue: 1,0:00:30.96,0:00:31.16,Cap,,0,0,0,,{\pos(540,385)}dealing {\c&H0060ECCD}with{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:31.16,0:00:31.34,Cap,,0,0,0,,{\pos(540,385)}dealing with {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.34,0:00:31.58,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}30{\c&H00FFFFFF&} years now and
+Dialogue: 1,0:00:31.58,0:00:31.86,Cap,,0,0,0,,{\pos(540,385)}30 {\c&H0060ECCD}years{\c&H00FFFFFF&} now and
+Dialogue: 1,0:00:31.86,0:00:32.25,Cap,,0,0,0,,{\pos(540,385)}30 years {\c&H0060ECCD}now{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:32.25,0:00:32.77,Cap,,0,0,0,,{\pos(540,385)}30 years now {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.77,0:00:33.13,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}followed{\c&H00FFFFFF&} them all
+Dialogue: 1,0:00:33.13,0:00:33.27,Cap,,0,0,0,,{\pos(540,385)}followed {\c&H0060ECCD}them{\c&H00FFFFFF&} all
+Dialogue: 1,0:00:33.27,0:00:33.47,Cap,,0,0,0,,{\pos(540,385)}followed them {\c&H0060ECCD}all{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.47,0:00:33.73,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}over{\c&H00FFFFFF&} East Texas
+Dialogue: 1,0:00:33.73,0:00:33.91,Cap,,0,0,0,,{\pos(540,385)}over {\c&H0060ECCD}East{\c&H00FFFFFF&} Texas
+Dialogue: 1,0:00:33.91,0:00:34.51,Cap,,0,0,0,,{\pos(540,385)}over East {\c&H0060ECCD}Texas{\c&H00FFFFFF&}
