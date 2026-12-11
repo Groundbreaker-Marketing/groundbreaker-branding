@@ -334,24 +334,28 @@
  "thumbnail": {
   "layout": "cutout",
   "bg": "black",
-  "at": 1815.5,
+  "at": 1212.0,
   "source": "01_footage/zoom-180551.mp4",
   "lines": [
    [
-    "MAKING MONEY",
+    "A HEALTHY",
     "small"
    ],
    [
-    "BUT ALMOST",
-    "big"
-   ],
-   [
-    "OUT OF",
+    "SEPTIC COMPANY",
     "small"
    ],
    [
-    "CASH",
+    "SHOULD NET",
+    "small"
+   ],
+   [
+    "15 TO 20%",
     "box"
+   ],
+   [
+    "EBITDA",
+    "big"
    ]
   ],
   "guest": {
@@ -371,6 +375,28 @@
   "host_natural": 0.7,
   "host_edge_clean": true,
   "variants": {
+   "r2opt1": {
+    "at": 1815.5,
+    "lines": [
+     [
+      "MAKING MONEY",
+      "small"
+     ],
+     [
+      "BUT ALMOST",
+      "big"
+     ],
+     [
+      "OUT OF",
+      "small"
+     ],
+     [
+      "CASH",
+      "box"
+     ]
+    ],
+    "out": "08_docs/thumbnail-options/option-1.jpg"
+   },
    "opt3": {
     "at": 2482.4,
     "guest": {
@@ -436,19 +462,91 @@
    },
    "r2opt2": {
     "at": 1547.875,
-    "out": "08_docs/thumbnail-options/option-2.jpg"
+    "out": "08_docs/thumbnail-options/option-2.jpg",
+    "lines": [
+     [
+      "MAKING MONEY",
+      "small"
+     ],
+     [
+      "BUT ALMOST",
+      "big"
+     ],
+     [
+      "OUT OF",
+      "small"
+     ],
+     [
+      "CASH",
+      "box"
+     ]
+    ]
    },
    "r2opt3": {
     "at": 23.125,
-    "out": "08_docs/thumbnail-options/option-3.jpg"
+    "out": "08_docs/thumbnail-options/option-3.jpg",
+    "lines": [
+     [
+      "MAKING MONEY",
+      "small"
+     ],
+     [
+      "BUT ALMOST",
+      "big"
+     ],
+     [
+      "OUT OF",
+      "small"
+     ],
+     [
+      "CASH",
+      "box"
+     ]
+    ]
    },
    "r2opt4": {
     "at": 411.5,
-    "out": "08_docs/thumbnail-options/option-4.jpg"
+    "out": "08_docs/thumbnail-options/option-4.jpg",
+    "lines": [
+     [
+      "MAKING MONEY",
+      "small"
+     ],
+     [
+      "BUT ALMOST",
+      "big"
+     ],
+     [
+      "OUT OF",
+      "small"
+     ],
+     [
+      "CASH",
+      "box"
+     ]
+    ]
    },
    "r2opt5": {
     "at": 1212.0,
-    "out": "08_docs/thumbnail-options/option-5.jpg"
+    "out": "08_docs/thumbnail-options/option-5.jpg",
+    "lines": [
+     [
+      "MAKING MONEY",
+      "small"
+     ],
+     [
+      "BUT ALMOST",
+      "big"
+     ],
+     [
+      "OUT OF",
+      "small"
+     ],
+     [
+      "CASH",
+      "box"
+     ]
+    ]
    }
   }
  }
