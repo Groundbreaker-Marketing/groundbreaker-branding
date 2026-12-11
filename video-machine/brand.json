@@ -136,6 +136,12 @@
         "cobra septic",
         "Cobra septic",
         "Cobra Sceptic"
+      ],
+      "November": [
+        "november"
+      ],
+      "Ashley": [
+        "ashley"
       ]
     },
     "_brand_terms_how": "Exact spelling -> the ways a transcriber or writer gets it wrong. Captions are corrected and kept in this casing; copy lint fails any other spelling. Include on-camera people's names.",
@@ -150,6 +156,12 @@
       ],
       "13-month-old": [
         "13 month old"
+      ],
+      "real-time": [
+        "real time"
+      ],
+      "lighting it on fire": [
+        "lighting on fire"
       ]
     }
   },

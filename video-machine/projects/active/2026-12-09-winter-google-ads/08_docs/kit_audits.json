@@ -82,5 +82,61 @@
       "verdict": "PASS",
       "summary": "All visual checks passed"
     }
+  },
+  "bleed-out-recognition-full": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "lay-off-crew-recognition-full": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "best-ones-back-recognition-full": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
+  },
+  "take-control-recognition-full": {
+    "audit-audio": {
+      "verdict": "PASS",
+      "summary": "All audio checks passed"
+    },
+    "audit-captions": {
+      "verdict": "PASS",
+      "summary": "All caption checks passed"
+    },
+    "audit-visual": {
+      "verdict": "PASS",
+      "summary": "All visual checks passed"
+    }
   }
 }
