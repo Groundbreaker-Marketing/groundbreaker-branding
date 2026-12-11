@@ -1,6 +1,6 @@
 {
- "output_seconds": 2070.36,
- "segments": 3,
+ "output_seconds": 2076.64,
+ "segments": 5,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -9,20 +9,20 @@
  "loudness_in": {
   "input_i": "-20.71",
   "input_tp": "4.19",
-  "input_lra": "6.00"
+  "input_lra": "6.10"
  },
  "joins_not_in_silence": [],
  "cut_words": [],
  "joins": [
   {
-   "at": 720.44,
+   "at": 723.72,
    "out_db": -58.7,
    "in_db": -56.8,
    "after": "yeah yeah yeah",
    "before": "This podcast is"
   },
   {
-   "at": 776.25,
+   "at": 782.52,
    "out_db": -58.2,
    "in_db": -56.3,
    "after": "talk to you",
