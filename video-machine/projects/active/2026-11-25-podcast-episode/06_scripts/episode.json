@@ -164,9 +164,14 @@
    ]
   },
   "thumbnail": "07_notes/episode/thumbnail.jpg",
-  "youtube_upload": {
+  "youtube_upload_replaced": {
    "video_id": "P_hBxEhZIT8",
    "url": "https://youtu.be/P_hBxEhZIT8",
+   "scheduled": "2026-12-30T08:00:00"
+  },
+  "youtube_upload": {
+   "video_id": "b42DSmtmy8U",
+   "url": "https://youtu.be/b42DSmtmy8U",
    "scheduled": "2026-12-30T08:00:00"
   }
  },
