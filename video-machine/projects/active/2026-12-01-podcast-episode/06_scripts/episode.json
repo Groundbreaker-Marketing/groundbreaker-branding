@@ -28,13 +28,32 @@
   }
  },
  "keep": [
-  [0, 2072, "220042"],
-  [1111, 1289, "sponsor"],
-  [2073, 5879, "220042"]
+  [
+   0,
+   2072,
+   "220042"
+  ],
+  [
+   1111,
+   1289,
+   "sponsor"
+  ],
+  [
+   2073,
+   5879,
+   "220042"
+  ]
  ],
  "drop": {},
  "fixes": {
-  "sponsor": {"1192": "Uncle", "1193": "Harry", "1214": "hard-earned", "1215": "", "1278": "groundbreakermarketing.com", "1279": ""},
+  "sponsor": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
+  },
   "220042": {
    "3022": "Mitti,",
    "3039": "Mitti,",
@@ -148,9 +167,10 @@
   },
   "thumbnail": "07_notes/episode/thumbnail.jpg",
   "publish_at": "2027-01-06T08:00:00",
+  "replaces_video_id": "QplooDpZd0A",
   "youtube_upload": {
-   "video_id": "QplooDpZd0A",
-   "url": "https://youtu.be/QplooDpZd0A",
+   "video_id": "UN_qJETQMLU",
+   "url": "https://youtu.be/UN_qJETQMLU",
    "scheduled": "2027-01-06T08:00:00"
   }
  },
