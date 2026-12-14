@@ -1,0 +1,32 @@
+{
+ "output_seconds": 3559.72,
+ "segments": 5,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-19.84",
+  "input_tp": "2.43",
+  "input_lra": "4.90"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 1224.86,
+   "out_db": -75.2,
+   "in_db": -56.8,
+   "after": "else to interpret.",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1283.78,
+   "out_db": -58.2,
+   "in_db": -68.9,
+   "after": "talk to you",
+   "before": "So how many"
+  }
+ ]
+}

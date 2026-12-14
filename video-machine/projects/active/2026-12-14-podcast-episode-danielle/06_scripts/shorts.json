@@ -1,0 +1,444 @@
+{
+ "_how": "Recipe for shorts.build (video-machine). Clips from Danielle Quackenbush's guest episode (Danielle Quackenbush, co-owner of Quackenbush Cesspools Inc, Eastern Long Island), take 170046 (Zoom HD 1280x720; source = the follow-camera file with Ashley's room echo reduced). Posting plan: release Wednesday 2027-02-10, week 2027-02-10..2027-02-16; every clip to YouTube + TikTok at noon and 5 PM CT; the five best also to Instagram and Facebook at noon on weekdays. {danielle} tags Danielle and {qcc} the company. The full episode ({episode}) is linked everywhere but Facebook.",
+ "fillers": true,
+ "max_gap": 1.0,
+ "guests": {
+  "qcc": {
+   "name": "Quackenbush Cesspools Inc",
+   "instagram": "quackenbushcesspoolsinc",
+   "facebook": {
+    "id": "100064163072172",
+    "name": "Quackenbush Cesspools Inc"
+   },
+   "no_account": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  "danielle": {
+   "name": "Danielle Quackenbush",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ },
+ "cover_with": "with Danielle Quackenbush of Quackenbush Cesspools Inc",
+ "clips": [
+  {
+   "id": "customer-not-right",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     4198,
+     4328
+    ]
+   ],
+   "title": "The customer is not\n*always* right",
+   "youtube": {
+    "title": "Why this septic owner doesn't believe the customer is always right",
+    "description": "{danielle} of {qcc} on why both people are usually right, and why every septic call deserves real care. Nobody plans for a septic emergency.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "I don't believe the customer is always right, and neither does {danielle} of {qcc}. She says both people are usually right, because everyone sees it through their own lens. Then you give them real care, because nobody plans for a septic emergency. What do you say to the person who calls in panicking?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "I don't believe the customer is always right. {danielle} of {qcc} says both people are usually right, because we all see it through our own lens. Then every job gets real care, since nobody ever plans for a septic emergency. How do you talk a stressed customer down? Tell me below.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Most of us were taught that the customer is always right. {danielle} of {qcc} told me she never agreed with that. She believes both people are usually right, because we all see things through our own lens. What matters is that every customer feels like the most important person in that moment, because nobody wakes up planning a septic emergency. Her crew ends up being part psychologist, part septic pro. If you answer the phones at your company, this one is worth a listen.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-10T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "fixes": {},
+   "cover_at": 1319.5,
+   "cover": "07_notes/shorts/covers/customer-not-right.jpg"
+  },
+  {
+   "id": "laid-off",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     3575,
+     3723
+    ]
+   ],
+   "title": "Laid off, then he\nstarted a *septic* company",
+   "youtube": {
+    "title": "Laid off, then started a septic company: the Quackenbush story",
+    "description": "{danielle} of {qcc} tells how her husband was laid off, incorporated a septic company that same day, and bought a truck off the internet that did not run.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "Her husband got laid off the day he came back from vacation. He walked down the street to a lawyer and incorporated a septic company. {danielle} of {qcc} was a swim instructor with no office experience, and they bought their first truck online. It showed up on a flatbed and did not run. Would you have taken the leap?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "He got laid off, walked down the street and incorporated a septic company. {danielle} of {qcc} had never worked in an office. They bought a truck off the internet that showed up on a flatbed and did not run. They figured it out as they went. Would you have jumped?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Imagine your husband comes home and says, I just lost my job, and I also just started a business. That is how {danielle} of {qcc} remembers the day. She had been a swim instructor and had never worked in an office. They bought a truck off the internet that showed up on a flatbed and did not run. They figured it out as they went, and that is how a septic company in the Hamptons began. If you are thinking about starting your own, this one is for you.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-10T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {
+    "3622": "Cesspools."
+   },
+   "cover_at": 1134.5,
+   "cover": "07_notes/shorts/covers/laid-off.jpg"
+  },
+  {
+   "id": "answering-service",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     4528,
+     4637
+    ]
+   ],
+   "title": "Why we never use an\n*answering service*",
+   "youtube": {
+    "title": "Why this septic company never used an answering service in 20 years",
+    "description": "{danielle} of {qcc} on why her septic company has never used an answering service, even with AI making it easy to outsource.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "We've never had an answering service in 20 years. {danielle} of {qcc} says that if someone calls in an emergency after hours, they want a person who knows the industry and can send the right technician. Not someone jotting down notes for somebody else to interpret. Do you answer your own phone? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "We've never had an answering service in 20 years. {danielle} of {qcc} says someone calling in an emergency wants a person who knows the industry and can send the right technician, not someone jotting down notes for somebody else to interpret. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Twenty years in septic and {danielle} of {qcc} has never used an answering service. She said it is really easy to outsource now, especially with AI. But if someone calls in an emergency after hours, they want to talk to a person who knows the industry and can send the right technician or equipment. They do not want somebody writing notes for someone else to interpret. How does your company handle after-hours calls?\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-11T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "fixes": {},
+   "cover_at": 1410.3,
+   "cover": "07_notes/shorts/covers/answering-service.jpg"
+  },
+  {
+   "id": "paid-too-good",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     12424,
+     12553
+    ]
+   ],
+   "title": "He refused to pay\nbecause it was *too good*",
+   "youtube": {
+    "title": "The septic customer who refused to pay because the job was too good",
+    "description": "{danielle} of {qcc} on the septic customer who would not pay because he thought they never came. Her answer was to take it as a compliment.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "A homeowner refused to pay for his septic pump job because he thought we never showed up. {danielle} of {qcc} says her crew did such a good job cutting the grass, pumping the tank and putting it back that he never knew they were there. She took it as a compliment and walked away. That is the standard. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "He refused to pay because he thought we never came. {danielle} of {qcc} says her crew did such a good job cutting away the grass, pumping the tank and putting it back that he never knew they were there. She took it as a compliment and walked away. That is the kind of work you want to do.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Here's a story I love. {danielle} of {qcc} once didn't get paid on a pump job. The homeowner argued that they never came. They did. They cut away the grass, pumped out his tank and put it back so well that he didn't think anyone had been on site. She said, if you're refusing to pay because we're that good, I'll take it as a compliment and walk away. That's how you want your work to look. And yes, now she takes before and after photos.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-11T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {
+    "12428": "",
+    "12429": ""
+   },
+   "cover_at": 3654.0,
+   "cover": "07_notes/shorts/covers/paid-too-good.jpg"
+  },
+  {
+   "id": "bullied",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     11205,
+     11320
+    ]
+   ],
+   "title": "I won't be bullied into\n*lowering* my septic prices",
+   "youtube": {
+    "title": "Why this septic owner won't lower her prices to win a job",
+    "description": "{danielle} of {qcc} on pricing a septic job fairly, paying her team enough to live in the Hamptons and not getting undercut by companies from out of town.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "I'm not going to be bullied into lowering my prices to get every job. {danielle} of {qcc} prices each job fairly, and in the Hamptons her employees have to be paid well just to live there. Companies from an hour and a half away don't pay what she pays. Hold the line on your price. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "I'm not going to be bullied into lowering my prices. {danielle} of {qcc} prices each septic job fairly, and in the Hamptons her team has to be paid well just to live there. A company an hour and a half away is not paying what she pays. Hold your price. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "When a customer pushes on price, {danielle} of {qcc} doesn't budge. She told me she isn't going to be bullied into lowering her prices to win every job, because she priced it fairly. It also costs a lot to live in the Hamptons, so her employees have to be paid well just to live there. The companies that come from an hour or more away aren't paying what she pays, and that is where the undercutting comes from. How do you handle price pushback?\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-12T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "fixes": {
+    "11261": "Long",
+    "11262": "Island.",
+    "11318": ""
+   },
+   "cover_at": 3282.8,
+   "cover": "07_notes/shorts/covers/bullied.jpg"
+  },
+  {
+   "id": "two-week-trial",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     9390,
+     9582
+    ]
+   ],
+   "title": "Hire with a *two-week*\npaid trial",
+   "youtube": {
+    "title": "How this septic company hires: a two-week paid trial",
+    "description": "{danielle} of {qcc} on how she hires drivers and technicians: put them in a truck with a team member for two weeks, paid, and see if it is a fit both ways.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "Hiring for a septic company? {danielle} of {qcc} puts new people on a truck with someone other than her husband for two weeks, and they get paid. If they don't like it, no hard feelings. If it still fits after two weeks, then they commit. The interview goes both ways. Would you try this?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "The interview goes both ways. {danielle} of {qcc} puts new hires in a truck with a team member for two weeks, paid, so everyone can see if it fits. If it doesn't, no hard feelings. If it does, they commit. Would you try this at your septic company?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Here's a hiring tip from {danielle} of {qcc}. She doesn't treat it as just an interview where the company does the judging. New people ride along on a truck with one of her team members, not her husband, because a nervous new hire with the boss watching doesn't show you much. They do it for a couple of weeks and they are paid. If either side feels it's not aligned, there are no hard feelings. If it's a fit after two weeks, everyone commits.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-12T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {},
+   "cover_at": 2780.4,
+   "cover": "07_notes/shorts/covers/two-week-trial.jpg"
+  },
+  {
+   "id": "tetris",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     10561,
+     10697
+    ]
+   ],
+   "title": "Dispatching septic trucks\nis a game of *Tetris*",
+   "youtube": {
+    "title": "Why dispatching septic pump trucks is a game of Tetris",
+    "description": "{danielle} of {qcc} explains the hardest part of running a septic business: fitting jobs to trucks from 3,500 to 8,800 gallons.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "The hardest part of a septic business is a game of Tetris. {danielle} of {qcc} has trucks from 3,500 gallons up to 8,800, and you can't send a truck to a 1,500 gallon job with only room for 1,000. One job running over can change the whole schedule. How do you dispatch?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "The hardest part of this business, without a doubt, is Tetris. {danielle} of {qcc} runs pump trucks from 3,500 gallons up to 8,800. You can't send a truck to a 1,500 gallon tank with room for only 1,000. One job running over changes the whole schedule.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "{danielle} of {qcc} said the hardest part of the septic business, without a doubt, is dispatching. It's a Tetris game. Her trucks range from 3,500 gallons to 8,800, and you have to make the gallons work. You can't send somebody to a 1,500 gallon tank when the truck only has room for a thousand. If one job turns out bigger than expected, the whole day's schedule can change. If you run trucks, you know exactly how this feels.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-13T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {},
+   "cover_at": 3098.0,
+   "cover": "07_notes/shorts/covers/tetris.jpg"
+  },
+  {
+   "id": "grant-wait",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     2267,
+     2393
+    ]
+   ],
+   "title": "Septic grants: some\nwaited *9 years*",
+   "youtube": {
+    "title": "Septic grants on Long Island: some homeowners waited 9 years",
+    "description": "{danielle} of {qcc} on the New York septic grant program: some applicants waited seven, eight, nine years, and now awards come in a few months.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "When the septic grant program launched in 2018 on Long Island, some people waited seven, eight, nine years for their money. {danielle} of {qcc} says a sales tax increase and going digital sped it up, and now grants come through in a few months. Do your customers have grants where you work?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "Some people waited seven, eight, nine years for a septic grant. {danielle} of {qcc} says that when the program first launched on Long Island, applications piled up. Now, with more state funding and a digital process, awards come through in a few months. Do your customers have grants in your area?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "When the septic grant program first launched on Long Island, so many people applied that some waited seven, eight, nine years for their money. {danielle} of {qcc} told me that a sales tax increase in the last couple of years gave the state more to offer, and going digital sped things up. Now she is seeing grants awarded within a few months. If grants are available where you work, be the one who helps your customers apply.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-13T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {},
+   "cover_at": 734.6,
+   "cover": "07_notes/shorts/covers/grant-wait.jpg"
+  },
+  {
+   "id": "cost-and-clay",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     1744,
+     1880
+    ]
+   ],
+   "title": "Septic systems that cost\n*$100,000* to install",
+   "youtube": {
+    "title": "Why some septic systems on Long Island cost up to $100,000",
+    "description": "{danielle} of {qcc} on what new septic systems cost in the Hamptons, from $25,000 to $100,000, and why clay means digging 70 feet to find sand.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "Septic systems out here can run from $25,000 to a hundred thousand dollars. {danielle} of {qcc} is on a Montauk job right now digging 70 feet through clay to hit sand, with cutting rings and cranes. The cutting rings alone are over $50,000. What is the craziest install you have done?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "Septic systems on Long Island can run from $25,000 up to $100,000. {danielle} of {qcc} is on a job site in Montauk right now digging 70 feet through clay to reach sand. The cutting rings alone cost over $50,000. What is the toughest soil you have worked in?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "A septic system that costs up to $100,000? On Long Island, yes. {danielle} of {qcc} told me new systems can run anywhere from $25,000 on up, and soil is a big reason. Montauk has a lot of clay. They are on a job right now digging 70 feet to hit good sand, with cranes and cutting rings, and the cutting rings alone are over $50,000. You can't put in the leaching component until you reach good sand.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-14T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {},
+   "cover_at": 571.0,
+   "cover": "07_notes/shorts/covers/cost-and-clay.jpg"
+  },
+  {
+   "id": "ai-click",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     7661,
+     7769
+    ]
+   ],
+   "title": "Let AI click through\nyour *septic* software",
+   "youtube": {
+    "title": "How septic owners can use AI to click through Housecall Pro or a CRM",
+    "description": "I share a trick with {danielle} of {qcc}: have your AI open a Chrome session and click the buttons in your CRM or Housecall Pro for you.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "Here's a trick for your septic business software. If your CRM or Housecall Pro doesn't connect to your AI, you can have the AI open a Chrome session and click the buttons for you. I told {danielle} of {qcc} it sounds a little scary, and she said it's the opposite: it asks for permission all the time. Would you try it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "If your CRM doesn't connect to your AI, you can have the AI open a Chrome session and click the buttons for you. I shared this one with {danielle} of {qcc}. It sounds a little scary, but in practice it asks for permission constantly. Would you try this in your septic business?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Not every CRM or tool like Housecall Pro connects to AI, but here is a trick I shared with {danielle} of {qcc}. You can have your AI open a Chrome session and click buttons for you. It sounds a little scary, but I've found it actually asks for too much permission. I'm constantly telling it, yes, go ahead. If you have been putting off your systems, winter is a good time to explore it.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-15T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "fixes": {
+    "7669": "AI",
+    "7677": "House",
+    "7678": "Call",
+    "7679": "Pro",
+    "7706": "AI",
+    "7710": "Chrome",
+    "7739": "I",
+    "7744": "AI",
+    "7757": "I'm"
+   },
+   "cover_at": 2271.6,
+   "cover": "07_notes/shorts/covers/ai-click.jpg"
+  },
+  {
+   "id": "first-client",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     3725,
+     3881
+    ]
+   ],
+   "title": "Our first septic client\ncanceled his *competitor*",
+   "youtube": {
+    "title": "The first septic client who canceled his competitor on the spot",
+    "description": "{danielle} of {qcc} on how a local builder picked up the phone, canceled his septic provider and gave her husband his first big account.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "Her husband had one truck and one worry: could he do it without his old client's work? {danielle} of {qcc} says the builder offered a partnership, they said no, and he picked up the phone and canceled his current septic provider. Then he said, was that good enough for you, kid? Let's get to work.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "Was that good enough for you, kid? Let's get to work. {danielle} of {qcc} says a local builder offered them a partnership, they declined, and he called his restaurants and canceled his septic provider on the spot. That was their first client. They wanted to do it on their own.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Her husband had gotten his first truck running and wasn't sure he could make it on his own. {danielle} of {qcc} said he went to a local builder who owned multiple restaurants and told him so. The builder offered to be a partner, and they said no because they wanted to do it on their own. So he picked up the phone, called every restaurant and canceled his septic service provider. Then he said, was that good enough for you, kid? Let's get to work. That was their first client.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-15T17:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "fixes": {},
+   "cover_at": 1174.9,
+   "cover": "07_notes/shorts/covers/first-client.jpg"
+  },
+  {
+   "id": "starbucks",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     12020,
+     12124
+    ]
+   ],
+   "title": "Do you argue with\nyour *latte* price?",
+   "youtube": {
+    "title": "Do you argue about your latte? Why septic prices are not up for debate",
+    "description": "{danielle} of {qcc} on customers who say another septic company will do it for less, and her Starbucks answer.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "captions": {
+    "tiktok": "When customers say another septic company will do it for less, {danielle} of {qcc} asks: do you go to Starbucks and argue that your latte isn't worth $7? Why is it okay to argue with your septic company? She is fair when someone really needs help, but she knows her worth. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #cesspool",
+    "instagram": "Do you go to Starbucks and tell them your latte isn't worth $7? {danielle} of {qcc} asks customers who push on septic prices why it is okay to argue with your septic company. She is more than fair when someone needs help, but she knows her worth. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #smallbusiness",
+    "facebook": "Here is how {danielle} of {qcc} answers when a customer says the other guy will do it for less. She asks, do you go to Starbucks and say you don't think your latte is worth $7? Do you argue about your latte? Why is it okay to argue with your septic company? She says she is more than fair when someone really needs help, but it is one of the most frustrating parts of the job.\n\n#septic #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-02-16T12:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "fixes": {},
+   "cover_at": 3530.9,
+   "cover": "07_notes/shorts/covers/starbucks.jpg"
+  }
+ ]
+}
