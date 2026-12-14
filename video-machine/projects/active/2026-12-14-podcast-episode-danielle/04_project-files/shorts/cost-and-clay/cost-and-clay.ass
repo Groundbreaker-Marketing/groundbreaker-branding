@@ -1,0 +1,146 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,72,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:40.59,Title,,0,0,0,,{\pos(540,480)}Septic systems that cost\N{\c&H0060ECCD}$100,000{\c&H00FFFFFF&} to install
+Dialogue: 1,0:00:00.00,0:00:00.20,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}so{\c&H00FFFFFF&} you know these
+Dialogue: 1,0:00:00.20,0:00:00.46,Cap,,0,0,0,,{\pos(540,1400)}so {\c&H0060ECCD}you{\c&H00FFFFFF&} know these
+Dialogue: 1,0:00:00.46,0:00:00.50,Cap,,0,0,0,,{\pos(540,1400)}so you {\c&H0060ECCD}know{\c&H00FFFFFF&} these
+Dialogue: 1,0:00:00.50,0:00:00.70,Cap,,0,0,0,,{\pos(540,1400)}so you know {\c&H0060ECCD}these{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.70,0:00:01.00,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}systems{\c&H00FFFFFF&} can range
+Dialogue: 1,0:00:01.00,0:00:01.20,Cap,,0,0,0,,{\pos(540,1400)}systems {\c&H0060ECCD}can{\c&H00FFFFFF&} range
+Dialogue: 1,0:00:01.20,0:00:01.52,Cap,,0,0,0,,{\pos(540,1400)}systems can {\c&H0060ECCD}range{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.52,0:00:01.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}anywhere{\c&H00FFFFFF&} from
+Dialogue: 1,0:00:01.88,0:00:02.48,Cap,,0,0,0,,{\pos(540,1400)}anywhere {\c&H0060ECCD}from{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.48,0:00:04.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}25,000{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.37,0:00:04.75,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}upwards{\c&H00FFFFFF&} of a
+Dialogue: 1,0:00:04.75,0:00:05.09,Cap,,0,0,0,,{\pos(540,1400)}upwards {\c&H0060ECCD}of{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:05.09,0:00:05.23,Cap,,0,0,0,,{\pos(540,1400)}upwards of {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.23,0:00:05.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}hundred{\c&H00FFFFFF&} thousand
+Dialogue: 1,0:00:05.35,0:00:06.31,Cap,,0,0,0,,{\pos(540,1400)}hundred {\c&H0060ECCD}thousand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.47,0:00:06.73,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} really
+Dialogue: 1,0:00:06.73,0:00:06.97,Cap,,0,0,0,,{\pos(540,1400)}we're {\c&H0060ECCD}really{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.97,0:00:07.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}unique{\c&H00FFFFFF&} out here
+Dialogue: 1,0:00:07.37,0:00:07.57,Cap,,0,0,0,,{\pos(540,1400)}unique {\c&H0060ECCD}out{\c&H00FFFFFF&} here
+Dialogue: 1,0:00:07.57,0:00:07.79,Cap,,0,0,0,,{\pos(540,1400)}unique out {\c&H0060ECCD}here{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.79,0:00:08.07,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}because{\c&H00FFFFFF&} of our
+Dialogue: 1,0:00:08.07,0:00:08.21,Cap,,0,0,0,,{\pos(540,1400)}because {\c&H0060ECCD}of{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:08.21,0:00:08.31,Cap,,0,0,0,,{\pos(540,1400)}because of {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.31,0:00:08.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}soil{\c&H00FFFFFF&} conditions
+Dialogue: 1,0:00:08.51,0:00:09.05,Cap,,0,0,0,,{\pos(540,1400)}soil {\c&H0060ECCD}conditions{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.39,0:00:09.83,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} yes
+Dialogue: 1,0:00:09.83,0:00:10.41,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}yes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.41,0:00:10.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}for{\c&H00FFFFFF&} an Island
+Dialogue: 1,0:00:10.53,0:00:10.69,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}an{\c&H00FFFFFF&} Island
+Dialogue: 1,0:00:10.69,0:00:11.03,Cap,,0,0,0,,{\pos(540,1400)}for an {\c&H0060ECCD}Island{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.03,0:00:11.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there{\c&H00FFFFFF&} are some
+Dialogue: 1,0:00:11.11,0:00:11.25,Cap,,0,0,0,,{\pos(540,1400)}there {\c&H0060ECCD}are{\c&H00FFFFFF&} some
+Dialogue: 1,0:00:11.25,0:00:11.43,Cap,,0,0,0,,{\pos(540,1400)}there are {\c&H0060ECCD}some{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.43,0:00:11.71,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}areas{\c&H00FFFFFF&} that are
+Dialogue: 1,0:00:11.71,0:00:11.85,Cap,,0,0,0,,{\pos(540,1400)}areas {\c&H0060ECCD}that{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:11.85,0:00:11.97,Cap,,0,0,0,,{\pos(540,1400)}areas that {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.97,0:00:12.23,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}really{\c&H00FFFFFF&} sandy
+Dialogue: 1,0:00:12.23,0:00:12.65,Cap,,0,0,0,,{\pos(540,1400)}really {\c&H0060ECCD}sandy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.65,0:00:13.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} we also have
+Dialogue: 1,0:00:13.53,0:00:13.73,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}we{\c&H00FFFFFF&} also have
+Dialogue: 1,0:00:13.73,0:00:13.93,Cap,,0,0,0,,{\pos(540,1400)}but we {\c&H0060ECCD}also{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:13.93,0:00:14.05,Cap,,0,0,0,,{\pos(540,1400)}but we also {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.05,0:00:14.13,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} lot of clay
+Dialogue: 1,0:00:14.13,0:00:14.19,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}lot{\c&H00FFFFFF&} of clay
+Dialogue: 1,0:00:14.19,0:00:14.27,Cap,,0,0,0,,{\pos(540,1400)}a lot {\c&H0060ECCD}of{\c&H00FFFFFF&} clay
+Dialogue: 1,0:00:14.27,0:00:14.51,Cap,,0,0,0,,{\pos(540,1400)}a lot of {\c&H0060ECCD}clay{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.51,0:00:14.89,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}in{\c&H00FFFFFF&} certain areas
+Dialogue: 1,0:00:14.89,0:00:15.13,Cap,,0,0,0,,{\pos(540,1400)}in {\c&H0060ECCD}certain{\c&H00FFFFFF&} areas
+Dialogue: 1,0:00:15.13,0:00:15.65,Cap,,0,0,0,,{\pos(540,1400)}in certain {\c&H0060ECCD}areas{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.67,0:00:16.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} Montauk
+Dialogue: 1,0:00:16.01,0:00:16.61,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}Montauk{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.65,0:00:17.09,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}example{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.11,0:00:17.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}is{\c&H00FFFFFF&} a lot of
+Dialogue: 1,0:00:17.17,0:00:17.29,Cap,,0,0,0,,{\pos(540,1400)}is {\c&H0060ECCD}a{\c&H00FFFFFF&} lot of
+Dialogue: 1,0:00:17.29,0:00:17.37,Cap,,0,0,0,,{\pos(540,1400)}is a {\c&H0060ECCD}lot{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:17.37,0:00:17.47,Cap,,0,0,0,,{\pos(540,1400)}is a lot {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.47,0:00:17.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}clay{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.81,0:00:17.89,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}We're{\c&H00FFFFFF&} currently
+Dialogue: 1,0:00:17.89,0:00:18.19,Cap,,0,0,0,,{\pos(540,1400)}We're {\c&H0060ECCD}currently{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.19,0:00:19.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}on{\c&H00FFFFFF&} a job site
+Dialogue: 1,0:00:19.11,0:00:19.21,Cap,,0,0,0,,{\pos(540,1400)}on {\c&H0060ECCD}a{\c&H00FFFFFF&} job site
+Dialogue: 1,0:00:19.21,0:00:19.41,Cap,,0,0,0,,{\pos(540,1400)}on a {\c&H0060ECCD}job{\c&H00FFFFFF&} site
+Dialogue: 1,0:00:19.41,0:00:19.65,Cap,,0,0,0,,{\pos(540,1400)}on a job {\c&H0060ECCD}site{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.65,0:00:19.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we're digging
+Dialogue: 1,0:00:19.81,0:00:19.95,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}we're{\c&H00FFFFFF&} digging
+Dialogue: 1,0:00:19.95,0:00:20.21,Cap,,0,0,0,,{\pos(540,1400)}and we're {\c&H0060ECCD}digging{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.21,0:00:20.67,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}70{\c&H00FFFFFF&} feet to hit
+Dialogue: 1,0:00:20.67,0:00:20.95,Cap,,0,0,0,,{\pos(540,1400)}70 {\c&H0060ECCD}feet{\c&H00FFFFFF&} to hit
+Dialogue: 1,0:00:20.95,0:00:21.11,Cap,,0,0,0,,{\pos(540,1400)}70 feet {\c&H0060ECCD}to{\c&H00FFFFFF&} hit
+Dialogue: 1,0:00:21.11,0:00:21.25,Cap,,0,0,0,,{\pos(540,1400)}70 feet to {\c&H0060ECCD}hit{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.25,0:00:21.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.89,0:00:22.33,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} we've got
+Dialogue: 1,0:00:22.33,0:00:22.57,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}we've{\c&H00FFFFFF&} got
+Dialogue: 1,0:00:22.57,0:00:22.67,Cap,,0,0,0,,{\pos(540,1400)}So we've {\c&H0060ECCD}got{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.67,0:00:22.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cutting{\c&H00FFFFFF&} rings and
+Dialogue: 1,0:00:22.93,0:00:23.25,Cap,,0,0,0,,{\pos(540,1400)}cutting {\c&H0060ECCD}rings{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:23.25,0:00:23.83,Cap,,0,0,0,,{\pos(540,1400)}cutting rings {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.83,0:00:24.57,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cranes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.71,0:00:24.81,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}et{\c&H00FFFFFF&} cetera
+Dialogue: 1,0:00:24.81,0:00:25.15,Cap,,0,0,0,,{\pos(540,1400)}et {\c&H0060ECCD}cetera{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.19,0:00:25.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}because{\c&H00FFFFFF&} we have
+Dialogue: 1,0:00:25.31,0:00:25.47,Cap,,0,0,0,,{\pos(540,1400)}because {\c&H0060ECCD}we{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:25.47,0:00:25.61,Cap,,0,0,0,,{\pos(540,1400)}because we {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.61,0:00:25.71,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} get good sand
+Dialogue: 1,0:00:25.71,0:00:25.83,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}get{\c&H00FFFFFF&} good sand
+Dialogue: 1,0:00:25.83,0:00:26.03,Cap,,0,0,0,,{\pos(540,1400)}to get {\c&H0060ECCD}good{\c&H00FFFFFF&} sand
+Dialogue: 1,0:00:26.03,0:00:26.33,Cap,,0,0,0,,{\pos(540,1400)}to get good {\c&H0060ECCD}sand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.33,0:00:26.61,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}before{\c&H00FFFFFF&} we can
+Dialogue: 1,0:00:26.61,0:00:26.79,Cap,,0,0,0,,{\pos(540,1400)}before {\c&H0060ECCD}we{\c&H00FFFFFF&} can
+Dialogue: 1,0:00:26.79,0:00:26.89,Cap,,0,0,0,,{\pos(540,1400)}before we {\c&H0060ECCD}can{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.89,0:00:27.03,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}even{\c&H00FFFFFF&} put in the
+Dialogue: 1,0:00:27.03,0:00:27.25,Cap,,0,0,0,,{\pos(540,1400)}even {\c&H0060ECCD}put{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:27.25,0:00:27.39,Cap,,0,0,0,,{\pos(540,1400)}even put {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:27.39,0:00:27.47,Cap,,0,0,0,,{\pos(540,1400)}even put in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.47,0:00:27.75,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}leaching{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.75,0:00:28.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}component{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.55,0:00:28.89,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}so{\c&H00FFFFFF&} those systems
+Dialogue: 1,0:00:28.89,0:00:29.45,Cap,,0,0,0,,{\pos(540,1400)}so {\c&H0060ECCD}those{\c&H00FFFFFF&} systems
+Dialogue: 1,0:00:29.45,0:00:29.89,Cap,,0,0,0,,{\pos(540,1400)}so those {\c&H0060ECCD}systems{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.89,0:00:30.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}are{\c&H00FFFFFF&} really costly
+Dialogue: 1,0:00:30.63,0:00:30.89,Cap,,0,0,0,,{\pos(540,1400)}are {\c&H0060ECCD}really{\c&H00FFFFFF&} costly
+Dialogue: 1,0:00:30.89,0:00:31.25,Cap,,0,0,0,,{\pos(540,1400)}are really {\c&H0060ECCD}costly{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.25,0:00:31.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}because{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:31.53,0:00:31.83,Cap,,0,0,0,,{\pos(540,1400)}because {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.83,0:00:32.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cutting{\c&H00FFFFFF&} rings are
+Dialogue: 1,0:00:32.01,0:00:32.21,Cap,,0,0,0,,{\pos(540,1400)}cutting {\c&H0060ECCD}rings{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:32.21,0:00:32.49,Cap,,0,0,0,,{\pos(540,1400)}cutting rings {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.49,0:00:33.07,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}over{\c&H00FFFFFF&} $50,000
+Dialogue: 1,0:00:33.07,0:00:33.63,Cap,,0,0,0,,{\pos(540,1400)}over {\c&H0060ECCD}$50,000{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.63,0:00:34.19,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}alone{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.29,0:00:34.59,Cap,,0,0,0,,{\pos(540,1400)}And {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.59,0:00:34.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:34.69,0:00:34.85,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.85,0:00:34.97,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.97,0:00:35.43,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}transporting{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:35.43,0:00:35.61,Cap,,0,0,0,,{\pos(540,1400)}transporting {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.61,0:00:35.93,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}importing{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:35.93,0:00:36.55,Cap,,0,0,0,,{\pos(540,1400)}importing {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.55,0:00:36.73,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}different{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.73,0:00:37.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}material{\c&H00FFFFFF&} that you
+Dialogue: 1,0:00:37.11,0:00:37.29,Cap,,0,0,0,,{\pos(540,1400)}material {\c&H0060ECCD}that{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:37.29,0:00:37.39,Cap,,0,0,0,,{\pos(540,1400)}material that {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.39,0:00:37.79,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}need{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.89,0:00:38.05,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}So{\c&H00FFFFFF&} exponentially
+Dialogue: 1,0:00:38.05,0:00:38.71,Cap,,0,0,0,,{\pos(540,1400)}So {\c&H0060ECCD}exponentially{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.71,0:00:39.15,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&} can go up
+Dialogue: 1,0:00:39.15,0:00:39.29,Cap,,0,0,0,,{\pos(540,1400)}it {\c&H0060ECCD}can{\c&H00FFFFFF&} go up
+Dialogue: 1,0:00:39.29,0:00:39.47,Cap,,0,0,0,,{\pos(540,1400)}it can {\c&H0060ECCD}go{\c&H00FFFFFF&} up
+Dialogue: 1,0:00:39.47,0:00:39.67,Cap,,0,0,0,,{\pos(540,1400)}it can go {\c&H0060ECCD}up{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.67,0:00:40.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}tremendously{\c&H00FFFFFF&}

@@ -1,0 +1,324 @@
+{
+ "slug": "septic-answer-every-call",
+ "title": "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
+ "title_options": [
+  "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
+  "Laid Off, Then Built a 20-Person Septic Company in the Hamptons",
+  "How a Septic Company Dispatches Trucks by Gallons (It Is Like Tetris)",
+  "Septic Grants on Long Island: How One Installer Handles the Paperwork",
+  "Why This Septic Owner Won't Lower Her Price (and Still Grew Every Year)"
+ ],
+ "takes": {
+  "170046": {
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json"
+  },
+  "sponsor": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
+  }
+ },
+ "keep": [
+  [
+   620,
+   4637,
+   "170046"
+  ],
+  [
+   1111,
+   1289,
+   "sponsor"
+  ],
+  [
+   4638,
+   12633,
+   "170046"
+  ]
+ ],
+ "drop": {},
+ "fixes": {
+  "170046": {
+   "620": "Hey",
+   "634": "I",
+   "637": "Quackenbush",
+   "639": "Quackenbush",
+   "642": "Long",
+   "643": "Island",
+   "749": "I",
+   "782": "Quackenbush",
+   "787": "I",
+   "789": "Quackenbush",
+   "922": "I",
+   "945": "Quackenbush",
+   "1204": "I",
+   "1256": "Long",
+   "1257": "Island",
+   "1409": "East",
+   "1410": "Hampton",
+   "1416": "Long",
+   "1417": "Island",
+   "1457": "East",
+   "1458": "Hampton",
+   "1551": "British",
+   "1552": "Columbia",
+   "1606": "I",
+   "1653": "I'm",
+   "1663": "Long",
+   "1664": "Island",
+   "1688": "I",
+   "1705": "COVID",
+   "2076": "East",
+   "2077": "Hampton",
+   "3039": "I",
+   "3055": "I",
+   "4026": "I'd",
+   "4698": "Massachusetts",
+   "4732": "I",
+   "4746": "COVID",
+   "4754": "COVID",
+   "4756": "I",
+   "4770": "I",
+   "4790": "Massachusetts",
+   "5040": "I",
+   "5041": "I",
+   "5047": "East",
+   "5048": "Texas",
+   "5071": "I",
+   "5118": "I",
+   "5228": "I",
+   "5229": "I",
+   "5256": "I",
+   "5279": "I'm",
+   "5502": "I'll",
+   "5516": "I'm",
+   "5544": "I've",
+   "5571": "I",
+   "5656": "I",
+   "5676": "I",
+   "6354": "Google",
+   "6417": "Housecall",
+   "6418": "Pro",
+   "7122": "House",
+   "7123": "Call",
+   "7124": "Pro",
+   "7188": "I",
+   "7192": "I'm",
+   "7209": "Google",
+   "7228": "I'll",
+   "7253": "I",
+   "7255": "I",
+   "7267": "I",
+   "7290": "I",
+   "7307": "I'm",
+   "7382": "Housecall",
+   "7383": "Pro",
+   "7467": "Housecall",
+   "7468": "Pro",
+   "7517": "Housecall",
+   "7518": "Pro",
+   "7555": "I",
+   "7559": "I",
+   "7606": "AI",
+   "7644": "I",
+   "7669": "AI",
+   "7677": "House",
+   "7678": "Call",
+   "7679": "Pro",
+   "7706": "AI",
+   "7710": "Chrome",
+   "7739": "I",
+   "7744": "AI",
+   "7757": "I'm",
+   "7783": "I've",
+   "7788": "I",
+   "7799": "I",
+   "7907": "I'm",
+   "7910": "I'm",
+   "7913": "I'm",
+   "7931": "I",
+   "7933": "AI",
+   "8001": "House",
+   "8002": "Call",
+   "8003": "Pro",
+   "8004": "I",
+   "8037": "I'm",
+   "8038": "I'm",
+   "8039": "I'm",
+   "8047": "I've",
+   "8059": "AI",
+   "8064": "I'm",
+   "8081": "I",
+   "8163": "I",
+   "8176": "I",
+   "8589": "House",
+   "8590": "Call",
+   "8591": "Pro",
+   "9137": "Indeed",
+   "9842": "I",
+   "9845": "House",
+   "9846": "Call",
+   "9847": "Pro",
+   "10554": "I",
+   "10559": "I",
+   "11261": "Long",
+   "11262": "Island.",
+   "11336": "I've",
+   "11366": "I",
+   "11381": "I",
+   "11694": "I",
+   "11963": "I've",
+   "11991": "I",
+   "11997": "I",
+   "12198": "I"
+  },
+  "sponsor": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
+  }
+ },
+ "fillers": false,
+ "lower_third": {
+  "y": 970,
+  "people": [
+   {
+    "name": "Ashley Christian",
+    "org": "Groundbreaker Marketing",
+    "at": 205.0,
+    "take": "170046"
+   },
+   {
+    "name": "Danielle Quackenbush",
+    "org": "Quackenbush Cesspools Inc",
+    "at": 216.0,
+    "take": "170046"
+   }
+  ]
+ },
+ "chapters": [
+  [
+   620,
+   "170046",
+   "Meet Danielle Quackenbush and her Hamptons septic company"
+  ],
+  [
+   1030,
+   "170046",
+   "What maintaining an IA septic system involves"
+  ],
+  [
+   1680,
+   "170046",
+   "Why systems on Long Island cost $25,000 to $100,000"
+  ],
+  [
+   2390,
+   "170046",
+   "How to help customers get septic grants"
+  ],
+  [
+   3260,
+   "170046",
+   "Laid off and starting from nothing: the first truck"
+  ],
+  [
+   4112,
+   "170046",
+   "Why she never uses an answering service"
+  ],
+  [
+   6210,
+   "170046",
+   "Running installs with Google Sheets and Housecall Pro"
+  ],
+  [
+   8100,
+   "170046",
+   "Growing past family: hiring and the two-week trial"
+  ],
+  [
+   9750,
+   "170046",
+   "Dispatching septic trucks like a game of Tetris"
+  ],
+  [
+   10946,
+   "170046",
+   "Integrity, fair prices and knowing your worth"
+  ]
+ ],
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "publish": {
+  "approved": false,
+  "youtube": {
+   "title": "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
+   "description": "Danielle Quackenbush is the co-owner of Quackenbush Cesspools Inc, a septic service, installation and excavation company serving the Hamptons and Eastern Long Island. She and her husband started it in 2009 with one used truck, and today the company has about 20 employees, a fleet of pump trucks and two excavators.\n\nIf you run a septic business, you will hear how Danielle handles the grant paperwork for innovative and alternative systems, why she has never used an answering service, how her office tracks every job and how her team dispatches trucks by gallons. She also shares how she hires with a two-week paid trial and why she refuses to lower her prices to win a job.\n\nWhat we cover:\n- Meet Danielle Quackenbush and her Hamptons septic company\n- What maintaining an IA septic system involves\n- Why systems on Long Island cost $25,000 to $100,000\n- How to help customers get septic grants\n- Laid off and starting from nothing: the first truck\n- Why she never uses an answering service\n- Running installs with Google Sheets and Housecall Pro\n- Growing past family: hiring and the two-week trial\n- Dispatching septic trucks like a game of Tetris\n- Integrity, fair prices and knowing your worth\n\nLinks from Danielle:\n- Quackenbush Cesspools Inc: https://quackenbushcesspools.com\n",
+   "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
+   "category": "EDUCATION",
+   "tags": [
+    "septic",
+    "septic business",
+    "septic company growth",
+    "septic customer service",
+    "septic grants",
+    "innovative alternative septic systems",
+    "septic dispatching",
+    "septic pricing",
+    "Long Island septic",
+    "Hamptons septic",
+    "septic contractor",
+    "Danielle Quackenbush",
+    "Quackenbush Cesspools",
+    "The #2 Septic Podcast"
+   ]
+  },
+  "thumbnail": "07_notes/episode/thumbnail.jpg"
+ },
+ "thumbnail": {
+  "layout": "cutout",
+  "bg": "black",
+  "out": "07_notes/episode/thumbnail.jpg",
+  "headline_w": 440,
+  "host_restore": 0.0,
+  "host_sharpen": 70,
+  "host_natural": 0.5,
+  "host_edge_clean": true,
+  "host_face_y": 380,
+  "host_brighten": 1.12,
+  "host_gamma": 1.1,
+  "host_halo_clamp": true,
+  "at": 880.6,
+  "source": "01_footage/zoom-170046.mp4",
+  "lines": [
+   [
+    "20 YEARS",
+    "small"
+   ],
+   [
+    "NO ANSWERING",
+    "big"
+   ],
+   [
+    "SERVICE",
+    "box"
+   ]
+  ],
+  "guest": {
+   "at": 2827.3,
+   "brighten": 1.3,
+   "gamma": 1.35,
+   "contrast": 1.1,
+   "sharpen": 90,
+   "restore": 1.0,
+   "scale": 0.85,
+   "halo_clamp": true
+  }
+ }
+}
