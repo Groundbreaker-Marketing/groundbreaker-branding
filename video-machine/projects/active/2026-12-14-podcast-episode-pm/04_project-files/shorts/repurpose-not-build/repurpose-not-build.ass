@@ -13,56 +13,56 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:26.38,Title,,0,0,0,,{\an5\pos(540,250)}Building new never\Nmade the {\c&H0060ECCD}numbers{\c&H00FFFFFF&}
-Dialogue: 1,0:00:00.00,0:00:00.22,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} found it
-Dialogue: 1,0:00:00.22,0:00:00.66,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}found{\c&H00FFFFFF&} it
-Dialogue: 1,0:00:00.66,0:00:00.86,Cap,,0,0,0,,{\pos(540,1400)}I found {\c&H0060ECCD}it{\c&H00FFFFFF&}
-Dialogue: 1,0:00:00.86,0:00:01.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}difficult{\c&H00FFFFFF&} I found
-Dialogue: 1,0:00:01.38,0:00:02.34,Cap,,0,0,0,,{\pos(540,1400)}difficult {\c&H0060ECCD}I{\c&H00FFFFFF&} found
-Dialogue: 1,0:00:02.34,0:00:02.58,Cap,,0,0,0,,{\pos(540,1400)}difficult I {\c&H0060ECCD}found{\c&H00FFFFFF&}
-Dialogue: 1,0:00:02.58,0:00:02.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}it{\c&H00FFFFFF&} impossible
-Dialogue: 1,0:00:02.74,0:00:03.40,Cap,,0,0,0,,{\pos(540,1400)}it {\c&H0060ECCD}impossible{\c&H00FFFFFF&}
-Dialogue: 1,0:00:03.44,0:00:04.92,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}locally{\c&H00FFFFFF&} here
-Dialogue: 1,0:00:04.92,0:00:05.30,Cap,,0,0,0,,{\pos(540,1400)}locally {\c&H0060ECCD}here{\c&H00FFFFFF&}
-Dialogue: 1,0:00:05.30,0:00:05.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}where{\c&H00FFFFFF&} where the
-Dialogue: 1,0:00:05.68,0:00:06.24,Cap,,0,0,0,,{\pos(540,1400)}where {\c&H0060ECCD}where{\c&H00FFFFFF&} the
-Dialogue: 1,0:00:06.24,0:00:06.48,Cap,,0,0,0,,{\pos(540,1400)}where where {\c&H0060ECCD}the{\c&H00FFFFFF&}
-Dialogue: 1,0:00:06.48,0:00:06.80,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}rates{\c&H00FFFFFF&} are six
-Dialogue: 1,0:00:06.80,0:00:06.94,Cap,,0,0,0,,{\pos(540,1400)}rates {\c&H0060ECCD}are{\c&H00FFFFFF&} six
-Dialogue: 1,0:00:06.94,0:00:07.28,Cap,,0,0,0,,{\pos(540,1400)}rates are {\c&H0060ECCD}six{\c&H00FFFFFF&}
-Dialogue: 1,0:00:07.28,0:00:07.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}seven{\c&H00FFFFFF&} eight cents
-Dialogue: 1,0:00:07.64,0:00:07.94,Cap,,0,0,0,,{\pos(540,1400)}seven {\c&H0060ECCD}eight{\c&H00FFFFFF&} cents
-Dialogue: 1,0:00:07.94,0:00:08.22,Cap,,0,0,0,,{\pos(540,1400)}seven eight {\c&H0060ECCD}cents{\c&H00FFFFFF&}
-Dialogue: 1,0:00:08.22,0:00:08.40,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} gallon for
-Dialogue: 1,0:00:08.40,0:00:08.78,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}gallon{\c&H00FFFFFF&} for
-Dialogue: 1,0:00:08.78,0:00:09.08,Cap,,0,0,0,,{\pos(540,1400)}a gallon {\c&H0060ECCD}for{\c&H00FFFFFF&}
-Dialogue: 1,0:00:09.08,0:00:09.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}septage{\c&H00FFFFFF&} to build
-Dialogue: 1,0:00:09.60,0:00:10.79,Cap,,0,0,0,,{\pos(540,1400)}septage {\c&H0060ECCD}to{\c&H00FFFFFF&} build
-Dialogue: 1,0:00:10.79,0:00:11.09,Cap,,0,0,0,,{\pos(540,1400)}septage to {\c&H0060ECCD}build{\c&H00FFFFFF&}
-Dialogue: 1,0:00:11.09,0:00:11.25,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} plant from the
-Dialogue: 1,0:00:11.25,0:00:11.65,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}plant{\c&H00FFFFFF&} from the
-Dialogue: 1,0:00:11.65,0:00:11.97,Cap,,0,0,0,,{\pos(540,1400)}a plant {\c&H0060ECCD}from{\c&H00FFFFFF&} the
-Dialogue: 1,0:00:11.97,0:00:12.09,Cap,,0,0,0,,{\pos(540,1400)}a plant from {\c&H0060ECCD}the{\c&H00FFFFFF&}
-Dialogue: 1,0:00:12.09,0:00:12.41,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}ground{\c&H00FFFFFF&} up you
-Dialogue: 1,0:00:12.41,0:00:12.84,Cap,,0,0,0,,{\pos(540,1400)}ground {\c&H0060ECCD}up{\c&H00FFFFFF&} you
-Dialogue: 1,0:00:12.84,0:00:13.74,Cap,,0,0,0,,{\pos(540,1400)}ground up {\c&H0060ECCD}you{\c&H00FFFFFF&}
-Dialogue: 1,0:00:13.74,0:00:13.88,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}know{\c&H00FFFFFF&} building
-Dialogue: 1,0:00:13.88,0:00:14.39,Cap,,0,0,0,,{\pos(540,1400)}know {\c&H0060ECCD}building{\c&H00FFFFFF&}
-Dialogue: 1,0:00:14.39,0:00:16.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}everything{\c&H00FFFFFF&} I
-Dialogue: 1,0:00:16.16,0:00:16.99,Cap,,0,0,0,,{\pos(540,1400)}everything {\c&H0060ECCD}I{\c&H00FFFFFF&}
-Dialogue: 1,0:00:16.99,0:00:17.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}could{\c&H00FFFFFF&} not never
-Dialogue: 1,0:00:17.28,0:00:17.53,Cap,,0,0,0,,{\pos(540,1400)}could {\c&H0060ECCD}not{\c&H00FFFFFF&} never
-Dialogue: 1,0:00:17.53,0:00:18.03,Cap,,0,0,0,,{\pos(540,1400)}could not {\c&H0060ECCD}never{\c&H00FFFFFF&}
-Dialogue: 1,0:00:18.03,0:00:18.43,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}make{\c&H00FFFFFF&} the numbers
-Dialogue: 1,0:00:18.43,0:00:18.66,Cap,,0,0,0,,{\pos(540,1400)}make {\c&H0060ECCD}the{\c&H00FFFFFF&} numbers
-Dialogue: 1,0:00:18.66,0:00:19.10,Cap,,0,0,0,,{\pos(540,1400)}make the {\c&H0060ECCD}numbers{\c&H00FFFFFF&}
-Dialogue: 1,0:00:19.10,0:00:19.70,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}work{\c&H00FFFFFF&} but I'm
-Dialogue: 1,0:00:19.70,0:00:20.94,Cap,,0,0,0,,{\pos(540,1400)}work {\c&H0060ECCD}but{\c&H00FFFFFF&} I'm
-Dialogue: 1,0:00:20.94,0:00:21.12,Cap,,0,0,0,,{\pos(540,1400)}work but {\c&H0060ECCD}I'm{\c&H00FFFFFF&}
-Dialogue: 1,0:00:21.12,0:00:21.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} good at
-Dialogue: 1,0:00:21.38,0:00:21.78,Cap,,0,0,0,,{\pos(540,1400)}pretty {\c&H0060ECCD}good{\c&H00FFFFFF&} at
-Dialogue: 1,0:00:21.78,0:00:23.00,Cap,,0,0,0,,{\pos(540,1400)}pretty good {\c&H0060ECCD}at{\c&H00FFFFFF&}
-Dialogue: 1,0:00:23.29,0:00:24.15,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}repurposing{\c&H00FFFFFF&} some
-Dialogue: 1,0:00:24.15,0:00:25.19,Cap,,0,0,0,,{\pos(540,1400)}repurposing {\c&H0060ECCD}some{\c&H00FFFFFF&}
-Dialogue: 1,0:00:25.19,0:00:25.69,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}existing{\c&H00FFFFFF&}
-Dialogue: 1,0:00:25.69,0:00:26.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}structures{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:26.38,Title,,0,0,0,,{\an5\pos(540,250)}New septage plants\Nnever {\c&H0060ECCD}paid{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.22,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}I{\c&H00FFFFFF&} found it
+Dialogue: 1,0:00:00.22,0:00:00.66,Cap,,0,0,0,,{\pos(540,1506)}I {\c&H0060ECCD}found{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:00.66,0:00:00.86,Cap,,0,0,0,,{\pos(540,1506)}I found {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.86,0:00:01.38,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}difficult{\c&H00FFFFFF&} I found
+Dialogue: 1,0:00:01.38,0:00:02.34,Cap,,0,0,0,,{\pos(540,1506)}difficult {\c&H0060ECCD}I{\c&H00FFFFFF&} found
+Dialogue: 1,0:00:02.34,0:00:02.58,Cap,,0,0,0,,{\pos(540,1506)}difficult I {\c&H0060ECCD}found{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.58,0:00:02.74,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}it{\c&H00FFFFFF&} impossible
+Dialogue: 1,0:00:02.74,0:00:03.40,Cap,,0,0,0,,{\pos(540,1506)}it {\c&H0060ECCD}impossible{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.44,0:00:04.92,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}locally{\c&H00FFFFFF&} here
+Dialogue: 1,0:00:04.92,0:00:05.30,Cap,,0,0,0,,{\pos(540,1506)}locally {\c&H0060ECCD}here{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.30,0:00:05.68,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}where{\c&H00FFFFFF&} where the
+Dialogue: 1,0:00:05.68,0:00:06.24,Cap,,0,0,0,,{\pos(540,1506)}where {\c&H0060ECCD}where{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:06.24,0:00:06.48,Cap,,0,0,0,,{\pos(540,1506)}where where {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.48,0:00:06.80,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}rates{\c&H00FFFFFF&} are six
+Dialogue: 1,0:00:06.80,0:00:06.94,Cap,,0,0,0,,{\pos(540,1506)}rates {\c&H0060ECCD}are{\c&H00FFFFFF&} six
+Dialogue: 1,0:00:06.94,0:00:07.28,Cap,,0,0,0,,{\pos(540,1506)}rates are {\c&H0060ECCD}six{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.28,0:00:07.64,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}seven{\c&H00FFFFFF&} eight cents
+Dialogue: 1,0:00:07.64,0:00:07.94,Cap,,0,0,0,,{\pos(540,1506)}seven {\c&H0060ECCD}eight{\c&H00FFFFFF&} cents
+Dialogue: 1,0:00:07.94,0:00:08.22,Cap,,0,0,0,,{\pos(540,1506)}seven eight {\c&H0060ECCD}cents{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.22,0:00:08.40,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}a{\c&H00FFFFFF&} gallon for
+Dialogue: 1,0:00:08.40,0:00:08.78,Cap,,0,0,0,,{\pos(540,1506)}a {\c&H0060ECCD}gallon{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:08.78,0:00:09.08,Cap,,0,0,0,,{\pos(540,1506)}a gallon {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.08,0:00:09.60,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}septage{\c&H00FFFFFF&} to build
+Dialogue: 1,0:00:09.60,0:00:10.79,Cap,,0,0,0,,{\pos(540,1506)}septage {\c&H0060ECCD}to{\c&H00FFFFFF&} build
+Dialogue: 1,0:00:10.79,0:00:11.09,Cap,,0,0,0,,{\pos(540,1506)}septage to {\c&H0060ECCD}build{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.09,0:00:11.25,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}a{\c&H00FFFFFF&} plant from the
+Dialogue: 1,0:00:11.25,0:00:11.65,Cap,,0,0,0,,{\pos(540,1506)}a {\c&H0060ECCD}plant{\c&H00FFFFFF&} from the
+Dialogue: 1,0:00:11.65,0:00:11.97,Cap,,0,0,0,,{\pos(540,1506)}a plant {\c&H0060ECCD}from{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:11.97,0:00:12.09,Cap,,0,0,0,,{\pos(540,1506)}a plant from {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.09,0:00:12.41,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}ground{\c&H00FFFFFF&} up you
+Dialogue: 1,0:00:12.41,0:00:12.84,Cap,,0,0,0,,{\pos(540,1506)}ground {\c&H0060ECCD}up{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:12.84,0:00:13.74,Cap,,0,0,0,,{\pos(540,1506)}ground up {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.74,0:00:13.88,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}know{\c&H00FFFFFF&} building
+Dialogue: 1,0:00:13.88,0:00:14.39,Cap,,0,0,0,,{\pos(540,1506)}know {\c&H0060ECCD}building{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.39,0:00:16.16,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}everything{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:16.16,0:00:16.99,Cap,,0,0,0,,{\pos(540,1506)}everything {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.99,0:00:17.28,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}could{\c&H00FFFFFF&} not never
+Dialogue: 1,0:00:17.28,0:00:17.53,Cap,,0,0,0,,{\pos(540,1506)}could {\c&H0060ECCD}not{\c&H00FFFFFF&} never
+Dialogue: 1,0:00:17.53,0:00:18.03,Cap,,0,0,0,,{\pos(540,1506)}could not {\c&H0060ECCD}never{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.03,0:00:18.43,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}make{\c&H00FFFFFF&} the numbers
+Dialogue: 1,0:00:18.43,0:00:18.66,Cap,,0,0,0,,{\pos(540,1506)}make {\c&H0060ECCD}the{\c&H00FFFFFF&} numbers
+Dialogue: 1,0:00:18.66,0:00:19.10,Cap,,0,0,0,,{\pos(540,1506)}make the {\c&H0060ECCD}numbers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.10,0:00:19.70,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}work{\c&H00FFFFFF&} but I'm
+Dialogue: 1,0:00:19.70,0:00:20.94,Cap,,0,0,0,,{\pos(540,1506)}work {\c&H0060ECCD}but{\c&H00FFFFFF&} I'm
+Dialogue: 1,0:00:20.94,0:00:21.12,Cap,,0,0,0,,{\pos(540,1506)}work but {\c&H0060ECCD}I'm{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.12,0:00:21.38,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} good at
+Dialogue: 1,0:00:21.38,0:00:21.78,Cap,,0,0,0,,{\pos(540,1506)}pretty {\c&H0060ECCD}good{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:21.78,0:00:23.00,Cap,,0,0,0,,{\pos(540,1506)}pretty good {\c&H0060ECCD}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.29,0:00:24.15,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}repurposing{\c&H00FFFFFF&} some
+Dialogue: 1,0:00:24.15,0:00:25.19,Cap,,0,0,0,,{\pos(540,1506)}repurposing {\c&H0060ECCD}some{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.19,0:00:25.69,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}existing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.69,0:00:26.51,Cap,,0,0,0,,{\pos(540,1506)}{\c&H0060ECCD}structures{\c&H00FFFFFF&}
