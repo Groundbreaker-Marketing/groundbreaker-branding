@@ -1,0 +1,39 @@
+{
+ "output_seconds": 3327.4,
+ "segments": 7,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-19.81",
+  "input_tp": "1.64",
+  "input_lra": "3.70"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 56.2,
+   "out_db": -55.2,
+   "in_db": -79.1,
+   "after": "have you here.",
+   "before": "Today we have"
+  },
+  {
+   "at": 1278.98,
+   "out_db": -71.8,
+   "in_db": -56.8,
+   "after": "to ask rad",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1337.99,
+   "out_db": -58.2,
+   "in_db": -71.8,
+   "after": "talk to you",
+   "before": "yeah jason so"
+  }
+ ]
+}

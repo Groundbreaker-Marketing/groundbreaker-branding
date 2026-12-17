@@ -1,0 +1,2570 @@
+{
+ "take": "150718",
+ "fps": "25",
+ "frames": 80341,
+ "lag_frames": 0,
+ "people": [
+  "all-about-septic",
+  "ashley-christian",
+  "jonjouvenaux"
+ ],
+ "talk_from": "words",
+ "names_from": "timeline",
+ "layouts": [
+  {
+   "from": 0.0,
+   "to": 120.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    null,
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 120.0,
+   "to": 180.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ]
+   ],
+   "people": [
+    null,
+    null
+   ]
+  },
+  {
+   "from": 180.0,
+   "to": 240.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 240.0,
+   "to": 660.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 660.0,
+   "to": 720.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 720.0,
+   "to": 960.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 960.0,
+   "to": 1020.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     431,
+     204,
+     96
+    ],
+    [
+     538,
+     527,
+     204,
+     96
+    ],
+    [
+     538,
+     623,
+     204,
+     96
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1020.0,
+   "to": 1080.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1080.0,
+   "to": 1200.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 1200.0,
+   "to": 1260.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1260.0,
+   "to": 1320.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 1320.0,
+   "to": 1380.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1380.0,
+   "to": 1440.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 1440.0,
+   "to": 1500.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1500.0,
+   "to": 1560.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     431,
+     204,
+     96
+    ],
+    [
+     538,
+     527,
+     204,
+     96
+    ],
+    [
+     538,
+     623,
+     204,
+     96
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1560.0,
+   "to": 1620.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 1620.0,
+   "to": 1920.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 1920.0,
+   "to": 1980.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 1980.0,
+   "to": 2520.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 2520.0,
+   "to": 2580.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     431,
+     204,
+     96
+    ],
+    [
+     538,
+     527,
+     204,
+     96
+    ],
+    [
+     538,
+     623,
+     204,
+     96
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "from": 2580.0,
+   "to": 2640.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     431,
+     204,
+     165
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    null
+   ]
+  },
+  {
+   "from": 2640.0,
+   "to": 2700.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    "jonjouvenaux",
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 2700.0,
+   "to": 2760.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 2760.0,
+   "to": 2820.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 2820.0,
+   "to": 3000.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  },
+  {
+   "from": 3000.0,
+   "to": 3060.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ]
+   ],
+   "people": [
+    null,
+    null
+   ]
+  },
+  {
+   "from": 3060.0,
+   "to": 3120.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     118
+    ],
+    [
+     538,
+     478,
+     204,
+     118
+    ]
+   ],
+   "people": [
+    null,
+    null,
+    "all-about-septic",
+    null
+   ]
+  },
+  {
+   "from": 3120.0,
+   "to": 3216.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     538,
+     360,
+     204,
+     120
+    ],
+    [
+     538,
+     480,
+     204,
+     120
+    ],
+    [
+     538,
+     600,
+     204,
+     120
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "jonjouvenaux",
+    "all-about-septic",
+    null,
+    null
+   ]
+  }
+ ],
+ "wrong_seconds": 252.6,
+ "fixed_seconds": 212.6,
+ "unmatched_seconds": 124.6,
+ "fixes": [
+  {
+   "from": 11.36,
+   "to": 14.08,
+   "frames": [
+    284,
+    352
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 251.12,
+   "to": 253.92,
+   "frames": [
+    6278,
+    6348
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 309.36,
+   "to": 312.12,
+   "frames": [
+    7734,
+    7803
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 328.6,
+   "to": 331.36,
+   "frames": [
+    8215,
+    8284
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 359.36,
+   "to": 362.12,
+   "frames": [
+    8984,
+    9053
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 443.6,
+   "to": 446.4,
+   "frames": [
+    11090,
+    11160
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 497.12,
+   "to": 499.84,
+   "frames": [
+    12428,
+    12496
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 529.12,
+   "to": 531.84,
+   "frames": [
+    13228,
+    13296
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 532.96,
+   "to": 534.84,
+   "frames": [
+    13324,
+    13371
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 545.88,
+   "to": 548.68,
+   "frames": [
+    13647,
+    13717
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 584.16,
+   "to": 586.84,
+   "frames": [
+    14604,
+    14671
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 606.16,
+   "to": 608.88,
+   "frames": [
+    15154,
+    15222
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 620.4,
+   "to": 622.36,
+   "frames": [
+    15510,
+    15559
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 634.12,
+   "to": 636.96,
+   "frames": [
+    15853,
+    15924
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 641.44,
+   "to": 642.92,
+   "frames": [
+    16036,
+    16073
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 667.12,
+   "to": 669.84,
+   "frames": [
+    16678,
+    16746
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 718.52,
+   "to": 719.64,
+   "frames": [
+    17963,
+    17991
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 720.28,
+   "to": 722.4,
+   "frames": [
+    18007,
+    18060
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 735.44,
+   "to": 737.6,
+   "frames": [
+    18386,
+    18440
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 761.6,
+   "to": 764.36,
+   "frames": [
+    19040,
+    19109
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 771.16,
+   "to": 774.76,
+   "frames": [
+    19279,
+    19369
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 879.88,
+   "to": 881.0,
+   "frames": [
+    21997,
+    22025
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 930.4,
+   "to": 933.08,
+   "frames": [
+    23260,
+    23327
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 934.32,
+   "to": 935.84,
+   "frames": [
+    23358,
+    23396
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1041.76,
+   "to": 1042.88,
+   "frames": [
+    26044,
+    26072
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1045.4,
+   "to": 1046.64,
+   "frames": [
+    26135,
+    26166
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1089.16,
+   "to": 1091.88,
+   "frames": [
+    27229,
+    27297
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1190.4,
+   "to": 1192.64,
+   "frames": [
+    29760,
+    29816
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1210.12,
+   "to": 1212.88,
+   "frames": [
+    30253,
+    30322
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1360.84,
+   "to": 1363.68,
+   "frames": [
+    34021,
+    34092
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1447.84,
+   "to": 1450.68,
+   "frames": [
+    36196,
+    36267
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1461.08,
+   "to": 1463.92,
+   "frames": [
+    36527,
+    36598
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1491.4,
+   "to": 1494.16,
+   "frames": [
+    37285,
+    37354
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1593.36,
+   "to": 1596.44,
+   "frames": [
+    39834,
+    39911
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1610.84,
+   "to": 1612.88,
+   "frames": [
+    40271,
+    40322
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1617.56,
+   "to": 1620.0,
+   "frames": [
+    40439,
+    40500
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1623.72,
+   "to": 1625.08,
+   "frames": [
+    40593,
+    40627
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1670.92,
+   "to": 1672.36,
+   "frames": [
+    41773,
+    41809
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1700.84,
+   "to": 1703.68,
+   "frames": [
+    42521,
+    42592
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1713.6,
+   "to": 1716.4,
+   "frames": [
+    42840,
+    42910
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1732.08,
+   "to": 1734.56,
+   "frames": [
+    43302,
+    43364
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1738.52,
+   "to": 1740.36,
+   "frames": [
+    43463,
+    43509
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1805.64,
+   "to": 1808.36,
+   "frames": [
+    45141,
+    45209
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1845.92,
+   "to": 1847.2,
+   "frames": [
+    46148,
+    46180
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1896.64,
+   "to": 1898.08,
+   "frames": [
+    47416,
+    47452
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1898.92,
+   "to": 1900.88,
+   "frames": [
+    47473,
+    47522
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1984.84,
+   "to": 1987.64,
+   "frames": [
+    49621,
+    49691
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 1999.08,
+   "to": 2000.16,
+   "frames": [
+    49977,
+    50004
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2052.2,
+   "to": 2055.36,
+   "frames": [
+    51305,
+    51384
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2060.12,
+   "to": 2062.92,
+   "frames": [
+    51503,
+    51573
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2063.28,
+   "to": 2065.64,
+   "frames": [
+    51582,
+    51641
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2182.32,
+   "to": 2185.84,
+   "frames": [
+    54558,
+    54646
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2216.12,
+   "to": 2218.88,
+   "frames": [
+    55403,
+    55472
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2222.36,
+   "to": 2224.16,
+   "frames": [
+    55559,
+    55604
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2234.8,
+   "to": 2236.4,
+   "frames": [
+    55870,
+    55910
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2240.6,
+   "to": 2243.32,
+   "frames": [
+    56015,
+    56083
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2293.16,
+   "to": 2294.48,
+   "frames": [
+    57329,
+    57362
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2309.64,
+   "to": 2312.4,
+   "frames": [
+    57741,
+    57810
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2371.6,
+   "to": 2374.44,
+   "frames": [
+    59290,
+    59361
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2391.88,
+   "to": 2394.6,
+   "frames": [
+    59797,
+    59865
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2397.36,
+   "to": 2400.12,
+   "frames": [
+    59934,
+    60003
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2433.64,
+   "to": 2436.48,
+   "frames": [
+    60841,
+    60912
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2443.12,
+   "to": 2446.72,
+   "frames": [
+    61078,
+    61168
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2448.92,
+   "to": 2451.6,
+   "frames": [
+    61223,
+    61290
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2452.0,
+   "to": 2454.4,
+   "frames": [
+    61300,
+    61360
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2483.4,
+   "to": 2485.48,
+   "frames": [
+    62085,
+    62137
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2497.08,
+   "to": 2500.6,
+   "frames": [
+    62427,
+    62515
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2503.36,
+   "to": 2504.48,
+   "frames": [
+    62584,
+    62612
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2504.48,
+   "to": 2506.12,
+   "frames": [
+    62612,
+    62653
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2679.08,
+   "to": 2681.88,
+   "frames": [
+    66977,
+    67047
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2713.32,
+   "to": 2714.4,
+   "frames": [
+    67833,
+    67860
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2724.64,
+   "to": 2726.36,
+   "frames": [
+    68116,
+    68159
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2730.96,
+   "to": 2733.36,
+   "frames": [
+    68274,
+    68334
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2834.12,
+   "to": 2836.88,
+   "frames": [
+    70853,
+    70922
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2847.12,
+   "to": 2848.88,
+   "frames": [
+    71178,
+    71222
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2872.6,
+   "to": 2875.4,
+   "frames": [
+    71815,
+    71885
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2929.4,
+   "to": 2931.8,
+   "frames": [
+    73235,
+    73295
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2932.12,
+   "to": 2934.88,
+   "frames": [
+    73303,
+    73372
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2956.6,
+   "to": 2959.36,
+   "frames": [
+    73915,
+    73984
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2965.16,
+   "to": 2966.6,
+   "frames": [
+    74129,
+    74165
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2969.36,
+   "to": 2973.84,
+   "frames": [
+    74234,
+    74346
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 2978.88,
+   "to": 2981.68,
+   "frames": [
+    74472,
+    74542
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2996.08,
+   "to": 2997.16,
+   "frames": [
+    74902,
+    74929
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 3123.12,
+   "to": 3125.08,
+   "frames": [
+    78078,
+    78127
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 3131.72,
+   "to": 3132.84,
+   "frames": [
+    78293,
+    78321
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3134.72,
+   "to": 3136.84,
+   "frames": [
+    78368,
+    78421
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3152.76,
+   "to": 3154.12,
+   "frames": [
+    78819,
+    78853
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3155.4,
+   "to": 3157.16,
+   "frames": [
+    78885,
+    78929
+   ],
+   "person": "all-about-septic",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    540,
+    360,
+    202,
+    360
+   ]
+  },
+  {
+   "from": 3171.32,
+   "to": 3172.92,
+   "frames": [
+    79283,
+    79323
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3182.88,
+   "to": 3185.56,
+   "frames": [
+    79572,
+    79639
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3205.2,
+   "to": 3206.36,
+   "frames": [
+    80130,
+    80159
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3206.36,
+   "to": 3207.96,
+   "frames": [
+    80159,
+    80199
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "all-about-septic",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  }
+ ]
+}
