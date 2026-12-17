@@ -527,7 +527,10 @@
    "gamma": 1.1,
    "contrast": 1.05,
    "sharpen": 120,
-   "restore": 1.0
+   "restore": 1.0,
+   "face_h": 319,
+   "face_y": 333,
+   "pad": true
   },
   "guest2": {
    "at": 3335.0,
@@ -535,7 +538,10 @@
    "gamma": 1.2,
    "contrast": 1.05,
    "sharpen": 120,
-   "restore": 1.0
+   "restore": 1.0,
+   "face_h": 280,
+   "face_y": 305,
+   "pad": true
   },
   "out": "07_notes/episode/thumbnail.jpg",
   "host_restore": 0.0,
@@ -612,6 +618,7 @@
     ],
     "out": "08_docs/thumbnail-options/option-3.jpg"
    }
-  }
+  },
+  "series_top": true
  }
 }
