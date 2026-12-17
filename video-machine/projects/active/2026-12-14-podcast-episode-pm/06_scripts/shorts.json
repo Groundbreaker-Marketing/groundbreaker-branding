@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build. 13 clips from the 2026-12-14 Septage Disposal Crisis episode (Tom Ferrero, NAWT; co-host Jon Jouvenaux, VibraWaste), take 210422 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced, voices moved earlier: Ashley 44 ms, Tom 98 ms, Jon 65 ms). keep = inclusive word-index ranges. Release FRIDAY 2026-12-18 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 12-18 to Thu 12-24 (noon and 5 PM CT are held by Kate Carney's and Jason Harris's Shorts); the five best (plant-4-to-7, plant-that-said-no, skip-the-operator, get-out-of-the-truck, lawyer-said-start) also to Instagram and Facebook at 10 AM on weekdays. {tom} tags Tom, {nawt} his association, {jon} Jon. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste.",
+ "_how": "Recipe for shorts.build. 13 clips from the 2026-12-14 Septage Disposal Crisis episode (Tom Ferrero, NAWT; co-host Jon Jouvenaux, VibraWaste), take 210422 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced, voices moved earlier: Ashley 44 ms, Tom 98 ms, Jon 65 ms). keep = inclusive word-index ranges. Release FRIDAY 2026-12-18 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 12-18 to Thu 12-24 (noon and 5 PM CT are held by Kate Carney's and Jason Harris's Shorts); the five best (plant-4-to-7, plant-that-said-no, skip-the-operator, get-out-of-the-truck, lawyer-said-start) also to Instagram and Facebook at 10 AM on weekdays. {tom} tags Tom, {nawt} his association, {jon} Jon. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste. 2026-12-17 (Ashley): cover text block moved down (cover_shift) so every headline starts below the speaker's chin (Jon's goatee on where-to-hit); photo raised further (cover_raise) where the chin sits too low.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -79,7 +79,8 @@
    "cover_at": 150.0,
    "cover": "07_notes/shorts/covers/plant-4-to-7.jpg",
    "caption_y": 1460,
-   "cover_raise": 200
+   "cover_raise": 200,
+   "cover_shift": 114
   },
   {
    "id": "33-percent-overnight",
@@ -115,7 +116,8 @@
    "cover_at": 200.0,
    "cover": "07_notes/shorts/covers/33-percent-overnight.jpg",
    "caption_y": 1451,
-   "cover_raise": 190
+   "cover_raise": 190,
+   "cover_shift": 207
   },
   {
    "id": "bucket-and-bag-of-lime",
@@ -152,7 +154,9 @@
    ],
    "cover_at": 631.0,
    "cover": "07_notes/shorts/covers/bucket-and-bag-of-lime.jpg",
-   "caption_y": 1474
+   "caption_y": 1474,
+   "cover_shift": 236,
+   "cover_raise": 167
   },
   {
    "id": "plant-that-said-no",
@@ -193,7 +197,9 @@
    ],
    "cover_at": 745.0,
    "cover": "07_notes/shorts/covers/plant-that-said-no.jpg",
-   "caption_y": 1443
+   "caption_y": 1443,
+   "cover_shift": 150,
+   "cover_raise": 150
   },
   {
    "id": "skip-the-operator",
@@ -228,7 +234,9 @@
    ],
    "cover_at": 1003.0,
    "cover": "07_notes/shorts/covers/skip-the-operator.jpg",
-   "caption_y": 1526
+   "caption_y": 1526,
+   "cover_shift": 148,
+   "cover_raise": 150
   },
   {
    "id": "bleeding-money",
@@ -268,7 +276,9 @@
    ],
    "cover_at": 2112.0,
    "cover": "07_notes/shorts/covers/bleeding-money.jpg",
-   "caption_y": 1530
+   "caption_y": 1530,
+   "cover_shift": 185,
+   "cover_raise": 150
   },
   {
    "id": "where-to-hit",
@@ -304,7 +314,9 @@
    "cover_at": 2205.0,
    "cover": "07_notes/shorts/covers/where-to-hit.jpg",
    "cover_with": "with Jon Jouvenaux of VibraWaste",
-   "caption_y": 1267
+   "caption_y": 1267,
+   "cover_shift": 236,
+   "cover_raise": 300
   },
   {
    "id": "lawyer-said-start",
@@ -344,7 +356,9 @@
    ],
    "cover_at": 2362.0,
    "cover": "07_notes/shorts/covers/lawyer-said-start.jpg",
-   "caption_y": 1515
+   "caption_y": 1515,
+   "cover_shift": 114,
+   "cover_raise": 150
   },
   {
    "id": "repurpose-not-build",
@@ -383,7 +397,8 @@
    "cover_at": 2556.0,
    "cover": "07_notes/shorts/covers/repurpose-not-build.jpg",
    "caption_y": 1506,
-   "cover_raise": 200
+   "cover_raise": 217,
+   "cover_shift": 236
   },
   {
    "id": "get-out-of-the-truck",
@@ -425,7 +440,9 @@
    ],
    "cover_at": 2995.0,
    "cover": "07_notes/shorts/covers/get-out-of-the-truck.jpg",
-   "caption_y": 1458
+   "caption_y": 1458,
+   "cover_shift": 154,
+   "cover_raise": 150
   },
   {
    "id": "love-the-centrifuge",
@@ -459,7 +476,8 @@
    "cover_at": 1890.0,
    "cover": "07_notes/shorts/covers/love-the-centrifuge.jpg",
    "caption_y": 1489,
-   "cover_raise": 160
+   "cover_raise": 160,
+   "cover_shift": 183
   },
   {
    "id": "same-rate-for-everyone",
@@ -499,7 +517,9 @@
    ],
    "cover_at": 1503.0,
    "cover": "07_notes/shorts/covers/same-rate-for-everyone.jpg",
-   "caption_y": 1499
+   "caption_y": 1499,
+   "cover_shift": 202,
+   "cover_raise": 150
   },
   {
    "id": "sewer-fee-millions",
@@ -532,7 +552,9 @@
    ],
    "cover_at": 2640.0,
    "cover": "07_notes/shorts/covers/sewer-fee-millions.jpg",
-   "caption_y": 1521
+   "caption_y": 1521,
+   "cover_shift": 80,
+   "cover_raise": 150
   }
  ]
 }
