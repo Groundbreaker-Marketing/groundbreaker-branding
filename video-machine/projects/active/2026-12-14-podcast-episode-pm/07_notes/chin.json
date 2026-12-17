@@ -1,0 +1,119 @@
+{
+ "plant-4-to-7": {
+  "raise_": 200,
+  "eye": 689,
+  "nose": 873,
+  "mouth": 1000,
+  "chin": 1253,
+  "box_bottom": 1096,
+  "mouth_nose": 127
+ },
+ "33-percent-overnight": {
+  "raise_": 190,
+  "eye": 707,
+  "nose": 925,
+  "mouth": 1065,
+  "chin": 1346,
+  "box_bottom": 1188,
+  "mouth_nose": 141
+ },
+ "bucket-and-bag-of-lime": {
+  "raise_": 150,
+  "eye": 767,
+  "nose": 983,
+  "mouth": 1119,
+  "chin": 1392,
+  "box_bottom": 1209,
+  "mouth_nose": 136
+ },
+ "plant-that-said-no": {
+  "raise_": 150,
+  "eye": 757,
+  "nose": 932,
+  "mouth": 1051,
+  "chin": 1289,
+  "box_bottom": 1149,
+  "mouth_nose": 119
+ },
+ "skip-the-operator": {
+  "raise_": 150,
+  "eye": 756,
+  "nose": 933,
+  "mouth": 1051,
+  "chin": 1287,
+  "box_bottom": 1150,
+  "mouth_nose": 118
+ },
+ "bleeding-money": {
+  "raise_": 150,
+  "eye": 762,
+  "nose": 950,
+  "mouth": 1074,
+  "chin": 1324,
+  "box_bottom": 1175,
+  "mouth_nose": 125
+ },
+ "where-to-hit": {
+  "raise_": 150,
+  "eye": 608,
+  "nose": 741,
+  "mouth": 830,
+  "chin": 1009,
+  "box_bottom": 969,
+  "mouth_nose": 89
+ },
+ "lawyer-said-start": {
+  "raise_": 150,
+  "eye": 722,
+  "nose": 895,
+  "mouth": 1015,
+  "chin": 1253,
+  "box_bottom": 1100,
+  "mouth_nose": 119
+ },
+ "repurpose-not-build": {
+  "raise_": 200,
+  "eye": 750,
+  "nose": 956,
+  "mouth": 1102,
+  "chin": 1392,
+  "box_bottom": 1273,
+  "mouth_nose": 145
+ },
+ "get-out-of-the-truck": {
+  "raise_": 150,
+  "eye": 753,
+  "nose": 932,
+  "mouth": 1052,
+  "chin": 1293,
+  "box_bottom": 1138,
+  "mouth_nose": 120
+ },
+ "love-the-centrifuge": {
+  "raise_": 160,
+  "eye": 777,
+  "nose": 959,
+  "mouth": 1080,
+  "chin": 1322,
+  "box_bottom": 1180,
+  "mouth_nose": 121
+ },
+ "same-rate-for-everyone": {
+  "raise_": 150,
+  "eye": 726,
+  "nose": 927,
+  "mouth": 1065,
+  "chin": 1341,
+  "box_bottom": 1192,
+  "mouth_nose": 138
+ },
+ "sewer-fee-millions": {
+  "raise_": 150,
+  "eye": 677,
+  "nose": 848,
+  "mouth": 972,
+  "chin": 1219,
+  "box_bottom": 1056,
+  "mouth_nose": 124
+ }
+}
