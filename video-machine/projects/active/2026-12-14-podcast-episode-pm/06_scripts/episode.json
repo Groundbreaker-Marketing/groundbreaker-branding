@@ -465,7 +465,7 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "youtube": {
    "title": "Septage Disposal Crisis: He Built 5 Septage Plants, Here's What Works",
    "description": "This is another guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with people who have solved their disposal problem or are working on it.\n\nTom Ferrero is one of the founding members of NAWT and its current Secretary. He grew up in the septic pumping business in the suburbs of Philadelphia, put his first septage treatment plant online in 1984, and went on to build and sell five facilities. He is retired now, and he shares what he learned from owning his own disposal.\n\nIf dump sites keep closing on your trucks or raising their fees, you will hear how his first plant took his trucks from four loads a day to seven, how pretreating septage can get it into a treatment plant that said no, why you should talk to the plant's bosses and not the operator at the gate, how he chose a dewatering setup, and the advice he would give any owner: get out of the truck and run your business.\n\nWhat we cover:\n- Meet Tom Ferrero, who built five septage plants\n- Why he built his own plant in 1984: 4 loads a day became 7\n- How pretreating septage gets it into a plant that said no\n- Talk to the plant's bosses, not the operator at the gate\n- Why EPA money does not make plants take septage\n- Lime, plate and frame, centrifuge: choosing a dewatering setup\n- What owning the plant did to his costs\n- The lawyer bill and the zoning fight nobody warned him about\n- Reusing old plants and the sewer capital fees\n- Why progress is slow: get out of the truck and run your business\n\nTom's written answers: we did not get to every question, so Tom wrote out his answers. Read them on our website: https://groundbreakermarketing.com/build-a-septage-treatment-plant/\n\nReach Tom through the NAWT office: info@nawt.org or 1-800-236-6298.\n\nLinks from our guest:\n- NAWT: https://nawt.org\n- VibraWaste: https://vibrawaste.com\n",
@@ -495,7 +495,13 @@
     "The #2 Septic Podcast"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "publish_at": "2026-12-18T08:00:00",
+  "youtube_upload": {
+   "video_id": "AkkXnJnBlik",
+   "url": "https://youtu.be/AkkXnJnBlik",
+   "scheduled": "2026-12-18T08:00:00"
+  }
  },
  "series": {
   "name": "Septage Disposal Crisis",
