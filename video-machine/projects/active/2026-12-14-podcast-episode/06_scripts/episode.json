@@ -672,7 +672,8 @@
    "contrast": 1.1,
    "sharpen": 90,
    "restore": 1.0,
-   "at": 188.0
+   "at": 188.0,
+   "face_h": 170
   },
   "guest2": {
    "brighten": 1.15,
@@ -687,6 +688,7 @@
   "host_sharpen": 30,
   "host_natural": 0.7,
   "host_edge_clean": true,
-  "headline_pos": "bottom"
+  "headline_pos": "bottom",
+  "series_top": true
  }
 }
