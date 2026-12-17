@@ -45,7 +45,12 @@
   ]
  ],
  "drop": {
-  "150718": [[9446, 9455]]
+  "150718": [
+   [
+    9446,
+    9455
+   ]
+  ]
  },
  "fixes": {
   "150718": {
@@ -614,7 +619,7 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "youtube": {
    "title": "Septage Disposal Crisis: 18 Cents a Gallon to Dump, So He Built a Plant",
    "description": "This is another guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with owner-operators who have solved their disposal problem or are working on it.\n\nJason Harris owns All About Septic Services in Florida, a septic company his family has been in for three generations. When his dump site told him it was closing for a week, he decided he was done depending on one plant. He bought a dewatering unit, spent about a year getting it permitted, and now processes about 20,000 gallons a day. He is working on a land application permit and a second plant, and he is not shy about the neighbors who showed up to stop him.\n\nIf dump sites keep closing on your trucks or raising their fees, you will hear what he paid to dump before (18 cents a gallon) and what it costs him to process and send the water to a city plant now, how he cleaned his water to non-potable standards with pool filters, sand, zeolite and carbon, why he says to get the permit before you buy the equipment, and how he got his plant plan in front of the state.\n\nWhat we cover:\n- Meet Jason Harris and the day his dump site closed for a week\n- Why the permit took a year after he bought the dewatering unit\n- How his plant works: screen, sand tanks, frac tank and dewatering unit\n- What disposal costs: 18 cents a gallon to dump, 3.5 to 4 cents to process\n- What he would do first: get the permit before you buy equipment\n- Why 200 neighbors blocked a county land application plan\n- Using AI to research the plant and the water cleanup\n- Taking other haulers' loads: 20,000 gallons a day\n- Why the DEP made a master septic contractor hire an engineer\n- What is next, and why reading the code book pays off\n\nLinks from our guests:\n- All About Septic Services: https://allaboutsepticservices.com\n- VibraWaste: https://vibrawaste.com\n- BBB Septic and Portable Toilets: https://bbbseptic.com\n",
@@ -642,7 +647,13 @@
     "The #2 Septic Podcast"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "publish_at": "2027-01-01T08:00:00",
+  "youtube_upload": {
+   "video_id": "3kbxuaAks7A",
+   "url": "https://youtu.be/3kbxuaAks7A",
+   "scheduled": "2027-01-01T08:00:00"
+  }
  },
  "series": {
   "name": "Septage Disposal Crisis",
