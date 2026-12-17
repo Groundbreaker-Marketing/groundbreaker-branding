@@ -1,0 +1,408 @@
+{
+ "slug": "septage-collection-center",
+ "title": "Septage Disposal Crisis: Their Trucks Drive an Hour to Dump. Here's the Plan",
+ "title_options": [
+  "Septage Disposal Crisis: Their Trucks Drive an Hour to Dump. Here's the Plan",
+  "Septage Disposal Crisis: How a City Went From No to Taking the Water",
+  "Septage Disposal Crisis: A $200,000 Dump Bill and the Plan to Cut It",
+  "Septage Disposal Crisis: Send the City Water, Not Trash",
+  "Septage Disposal Crisis: How to Pitch a Septage Site to Your City"
+ ],
+ "takes": {
+  "151049": {
+   "source": "../../../assets/podcast/septage-disposal-crisis-intro/take.mov",
+   "words": "../../../assets/podcast/septage-disposal-crisis-intro/words.json"
+  },
+  "170502": {
+   "source": "01_footage/zoom-170502-clean.mov",
+   "words": "02_audio/words/170502-synced.json"
+  },
+  "151647": {
+   "source": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/take.mov",
+   "words": "../../../assets/podcast/groundbreaker-sponsor-uncle-harry/words.json"
+  }
+ },
+ "keep": [
+  [
+   582,
+   731,
+   "151049"
+  ],
+  [
+   125,
+   2773,
+   "170502"
+  ],
+  [
+   1111,
+   1289,
+   "151647"
+  ],
+  [
+   2774,
+   7610,
+   "170502"
+  ]
+ ],
+ "drop": {},
+ "fixes": {
+  "170502": {
+   "322": "I",
+   "382": "Tennessee",
+   "572": "Jon",
+   "579": "I",
+   "584": "I",
+   "599": "I",
+   "616": "Jon",
+   "624": "Arkansas",
+   "705": "Jon",
+   "712": "I",
+   "768": "I",
+   "848": "I",
+   "957": "Muckraker",
+   "1005": "I",
+   "1326": "Muckraker",
+   "1407": "I",
+   "1426": "I",
+   "1495": "I'd",
+   "1654": "I",
+   "1674": "I",
+   "1842": "I",
+   "1918": "I",
+   "1939": "I",
+   "2048": "I",
+   "2073": "frac",
+   "2097": "frac",
+   "2192": "frac",
+   "2325": "I",
+   "2328": "I",
+   "2330": "I",
+   "2331": "I",
+   "2334": "I",
+   "2338": "I",
+   "2446": "I",
+   "2462": "I",
+   "2504": "I",
+   "2526": "I",
+   "2538": "I",
+   "2542": "I",
+   "2584": "I",
+   "2744": "I",
+   "2834": "I",
+   "2884": "I",
+   "2903": "I'm",
+   "2915": "Phoenix",
+   "2916": "Arizona",
+   "2935": "I",
+   "2976": "Steve",
+   "3001": "Phoenix",
+   "3003": "I",
+   "3007": "Glendale",
+   "3013": "I've",
+   "3015": "I",
+   "3023": "I'll",
+   "3057": "pH",
+   "3085": "pH",
+   "3098": "pH",
+   "3223": "I",
+   "3236": "I",
+   "3267": "Glendale",
+   "3268": "Arizona",
+   "3279": "I",
+   "3349": "I've",
+   "3391": "I'm",
+   "3399": "I'm",
+   "3415": "I",
+   "3423": "I",
+   "3427": "I'm",
+   "3439": "I",
+   "3449": "I",
+   "3480": "I",
+   "3527": "I",
+   "3695": "Nerf",
+   "3737": "I",
+   "3753": "Jon",
+   "3776": "I",
+   "3779": "I",
+   "3889": "Jon's",
+   "3991": "I",
+   "3998": "I'd",
+   "4006": "I",
+   "4029": "I",
+   "4031": "I",
+   "4046": "Mandi",
+   "4047": "Mastin",
+   "4095": "I",
+   "4207": "I",
+   "4209": "I",
+   "4213": "I",
+   "4264": "I'm",
+   "4493": "Muckraker",
+   "4588": "I",
+   "4698": "Jon",
+   "4713": "I'll",
+   "4727": "Jon's",
+   "4739": "I",
+   "4930": "I",
+   "4932": "I",
+   "5025": "I'm",
+   "5026": "I'm",
+   "5031": "I",
+   "5033": "I've",
+   "5055": "Facebook",
+   "5082": "I",
+   "5087": "I",
+   "5094": "I",
+   "5237": "I",
+   "5259": "I",
+   "5274": "I",
+   "5276": "I",
+   "5280": "I",
+   "5304": "I",
+   "5317": "I",
+   "5344": "Facebook",
+   "5349": "I",
+   "5374": "I",
+   "5521": "I",
+   "5672": "I",
+   "5745": "I",
+   "5758": "Larry",
+   "5761": "Arizona",
+   "5797": "I",
+   "5799": "I",
+   "5803": "I",
+   "5806": "I've",
+   "5828": "I'm",
+   "5829": "I'm",
+   "5843": "I",
+   "5869": "I'm",
+   "5969": "I",
+   "6038": "I",
+   "6083": "I'm",
+   "6084": "I'm",
+   "6089": "I",
+   "6107": "I'm",
+   "6117": "Jon",
+   "6222": "I'm",
+   "6240": "I'm",
+   "6310": "I've",
+   "6317": "I",
+   "6573": "I",
+   "6615": "I",
+   "6735": "septic",
+   "6767": "I",
+   "6780": "I",
+   "6858": "I",
+   "6883": "I",
+   "6927": "I",
+   "6985": "I",
+   "7049": "I'm",
+   "7054": "YouTube",
+   "7186": "I",
+   "7193": "I",
+   "7278": "I",
+   "7284": "I",
+   "7380": "Jon",
+   "7391": "I",
+   "7408": "I",
+   "7410": "I",
+   "7451": "I",
+   "7470": "I",
+   "7485": "I",
+   "7595": "I",
+   "138": "co-host",
+   "139": "",
+   "140": "Jon",
+   "141": "Jouvenaux.",
+   "157": "Go4th",
+   "158": "Rental",
+   "159": "Services",
+   "253": "Go4th",
+   "254": "",
+   "255": "Rental",
+   "256": "Services",
+   "4787": "20%",
+   "6840": "WWETT",
+   "6841": "Show"
+  },
+  "151049": {
+   "602": "co-host",
+   "603": "",
+   "604": "Jon",
+   "605": "Jouvenaux.",
+   "589": "2"
+  },
+  "151647": {
+   "1192": "Uncle",
+   "1193": "Harry",
+   "1214": "hard-earned",
+   "1215": "",
+   "1278": "groundbreakermarketing.com",
+   "1279": ""
+  }
+ },
+ "fillers": false,
+ "lower_third": {
+  "y": 970,
+  "people": [
+   {
+    "name": "Ashley Christian",
+    "org": "Groundbreaker Marketing",
+    "at": 50.0,
+    "take": "170502"
+   },
+   {
+    "name": "Joey Goforth",
+    "org": "Go4th Rental Services",
+    "at": 105.0,
+    "take": "170502"
+   },
+   {
+    "name": "Justin Bowers",
+    "org": "Go4th Rental Services",
+    "at": 165.0,
+    "take": "170502"
+   },
+   {
+    "name": "Jon Jouvenaux",
+    "org": "VibraWaste",
+    "at": 700.0,
+    "take": "170502"
+   }
+  ]
+ },
+ "chapters": [
+  [
+   582,
+   "151049",
+   "Welcome to the Septage Disposal Crisis series"
+  ],
+  [
+   125,
+   "170502",
+   "Meet Joey Goforth and Justin Bowers of Go4th Rental Services"
+  ],
+  [
+   400,
+   "170502",
+   "Why Tennessee haulers need a disposal site of their own"
+  ],
+  [
+   1400,
+   "170502",
+   "How to get a city to say yes to septage water"
+  ],
+  [
+   1610,
+   "170502",
+   "Why the site sits five miles from the plant, and the off-peak release"
+  ],
+  [
+   2360,
+   "170502",
+   "What the city may charge: a metered sewer fee"
+  ],
+  [
+   2774,
+   "170502",
+   "What the city will monitor: flow, pH and a yearly audit"
+  ],
+  [
+   3880,
+   "170502",
+   "Where the trash goes and what dump fees really cost"
+  ],
+  [
+   5020,
+   "170502",
+   "Neighbors, permits and a building that is already there"
+  ],
+  [
+   6630,
+   "170502",
+   "The aha moment: you are only sending the city water"
+  ]
+ ],
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "series": {
+  "name": "Septage Disposal Crisis",
+  "intro": "septage-disposal-crisis-intro",
+  "commercial": "groundbreaker-sponsor-uncle-harry"
+ },
+ "publish": {
+  "approved": false,
+  "youtube": {
+   "title": "Septage Disposal Crisis: Their Trucks Drive an Hour to Dump. Here's the Plan",
+   "description": "This is another guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with septic owners who are solving their disposal problem or are in the middle of it.\n\nJoey Goforth and Justin Bowers run Go4th Rental Services in Tennessee: portable toilets, pump trucks, water trucks and equipment rentals. Most septic haulers around them drive at least an hour one way to dump, and some dump sites may raise their rates or stop taking waste. So they are planning a purpose-built facility that takes septage from local haulers, pulls the trash out, and sends only water to the city sewer. They are not finished yet, and they share where they are right now.\n\nIf your dump site is far, full or about to change its rules, you will hear how the city went from no to yes once they explained that it would only be water, why the site sits a little over five miles from the plant, why the city wants the water released off-peak, what the city may monitor and charge, and what a $200,000 a year dump bill looks like next to the cost of the building and the machine.\n\nWhat we cover:\n- Meet Joey Goforth and Justin Bowers of Go4th Rental Services\n- Why Tennessee haulers need a disposal site of their own\n- How to get a city to say yes to septage water\n- Why the site sits five miles from the plant, and the off-peak release\n- What the city may charge: a metered sewer fee\n- What the city will monitor: flow, pH and a yearly audit\n- Where the trash goes and what dump fees really cost\n- Neighbors, permits and a building that is already there\n- The aha moment: you are only sending the city water\n\nLinks from our guests:\n- VibraWaste: https://vibrawaste.com\n",
+   "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
+   "series_playlist_id": "PLXyBFOPZyrw0",
+   "category": "EDUCATION",
+   "tags": [
+    "septic",
+    "septic business",
+    "septage disposal",
+    "septage disposal crisis",
+    "septage treatment",
+    "septic hauler",
+    "septic pumping",
+    "septic dump fees",
+    "wastewater treatment plant",
+    "city sewer",
+    "septic contractor",
+    "Joey Goforth",
+    "Justin Bowers",
+    "Go4th Rental Services",
+    "Jon Jouvenaux",
+    "VibraWaste",
+    "The #2 Septic Podcast"
+   ]
+  },
+  "thumbnail": "07_notes/episode/thumbnail.jpg"
+ },
+ "thumbnail": {
+  "layout": "trio",
+  "bg": "black",
+  "at": 55.0,
+  "source": "01_footage/zoom-170502.mp4",
+  "lines": [
+   [
+    "SEPTAGE DISPOSAL CRISIS",
+    "small"
+   ],
+   [
+    "SEND THE CITY ONLY",
+    "big"
+   ],
+   [
+    "WATER",
+    "box"
+   ]
+  ],
+  "guest": {
+   "at": 120.0,
+   "brighten": 1.15,
+   "gamma": 1.2,
+   "contrast": 1.05,
+   "sharpen": 120,
+   "restore": 1.0
+  },
+  "guest2": {
+   "at": 175.0,
+   "brighten": 1.15,
+   "gamma": 1.2,
+   "contrast": 1.05,
+   "sharpen": 120,
+   "restore": 1.0
+  },
+  "out": "07_notes/episode/thumbnail.jpg",
+  "host_restore": 0.0,
+  "host_sharpen": 30,
+  "host_natural": 0.7,
+  "host_edge_clean": true,
+  "headline_pos": "bottom"
+ }
+}

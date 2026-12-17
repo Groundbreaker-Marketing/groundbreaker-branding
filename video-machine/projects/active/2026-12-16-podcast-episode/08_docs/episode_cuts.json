@@ -1,0 +1,39 @@
+{
+ "output_seconds": 2462.52,
+ "segments": 7,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-20.23",
+  "input_tp": "1.08",
+  "input_lra": "4.00"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 56.2,
+   "out_db": -55.2,
+   "in_db": -48.9,
+   "after": "have you here.",
+   "before": "Everyone and welcome"
+  },
+  {
+   "at": 890.54,
+   "out_db": -64.0,
+   "in_db": -56.8,
+   "after": "pretty good money.",
+   "before": "This podcast is"
+  },
+  {
+   "at": 949.27,
+   "out_db": -58.2,
+   "in_db": -54.4,
+   "after": "talk to you",
+   "before": "And did they"
+  }
+ ]
+}
