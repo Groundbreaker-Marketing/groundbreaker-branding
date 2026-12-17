@@ -1,0 +1,162 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:56.07,Title,,0,0,0,,{\an5\pos(540,250)}The sewer fee that\Ncan hit {\c&H0060ECCD}millions{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there's{\c&H00FFFFFF&} these
+Dialogue: 1,0:00:00.28,0:00:00.48,Cap,,0,0,0,,{\pos(540,1400)}there's {\c&H0060ECCD}these{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.48,0:00:00.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}impact{\c&H00FFFFFF&} fees or
+Dialogue: 1,0:00:00.90,0:00:01.34,Cap,,0,0,0,,{\pos(540,1400)}impact {\c&H0060ECCD}fees{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:01.34,0:00:01.66,Cap,,0,0,0,,{\pos(540,1400)}impact fees {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.66,0:00:02.52,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}capital{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.52,0:00:03.28,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}reimbursement{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.28,0:00:03.74,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}fees{\c&H00FFFFFF&} that you
+Dialogue: 1,0:00:03.74,0:00:04.72,Cap,,0,0,0,,{\pos(540,1400)}fees {\c&H0060ECCD}that{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:04.72,0:00:05.32,Cap,,0,0,0,,{\pos(540,1400)}fees that {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.32,0:00:05.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}know{\c&H00FFFFFF&} if you if
+Dialogue: 1,0:00:05.38,0:00:05.54,Cap,,0,0,0,,{\pos(540,1400)}know {\c&H0060ECCD}if{\c&H00FFFFFF&} you if
+Dialogue: 1,0:00:05.54,0:00:05.68,Cap,,0,0,0,,{\pos(540,1400)}know if {\c&H0060ECCD}you{\c&H00FFFFFF&} if
+Dialogue: 1,0:00:05.68,0:00:06.24,Cap,,0,0,0,,{\pos(540,1400)}know if you {\c&H0060ECCD}if{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.24,0:00:06.38,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}you{\c&H00FFFFFF&} want to put
+Dialogue: 1,0:00:06.38,0:00:06.58,Cap,,0,0,0,,{\pos(540,1400)}you {\c&H0060ECCD}want{\c&H00FFFFFF&} to put
+Dialogue: 1,0:00:06.58,0:00:06.66,Cap,,0,0,0,,{\pos(540,1400)}you want {\c&H0060ECCD}to{\c&H00FFFFFF&} put
+Dialogue: 1,0:00:06.66,0:00:06.80,Cap,,0,0,0,,{\pos(540,1400)}you want to {\c&H0060ECCD}put{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.80,0:00:06.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}a{\c&H00FFFFFF&} house build a
+Dialogue: 1,0:00:06.90,0:00:07.32,Cap,,0,0,0,,{\pos(540,1400)}a {\c&H0060ECCD}house{\c&H00FFFFFF&} build a
+Dialogue: 1,0:00:07.32,0:00:07.70,Cap,,0,0,0,,{\pos(540,1400)}a house {\c&H0060ECCD}build{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:07.70,0:00:07.84,Cap,,0,0,0,,{\pos(540,1400)}a house build {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.84,0:00:08.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}house{\c&H00FFFFFF&} and it's
+Dialogue: 1,0:00:08.18,0:00:08.46,Cap,,0,0,0,,{\pos(540,1400)}house {\c&H0060ECCD}and{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:08.46,0:00:08.60,Cap,,0,0,0,,{\pos(540,1400)}house and {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.60,0:00:08.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}connected{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:08.86,0:00:09.12,Cap,,0,0,0,,{\pos(540,1400)}connected {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.12,0:00:09.44,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sewers{\c&H00FFFFFF&} there's a
+Dialogue: 1,0:00:09.44,0:00:10.48,Cap,,0,0,0,,{\pos(540,1400)}sewers {\c&H0060ECCD}there's{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:10.48,0:00:10.58,Cap,,0,0,0,,{\pos(540,1400)}sewers there's {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.58,0:00:10.90,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}fee{\c&H00FFFFFF&} that the
+Dialogue: 1,0:00:10.90,0:00:11.26,Cap,,0,0,0,,{\pos(540,1400)}fee {\c&H0060ECCD}that{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:11.26,0:00:12.52,Cap,,0,0,0,,{\pos(540,1400)}fee that {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.53,0:00:12.79,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}sewer{\c&H00FFFFFF&} authority
+Dialogue: 1,0:00:12.79,0:00:13.15,Cap,,0,0,0,,{\pos(540,1400)}sewer {\c&H0060ECCD}authority{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.15,0:00:13.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}wants{\c&H00FFFFFF&} that's your
+Dialogue: 1,0:00:13.53,0:00:13.87,Cap,,0,0,0,,{\pos(540,1400)}wants {\c&H0060ECCD}that's{\c&H00FFFFFF&} your
+Dialogue: 1,0:00:13.87,0:00:14.05,Cap,,0,0,0,,{\pos(540,1400)}wants that's {\c&H0060ECCD}your{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.05,0:00:15.45,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}share{\c&H00FFFFFF&} of the
+Dialogue: 1,0:00:15.45,0:00:16.05,Cap,,0,0,0,,{\pos(540,1400)}share {\c&H0060ECCD}of{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:16.05,0:00:16.65,Cap,,0,0,0,,{\pos(540,1400)}share of {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.65,0:00:16.91,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}treatment{\c&H00FFFFFF&} plan
+Dialogue: 1,0:00:16.91,0:00:17.27,Cap,,0,0,0,,{\pos(540,1400)}treatment {\c&H0060ECCD}plan{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.27,0:00:17.51,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} the pipes and
+Dialogue: 1,0:00:17.51,0:00:17.65,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}the{\c&H00FFFFFF&} pipes and
+Dialogue: 1,0:00:17.65,0:00:18.03,Cap,,0,0,0,,{\pos(540,1400)}and the {\c&H0060ECCD}pipes{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:18.03,0:00:18.25,Cap,,0,0,0,,{\pos(540,1400)}and the pipes {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.25,0:00:18.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} pumping
+Dialogue: 1,0:00:18.37,0:00:18.63,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}pumping{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.63,0:00:19.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}stations{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:19.17,0:00:19.45,Cap,,0,0,0,,{\pos(540,1400)}stations {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.45,0:00:19.73,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}whatnot{\c&H00FFFFFF&} not not
+Dialogue: 1,0:00:19.73,0:00:20.39,Cap,,0,0,0,,{\pos(540,1400)}whatnot {\c&H0060ECCD}not{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:20.39,0:00:20.83,Cap,,0,0,0,,{\pos(540,1400)}whatnot not {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.83,0:00:21.07,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} monthly bill
+Dialogue: 1,0:00:21.07,0:00:21.37,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}monthly{\c&H00FFFFFF&} bill
+Dialogue: 1,0:00:21.37,0:00:21.63,Cap,,0,0,0,,{\pos(540,1400)}the monthly {\c&H0060ECCD}bill{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.63,0:00:21.79,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} you're going
+Dialogue: 1,0:00:21.79,0:00:21.99,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}you're{\c&H00FFFFFF&} going
+Dialogue: 1,0:00:21.99,0:00:22.09,Cap,,0,0,0,,{\pos(540,1400)}that you're {\c&H0060ECCD}going{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.09,0:00:22.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} get for
+Dialogue: 1,0:00:22.17,0:00:22.39,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}get{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:22.39,0:00:22.69,Cap,,0,0,0,,{\pos(540,1400)}to get {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.69,0:00:23.29,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}treating{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:23.29,0:00:23.55,Cap,,0,0,0,,{\pos(540,1400)}treating {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.55,0:00:23.89,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}waste{\c&H00FFFFFF&} but your
+Dialogue: 1,0:00:23.89,0:00:24.59,Cap,,0,0,0,,{\pos(540,1400)}waste {\c&H0060ECCD}but{\c&H00FFFFFF&} your
+Dialogue: 1,0:00:24.59,0:00:25.59,Cap,,0,0,0,,{\pos(540,1400)}waste but {\c&H0060ECCD}your{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.59,0:00:26.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}share{\c&H00FFFFFF&} of the
+Dialogue: 1,0:00:26.11,0:00:26.29,Cap,,0,0,0,,{\pos(540,1400)}share {\c&H0060ECCD}of{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:26.29,0:00:26.41,Cap,,0,0,0,,{\pos(540,1400)}share of {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.41,0:00:26.75,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}capital{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.75,0:00:27.41,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}expenditure{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:27.41,0:00:27.95,Cap,,0,0,0,,{\pos(540,1400)}expenditure {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.95,0:00:28.25,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}capital{\c&H00FFFFFF&} cost of
+Dialogue: 1,0:00:28.25,0:00:28.63,Cap,,0,0,0,,{\pos(540,1400)}capital {\c&H0060ECCD}cost{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:28.63,0:00:28.81,Cap,,0,0,0,,{\pos(540,1400)}capital cost {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.81,0:00:28.99,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}all{\c&H00FFFFFF&} that and so
+Dialogue: 1,0:00:28.99,0:00:29.31,Cap,,0,0,0,,{\pos(540,1400)}all {\c&H0060ECCD}that{\c&H00FFFFFF&} and so
+Dialogue: 1,0:00:29.31,0:00:30.23,Cap,,0,0,0,,{\pos(540,1400)}all that {\c&H0060ECCD}and{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:30.23,0:00:30.39,Cap,,0,0,0,,{\pos(540,1400)}all that and {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.39,0:00:30.57,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}for{\c&H00FFFFFF&} a house
+Dialogue: 1,0:00:30.57,0:00:30.67,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}a{\c&H00FFFFFF&} house
+Dialogue: 1,0:00:30.67,0:00:30.95,Cap,,0,0,0,,{\pos(540,1400)}for a {\c&H0060ECCD}house{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.95,0:00:31.29,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}depending{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:31.29,0:00:31.47,Cap,,0,0,0,,{\pos(540,1400)}depending {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.47,0:00:31.63,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}where{\c&H00FFFFFF&} you are it
+Dialogue: 1,0:00:31.63,0:00:31.77,Cap,,0,0,0,,{\pos(540,1400)}where {\c&H0060ECCD}you{\c&H00FFFFFF&} are it
+Dialogue: 1,0:00:31.77,0:00:32.05,Cap,,0,0,0,,{\pos(540,1400)}where you {\c&H0060ECCD}are{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:32.05,0:00:32.35,Cap,,0,0,0,,{\pos(540,1400)}where you are {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.35,0:00:32.53,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}might{\c&H00FFFFFF&} be two
+Dialogue: 1,0:00:32.53,0:00:32.75,Cap,,0,0,0,,{\pos(540,1400)}might {\c&H0060ECCD}be{\c&H00FFFFFF&} two
+Dialogue: 1,0:00:32.75,0:00:32.99,Cap,,0,0,0,,{\pos(540,1400)}might be {\c&H0060ECCD}two{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.99,0:00:33.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}three{\c&H00FFFFFF&} five
+Dialogue: 1,0:00:33.35,0:00:33.71,Cap,,0,0,0,,{\pos(540,1400)}three {\c&H0060ECCD}five{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.71,0:00:34.09,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}thousand{\c&H00FFFFFF&} dollars
+Dialogue: 1,0:00:34.09,0:00:34.47,Cap,,0,0,0,,{\pos(540,1400)}thousand {\c&H0060ECCD}dollars{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.47,0:00:36.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}well{\c&H00FFFFFF&} now you
+Dialogue: 1,0:00:36.01,0:00:36.59,Cap,,0,0,0,,{\pos(540,1400)}well {\c&H0060ECCD}now{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:36.59,0:00:36.77,Cap,,0,0,0,,{\pos(540,1400)}well now {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.77,0:00:37.05,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}start{\c&H00FFFFFF&} you want to
+Dialogue: 1,0:00:37.05,0:00:37.39,Cap,,0,0,0,,{\pos(540,1400)}start {\c&H0060ECCD}you{\c&H00FFFFFF&} want to
+Dialogue: 1,0:00:37.39,0:00:37.59,Cap,,0,0,0,,{\pos(540,1400)}start you {\c&H0060ECCD}want{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:37.59,0:00:37.71,Cap,,0,0,0,,{\pos(540,1400)}start you want {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.71,0:00:38.23,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}discharge{\c&H00FFFFFF&} 50 000
+Dialogue: 1,0:00:38.23,0:00:38.69,Cap,,0,0,0,,{\pos(540,1400)}discharge {\c&H0060ECCD}50{\c&H00FFFFFF&} 000
+Dialogue: 1,0:00:38.69,0:00:39.05,Cap,,0,0,0,,{\pos(540,1400)}discharge 50 {\c&H0060ECCD}000{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.05,0:00:39.45,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}gallons{\c&H00FFFFFF&} a day you
+Dialogue: 1,0:00:39.45,0:00:39.67,Cap,,0,0,0,,{\pos(540,1400)}gallons {\c&H0060ECCD}a{\c&H00FFFFFF&} day you
+Dialogue: 1,0:00:39.67,0:00:40.09,Cap,,0,0,0,,{\pos(540,1400)}gallons a {\c&H0060ECCD}day{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:40.09,0:00:41.43,Cap,,0,0,0,,{\pos(540,1400)}gallons a day {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.43,0:00:42.49,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} house might
+Dialogue: 1,0:00:42.49,0:00:42.99,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}house{\c&H00FFFFFF&} might
+Dialogue: 1,0:00:42.99,0:00:44.17,Cap,,0,0,0,,{\pos(540,1400)}that house {\c&H0060ECCD}might{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.17,0:00:44.39,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}only{\c&H00FFFFFF&} going to be
+Dialogue: 1,0:00:44.39,0:00:44.55,Cap,,0,0,0,,{\pos(540,1400)}only {\c&H0060ECCD}going{\c&H00FFFFFF&} to be
+Dialogue: 1,0:00:44.55,0:00:44.63,Cap,,0,0,0,,{\pos(540,1400)}only going {\c&H0060ECCD}to{\c&H00FFFFFF&} be
+Dialogue: 1,0:00:44.63,0:00:44.75,Cap,,0,0,0,,{\pos(540,1400)}only going to {\c&H0060ECCD}be{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.75,0:00:45.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}discharged{\c&H00FFFFFF&} 300
+Dialogue: 1,0:00:45.31,0:00:46.13,Cap,,0,0,0,,{\pos(540,1400)}discharged {\c&H0060ECCD}300{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.13,0:00:46.61,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}gallons{\c&H00FFFFFF&} a day so
+Dialogue: 1,0:00:46.61,0:00:46.89,Cap,,0,0,0,,{\pos(540,1400)}gallons {\c&H0060ECCD}a{\c&H00FFFFFF&} day so
+Dialogue: 1,0:00:46.89,0:00:47.15,Cap,,0,0,0,,{\pos(540,1400)}gallons a {\c&H0060ECCD}day{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:47.15,0:00:47.73,Cap,,0,0,0,,{\pos(540,1400)}gallons a day {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.73,0:00:48.17,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}to{\c&H00FFFFFF&} do the math
+Dialogue: 1,0:00:48.17,0:00:48.37,Cap,,0,0,0,,{\pos(540,1400)}to {\c&H0060ECCD}do{\c&H00FFFFFF&} the math
+Dialogue: 1,0:00:48.37,0:00:48.53,Cap,,0,0,0,,{\pos(540,1400)}to do {\c&H0060ECCD}the{\c&H00FFFFFF&} math
+Dialogue: 1,0:00:48.53,0:00:48.83,Cap,,0,0,0,,{\pos(540,1400)}to do the {\c&H0060ECCD}math{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.83,0:00:49.03,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} ratio it up
+Dialogue: 1,0:00:49.03,0:00:49.35,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}ratio{\c&H00FFFFFF&} it up
+Dialogue: 1,0:00:49.35,0:00:49.65,Cap,,0,0,0,,{\pos(540,1400)}the ratio {\c&H0060ECCD}it{\c&H00FFFFFF&} up
+Dialogue: 1,0:00:49.65,0:00:49.85,Cap,,0,0,0,,{\pos(540,1400)}the ratio it {\c&H0060ECCD}up{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.85,0:00:50.61,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} so your
+Dialogue: 1,0:00:50.61,0:00:50.93,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}so{\c&H00FFFFFF&} your
+Dialogue: 1,0:00:50.93,0:00:51.80,Cap,,0,0,0,,{\pos(540,1400)}and so {\c&H0060ECCD}your{\c&H00FFFFFF&}
+Dialogue: 1,0:00:51.80,0:00:52.98,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}capital{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.98,0:00:53.72,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}reimbursement{\c&H00FFFFFF&} fee
+Dialogue: 1,0:00:53.72,0:00:54.04,Cap,,0,0,0,,{\pos(540,1400)}reimbursement {\c&H0060ECCD}fee{\c&H00FFFFFF&}
+Dialogue: 1,0:00:54.04,0:00:54.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}gets{\c&H00FFFFFF&} to be in
+Dialogue: 1,0:00:54.60,0:00:54.76,Cap,,0,0,0,,{\pos(540,1400)}gets {\c&H0060ECCD}to{\c&H00FFFFFF&} be in
+Dialogue: 1,0:00:54.76,0:00:54.92,Cap,,0,0,0,,{\pos(540,1400)}gets to {\c&H0060ECCD}be{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:54.92,0:00:55.06,Cap,,0,0,0,,{\pos(540,1400)}gets to be {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:55.06,0:00:55.14,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}the{\c&H00FFFFFF&} millions of
+Dialogue: 1,0:00:55.14,0:00:55.48,Cap,,0,0,0,,{\pos(540,1400)}the {\c&H0060ECCD}millions{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:55.48,0:00:55.68,Cap,,0,0,0,,{\pos(540,1400)}the millions {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:55.68,0:00:56.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}dollars{\c&H00FFFFFF&}

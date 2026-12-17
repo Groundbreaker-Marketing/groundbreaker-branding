@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:46.77,Title,,0,0,0,,{\an5\pos(540,250)}$0.05 to {\c&H0060ECCD}$0.10{\c&H00FFFFFF&}\Nin 23 years
+Dialogue: 1,0:00:00.10,0:00:00.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I'm{\c&H00FFFFFF&} bleeding
+Dialogue: 1,0:00:00.32,0:00:00.70,Cap,,0,0,0,,{\pos(540,1400)}I'm {\c&H0060ECCD}bleeding{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.70,0:00:02.10,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}money{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.10,0:00:03.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} so now 23
+Dialogue: 1,0:00:03.18,0:00:05.15,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}so{\c&H00FFFFFF&} now 23
+Dialogue: 1,0:00:05.15,0:00:05.53,Cap,,0,0,0,,{\pos(540,1400)}but so {\c&H0060ECCD}now{\c&H00FFFFFF&} 23
+Dialogue: 1,0:00:05.53,0:00:05.93,Cap,,0,0,0,,{\pos(540,1400)}but so now {\c&H0060ECCD}23{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.93,0:00:06.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}years{\c&H00FFFFFF&} later we
+Dialogue: 1,0:00:06.31,0:00:06.67,Cap,,0,0,0,,{\pos(540,1400)}years {\c&H0060ECCD}later{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:06.67,0:00:07.35,Cap,,0,0,0,,{\pos(540,1400)}years later {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.35,0:00:07.59,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} this summer
+Dialogue: 1,0:00:07.59,0:00:07.79,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}this{\c&H00FFFFFF&} summer
+Dialogue: 1,0:00:07.79,0:00:08.07,Cap,,0,0,0,,{\pos(540,1400)}just this {\c&H0060ECCD}summer{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.07,0:00:08.49,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}went{\c&H00FFFFFF&} up to 10
+Dialogue: 1,0:00:08.49,0:00:08.65,Cap,,0,0,0,,{\pos(540,1400)}went {\c&H0060ECCD}up{\c&H00FFFFFF&} to 10
+Dialogue: 1,0:00:08.65,0:00:08.97,Cap,,0,0,0,,{\pos(540,1400)}went up {\c&H0060ECCD}to{\c&H00FFFFFF&} 10
+Dialogue: 1,0:00:08.97,0:00:09.65,Cap,,0,0,0,,{\pos(540,1400)}went up to {\c&H0060ECCD}10{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.65,0:00:09.97,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cents{\c&H00FFFFFF&} a gallon
+Dialogue: 1,0:00:09.97,0:00:10.13,Cap,,0,0,0,,{\pos(540,1400)}cents {\c&H0060ECCD}a{\c&H00FFFFFF&} gallon
+Dialogue: 1,0:00:10.13,0:00:10.41,Cap,,0,0,0,,{\pos(540,1400)}cents a {\c&H0060ECCD}gallon{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.41,0:00:10.71,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} there have
+Dialogue: 1,0:00:10.71,0:00:10.85,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}there{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:10.85,0:00:10.95,Cap,,0,0,0,,{\pos(540,1400)}and there {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.95,0:00:11.32,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}been{\c&H00FFFFFF&} penny half
+Dialogue: 1,0:00:11.32,0:00:12.48,Cap,,0,0,0,,{\pos(540,1400)}been {\c&H0060ECCD}penny{\c&H00FFFFFF&} half
+Dialogue: 1,0:00:12.48,0:00:12.80,Cap,,0,0,0,,{\pos(540,1400)}been penny {\c&H0060ECCD}half{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.80,0:00:13.04,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}penny{\c&H00FFFFFF&} increases
+Dialogue: 1,0:00:13.04,0:00:13.74,Cap,,0,0,0,,{\pos(540,1400)}penny {\c&H0060ECCD}increases{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.74,0:00:14.08,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}over{\c&H00FFFFFF&} the 23 years
+Dialogue: 1,0:00:14.08,0:00:14.30,Cap,,0,0,0,,{\pos(540,1400)}over {\c&H0060ECCD}the{\c&H00FFFFFF&} 23 years
+Dialogue: 1,0:00:14.30,0:00:14.70,Cap,,0,0,0,,{\pos(540,1400)}over the {\c&H0060ECCD}23{\c&H00FFFFFF&} years
+Dialogue: 1,0:00:14.70,0:00:15.22,Cap,,0,0,0,,{\pos(540,1400)}over the 23 {\c&H0060ECCD}years{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.22,0:00:15.50,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}but{\c&H00FFFFFF&} we're at 10
+Dialogue: 1,0:00:15.50,0:00:16.08,Cap,,0,0,0,,{\pos(540,1400)}but {\c&H0060ECCD}we're{\c&H00FFFFFF&} at 10
+Dialogue: 1,0:00:16.08,0:00:16.22,Cap,,0,0,0,,{\pos(540,1400)}but we're {\c&H0060ECCD}at{\c&H00FFFFFF&} 10
+Dialogue: 1,0:00:16.22,0:00:16.38,Cap,,0,0,0,,{\pos(540,1400)}but we're at {\c&H0060ECCD}10{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.38,0:00:16.68,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}cents{\c&H00FFFFFF&} a gallon
+Dialogue: 1,0:00:16.68,0:00:16.80,Cap,,0,0,0,,{\pos(540,1400)}cents {\c&H0060ECCD}a{\c&H00FFFFFF&} gallon
+Dialogue: 1,0:00:16.80,0:00:17.14,Cap,,0,0,0,,{\pos(540,1400)}cents a {\c&H0060ECCD}gallon{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.14,0:00:18.25,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}South{\c&H00FFFFFF&} Bend is it
+Dialogue: 1,0:00:18.25,0:00:18.55,Cap,,0,0,0,,{\pos(540,1400)}South {\c&H0060ECCD}Bend{\c&H00FFFFFF&} is it
+Dialogue: 1,0:00:18.55,0:00:18.85,Cap,,0,0,0,,{\pos(540,1400)}South Bend {\c&H0060ECCD}is{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:18.85,0:00:19.09,Cap,,0,0,0,,{\pos(540,1400)}South Bend is {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.09,0:00:20.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}22{\c&H00FFFFFF&} cents a gallon
+Dialogue: 1,0:00:20.12,0:00:20.57,Cap,,0,0,0,,{\pos(540,1400)}22 {\c&H0060ECCD}cents{\c&H00FFFFFF&} a gallon
+Dialogue: 1,0:00:20.57,0:00:20.75,Cap,,0,0,0,,{\pos(540,1400)}22 cents {\c&H0060ECCD}a{\c&H00FFFFFF&} gallon
+Dialogue: 1,0:00:20.75,0:00:20.99,Cap,,0,0,0,,{\pos(540,1400)}22 cents a {\c&H0060ECCD}gallon{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.99,0:00:21.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}or{\c&H00FFFFFF&} something like
+Dialogue: 1,0:00:21.24,0:00:21.52,Cap,,0,0,0,,{\pos(540,1400)}or {\c&H0060ECCD}something{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:21.52,0:00:21.77,Cap,,0,0,0,,{\pos(540,1400)}or something {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.77,0:00:22.07,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} so they I
+Dialogue: 1,0:00:22.07,0:00:22.95,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}so{\c&H00FFFFFF&} they I
+Dialogue: 1,0:00:22.95,0:00:23.62,Cap,,0,0,0,,{\pos(540,1400)}that so {\c&H0060ECCD}they{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:23.62,0:00:23.91,Cap,,0,0,0,,{\pos(540,1400)}that so they {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.91,0:00:24.03,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}mean{\c&H00FFFFFF&} they they
+Dialogue: 1,0:00:24.03,0:00:24.20,Cap,,0,0,0,,{\pos(540,1400)}mean {\c&H0060ECCD}they{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:24.20,0:00:24.83,Cap,,0,0,0,,{\pos(540,1400)}mean they {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.83,0:00:25.01,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}don't{\c&H00FFFFFF&} get very
+Dialogue: 1,0:00:25.01,0:00:25.16,Cap,,0,0,0,,{\pos(540,1400)}don't {\c&H0060ECCD}get{\c&H00FFFFFF&} very
+Dialogue: 1,0:00:25.16,0:00:25.41,Cap,,0,0,0,,{\pos(540,1400)}don't get {\c&H0060ECCD}very{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.41,0:00:26.45,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}much{\c&H00FFFFFF&} I'm sure but
+Dialogue: 1,0:00:26.45,0:00:27.05,Cap,,0,0,0,,{\pos(540,1400)}much {\c&H0060ECCD}I'm{\c&H00FFFFFF&} sure but
+Dialogue: 1,0:00:27.05,0:00:27.31,Cap,,0,0,0,,{\pos(540,1400)}much I'm {\c&H0060ECCD}sure{\c&H00FFFFFF&} but
+Dialogue: 1,0:00:27.31,0:00:27.70,Cap,,0,0,0,,{\pos(540,1400)}much I'm sure {\c&H0060ECCD}but{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.70,0:00:28.66,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}they{\c&H00FFFFFF&} they they
+Dialogue: 1,0:00:28.66,0:00:29.18,Cap,,0,0,0,,{\pos(540,1400)}they {\c&H0060ECCD}they{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:29.18,0:00:29.44,Cap,,0,0,0,,{\pos(540,1400)}they they {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.44,0:00:29.60,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}were{\c&H00FFFFFF&} true to
+Dialogue: 1,0:00:29.60,0:00:29.82,Cap,,0,0,0,,{\pos(540,1400)}were {\c&H0060ECCD}true{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:29.82,0:00:30.00,Cap,,0,0,0,,{\pos(540,1400)}were true {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.00,0:00:30.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}their{\c&H00FFFFFF&} word but it
+Dialogue: 1,0:00:30.18,0:00:30.48,Cap,,0,0,0,,{\pos(540,1400)}their {\c&H0060ECCD}word{\c&H00FFFFFF&} but it
+Dialogue: 1,0:00:30.48,0:00:30.74,Cap,,0,0,0,,{\pos(540,1400)}their word {\c&H0060ECCD}but{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:30.74,0:00:30.90,Cap,,0,0,0,,{\pos(540,1400)}their word but {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.90,0:00:31.16,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}took{\c&H00FFFFFF&} took a while
+Dialogue: 1,0:00:31.16,0:00:31.45,Cap,,0,0,0,,{\pos(540,1400)}took {\c&H0060ECCD}took{\c&H00FFFFFF&} a while
+Dialogue: 1,0:00:31.45,0:00:31.60,Cap,,0,0,0,,{\pos(540,1400)}took took {\c&H0060ECCD}a{\c&H00FFFFFF&} while
+Dialogue: 1,0:00:31.60,0:00:31.78,Cap,,0,0,0,,{\pos(540,1400)}took took a {\c&H0060ECCD}while{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.78,0:00:31.97,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}for{\c&H00FFFFFF&} that to to
+Dialogue: 1,0:00:31.97,0:00:32.18,Cap,,0,0,0,,{\pos(540,1400)}for {\c&H0060ECCD}that{\c&H00FFFFFF&} to to
+Dialogue: 1,0:00:32.18,0:00:32.54,Cap,,0,0,0,,{\pos(540,1400)}for that {\c&H0060ECCD}to{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:32.54,0:00:32.95,Cap,,0,0,0,,{\pos(540,1400)}for that to {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.95,0:00:33.31,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}happen{\c&H00FFFFFF&} but yeah
+Dialogue: 1,0:00:33.31,0:00:33.76,Cap,,0,0,0,,{\pos(540,1400)}happen {\c&H0060ECCD}but{\c&H00FFFFFF&} yeah
+Dialogue: 1,0:00:33.76,0:00:34.64,Cap,,0,0,0,,{\pos(540,1400)}happen but {\c&H0060ECCD}yeah{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.64,0:00:34.86,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}no{\c&H00FFFFFF&} it's it's good
+Dialogue: 1,0:00:34.86,0:00:35.59,Cap,,0,0,0,,{\pos(540,1400)}no {\c&H0060ECCD}it's{\c&H00FFFFFF&} it's good
+Dialogue: 1,0:00:35.59,0:00:36.70,Cap,,0,0,0,,{\pos(540,1400)}no it's {\c&H0060ECCD}it's{\c&H00FFFFFF&} good
+Dialogue: 1,0:00:36.70,0:00:36.93,Cap,,0,0,0,,{\pos(540,1400)}no it's it's {\c&H0060ECCD}good{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.93,0:00:37.18,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}and{\c&H00FFFFFF&} if you know
+Dialogue: 1,0:00:37.18,0:00:37.41,Cap,,0,0,0,,{\pos(540,1400)}and {\c&H0060ECCD}if{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:37.41,0:00:37.95,Cap,,0,0,0,,{\pos(540,1400)}and if {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:37.95,0:00:38.09,Cap,,0,0,0,,{\pos(540,1400)}and if you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.09,0:00:38.33,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} mean what I
+Dialogue: 1,0:00:38.33,0:00:38.51,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}mean{\c&H00FFFFFF&} what I
+Dialogue: 1,0:00:38.51,0:00:39.03,Cap,,0,0,0,,{\pos(540,1400)}I mean {\c&H0060ECCD}what{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:39.03,0:00:39.16,Cap,,0,0,0,,{\pos(540,1400)}I mean what {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.16,0:00:39.37,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}give{\c&H00FFFFFF&} away but
+Dialogue: 1,0:00:39.37,0:00:39.66,Cap,,0,0,0,,{\pos(540,1400)}give {\c&H0060ECCD}away{\c&H00FFFFFF&} but
+Dialogue: 1,0:00:39.66,0:00:40.75,Cap,,0,0,0,,{\pos(540,1400)}give away {\c&H0060ECCD}but{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.75,0:00:42.26,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} 10 cents a
+Dialogue: 1,0:00:42.26,0:00:42.47,Cap,,0,0,0,,{\pos(540,1400)}that {\c&H0060ECCD}10{\c&H00FFFFFF&} cents a
+Dialogue: 1,0:00:42.47,0:00:42.72,Cap,,0,0,0,,{\pos(540,1400)}that 10 {\c&H0060ECCD}cents{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:42.72,0:00:42.82,Cap,,0,0,0,,{\pos(540,1400)}that 10 cents {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.82,0:00:43.12,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}gallon{\c&H00FFFFFF&} there's
+Dialogue: 1,0:00:43.12,0:00:43.91,Cap,,0,0,0,,{\pos(540,1400)}gallon {\c&H0060ECCD}there's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.91,0:00:44.45,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}just{\c&H00FFFFFF&} probably a
+Dialogue: 1,0:00:44.45,0:00:44.85,Cap,,0,0,0,,{\pos(540,1400)}just {\c&H0060ECCD}probably{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:44.85,0:00:45.07,Cap,,0,0,0,,{\pos(540,1400)}just probably {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.07,0:00:45.41,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}30{\c&H00FFFFFF&} margin in
+Dialogue: 1,0:00:45.41,0:00:45.93,Cap,,0,0,0,,{\pos(540,1400)}30 {\c&H0060ECCD}margin{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:45.93,0:00:46.37,Cap,,0,0,0,,{\pos(540,1400)}30 margin {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.37,0:00:46.67,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}there{\c&H00FFFFFF&}

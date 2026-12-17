@@ -1,0 +1,39 @@
+{
+ "output_seconds": 3455.28,
+ "segments": 7,
+ "pause": {
+  "max_gap": 1000000.0,
+  "pre": 0.3,
+  "post": 0.45
+ },
+ "loudness_in": {
+  "input_i": "-19.80",
+  "input_tp": "1.24",
+  "input_lra": "3.80"
+ },
+ "joins_not_in_silence": [],
+ "cut_words": [],
+ "joins": [
+  {
+   "at": 56.2,
+   "out_db": -55.2,
+   "in_db": -69.0,
+   "after": "have you here.",
+   "before": "Today I have"
+  },
+  {
+   "at": 1335.18,
+   "out_db": -77.7,
+   "in_db": -56.8,
+   "after": "at that level",
+   "before": "This podcast is"
+  },
+  {
+   "at": 1394.06,
+   "out_db": -58.2,
+   "in_db": -48.7,
+   "after": "talk to you",
+   "before": "exactly now on"
+  }
+ ]
+}
