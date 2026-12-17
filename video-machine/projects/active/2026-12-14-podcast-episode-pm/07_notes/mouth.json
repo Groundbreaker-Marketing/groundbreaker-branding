@@ -1,0 +1,119 @@
+{
+ "plant-4-to-7": {
+  "frames": 194,
+  "face_frames": 194,
+  "corner_med": 1262,
+  "corner_p99": 1345,
+  "corner_max": 1361,
+  "lip_p99": 1473,
+  "chin_p99": 1637
+ },
+ "33-percent-overnight": {
+  "frames": 170,
+  "face_frames": 170,
+  "corner_med": 1259,
+  "corner_p99": 1336,
+  "corner_max": 1359,
+  "lip_p99": 1462,
+  "chin_p99": 1636
+ },
+ "bucket-and-bag-of-lime": {
+  "frames": 132,
+  "face_frames": 132,
+  "corner_med": 1273,
+  "corner_p99": 1359,
+  "corner_max": 1368,
+  "lip_p99": 1486,
+  "chin_p99": 1655
+ },
+ "plant-that-said-no": {
+  "frames": 221,
+  "face_frames": 221,
+  "corner_med": 1283,
+  "corner_p99": 1328,
+  "corner_max": 1350,
+  "lip_p99": 1450,
+  "chin_p99": 1602
+ },
+ "skip-the-operator": {
+  "frames": 122,
+  "face_frames": 122,
+  "corner_med": 1270,
+  "corner_p99": 1411,
+  "corner_max": 1437,
+  "lip_p99": 1530,
+  "chin_p99": 1663
+ },
+ "bleeding-money": {
+  "frames": 202,
+  "face_frames": 202,
+  "corner_med": 1332,
+  "corner_p99": 1415,
+  "corner_max": 1449,
+  "lip_p99": 1546,
+  "chin_p99": 1708
+ },
+ "where-to-hit": {
+  "frames": 164,
+  "face_frames": 164,
+  "corner_med": 1053,
+  "corner_p99": 1152,
+  "corner_max": 1184,
+  "lip_p99": 1255,
+  "chin_p99": 1378
+ },
+ "lawyer-said-start": {
+  "frames": 224,
+  "face_frames": 224,
+  "corner_med": 1330,
+  "corner_p99": 1400,
+  "corner_max": 1412,
+  "lip_p99": 1525,
+  "chin_p99": 1704
+ },
+ "repurpose-not-build": {
+  "frames": 116,
+  "face_frames": 116,
+  "corner_med": 1284,
+  "corner_p99": 1391,
+  "corner_max": 1422,
+  "lip_p99": 1518,
+  "chin_p99": 1674
+ },
+ "get-out-of-the-truck": {
+  "frames": 123,
+  "face_frames": 123,
+  "corner_med": 1239,
+  "corner_p99": 1343,
+  "corner_max": 1369,
+  "lip_p99": 1467,
+  "chin_p99": 1631
+ },
+ "love-the-centrifuge": {
+  "frames": 129,
+  "face_frames": 129,
+  "corner_med": 1298,
+  "corner_p99": 1374,
+  "corner_max": 1380,
+  "lip_p99": 1500,
+  "chin_p99": 1662
+ },
+ "same-rate-for-everyone": {
+  "frames": 208,
+  "face_frames": 208,
+  "corner_med": 1295,
+  "corner_p99": 1384,
+  "corner_max": 1394,
+  "lip_p99": 1517,
+  "chin_p99": 1677
+ },
+ "sewer-fee-millions": {
+  "frames": 225,
+  "face_frames": 225,
+  "corner_med": 1298,
+  "corner_p99": 1406,
+  "corner_max": 1444,
+  "lip_p99": 1531,
+  "chin_p99": 1670
+ }
+}

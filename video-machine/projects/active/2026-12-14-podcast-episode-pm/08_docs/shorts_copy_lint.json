@@ -1,9 +1,53 @@
 {
+  "plant-4-to-7": {
+    "fails": [],
+    "warns": []
+  },
+  "33-percent-overnight": {
+    "fails": [],
+    "warns": []
+  },
+  "bucket-and-bag-of-lime": {
+    "fails": [],
+    "warns": []
+  },
+  "plant-that-said-no": {
+    "fails": [],
+    "warns": []
+  },
   "skip-the-operator": {
     "fails": [],
     "warns": []
   },
+  "bleeding-money": {
+    "fails": [],
+    "warns": []
+  },
+  "where-to-hit": {
+    "fails": [],
+    "warns": []
+  },
+  "lawyer-said-start": {
+    "fails": [],
+    "warns": []
+  },
+  "repurpose-not-build": {
+    "fails": [],
+    "warns": []
+  },
+  "get-out-of-the-truck": {
+    "fails": [],
+    "warns": []
+  },
+  "love-the-centrifuge": {
+    "fails": [],
+    "warns": []
+  },
   "same-rate-for-everyone": {
+    "fails": [],
+    "warns": []
+  },
+  "sewer-fee-millions": {
     "fails": [],
     "warns": []
   }

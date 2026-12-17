@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build. 13 clips from the 2026-12-14 Septage Disposal Crisis episode (Tom Ferrero, NAWT; co-host Jon Jouvenaux, VibraWaste), take 210422 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced, voices moved earlier: Ashley 44 ms, Tom 98 ms, Jon 65 ms). keep = inclusive word-index ranges. Release FRIDAY 2026-12-18 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 12-18 to Thu 12-24 (noon and 5 PM CT are held by Kate Carney's and Jason Harris's Shorts); the five best (plant-4-to-7, plant-that-said-no, skip-the-operator, get-out-of-the-truck, lawyer-said-start) also to Instagram and Facebook at 10 AM on weekdays. {tom} tags Tom, {nawt} his association, {jon} Jon.",
+ "_how": "Recipe for shorts.build. 13 clips from the 2026-12-14 Septage Disposal Crisis episode (Tom Ferrero, NAWT; co-host Jon Jouvenaux, VibraWaste), take 210422 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced, voices moved earlier: Ashley 44 ms, Tom 98 ms, Jon 65 ms). keep = inclusive word-index ranges. Release FRIDAY 2026-12-18 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 12-18 to Thu 12-24 (noon and 5 PM CT are held by Kate Carney's and Jason Harris's Shorts); the five best (plant-4-to-7, plant-that-said-no, skip-the-operator, get-out-of-the-truck, lawyer-said-start) also to Instagram and Facebook at 10 AM on weekdays. {tom} tags Tom, {nawt} his association, {jon} Jon. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste. 2026-12-17 (Ashley): every headline, Short title and caption names the septage disposal context; caption_y per clip from the measured mouth (corner p99 + 115, capped 1540); bucket-and-bag-of-lime cover at 631 s; where-to-hit's cover says Jon Jouvenaux of VibraWaste.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -48,7 +48,7 @@
      398
     ]
    ],
-   "title": "4 loads a day\n*became 7*",
+   "title": "Septage plant:\n4 loads a day to *7*",
    "fixes": {
     "296": "I",
     "308": "I",
@@ -58,13 +58,13 @@
     "330": "I"
    },
    "youtube": {
-    "title": "A septic pumper built his own plant: 4 loads a day became 7",
-    "description": "{tom} of {nawt} spent $100,000 on disposal the year before his plant went online and $100,000 the first year it ran. What changed was the location: his trucks went from four loads a day to seven.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "A septic pumper's own septage plant took him from 4 loads a day to 7",
+    "description": "Septage disposal, from a man who built his own plant: {tom} of {nawt} spent $100,000 on disposal the year before his plant went online and $100,000 the first year it ran. The difference was the location, and his trucks went from four loads a day to seven.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "He spent $100,000 on disposal the year before his plant, and $100,000 the first year with it. So why build it? {tom} of {nawt} says the location was the real win: his trucks went from four truckloads a day to seven. More loads on the same disposal bill. Would that math work for you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"That was really the upside more than disposal.\" {tom} of {nawt} spent $100,000 on disposal the year before his plant came online and $100,000 the first year it ran. What changed was where it sat. His trucks went from four loads a day to seven. Is your dump on your way?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "{tom} of {nawt} told me about the year before he built his first septage plant, when he spent $100,000 on disposal. The first year the plant was online, he spent $100,000 again. So where was the win? The location. It sat where his trucks already worked, and they went from four truckloads a day to seven. He says that was really the upside more than the disposal cost. If you haul septage, how many more loads could you run if your dump was closer?\n\n#septic #septage"
+    "tiktok": "Building your own septage disposal plant doesn't automatically shrink the dump bill. {tom} of {nawt} spent $100,000 on disposal the year before his plant and $100,000 the first year with it. The win was location: his trucks went from four loads a day to seven. How many more loads could you run if your dump was closer?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"That was really the upside more than disposal.\" {tom} of {nawt} on his first septage disposal plant. He spent $100,000 on disposal the year before it came online and $100,000 the first year it ran, but where it sat took his trucks from four loads a day to seven. Is your dump on your way?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "A septage hauler who builds his own disposal plant should save a ton on dumping, right? {tom} of {nawt} says not at first. The year before his first plant came online he spent $100,000 on disposal, and the first year it ran he spent $100,000 again. What changed was the location: it sat where his trucks already worked, and they went from four truckloads a day to seven. He told me that was really the upside more than disposal. If you haul septage, how many more loads could you run with a closer dump?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -77,7 +77,9 @@
     "facebook"
    ],
    "cover_at": 150.0,
-   "cover": "07_notes/shorts/covers/plant-4-to-7.jpg"
+   "cover": "07_notes/shorts/covers/plant-4-to-7.jpg",
+   "caption_y": 1460,
+   "cover_raise": 200
   },
   {
    "id": "33-percent-overnight",
@@ -89,18 +91,18 @@
      509
     ]
    ],
-   "title": "A fee up *33%*\novernight",
+   "title": "Septage dump fees\njump *33%*",
    "fixes": {
     "483": "I"
    },
    "youtube": {
-    "title": "A septic dump fee going from 3 cents to 4 cents is a 33% jump",
-    "description": "{tom} of {nawt} explains why a plant raising its fee from three cents to four cents is a bigger deal than it sounds, and what changes when you own the plant yourself.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage dump fee up 3 cents to 4 cents is a 33% jump",
+    "description": "A septage dump fee that goes from three cents to four cents a gallon is a 33% jump. {tom} of {nawt} explains why that hits harder than it sounds, and what changes when you own your disposal plant.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "A treatment plant raises its fee from three cents to four cents and it sounds small. {tom} of {nawt} says that is a 33% jump overnight. When you have your own plant, your costs don't do that. Over time, he says, the gap between what he would have paid at treatment plants and what it cost him at his own facility kept getting wider. Ever opened a dump bill and winced?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Your costs don't go up 33% in a year overnight.\" {tom} of {nawt} on why three cents going to four cents is a bigger deal than it sounds. Treatment plants raise their costs, and he says the spread between that and running his own facility only got wider. When you own it, the price doesn't jump on you.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Three cents to four cents a gallon doesn't sound like much. {tom} of {nawt} says it is a 33% increase, and when a treatment plant does that to you it can happen overnight. He told me that when you own your own plant, your costs don't jump like that. As time went on, he says the gap between what it would have cost him at treatment plants and what it cost at his own facility got a lot bigger. If you haul septage, how would a 33% jump hit your year?\n\n#septic #septage"
+    "tiktok": "If your septage dump fee goes from three cents to four cents a gallon, that's a 33% increase. {tom} of {nawt} says treatment plants can do that to you overnight, and when you own your disposal plant your costs don't. Over time he says the gap between dumping at treatment plants and running his own facility kept getting wider. Ever opened a dump bill and winced?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Your costs don't go up 33% in a year overnight.\" {tom} of {nawt} on septage dump fees. A treatment plant moving from three cents to four cents a gallon sounds small, but it is a third more. He says owning his own disposal plant meant the price didn't jump on him, and the spread only got wider.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Three cents to four cents a gallon doesn't sound like much for dumping septage. {tom} of {nawt} says it is a 33% increase, and a treatment plant can do it to you overnight. He told me that when you own your own disposal plant your costs don't jump like that. As time went on, he says, the gap between what it would have cost him at treatment plants and what it cost at his own facility got a lot bigger. How would a 33% jump in your dump fee hit your year?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -111,7 +113,9 @@
     "tiktok"
    ],
    "cover_at": 200.0,
-   "cover": "07_notes/shorts/covers/33-percent-overnight.jpg"
+   "cover": "07_notes/shorts/covers/33-percent-overnight.jpg",
+   "caption_y": 1451,
+   "cover_raise": 190
   },
   {
    "id": "bucket-and-bag-of-lime",
@@ -123,20 +127,20 @@
      1609
     ]
    ],
-   "title": "A bucket of septage,\na bag of *lime*",
+   "title": "My septage plant\nbegan with *lime*",
    "fixes": {
     "1534": "I",
     "1543": "I",
     "1566": "I've"
    },
    "youtube": {
-    "title": "What happens when you add lime to septage? He tried it on a bench",
-    "description": "An engineer asked {tom} of {nawt} if he had ever seen what happens when you add lime to septage. He hadn't. So he grabbed a bucket and a bag of lime and watched it flock and settle.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Pretreating septage for disposal: a bag of lime in a bucket",
+    "description": "How septage disposal can start with a bucket: an engineer asked {tom} of {nawt} if he had ever seen what lime does to septage. He hadn't. So he tried a bucket of septage and a bag of lime and watched it flock and settle.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "An engineer asked {tom} of {nawt}: did you ever see what happens when you add lime to septage? Tom had been putting lime in his trucks and never saw it. The engineer had seen it on the bench, and it settles instantly. It took Tom a few hours with a bucket of septage and a bag of lime to see the flock form and settle quickly. Have you ever tried it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"It settles instantly.\" An engineer asked {tom} of {nawt} if he had ever seen what happens when you add lime to septage. Tom hadn't. It didn't take him many hours with a bucket of septage and a bag of lime to watch it flock and settle quickly. That is where his first plant started.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Years ago an engineer asked {tom} of {nawt} a simple question: did you ever see what happens when you add lime to septage? Tom said no, he just put lime in his truck and never saw it. The engineer had watched it on the bench and said it settles instantly. So Tom got a bucket of septage and a bag of lime and, in not many hours, watched the flock form and settle quickly. Have you ever seen it up close?\n\n#septic #septage"
+    "tiktok": "Septage disposal can start with a bucket and a bag of lime. An engineer asked {tom} of {nawt} if he had ever seen what lime does to septage. He'd been putting lime in his trucks and never saw it. On the bench it settles instantly, and it took Tom a few hours to see the flock form and settle quickly himself. Ever tried it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"It settles instantly.\" That's what an engineer told {tom} of {nawt} about lime and septage, an early step toward his own septage disposal plant. It took Tom not many hours with a bucket of septage and a bag of lime to watch it flock and settle quickly.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Before {tom} of {nawt} built a septage disposal plant, an engineer asked him a simple question: did you ever see what happens when you add lime to septage? Tom said no, he just put lime in his truck and never saw it. The engineer had watched it on the bench and said it settles instantly. So Tom got a bucket of septage and a bag of lime and, in not many hours, watched the flock form and settle quickly. Have you ever seen it up close?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -146,8 +150,9 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 620.0,
-   "cover": "07_notes/shorts/covers/bucket-and-bag-of-lime.jpg"
+   "cover_at": 631.0,
+   "cover": "07_notes/shorts/covers/bucket-and-bag-of-lime.jpg",
+   "caption_y": 1474
   },
   {
    "id": "plant-that-said-no",
@@ -159,7 +164,7 @@
      1990
     ]
    ],
-   "title": "How to dump where\nthey said *no*",
+   "title": "Plant won't take\nseptage? *Pretreat*",
    "fixes": {
     "1878": "treatment",
     "1886": "pre-treat",
@@ -168,13 +173,13 @@
     "1987": ""
    },
    "youtube": {
-    "title": "How to get septage into a treatment plant that won't take septage",
-    "description": "{tom} of {nawt} says the liquid you separate from septage can meet the standards for going down the drain. Here is how he got septage into a plant that didn't take it: pretreat it first.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Plant won't take your septage? Pretreat it first",
+    "description": "What to do when a treatment plant won't accept your septage for disposal: {tom} of {nawt} says pretreat it. The liquid you separate can meet the standards for going down the drain.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "How do you get septage into a treatment plant that doesn't take septage? {tom} of {nawt} says you pretreat it. When he ran the analyticals, the liquid that got separated could meet the standards for going down the drain. His first setup was just a tank: dump in, add lime to raise the pH, let the solids settle, pump the water off the top. Simple started it all.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"You pretreat it.\" That is {tom} of {nawt} on getting septage into a treatment plant that doesn't take septage. He ran the analyticals and the liquid that separated could meet the standards for going down the drain. His first facility was a tank, lime to raise the pH, and pumping the water off the top once the solids settled.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Say the treatment plant near you doesn't take septage. {tom} of {nawt} told me what he did. He found that when you do the analyticals, the liquid that separates out of septage can meet the standards for going down the drain, so the answer is to pretreat it. His first facility was really just a tank. They dumped in, added lime to raise the pH enough for the solids to settle, kept pumping the water off the top, and took the thickened solids off the bottom. Is a plant in your area saying no?\n\n#septic #septage"
+    "tiktok": "Treatment plant says it doesn't take septage? {tom} of {nawt} says you pretreat it. When he ran the analyticals, the liquid that separated could meet the standards for going down the drain. His first setup for septage disposal was just a tank: dump in, add lime to raise the pH, let the solids settle, pump the water off the top. Is a plant near you saying no?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"You pretreat it.\" {tom} of {nawt} on how to dispose of septage at a treatment plant that doesn't take it. The liquid that separated could meet the standards for going down the drain. His first facility was a tank, lime to raise the pH, and pumping the water off the top once the solids settled.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Say the treatment plant near you doesn't take septage. {tom} of {nawt} told me what he did about disposal: he pretreated it. He found that after the analyticals, the liquid separated from septage could meet the standards for going down the drain. His first facility was really just a tank. They dumped in, added lime to raise the pH enough for the solids to settle, kept pumping the water off the top and took the thickened solids off the bottom. What would you do if your plant said no?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -187,7 +192,8 @@
     "facebook"
    ],
    "cover_at": 745.0,
-   "cover": "07_notes/shorts/covers/plant-that-said-no.jpg"
+   "cover": "07_notes/shorts/covers/plant-that-said-no.jpg",
+   "caption_y": 1443
   },
   {
    "id": "skip-the-operator",
@@ -199,16 +205,16 @@
      2603
     ]
    ],
-   "title": "Skip the operator,\ntalk to the *money guys*",
+   "title": "Need a dump site?\nSkip the *operator*",
    "fixes": {},
    "youtube": {
-    "title": "How to get a plant to take your septic loads: skip the operator",
-    "description": "{tom} of {nawt} says the operator at the gate won't help you because he's not getting paid any more for the aggravation. Talk to his bosses instead. Here is what to show them.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Need a septage dump site? Skip the operator, talk to the bosses",
+    "description": "Need a place to dump septage? {tom} of {nawt} says the plant operator at the gate isn't the one to ask, because he's not getting paid any more for the aggravation. Talk to his bosses and show them what the plant gets out of it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "The guy at the gate doesn't want to hear it. {tom} of {nawt} says the plant operator isn't getting paid any more for the aggravation of your septage. Talk to the Board of Public Works, the money guys, and show them how they make money, do community service and keep rates down for homeowners paying the sewer bill. Have you pitched the bosses?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"You need to talk to his bosses, the money guys.\" {tom} of {nawt} on why the operator at the gate will never say yes to your septage: he gets more aggravation and no more pay. Take a presentation to the Board of Public Works that shows how the plant makes money, does community service and keeps sewer rates down.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "When a plant won't take your septage, most of us argue with the guy at the gate. {tom} of {nawt} says don't. The operator isn't getting paid any more for the aggravation of your loads. His advice: talk to the Board of Public Works, the money guys, and bring a presentation that shows how they will make money, do community service and keep rates down for the homeowners paying the sewer bill. Have you ever gone over the operator's head?\n\n#septic #septage"
+    "tiktok": "If you need a place to dump septage, the operator at the gate is the wrong person to ask. {tom} of {nawt} says he's not getting paid any more for the aggravation. Talk to the Board of Public Works, the money guys, with a presentation on how they make money, do community service and keep sewer rates down for homeowners. Pitched the bosses yet?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"You need to talk to his bosses, the money guys.\" {tom} of {nawt} on getting a treatment plant to take your septage. The operator gets more aggravation and no more pay, so bring the Board of Public Works a presentation on how the plant makes money, does community service and keeps rates down.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "When you're looking for a place to dump septage and a plant says no, most of us argue with the guy at the gate. {tom} of {nawt} says don't. The operator isn't getting paid any more for the aggravation of your loads. Go to the Board of Public Works, the money guys, with a presentation that shows how they will make money, do community service and keep rates down for the homeowners paying the sewer bill. Have you ever gone over the operator's head?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -221,7 +227,8 @@
     "facebook"
    ],
    "cover_at": 1003.0,
-   "cover": "07_notes/shorts/covers/skip-the-operator.jpg"
+   "cover": "07_notes/shorts/covers/skip-the-operator.jpg",
+   "caption_y": 1526
   },
   {
    "id": "bleeding-money",
@@ -233,7 +240,7 @@
      5808
     ]
    ],
-   "title": "$0.05 to *$0.10*\nin 23 years",
+   "title": "Plant dump fee:\n5 to *10 cents*",
    "fixes": {
     "5728": "South",
     "5729": "Bend",
@@ -243,13 +250,13 @@
     "5791": "I"
    },
    "youtube": {
-    "title": "A septic plant owner on tipping fees: 10 cents a gallon vs 22 cents",
-    "description": "{tom} of {nawt} says his plant is now at 10 cents a gallon, and the nearby city charges around 22. He puts the margin at about 30%. Hear how it got there.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage plant dump fee: 5 cents to 10 cents a gallon in 23 years",
+    "description": "What 23 years of septage disposal fees looked like at one plant: {tom} of {nawt} says his plant is now at 10 cents a gallon, and a city plant nearby is around 22. He puts the margin at about 30%.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "\"In the meantime, I'm bleeding money.\" That's {tom} of {nawt} on waiting for a city to price itself out of the market. 23 years later his plant is at 10 cents a gallon, after only penny and half-penny increases. The city plant nearby is around 22 cents. He says there's probably a 30% margin in there. Would you take that deal?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"I'm bleeding money.\" {tom} of {nawt} on the two years it took a nearby city to price itself out of the market. 23 years later his plant is at 10 cents a gallon after only penny and half-penny increases, and the city is around 22 cents. He says there's probably a 30% margin in there.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "{tom} of {nawt} told me about the two years he spent bleeding money while he waited for a nearby city to price itself out of the market. They kept their word, but it took a while. 23 years later his plant just went to 10 cents a gallon this summer, after only penny and half-penny increases along the way. The city is around 22 cents, he thinks. He says there's probably a 30% margin at 10 cents. If you owned the plant, what would you charge?\n\n#septic #septage"
+    "tiktok": "\"In the meantime, I'm bleeding money.\" {tom} of {nawt} on waiting for a city to price its septage dump fee out of the market. 23 years later his plant is at 10 cents a gallon after only penny and half-penny increases, and the city plant nearby is around 22 cents. He says there's probably a 30% margin at 10 cents. Which side of that dump fee would you want to be on?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"I'm bleeding money.\" {tom} of {nawt} on the two years he waited for a nearby city's septage dump fee to price itself out of the market. 23 years later his plant is at 10 cents a gallon after only penny and half-penny increases, and the city is around 22 cents. He says there's probably a 30% margin in there.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Septage disposal fees look very different when you own the plant. {tom} of {nawt} told me about the two years he spent bleeding money while he waited for a nearby city to price its dump fee out of the market. They kept their word, but it took a while. 23 years later his plant went to 10 cents a gallon this summer, after only penny and half-penny increases along the way, and the city is around 22 cents, he thinks. He says there's probably a 30% margin in there. If you owned the plant, what would you charge?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -260,7 +267,8 @@
     "tiktok"
    ],
    "cover_at": 2112.0,
-   "cover": "07_notes/shorts/covers/bleeding-money.jpg"
+   "cover": "07_notes/shorts/covers/bleeding-money.jpg",
+   "caption_y": 1530
   },
   {
    "id": "where-to-hit",
@@ -272,18 +280,18 @@
      5969
     ]
    ],
-   "title": "Hitting it\nwas *$1*",
+   "title": "A septage plant\nsells *know-how*",
    "fixes": {
     "5967": "I"
    },
    "youtube": {
-    "title": "The $10,000 septic knowledge joke every pumper should hear",
-    "description": "{jon} told {tom} of {nawt} an old joke about a ship that won't start, a ball peen hammer and a $10,000 bill. The point is what you know is worth more than the work.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage disposal plant know-how: the $10,000 hammer joke",
+    "description": "What a septage disposal plant really sells: {jon} told {tom} of {nawt} an old joke about a ship that won't start, a ball peen hammer and a $10,000 bill. The point is that the know-how you've built is what you get paid for.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "A big ship won't start, so they call an old guy. He taps the engine with a ball peen hammer and it starts. He bills $10,000. Hitting it with the hammer was a dollar. The other $9,999 was knowing exactly where to hit. {jon} told it to {tom} of {nawt}: what you've put together is a royalty. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Hitting it with the hammer was a dollar. The other $9,999 was knowing exactly where to hit.\" {jon} told {tom} of {nawt} this old story about a big ship that won't start and a ball peen hammer. The knowledge you've built is what you're paid for. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "{jon} told {tom} of {nawt} an old story I love. A big ship won't start, so they call an old guy who feels around the engine and taps it once with a ball peen hammer. The engine starts. He bills $10,000, and when they ask why for one tap, he says hitting it with the hammer was a dollar and the other $9,999 was knowing exactly where to hit. Jon's point to Tom was that the knowledge he has put together is a royalty he gets paid for. What do you know that people pay you for?\n\n#septic #septage"
+    "tiktok": "What does a septage disposal plant really sell? Know-how. A big ship won't start, so they call an old guy. He taps the engine with a ball peen hammer and it starts. He bills $10,000. Hitting it was a dollar. The other $9,999 was knowing exactly where to hit. {jon} told it to {tom} of {nawt} about the knowledge behind his plants. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Hitting it with the hammer was a dollar. The other $9,999 was knowing exactly where to hit.\" {jon} told {tom} of {nawt} this old joke about a ship that won't start while talking about the know-how behind a septage disposal plant. What you've built in your head is what you get paid for. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Running a septage disposal plant takes know-how, and {jon} told {tom} of {nawt} an old story I love to explain it. A big ship won't start, so they call an old guy who feels around the engine and taps it once with a ball peen hammer. The engine starts. He bills $10,000, and when they ask why for one tap, he says hitting it with the hammer was a dollar and the other $9,999 was knowing exactly where to hit. Jon's point to Tom was that the knowledge he put together around his plants is a royalty he gets paid for. What do you know that people pay you for?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -294,7 +302,9 @@
     "tiktok"
    ],
    "cover_at": 2205.0,
-   "cover": "07_notes/shorts/covers/where-to-hit.jpg"
+   "cover": "07_notes/shorts/covers/where-to-hit.jpg",
+   "cover_with": "with Jon Jouvenaux of VibraWaste",
+   "caption_y": 1267
   },
   {
    "id": "lawyer-said-start",
@@ -306,7 +316,7 @@
      6503
     ]
    ],
-   "title": "The lawyer said\n*just start it*",
+   "title": "Septage plant?\nLawyer: *just do it*",
    "fixes": {
     "6375": "sewer",
     "6402": "I",
@@ -314,13 +324,13 @@
     "6480": "I"
    },
    "youtube": {
-    "title": "A septic plant owner's lawyer said just start it. Six weeks later...",
-    "description": "{tom} of {nawt} had the zoning review and the sewer authority's approval. His lawyer said just do it. It took six weeks before anybody knew what he was doing, and then it hit the fan.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Starting a septage plant? His lawyer said just do it",
+    "description": "What happened when {tom} of {nawt} built his first septage disposal plant: the zoning review and the sewer authority's approval were in hand, and his lawyer said just do it. It took six weeks before anybody knew what he was doing, and then it hit the fan.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "The zoning review was fine. The sewer authority had approved discharge. His lawyer said: just start it. {tom} of {nawt} did, and it took six weeks before anybody knew what he was doing. Then the neighbors and the township got involved, and it got expensive. But every time a lawyer's bill came, there was money in the bank. Would you have started?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"The lawyer said, just start it, just do it.\" {tom} of {nawt} had the zoning review and the sewer authority's approval. It took six weeks before anybody knew what he was doing, and then the neighbors and the township got involved and it cost a lot. Every time a lawyer's bill came, there was money in the bank.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "{tom} of {nawt} told me how his first septage plant started. The zoning review said it was okay and the sewer authority had approved the discharge. His lawyer's advice was to just do it. So he did, and it took six weeks before anybody knew what he was doing. Then it hit the fan. The neighbors and the township got involved, and it was a lot of expense, but it never stopped him, and every time a lawyer's bill came there was money in the bank. Would you have started?\n\n#septic #septage"
+    "tiktok": "Starting your own septage disposal plant? {tom} of {nawt} had the zoning review and the sewer authority's approval to discharge. His lawyer said: just start it. It took six weeks before anybody knew what he was doing. Then the neighbors and the township got involved and it got expensive, but every time a lawyer's bill came there was money in the bank. Would you have started?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"The lawyer said just start it, just do it.\" {tom} of {nawt} on opening his first septage disposal plant. He had the zoning review and the sewer authority's approval. It took six weeks before anybody knew what he was doing, then the neighbors and the township got involved and it cost a lot.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Building a septage disposal plant takes more than a good site. {tom} of {nawt} told me how his first one started: the zoning review said it was okay and the sewer authority had approved the discharge, so his lawyer's advice was to just do it. It took six weeks before anybody knew what he was doing. Then it hit the fan. The neighbors and the township got involved, and it was a lot of expense, but it never stopped him, and every time a lawyer's bill came there was money in the bank. What would you have done?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -333,7 +343,8 @@
     "facebook"
    ],
    "cover_at": 2362.0,
-   "cover": "07_notes/shorts/covers/lawyer-said-start.jpg"
+   "cover": "07_notes/shorts/covers/lawyer-said-start.jpg",
+   "caption_y": 1515
   },
   {
    "id": "repurpose-not-build",
@@ -345,7 +356,7 @@
      6890
     ]
    ],
-   "title": "Building new never\nmade the *numbers*",
+   "title": "New septage plants\nnever *paid*",
    "fixes": {
     "6838": "I",
     "6842": "I",
@@ -353,13 +364,13 @@
     "6883": "I'm"
    },
    "youtube": {
-    "title": "Why a septage plant owner repurposes buildings instead of building new",
-    "description": "{tom} of {nawt} says building a septage plant from the ground up never made the numbers work where he is. What worked was repurposing structures that already existed.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Why a new septage disposal plant never made his numbers work",
+    "description": "Building a septage disposal plant from scratch: {tom} of {nawt} says where he is, with septage dumping at six, seven or eight cents a gallon, he could never make the numbers work on a new build. What worked was repurposing existing structures.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Where {tom} of {nawt} works, septage runs six, seven, eight cents a gallon. He says he found it impossible to build a plant from the ground up and make the numbers work. What he's good at is repurposing existing structures. Sometimes the best plant is somebody else's old building. Anybody else thinking this way?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"I could never make the numbers work.\" {tom} of {nawt} on building a septage plant from the ground up where septage runs six, seven or eight cents a gallon. What worked for him was repurposing existing structures. Before you price a new building, look at what's already standing.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Everybody pictures building a septage plant from scratch. {tom} of {nawt} says where he is, with septage running six, seven or eight cents a gallon, he found it impossible to make the numbers work on a new build. He was never able to, he said. What he is good at is repurposing existing structures. If you're thinking about your own disposal, is there a building near you that's already standing?\n\n#septic #septage"
+    "tiktok": "Thinking about building your own septage disposal plant from the ground up? {tom} of {nawt} says where he is, septage dumps at six, seven or eight cents a gallon, and he found it impossible to make the numbers work on a new build. What he's good at is repurposing existing structures. Is there a building near you that's already standing?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"I could never make the numbers work.\" {tom} of {nawt} on building a septage disposal plant from the ground up where septage dumps at six, seven or eight cents a gallon. What worked for him was repurposing existing structures. Before you price a new building, look at what's already standing.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Everybody pictures building a septage disposal plant from scratch. {tom} of {nawt} says where he is, with septage dumping at six, seven or eight cents a gallon, he found it impossible to make the numbers work on a new build. He never could, he said. What he is good at is repurposing existing structures. If you're thinking about your own disposal, is there a building near you that's already standing?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -370,7 +381,9 @@
     "tiktok"
    ],
    "cover_at": 2556.0,
-   "cover": "07_notes/shorts/covers/repurpose-not-build.jpg"
+   "cover": "07_notes/shorts/covers/repurpose-not-build.jpg",
+   "caption_y": 1506,
+   "cover_raise": 200
   },
   {
    "id": "get-out-of-the-truck",
@@ -382,7 +395,7 @@
      8046
     ]
    ],
-   "title": "Get out of the truck,\nrun your *business*",
+   "title": "Disposal stuck?\nLeave the *truck*",
    "fixes": {
     "7988": "I",
     "7999": "I",
@@ -392,13 +405,13 @@
     "8037": "BS"
    },
    "youtube": {
-    "title": "Why more septic owners should get out of the truck and run the business",
-    "description": "{tom} of {nawt} says the reason progress on septage disposal is slow is that there aren't enough businessmen in this business. His advice: get your butt out of the truck.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage disposal is slow to change: get out of the truck",
+    "description": "Why has septage disposal been slow to change? {tom} of {nawt} says there aren't enough businessmen in this business, and he tells septic owners to get out of the truck and run the business.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "\"I think there aren't enough businessmen in this business.\" {tom} of {nawt} says when he talks to septic owners he tells them to get out of the truck and run the business. He gets it: they like running the truck, they know every customer, they enjoy that part of it. But that's not running the company. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Get your butt out of the truck and run your business.\" {tom} of {nawt} says that is what he tells septic owners. He gets why they don't: they like running the truck and they know all their customers. But he thinks there aren't enough businessmen in this business. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "I asked {tom} of {nawt} why other septic companies have been so slow to adopt what he's done. His answer was that there aren't enough businessmen in this business. When he talks to owners, he tells them to get their butt out of the truck and run the business. He understands why they don't. They like running the truck, they know all their customers and they enjoy that part of it. Are you running the truck or running the business?\n\n#septic #septage"
+    "tiktok": "Why is septage disposal so slow to get fixed? {tom} of {nawt} says there aren't enough businessmen in this business. He tells owners to get out of the truck and run the business. He gets it: they like running the truck, they know every customer, they enjoy that part of it. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Get your butt out of the truck and run your business.\" {tom} of {nawt} on why septage disposal solutions have been slow to spread. He says there aren't enough businessmen in this business. He gets why: owners like running the truck and know all their customers. Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "I asked {tom} of {nawt} why septage disposal solutions have been so slow to catch on. His answer was that there aren't enough businessmen in this business. When he talks to owners, he tells them to get their butt out of the truck and run the business. He understands why they don't. They like running the truck, they know all their customers and they enjoy that part of it. Are you running the truck or running the business?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -411,7 +424,8 @@
     "facebook"
    ],
    "cover_at": 2995.0,
-   "cover": "07_notes/shorts/covers/get-out-of-the-truck.jpg"
+   "cover": "07_notes/shorts/covers/get-out-of-the-truck.jpg",
+   "caption_y": 1458
   },
   {
    "id": "love-the-centrifuge",
@@ -423,16 +437,16 @@
      5169
     ]
    ],
-   "title": "I love the\n*centrifuge*",
+   "title": "I love my septage\n*centrifuge*",
    "fixes": {},
    "youtube": {
-    "title": "Septage centrifuge: expensive to fix, but one plant owner loves it",
-    "description": "{tom} of {nawt} had never used a centrifuge before his fourth plant. Now he loves them. They are expensive to maintain, but what comes out is beautiful.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage plant centrifuge: expensive to fix, but he loves it",
+    "description": "On dewatering septage at a disposal plant: {tom} of {nawt} had never used a centrifuge before his fourth plant, and now he loves them. They are expensive to maintain, but what comes out is beautiful.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "\"I love the centrifuge.\" {tom} of {nawt} had never used one until his number four plant. They run for years, but when you fix one it's like buying a whole new one. Still, what comes out of them is beautiful, and for an operator they're super simple to run because they're computer controlled. Would you pay for that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"What comes out of them is beautiful.\" {tom} of {nawt} on the centrifuge at his fourth plant. He had never used one before. They are expensive to maintain, and when you fix one it's like buying a new one, but they run for years and they're computer controlled, so they're super simple for an operator.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "{tom} of {nawt} told me he had never worked with a centrifuge before his fourth plant, and now he loves them. They're expensive to maintain. He says they run for years, but when you fix one it's like buying a whole new one. But what comes out of them is beautiful, and for the operator they are super simple to run because they're computer controlled for most of it. If you're looking at dewatering equipment, what matters most to you, the price or the product?\n\n#septic #septage"
+    "tiktok": "\"I love the centrifuge.\" {tom} of {nawt} on dewatering septage at his fourth disposal plant. He had never used one before. They run for years, but when you fix one it's like buying a whole new one. Still, what comes out is beautiful, and they're computer controlled, so they're super simple for an operator. Worth the repair bill?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"What comes out of them is beautiful.\" {tom} of {nawt} on the centrifuge at his fourth septage disposal plant. He had never used one before. They are expensive to maintain, and fixing one is like buying a new one, but they run for years and they're computer controlled, so they're super simple for an operator.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "If you're thinking about equipment for a septage disposal plant, here's what {tom} of {nawt} told me about the centrifuge. He had never worked with one before his fourth plant, and now he loves them. They're expensive to maintain, and he says they run for years, but when you fix one it's like buying a whole new one. What comes out of them is beautiful, though, and for the operator they are super simple because they're computer controlled for most of it. What matters more to you, the price or the product?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -443,7 +457,9 @@
     "tiktok"
    ],
    "cover_at": 1890.0,
-   "cover": "07_notes/shorts/covers/love-the-centrifuge.jpg"
+   "cover": "07_notes/shorts/covers/love-the-centrifuge.jpg",
+   "caption_y": 1489,
+   "cover_raise": 160
   },
   {
    "id": "same-rate-for-everyone",
@@ -455,7 +471,7 @@
      4091
     ]
    ],
-   "title": "Competitors paid\nthe *same rate*",
+   "title": "Same dump rate\nfor my *rivals*",
    "fixes": {
     "4000": "I",
     "4007": "Philadelphia",
@@ -465,13 +481,13 @@
     "4062": "I"
    },
    "youtube": {
-    "title": "A big septic pumper ran plants for his competitors. Here's why they trusted him",
-    "description": "{tom} of {nawt} was a big pumper, and three of his five plants took waste from other haulers. Competitors worried he would use what he learned. 23 years later they found out he was honest.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Competitors dumped at his septage plant for the same rate",
+    "description": "Three of his five septage disposal plants took waste from other haulers, and {tom} of {nawt} was a big pumper himself. Competitors worried about that. 23 years later they found out he was honest.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Three of his five plants took waste from other haulers, and {tom} of {nawt} was a big pumper himself. So the haulers worried he'd get into their business. 23 years later they found he was honest. He didn't want to be in the pumping business. They could fight over that, and everybody paid the same rate. Would your competitors trust you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"You're all paying the same rate when you get here.\" Three of his five plants took waste from other haulers, and {tom} of {nawt} was a big pumper himself. Haulers worried he would see what they were doing and take their business. 23 years later they found out he was honest, and he never wanted the trucks.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Of {tom}'s five plants, two were just for his own company. The other three took waste from other haulers, and he never was and never will be in the pumping business. He was a big pumper, so the haulers worried he would see what they were doing and start sending trucks after their customers. 23 years later, he said, they found out he was honest and didn't want to be in the pumping business. Everybody paid the same rate when they got there. That's {nawt}'s Secretary talking. Would your competitors trust you with their loads?\n\n#septic #septage"
+    "tiktok": "Hauling septage to a competitor's disposal plant takes trust. Three of his five plants took waste from other haulers, and {tom} of {nawt} was a big pumper himself. So the haulers worried he'd get into their business. 23 years later they found he was honest. He didn't want the trucks, and everyone paid the same rate. Would your competitors trust you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"You're all paying the same rate when you get here.\" Three of his five septage disposal plants took waste from other haulers, and {tom} of {nawt} was a big pumper himself. Haulers worried he would see what they were doing and take their business. 23 years later they found out he was honest, and he never wanted the trucks.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "{tom} of {nawt} told me that of his five septage disposal plants, two were just for his own company. The other three took waste from other haulers, and he never was and never will be in the pumping business. He was a big pumper, so the haulers worried he would see what they were doing and start sending trucks after their customers. 23 years later, he said, they found out he was honest and didn't want to be in the pumping business. Everybody paid the same rate when they got there. Would your competitors trust you with their loads?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -482,7 +498,8 @@
     "tiktok"
    ],
    "cover_at": 1503.0,
-   "cover": "07_notes/shorts/covers/same-rate-for-everyone.jpg"
+   "cover": "07_notes/shorts/covers/same-rate-for-everyone.jpg",
+   "caption_y": 1499
   },
   {
    "id": "sewer-fee-millions",
@@ -494,16 +511,16 @@
      7146
     ]
    ],
-   "title": "The sewer fee that\ncan hit *millions*",
+   "title": "Septage sewer fee:\n*millions*",
    "fixes": {},
    "youtube": {
-    "title": "The sewer capital fee that can cost a septic plant millions",
-    "description": "{tom} of {nawt} explains the impact fee a sewer authority can charge when you connect, how it is figured on gallons, and why it can turn into millions of dollars.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "title": "Septage plant sewer connection fee can cost millions",
+    "description": "Before you pipe a septage disposal plant into a sewer, ask about the capital reimbursement fee. {tom} of {nawt} says a house may pay a few thousand dollars, but a plant discharging 50,000 gallons a day does the ratio math and the fee reaches the millions.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Before you pipe a septage plant to the sewer, ask about the capital reimbursement fee. {tom} of {nawt} says a house might pay two, three or five thousand dollars. But if you want to discharge 50,000 gallons a day, the ratio works out to millions of dollars. A lot of times that's more than the property, he says. Did anyone warn you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Your capital reimbursement fee gets to be in the millions of dollars.\" {tom} of {nawt} on the sewer connection fee. A house might pay two, three or five thousand. A plant discharging 50,000 gallons a day does the ratio math, and it can cost more than the property.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Here's one I didn't know about. {tom} of {nawt} says when you connect to a sewer there can be an impact fee or capital reimbursement fee, your share of the plant and the pipes, and it's not the monthly bill. For a house it might be two, three or five thousand dollars. But a house discharges maybe 300 gallons a day. If you want to discharge 50,000 gallons a day, he says, you do the math on the ratio and the fee gets into the millions, often more than the property itself. Have you ever priced it out?\n\n#septic #septage"
+    "tiktok": "Before you pipe a septage disposal plant into the sewer, ask about the capital reimbursement fee. {tom} of {nawt} says a house might pay two, three or five thousand dollars. But if you want to discharge 50,000 gallons a day, the ratio works out to millions of dollars. A lot of times that's more than the property, he says. Did anyone warn you?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Your capital reimbursement fee gets to be in the millions of dollars.\" {tom} of {nawt} on the sewer connection fee for a septage disposal plant. A house might pay two, three or five thousand. A plant discharging 50,000 gallons a day does the ratio math, and it can cost more than the property.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Here's one I didn't know about septage disposal. {tom} of {nawt} says when a plant connects to a sewer there can be an impact fee or capital reimbursement fee, your share of the treatment plant and the pipes, and it's not the monthly bill. For a house it might be two, three or five thousand dollars. But a house discharges maybe 300 gallons a day. If you want to discharge 50,000 gallons a day, he says, you do the math on the ratio and the fee gets into the millions, a lot of times more than the property itself. Have you ever priced it out?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -514,7 +531,8 @@
     "tiktok"
    ],
    "cover_at": 2640.0,
-   "cover": "07_notes/shorts/covers/sewer-fee-millions.jpg"
+   "cover": "07_notes/shorts/covers/sewer-fee-millions.jpg",
+   "caption_y": 1521
   }
  ]
 }
