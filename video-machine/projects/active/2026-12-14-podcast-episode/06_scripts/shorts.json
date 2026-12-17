@@ -32,6 +32,15 @@
     "youtube",
     "facebook"
    ]
+  },
+  "vibrawaste": {
+   "name": "VibraWaste",
+   "youtube": "@VibraWaste",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ]
   }
  },
  "cover_with": "with Jason Harris of All About Septic Services",
@@ -60,12 +69,12 @@
    },
    "youtube": {
     "title": "What a septic hauler does when his dump site closes for a week",
-    "description": "{jason} of {aas} always figured he had a place to dump and nothing to worry about. Then the call came: the plant was down and closed for a week, and his customers kept calling every day.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} always figured he had a place to dump and nothing to worry about. Then the call came: the plant was down and closed for a week, and his customers kept calling every day. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "\"I don't have no care or worries in the world.\" That was {jason} of {aas} when he had a place to dump. Then the plant called and said they'd be closed for a week. His trucks had nowhere to go, and customers were still calling every single day. Ever been stuck with a full truck and nowhere to dump?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
-    "instagram": "\"People are still calling us every single day.\" {jason} of {aas} always had a place to dump, until the plant called to say it was closing for a week. A whole week with full trucks and no place to take them. What would you do?\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #pumper",
-    "facebook": "Picture a septic company that has always had a place to dump. No worries at all. Then the plant calls and says something went down and they'll be closed for a week. {jason} of {aas} told me that's exactly where he found himself, with customers still calling every single day and nowhere to take what his trucks were hauling. That call is what sent him looking for another way. Has your dump site ever shut down on you?\n\n#septic #septage"
+    "tiktok": "\"I don't have no care or worries in the world.\" That was {jason} of {aas} when he had a place to dump. Then the plant called and said they'd be closed for a week. His trucks had nowhere to go, and customers were still calling every single day. Ever been stuck with a full truck and nowhere to dump? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
+    "instagram": "\"People are still calling us every single day.\" {jason} of {aas} always had a place to dump, until the plant called to say it was closing for a week. A whole week with full trucks and no place to take them. What would you do? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #pumper",
+    "facebook": "Picture a septic company that has always had a place to dump. No worries at all. Then the plant calls and says something went down and they'll be closed for a week. {jason} of {aas} told me that's exactly where he found himself, with customers still calling every single day and nowhere to take what his trucks were hauling. That call is what sent him looking for another way. Has your dump site ever shut down on you? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -110,10 +119,10 @@
    },
    "youtube": {
     "title": "He bought a septage dewatering unit and waited a year to run it",
-    "description": "{jason} of {aas} bought his dewatering unit, then sat on it for about a year. Florida's rules were far tougher than he expected, and he had never asked about the permit or where the water would go.\n\nFull episode: {episode}\n\n#septic #septage #dewatering"
+    "description": "{jason} of {aas} bought his dewatering unit, then sat on it for about a year. Florida's rules were far tougher than he expected, and he had never asked about the permit or where the water would go. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #dewatering"
    },
    "captions": {
-    "tiktok": "He bought the equipment first and asked questions later. {jason} of {aas} had his dewatering unit for about a year before he could use it, because he'd only researched how to make it work. Not the permit. Not where the water goes. Not what happens after. Florida's rules were a lot to learn. Would you have asked first?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #dewatering #septicbusiness"
+    "tiktok": "He bought the equipment first and asked questions later. {jason} of {aas} had his dewatering unit for about a year before he could use it, because he'd only researched how to make it work. Not the permit. Not where the water goes. Not what happens after. Florida's rules were a lot to learn. Would you have asked first? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #dewatering #septicbusiness"
    },
    "approved": false,
    "layout": "crop",
@@ -154,10 +163,10 @@
    },
    "youtube": {
     "title": "He asked Florida's DEP if he could play with his septage water",
-    "description": "{jason} of {aas} had a plant running and wanted to clean the water enough to put on a pasture. So he called the DEP and asked a funny question: can I play with the water?\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
+    "description": "{jason} of {aas} had a plant running and wanted to clean the water enough to put on a pasture. So he called the DEP and asked a funny question: can I play with the water? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
    },
    "captions": {
-    "tiktok": "His plant was running, so {jason} of {aas} called the DEP and asked: can I play with the water? They said yes, as long as it didn't hit the ground. His first try was a pool sand filter. It clogged in about 10 minutes. So he added another. And another. Would you try it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness"
+    "tiktok": "His plant was running, so {jason} of {aas} called the DEP and asked: can I play with the water? They said yes, as long as it didn't hit the ground. His first try was a pool sand filter. It clogged in about 10 minutes. So he added another. And another. Would you try it? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness"
    },
    "approved": false,
    "layout": "crop",
@@ -192,10 +201,10 @@
    },
    "youtube": {
     "title": "How he cleans septage water with commercial pool filters and carbon",
-    "description": "{jason} of {aas} runs his water through the biggest commercial pool filters he can buy, loaded with carbon, and does it slowly on purpose. When it still looked cloudy, he added two more filters.\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
+    "description": "{jason} of {aas} runs his water through the biggest commercial pool filters he can buy, loaded with carbon, and does it slowly on purpose. When it still looked cloudy, he added two more filters. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
    },
    "captions": {
-    "tiktok": "20 cubic feet of carbon. 10 gallons a minute. {jason} of {aas} runs his water through commercial pool filters, and he runs it slow on purpose, because that's what AI told him: you can move it fast, but slower is better. It still came out cloudy. So he added a one micron filter, then a half micron. Would you build it this way?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness"
+    "tiktok": "20 cubic feet of carbon. 10 gallons a minute. {jason} of {aas} runs his water through commercial pool filters, and he runs it slow on purpose, because that's what AI told him: you can move it fast, but slower is better. It still came out cloudy. So he added a one micron filter, then a half micron. Would you build it this way? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness"
    },
    "approved": false,
    "layout": "crop",
@@ -229,10 +238,10 @@
    },
    "youtube": {
     "title": "Get the septage plant permit before you buy any equipment",
-    "description": "{jason} of {aas} says his biggest advice for anyone thinking about a septage plant is to jump through the first hurdles first. Get the permit in place before you spend money on equipment.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} says his biggest advice for anyone thinking about a septage plant is to jump through the first hurdles first. Get the permit in place before you spend money on equipment. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "Don't buy a treatment plant before you have a permit. {jason} of {aas} says to jump through the first hurdles first. You can spend all that money on equipment, and it does you no good if you can't get a permit for it. Is that the advice you'd give?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor"
+    "tiktok": "Don't buy a treatment plant before you have a permit. {jason} of {aas} says to jump through the first hurdles first. You can spend all that money on equipment, and it does you no good if you can't get a permit for it. Is that the advice you'd give? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -264,10 +273,10 @@
    },
    "youtube": {
     "title": "Why other septic haulers dump at his plant: it's always open",
-    "description": "{jason} of {aas} takes waste from other haulers, and he charges the same rate the city plant does. The only difference, he says: the city is always closed and he is always open.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} takes waste from other haulers, and he charges the same rate the city plant does. The only difference, he says: the city is always closed and he is always open. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "Other haulers dump at the plant {jason} of {aas} runs for a simple reason. He charges the same rate the city does. The only difference is the municipality is always closed and he's always open. They don't really have a choice at that point. Think that works at your plant too?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septichauler"
+    "tiktok": "Other haulers dump at the plant {jason} of {aas} runs for a simple reason. He charges the same rate the city does. The only difference is the municipality is always closed and he's always open. They don't really have a choice at that point. Think that works at your plant too? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septichauler"
    },
    "approved": false,
    "layout": "crop",
@@ -304,12 +313,12 @@
    },
    "youtube": {
     "title": "He paid 18 cents a gallon to dump septage. Here is what it costs now",
-    "description": "{jason} of {aas} paid 18 cents a gallon to dump before he built his own plant. Now he sends the water to one of four plants, and what they charge ranges from a penny to 7 cents a gallon.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} paid 18 cents a gallon to dump before he built his own plant. Now he sends the water to one of four plants, and what they charge ranges from a penny to 7 cents a gallon. My series co-host runs {vibrawaste}.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "18 cents a gallon. That's what {jason} of {aas} paid to dump before he built his own plant. Now he sends his processed water to four different plants. One charges a penny a gallon. One charges 2 cents. Avon Park charges 7 cents, so he tries to skip it. What are you paying to dump?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
-    "instagram": "\"18 cents a gallon.\" That's what {jason} of {aas} paid to dump before he built his own plant. Now he has four places to take his water: a penny a gallon at one, 2 cents at another, and 7 cents at Avon Park, which he avoids if he can.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #wastewater",
-    "facebook": "{jon} asked {jason} of {aas} what it cost him to dump before he started his own process. His answer was 18 cents a gallon. Now he sends the processed water to four different plants. One takes it for about a penny a gallon, another for 2 cents, and Avon Park charges 7 cents, so he tries not to use it unless he has to. If you haul septage, do you know your cost per gallon?\n\n#septic #septage"
+    "tiktok": "18 cents a gallon. That's what {jason} of {aas} paid to dump before he built his own plant. Now he sends his processed water to four different plants. One charges a penny a gallon. One charges 2 cents. Avon Park charges 7 cents, so he tries to skip it. What are you paying to dump? My series co-host runs {vibrawaste}.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
+    "instagram": "\"18 cents a gallon.\" That's what {jason} of {aas} paid to dump before he built his own plant. Now he has four places to take his water: a penny a gallon at one, 2 cents at another, and 7 cents at Avon Park, which he avoids if he can. My series co-host runs {vibrawaste}.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #wastewater",
+    "facebook": "{jon} asked {jason} of {aas} what it cost him to dump before he started his own process. His answer was 18 cents a gallon. Now he sends the processed water to four different plants. One takes it for about a penny a gallon, another for 2 cents, and Avon Park charges 7 cents, so he tries not to use it unless he has to. If you haul septage, do you know your cost per gallon? My series co-host runs {vibrawaste}.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -339,10 +348,10 @@
    "fixes": {},
    "youtube": {
     "title": "The email chain every septic company in his county reads",
-    "description": "{jason} of {aas} says septic companies in his area are a tight-knit group. When a customer refuses to pay or bounces a check, every company hears about it on one big email chain.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+    "description": "{jason} of {aas} says septic companies in his area are a tight-knit group. When a customer refuses to pay or bounces a check, every company hears about it on one big email chain. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
    },
    "captions": {
-    "tiktok": "Don't work at this address. They bounced a check on us. {jason} of {aas} says there's a massive email chain running through every septic company in his area, and when a customer burns one of them, the rest stay away. So who controls the industry now? His answer: we do. Is your area this tight-knit?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #septichauler"
+    "tiktok": "Don't work at this address. They bounced a check on us. {jason} of {aas} says there's a massive email chain running through every septic company in his area, and when a customer burns one of them, the rest stay away. So who controls the industry now? His answer: we do. Is your area this tight-knit? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #septichauler"
    },
    "approved": false,
    "layout": "crop",
@@ -382,12 +391,12 @@
    },
    "youtube": {
     "title": "200 neighbors showed up to stop his septage plant",
-    "description": "{jason} of {aas} wanted to move his plant onto his own property to save on trucking. He brought a slideshow showing how clean the water is. Then 200 people showed up to protest, and the county turned him down.\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
+    "description": "{jason} of {aas} wanted to move his plant onto his own property to save on trucking. He brought a slideshow showing how clean the water is. Then 200 people showed up to protest, and the county turned him down. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #wastewater"
    },
    "captions": {
-    "tiktok": "It's not even wastewater anymore, it's non-potable water. {jason} of {aas} showed the county board a whole slideshow of how clean it is. 200 people still showed up to protest, and the county said no. He only wanted to move his plant onto land he already owns. Would a slideshow have changed your neighbors' minds?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness",
-    "instagram": "\"It's not even wastewater anymore. It's non-potable water.\" {jason} of {aas} brought a slideshow to the county board to show how clean it is. 200 people came to protest anyway, and the county turned him down.\n\nFull episode: {episode}\n\n#septic #septage #wastewater #septicbusiness #nimby",
-    "facebook": "Here's a story about neighbors. {jason} of {aas} owns land, and the best move for his business was to put his plant right on it, so he wouldn't have to truck the water in. He went in front of the county board with a whole slideshow on how clean the water is. 200 people showed up to protest against it, and the board turned him down. It's not even wastewater anymore, he told them. It's non-potable water.\n\n#septic #septage"
+    "tiktok": "It's not even wastewater anymore, it's non-potable water. {jason} of {aas} showed the county board a whole slideshow of how clean it is. 200 people still showed up to protest, and the county said no. He only wanted to move his plant onto land he already owns. Would a slideshow have changed your neighbors' minds? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #wastewater #septicbusiness",
+    "instagram": "\"It's not even wastewater anymore. It's non-potable water.\" {jason} of {aas} brought a slideshow to the county board to show how clean it is. 200 people came to protest anyway, and the county turned him down. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #wastewater #septicbusiness #nimby",
+    "facebook": "Here's a story about neighbors. {jason} of {aas} owns land, and the best move for his business was to put his plant right on it, so he wouldn't have to truck the water in. He went in front of the county board with a whole slideshow on how clean the water is. 200 people showed up to protest against it, and the board turned him down. It's not even wastewater anymore, he told them. It's non-potable water. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -427,10 +436,10 @@
    },
    "youtube": {
     "title": "When the whole town showed up with pitchforks over a septage plant",
-    "description": "{jon} says a city council meeting on a septage dump looked like Young Frankenstein, with villagers and pitchforks. {jason} of {aas} wants to know why clean water on the ground is a problem when neighbors skip pumping their own tanks for 20 years.\n\nFull episode: {episode}\n\n#septic #septage #nimby"
+    "description": "{jon} says a city council meeting on a septage dump looked like Young Frankenstein, with villagers and pitchforks. {jason} of {aas} wants to know why clean water on the ground is a problem when neighbors skip pumping their own tanks for 20 years. My series co-host runs {vibrawaste}.\n\nFull episode: {episode}\n\n#septic #septage #nimby"
    },
    "captions": {
-    "tiktok": "\"Like the scene from Young Frankenstein, where all the villagers show up with pitchforks.\" {jon} on the night the mayor posted that the council would discuss his septage dump. {jason} of {aas}'s answer: what's the difference between clean water on the ground and neighbors who haven't pumped their tank in 20 years? Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #nimby #septicbusiness"
+    "tiktok": "\"Like the scene from Young Frankenstein, where all the villagers show up with pitchforks.\" {jon} on the night the mayor posted that the council would discuss his septage dump. {jason} of {aas}'s answer: what's the difference between clean water on the ground and neighbors who haven't pumped their tank in 20 years? Agree? My series co-host runs {vibrawaste}.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #nimby #septicbusiness"
    },
    "approved": false,
    "layout": "crop",
@@ -464,12 +473,12 @@
    },
    "youtube": {
     "title": "The DEP made him hire an engineer, so he had AI draw the site plan",
-    "description": "{jason} of {aas} had to bring an engineer into his plant permit. So he took a picture of his plant, asked AI for a site plan at the parcel address, and sent it over. The engineer added it to the plan, and the DEP approved it.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} had to bring an engineer into his plant permit. So he took a picture of his plant, asked AI for a site plan at the parcel address, and sent it over. The engineer added it to the plan, and the DEP approved it. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "The engineer asked which way the water flows. {jason} of {aas} said: I'll do you one better. He took a picture of his plant and had AI build a site plan for the parcel address. All he had to do was connect the pipes and show the direction of flow. The engineer put it on the plan, and the DEP approved it. Would you try that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
-    "instagram": "\"I'll do you one better. I used AI.\" {jason} of {aas} took a picture of his whole plant and asked AI to build a site plan at the parcel address. He connected the pipes and showed the direction of flow. The engineer put it on the plan and the DEP approved it.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #wastewater #ai",
-    "facebook": "The DEP told {jason} of {aas} he needed an engineer. When the engineer asked which way the water flows, Jason said he'd do him one better. He took a picture of his whole plant and asked AI to build a site plan at the parcel address. All he had to do was connect the pipes and show the direction of flow. He sent it to the engineer, who put it on the plan, and the DEP approved it. His question: why do I have to go through an engineer when I have everything right here in my brain?\n\n#septic #septage"
+    "tiktok": "The engineer asked which way the water flows. {jason} of {aas} said: I'll do you one better. He took a picture of his plant and had AI build a site plan for the parcel address. All he had to do was connect the pipes and show the direction of flow. The engineer put it on the plan, and the DEP approved it. Would you try that? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
+    "instagram": "\"I'll do you one better. I used AI.\" {jason} of {aas} took a picture of his whole plant and asked AI to build a site plan at the parcel address. He connected the pipes and showed the direction of flow. The engineer put it on the plan and the DEP approved it. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #wastewater #ai",
+    "facebook": "The DEP told {jason} of {aas} he needed an engineer. When the engineer asked which way the water flows, Jason said he'd do him one better. He took a picture of his whole plant and asked AI to build a site plan at the parcel address. All he had to do was connect the pipes and show the direction of flow. He sent it to the engineer, who put it on the plan, and the DEP approved it. His question: why do I have to go through an engineer when I have everything right here in my brain? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -507,10 +516,10 @@
    },
    "youtube": {
     "title": "He read every page of the septic code book, and the health department calls him",
-    "description": "{jason} of {aas} says reading is how he gets what he wants. He read all of his state's septic code book, every page, and now the health department calls him to ask about it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+    "description": "{jason} of {aas} says reading is how he gets what he wants. He read all of his state's septic code book, every page, and now the health department calls him to ask about it. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
    },
    "captions": {
-    "tiktok": "In order to get what you want, you have to read. {jason} of {aas} says his master contractor tests were closed book, so he read every page of the permitting code book. Now the health department calls him to ask if he's ever seen something before. His answer: turn to page 113. Have you read yours?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #septage"
+    "tiktok": "In order to get what you want, you have to read. {jason} of {aas} says his master contractor tests were closed book, so he read every page of the permitting code book. Now the health department calls him to ask if he's ever seen something before. His answer: turn to page 113. Have you read yours? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septiccontractor #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -543,12 +552,12 @@
    },
    "youtube": {
     "title": "Where to put a septage plant: next to something that smells worse than you",
-    "description": "{jason} of {aas} was told to put a plant by something that smells worse than you. {jon} has turkey and chicken houses next door. Jason has a pizza place, and he gets a slice.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+    "description": "{jason} of {aas} was told to put a plant by something that smells worse than you. {jon} has turkey and chicken houses next door. Jason has a pizza place, and he gets a slice. My series co-host runs {vibrawaste}.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "captions": {
-    "tiktok": "Somebody once told {jason} of {aas}: put your plant by something that smells worse than you. If something smells worse, nobody worries about your smell. {jon}'s clean water farm sits by poultry houses. Jason's plant is right next to a pizza place, and nobody there has ever complained. He gets a piece of pizza. Where would you put yours?\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
-    "instagram": "\"Put it by something that smells worse than you.\" That was the advice {jason} of {aas} got about where to put a plant. {jon}'s farm sits among poultry houses. Jason's plant is next door to a pizza place, and nobody complains about the smell.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #wastewater #septicpumper",
-    "facebook": "Where do you put a septage plant so the neighbors don't complain? {jason} of {aas} says someone told him to pick land next to something that smells worse than you do. {jon}'s clean water farm sits among turkey and chicken poultry houses, so his neighbors have never smelled a thing. Jason's whole plant is right next door to a pizza place, and nobody there complains. His favorite part: he gets a piece of pizza.\n\n#septic #septage"
+    "tiktok": "Somebody once told {jason} of {aas}: put your plant by something that smells worse than you. If something smells worse, nobody worries about your smell. {jon}'s clean water farm sits by poultry houses. Jason's plant is right next to a pizza place, and nobody there has ever complained. He gets a piece of pizza. Where would you put yours? My series co-host runs {vibrawaste}.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #septiccontractor",
+    "instagram": "\"Put it by something that smells worse than you.\" That was the advice {jason} of {aas} got about where to put a plant. {jon}'s farm sits among poultry houses. Jason's plant is next door to a pizza place, and nobody complains about the smell. My series co-host runs {vibrawaste}.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #wastewater #septicpumper",
+    "facebook": "Where do you put a septage plant so the neighbors don't complain? {jason} of {aas} says someone told him to pick land next to something that smells worse than you do. {jon}'s clean water farm sits among turkey and chicken poultry houses, so his neighbors have never smelled a thing. Jason's whole plant is right next door to a pizza place, and nobody there complains. His favorite part: he gets a piece of pizza. My series co-host runs {vibrawaste}.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
