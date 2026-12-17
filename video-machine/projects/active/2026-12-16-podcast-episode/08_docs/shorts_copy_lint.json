@@ -1,0 +1,54 @@
+{
+  "hour-to-dump": {
+    "fails": [],
+    "warns": []
+  },
+  "200k-dump-bill": {
+    "fails": [],
+    "warns": []
+  },
+  "only-water": {
+    "fails": [],
+    "warns": []
+  },
+  "dump-cleanup": {
+    "fails": [],
+    "warns": []
+  },
+  "ph-monitor": {
+    "fails": [],
+    "warns": []
+  },
+  "off-peak-release": {
+    "fails": [],
+    "warns": []
+  },
+  "ten-grand-per-truck": {
+    "fails": [],
+    "warns": []
+  },
+  "metered-sewer-bill": {
+    "fails": [],
+    "warns": []
+  },
+  "trash-out-first": {
+    "fails": [],
+    "warns": []
+  },
+  "shut-down-before": {
+    "fails": [],
+    "warns": []
+  },
+  "city-said-no": {
+    "fails": [],
+    "warns": []
+  },
+  "mayor-pitchforks": {
+    "fails": [],
+    "warns": []
+  },
+  "control-our-destiny": {
+    "fails": [],
+    "warns": []
+  }
+}

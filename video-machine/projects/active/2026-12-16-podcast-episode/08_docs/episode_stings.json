@@ -1,0 +1,29 @@
+[
+ {
+  "label": "after the series intro",
+  "kind": "series",
+  "music_start": 50.86,
+  "music_end": 56.86,
+  "gap_start": 51.2,
+  "gap_seconds": 5.0,
+  "next_voice": 56.46
+ },
+ {
+  "label": "before the sponsor read",
+  "kind": "commercial",
+  "music_start": 887.12,
+  "music_end": 891.12,
+  "gap_start": 887.5,
+  "gap_seconds": 3.04,
+  "next_voice": 890.72
+ },
+ {
+  "label": "after the sponsor read",
+  "kind": "commercial",
+  "music_start": 946.0,
+  "music_end": 950.0,
+  "gap_start": 946.35,
+  "gap_seconds": 2.92,
+  "next_voice": 949.59
+ }
+]
