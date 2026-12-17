@@ -1,0 +1,143 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:42.48,Title,,0,0,0,,{\an5\pos(540,250)}I read the {\c&H0060ECCD}whole{\c&H00FFFFFF&}\Nseptic code book
+Dialogue: 1,0:00:00.00,0:00:00.17,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}I{\c&H00FFFFFF&} learned that
+Dialogue: 1,0:00:00.17,0:00:00.75,Cap,,0,0,0,,{\pos(540,1450)}I {\c&H0060ECCD}learned{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:00.75,0:00:01.13,Cap,,0,0,0,,{\pos(540,1450)}I learned {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.13,0:00:01.29,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}you{\c&H00FFFFFF&} in order to
+Dialogue: 1,0:00:01.29,0:00:01.73,Cap,,0,0,0,,{\pos(540,1450)}you {\c&H0060ECCD}in{\c&H00FFFFFF&} order to
+Dialogue: 1,0:00:01.73,0:00:01.97,Cap,,0,0,0,,{\pos(540,1450)}you in {\c&H0060ECCD}order{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:01.97,0:00:02.19,Cap,,0,0,0,,{\pos(540,1450)}you in order {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.19,0:00:02.39,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}get{\c&H00FFFFFF&} what you want
+Dialogue: 1,0:00:02.39,0:00:02.61,Cap,,0,0,0,,{\pos(540,1450)}get {\c&H0060ECCD}what{\c&H00FFFFFF&} you want
+Dialogue: 1,0:00:02.61,0:00:02.77,Cap,,0,0,0,,{\pos(540,1450)}get what {\c&H0060ECCD}you{\c&H00FFFFFF&} want
+Dialogue: 1,0:00:02.77,0:00:03.05,Cap,,0,0,0,,{\pos(540,1450)}get what you {\c&H0060ECCD}want{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.05,0:00:03.23,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}you{\c&H00FFFFFF&} have to read
+Dialogue: 1,0:00:03.23,0:00:03.51,Cap,,0,0,0,,{\pos(540,1450)}you {\c&H0060ECCD}have{\c&H00FFFFFF&} to read
+Dialogue: 1,0:00:03.51,0:00:03.65,Cap,,0,0,0,,{\pos(540,1450)}you have {\c&H0060ECCD}to{\c&H00FFFFFF&} read
+Dialogue: 1,0:00:03.65,0:00:04.07,Cap,,0,0,0,,{\pos(540,1450)}you have to {\c&H0060ECCD}read{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.34,0:00:05.90,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}so{\c&H00FFFFFF&} yeah and I'm
+Dialogue: 1,0:00:05.90,0:00:07.11,Cap,,0,0,0,,{\pos(540,1450)}so {\c&H0060ECCD}yeah{\c&H00FFFFFF&} and I'm
+Dialogue: 1,0:00:07.11,0:00:07.87,Cap,,0,0,0,,{\pos(540,1450)}so yeah {\c&H0060ECCD}and{\c&H00FFFFFF&} I'm
+Dialogue: 1,0:00:07.87,0:00:08.13,Cap,,0,0,0,,{\pos(540,1450)}so yeah and {\c&H0060ECCD}I'm{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.13,0:00:08.29,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}just{\c&H00FFFFFF&} I'm just a
+Dialogue: 1,0:00:08.29,0:00:08.65,Cap,,0,0,0,,{\pos(540,1450)}just {\c&H0060ECCD}I'm{\c&H00FFFFFF&} just a
+Dialogue: 1,0:00:08.65,0:00:08.79,Cap,,0,0,0,,{\pos(540,1450)}just I'm {\c&H0060ECCD}just{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:08.79,0:00:08.97,Cap,,0,0,0,,{\pos(540,1450)}just I'm just {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.97,0:00:09.21,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}wealth{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:09.21,0:00:09.41,Cap,,0,0,0,,{\pos(540,1450)}wealth {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.41,0:00:09.77,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}knowledge{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.77,0:00:10.15,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}whenever{\c&H00FFFFFF&} it comes
+Dialogue: 1,0:00:10.15,0:00:10.39,Cap,,0,0,0,,{\pos(540,1450)}whenever {\c&H0060ECCD}it{\c&H00FFFFFF&} comes
+Dialogue: 1,0:00:10.39,0:00:10.65,Cap,,0,0,0,,{\pos(540,1450)}whenever it {\c&H0060ECCD}comes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.65,0:00:10.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}down{\c&H00FFFFFF&} to you know
+Dialogue: 1,0:00:10.95,0:00:11.29,Cap,,0,0,0,,{\pos(540,1450)}down {\c&H0060ECCD}to{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:11.29,0:00:12.05,Cap,,0,0,0,,{\pos(540,1450)}down to {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:12.05,0:00:12.23,Cap,,0,0,0,,{\pos(540,1450)}down to you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.23,0:00:12.85,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}learning{\c&H00FFFFFF&} things
+Dialogue: 1,0:00:12.85,0:00:13.31,Cap,,0,0,0,,{\pos(540,1450)}learning {\c&H0060ECCD}things{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.31,0:00:13.71,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}like{\c&H00FFFFFF&} even
+Dialogue: 1,0:00:13.71,0:00:14.21,Cap,,0,0,0,,{\pos(540,1450)}like {\c&H0060ECCD}even{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.21,0:00:14.61,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}whenever{\c&H00FFFFFF&} I went
+Dialogue: 1,0:00:14.61,0:00:14.79,Cap,,0,0,0,,{\pos(540,1450)}whenever {\c&H0060ECCD}I{\c&H00FFFFFF&} went
+Dialogue: 1,0:00:14.79,0:00:14.95,Cap,,0,0,0,,{\pos(540,1450)}whenever I {\c&H0060ECCD}went{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.95,0:00:15.07,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}and{\c&H00FFFFFF&} took my
+Dialogue: 1,0:00:15.07,0:00:15.27,Cap,,0,0,0,,{\pos(540,1450)}and {\c&H0060ECCD}took{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:15.27,0:00:15.51,Cap,,0,0,0,,{\pos(540,1450)}and took {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.51,0:00:15.89,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}master{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.89,0:00:16.75,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}contractor's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.75,0:00:17.07,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}license{\c&H00FFFFFF&} to get my
+Dialogue: 1,0:00:17.07,0:00:17.31,Cap,,0,0,0,,{\pos(540,1450)}license {\c&H0060ECCD}to{\c&H00FFFFFF&} get my
+Dialogue: 1,0:00:17.31,0:00:17.47,Cap,,0,0,0,,{\pos(540,1450)}license to {\c&H0060ECCD}get{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:17.47,0:00:17.67,Cap,,0,0,0,,{\pos(540,1450)}license to get {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.67,0:00:18.07,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}license{\c&H00FFFFFF&} there was
+Dialogue: 1,0:00:18.07,0:00:18.77,Cap,,0,0,0,,{\pos(540,1450)}license {\c&H0060ECCD}there{\c&H00FFFFFF&} was
+Dialogue: 1,0:00:18.77,0:00:18.95,Cap,,0,0,0,,{\pos(540,1450)}license there {\c&H0060ECCD}was{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.95,0:00:19.15,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}like{\c&H00FFFFFF&} total of
+Dialogue: 1,0:00:19.15,0:00:19.67,Cap,,0,0,0,,{\pos(540,1450)}like {\c&H0060ECCD}total{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:19.67,0:00:19.89,Cap,,0,0,0,,{\pos(540,1450)}like total {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.89,0:00:20.03,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}like{\c&H00FFFFFF&} five tests
+Dialogue: 1,0:00:20.03,0:00:20.35,Cap,,0,0,0,,{\pos(540,1450)}like {\c&H0060ECCD}five{\c&H00FFFFFF&} tests
+Dialogue: 1,0:00:20.35,0:00:20.71,Cap,,0,0,0,,{\pos(540,1450)}like five {\c&H0060ECCD}tests{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.71,0:00:20.87,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}that{\c&H00FFFFFF&} I had taken
+Dialogue: 1,0:00:20.87,0:00:20.97,Cap,,0,0,0,,{\pos(540,1450)}that {\c&H0060ECCD}I{\c&H00FFFFFF&} had taken
+Dialogue: 1,0:00:20.97,0:00:21.13,Cap,,0,0,0,,{\pos(540,1450)}that I {\c&H0060ECCD}had{\c&H00FFFFFF&} taken
+Dialogue: 1,0:00:21.13,0:00:21.49,Cap,,0,0,0,,{\pos(540,1450)}that I had {\c&H0060ECCD}taken{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.49,0:00:21.69,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}in{\c&H00FFFFFF&} order to get
+Dialogue: 1,0:00:21.69,0:00:21.75,Cap,,0,0,0,,{\pos(540,1450)}in {\c&H0060ECCD}order{\c&H00FFFFFF&} to get
+Dialogue: 1,0:00:21.75,0:00:21.97,Cap,,0,0,0,,{\pos(540,1450)}in order {\c&H0060ECCD}to{\c&H00FFFFFF&} get
+Dialogue: 1,0:00:21.97,0:00:22.15,Cap,,0,0,0,,{\pos(540,1450)}in order to {\c&H0060ECCD}get{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.15,0:00:22.33,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}it{\c&H00FFFFFF&} and everything
+Dialogue: 1,0:00:22.33,0:00:22.95,Cap,,0,0,0,,{\pos(540,1450)}it {\c&H0060ECCD}and{\c&H00FFFFFF&} everything
+Dialogue: 1,0:00:22.95,0:00:23.33,Cap,,0,0,0,,{\pos(540,1450)}it and {\c&H0060ECCD}everything{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.33,0:00:23.61,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}was{\c&H00FFFFFF&} closed book
+Dialogue: 1,0:00:23.61,0:00:23.95,Cap,,0,0,0,,{\pos(540,1450)}was {\c&H0060ECCD}closed{\c&H00FFFFFF&} book
+Dialogue: 1,0:00:23.95,0:00:24.33,Cap,,0,0,0,,{\pos(540,1450)}was closed {\c&H0060ECCD}book{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.33,0:00:25.11,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}well{\c&H00FFFFFF&} that they
+Dialogue: 1,0:00:25.11,0:00:25.47,Cap,,0,0,0,,{\pos(540,1450)}well {\c&H0060ECCD}that{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:25.47,0:00:26.09,Cap,,0,0,0,,{\pos(540,1450)}well that {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.09,0:00:26.39,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}are{\c&H00FFFFFF&} permitting
+Dialogue: 1,0:00:26.39,0:00:26.99,Cap,,0,0,0,,{\pos(540,1450)}are {\c&H0060ECCD}permitting{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.99,0:00:27.47,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}our{\c&H00FFFFFF&} our code book
+Dialogue: 1,0:00:27.47,0:00:28.13,Cap,,0,0,0,,{\pos(540,1450)}our {\c&H0060ECCD}our{\c&H00FFFFFF&} code book
+Dialogue: 1,0:00:28.13,0:00:28.35,Cap,,0,0,0,,{\pos(540,1450)}our our {\c&H0060ECCD}code{\c&H00FFFFFF&} book
+Dialogue: 1,0:00:28.35,0:00:28.63,Cap,,0,0,0,,{\pos(540,1450)}our our code {\c&H0060ECCD}book{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.63,0:00:28.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}is{\c&H00FFFFFF&} like a hundred
+Dialogue: 1,0:00:28.95,0:00:29.51,Cap,,0,0,0,,{\pos(540,1450)}is {\c&H0060ECCD}like{\c&H00FFFFFF&} a hundred
+Dialogue: 1,0:00:29.51,0:00:29.63,Cap,,0,0,0,,{\pos(540,1450)}is like {\c&H0060ECCD}a{\c&H00FFFFFF&} hundred
+Dialogue: 1,0:00:29.63,0:00:29.85,Cap,,0,0,0,,{\pos(540,1450)}is like a {\c&H0060ECCD}hundred{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.85,0:00:30.17,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}some{\c&H00FFFFFF&} odd pages I
+Dialogue: 1,0:00:30.17,0:00:30.37,Cap,,0,0,0,,{\pos(540,1450)}some {\c&H0060ECCD}odd{\c&H00FFFFFF&} pages I
+Dialogue: 1,0:00:30.37,0:00:30.77,Cap,,0,0,0,,{\pos(540,1450)}some odd {\c&H0060ECCD}pages{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:30.77,0:00:31.51,Cap,,0,0,0,,{\pos(540,1450)}some odd pages {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.51,0:00:31.93,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}sat{\c&H00FFFFFF&} there and
+Dialogue: 1,0:00:31.93,0:00:32.21,Cap,,0,0,0,,{\pos(540,1450)}sat {\c&H0060ECCD}there{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:32.21,0:00:32.39,Cap,,0,0,0,,{\pos(540,1450)}sat there {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.39,0:00:32.65,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}read{\c&H00FFFFFF&} every single
+Dialogue: 1,0:00:32.65,0:00:33.11,Cap,,0,0,0,,{\pos(540,1450)}read {\c&H0060ECCD}every{\c&H00FFFFFF&} single
+Dialogue: 1,0:00:33.11,0:00:33.53,Cap,,0,0,0,,{\pos(540,1450)}read every {\c&H0060ECCD}single{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.53,0:00:34.01,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}page{\c&H00FFFFFF&} like the
+Dialogue: 1,0:00:34.01,0:00:34.29,Cap,,0,0,0,,{\pos(540,1450)}page {\c&H0060ECCD}like{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:34.29,0:00:34.43,Cap,,0,0,0,,{\pos(540,1450)}page like {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.43,0:00:34.69,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}back{\c&H00FFFFFF&} of my hand
+Dialogue: 1,0:00:34.69,0:00:34.79,Cap,,0,0,0,,{\pos(540,1450)}back {\c&H0060ECCD}of{\c&H00FFFFFF&} my hand
+Dialogue: 1,0:00:34.79,0:00:34.97,Cap,,0,0,0,,{\pos(540,1450)}back of {\c&H0060ECCD}my{\c&H00FFFFFF&} hand
+Dialogue: 1,0:00:34.97,0:00:35.37,Cap,,0,0,0,,{\pos(540,1450)}back of my {\c&H0060ECCD}hand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.37,0:00:35.97,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}and{\c&H00FFFFFF&} that people
+Dialogue: 1,0:00:35.97,0:00:36.21,Cap,,0,0,0,,{\pos(540,1450)}and {\c&H0060ECCD}that{\c&H00FFFFFF&} people
+Dialogue: 1,0:00:36.21,0:00:36.63,Cap,,0,0,0,,{\pos(540,1450)}and that {\c&H0060ECCD}people{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.63,0:00:36.87,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}at{\c&H00FFFFFF&} the health
+Dialogue: 1,0:00:36.87,0:00:36.95,Cap,,0,0,0,,{\pos(540,1450)}at {\c&H0060ECCD}the{\c&H00FFFFFF&} health
+Dialogue: 1,0:00:36.95,0:00:37.13,Cap,,0,0,0,,{\pos(540,1450)}at the {\c&H0060ECCD}health{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.13,0:00:37.51,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}department{\c&H00FFFFFF&} will
+Dialogue: 1,0:00:37.51,0:00:37.71,Cap,,0,0,0,,{\pos(540,1450)}department {\c&H0060ECCD}will{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.71,0:00:37.91,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}call{\c&H00FFFFFF&} me up be
+Dialogue: 1,0:00:37.91,0:00:38.07,Cap,,0,0,0,,{\pos(540,1450)}call {\c&H0060ECCD}me{\c&H00FFFFFF&} up be
+Dialogue: 1,0:00:38.07,0:00:38.19,Cap,,0,0,0,,{\pos(540,1450)}call me {\c&H0060ECCD}up{\c&H00FFFFFF&} be
+Dialogue: 1,0:00:38.19,0:00:38.33,Cap,,0,0,0,,{\pos(540,1450)}call me up {\c&H0060ECCD}be{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.33,0:00:38.55,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}like{\c&H00FFFFFF&} have you
+Dialogue: 1,0:00:38.55,0:00:39.33,Cap,,0,0,0,,{\pos(540,1450)}like {\c&H0060ECCD}have{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:39.33,0:00:39.43,Cap,,0,0,0,,{\pos(540,1450)}like have {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.43,0:00:39.57,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}ever{\c&H00FFFFFF&} seen this
+Dialogue: 1,0:00:39.57,0:00:39.85,Cap,,0,0,0,,{\pos(540,1450)}ever {\c&H0060ECCD}seen{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:39.85,0:00:40.11,Cap,,0,0,0,,{\pos(540,1450)}ever seen {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.11,0:00:40.41,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}before{\c&H00FFFFFF&} I'm like
+Dialogue: 1,0:00:40.41,0:00:40.69,Cap,,0,0,0,,{\pos(540,1450)}before {\c&H0060ECCD}I'm{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:40.69,0:00:40.89,Cap,,0,0,0,,{\pos(540,1450)}before I'm {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.89,0:00:41.05,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} turn page
+Dialogue: 1,0:00:41.05,0:00:41.31,Cap,,0,0,0,,{\pos(540,1450)}yeah {\c&H0060ECCD}turn{\c&H00FFFFFF&} page
+Dialogue: 1,0:00:41.31,0:00:41.65,Cap,,0,0,0,,{\pos(540,1450)}yeah turn {\c&H0060ECCD}page{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.65,0:00:42.63,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}113{\c&H00FFFFFF&}

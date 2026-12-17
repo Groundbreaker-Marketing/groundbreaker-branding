@@ -1,0 +1,149 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:47.74,Title,,0,0,0,,{\an5\pos(540,250)}Septage {\c&H0060ECCD}pitchforks{\c&H00FFFFFF&}:\Nnot in my backyard
+Dialogue: 1,0:00:00.00,0:00:00.27,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}and{\c&H00FFFFFF&} when the
+Dialogue: 1,0:00:00.27,0:00:00.95,Cap,,0,0,0,,{\pos(540,1450)}and {\c&H0060ECCD}when{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:00.95,0:00:01.27,Cap,,0,0,0,,{\pos(540,1450)}and when {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.27,0:00:01.61,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}mayor{\c&H00FFFFFF&} put out on
+Dialogue: 1,0:00:01.61,0:00:01.93,Cap,,0,0,0,,{\pos(540,1450)}mayor {\c&H0060ECCD}put{\c&H00FFFFFF&} out on
+Dialogue: 1,0:00:01.93,0:00:02.15,Cap,,0,0,0,,{\pos(540,1450)}mayor put {\c&H0060ECCD}out{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:02.15,0:00:02.41,Cap,,0,0,0,,{\pos(540,1450)}mayor put out {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.41,0:00:02.79,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}on{\c&H00FFFFFF&} Facebook that
+Dialogue: 1,0:00:02.79,0:00:03.25,Cap,,0,0,0,,{\pos(540,1450)}on {\c&H0060ECCD}Facebook{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:03.25,0:00:03.93,Cap,,0,0,0,,{\pos(540,1450)}on Facebook {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.93,0:00:04.31,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} city council
+Dialogue: 1,0:00:04.31,0:00:04.55,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}city{\c&H00FFFFFF&} council
+Dialogue: 1,0:00:04.55,0:00:04.89,Cap,,0,0,0,,{\pos(540,1450)}the city {\c&H0060ECCD}council{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.89,0:00:05.13,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}meeting{\c&H00FFFFFF&} was going
+Dialogue: 1,0:00:05.13,0:00:05.39,Cap,,0,0,0,,{\pos(540,1450)}meeting {\c&H0060ECCD}was{\c&H00FFFFFF&} going
+Dialogue: 1,0:00:05.39,0:00:05.51,Cap,,0,0,0,,{\pos(540,1450)}meeting was {\c&H0060ECCD}going{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.51,0:00:05.59,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}to{\c&H00FFFFFF&} be discussing
+Dialogue: 1,0:00:05.59,0:00:05.71,Cap,,0,0,0,,{\pos(540,1450)}to {\c&H0060ECCD}be{\c&H00FFFFFF&} discussing
+Dialogue: 1,0:00:05.71,0:00:06.35,Cap,,0,0,0,,{\pos(540,1450)}to be {\c&H0060ECCD}discussing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.35,0:00:07.41,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}BBB{\c&H00FFFFFF&} doing a
+Dialogue: 1,0:00:07.41,0:00:07.83,Cap,,0,0,0,,{\pos(540,1450)}BBB {\c&H0060ECCD}doing{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:07.83,0:00:08.11,Cap,,0,0,0,,{\pos(540,1450)}BBB doing {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.11,0:00:08.59,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}sewage{\c&H00FFFFFF&} dump on
+Dialogue: 1,0:00:08.59,0:00:08.93,Cap,,0,0,0,,{\pos(540,1450)}sewage {\c&H0060ECCD}dump{\c&H00FFFFFF&} on
+Dialogue: 1,0:00:08.93,0:00:09.81,Cap,,0,0,0,,{\pos(540,1450)}sewage dump {\c&H0060ECCD}on{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.81,0:00:10.03,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}that{\c&H00FFFFFF&} property
+Dialogue: 1,0:00:10.03,0:00:11.65,Cap,,0,0,0,,{\pos(540,1450)}that {\c&H0060ECCD}property{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.65,0:00:11.99,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} it was like
+Dialogue: 1,0:00:11.99,0:00:12.19,Cap,,0,0,0,,{\pos(540,1450)}yeah {\c&H0060ECCD}it{\c&H00FFFFFF&} was like
+Dialogue: 1,0:00:12.19,0:00:12.53,Cap,,0,0,0,,{\pos(540,1450)}yeah it {\c&H0060ECCD}was{\c&H00FFFFFF&} like
+Dialogue: 1,0:00:12.53,0:00:12.75,Cap,,0,0,0,,{\pos(540,1450)}yeah it was {\c&H0060ECCD}like{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.75,0:00:12.99,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} scene from
+Dialogue: 1,0:00:12.99,0:00:13.31,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}scene{\c&H00FFFFFF&} from
+Dialogue: 1,0:00:13.31,0:00:13.63,Cap,,0,0,0,,{\pos(540,1450)}the scene {\c&H0060ECCD}from{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.63,0:00:14.53,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}young{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.53,0:00:15.25,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}Frankenstein{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:15.25,0:00:15.55,Cap,,0,0,0,,{\pos(540,1450)}Frankenstein {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.55,0:00:15.99,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}beauty{\c&H00FFFFFF&} and the
+Dialogue: 1,0:00:15.99,0:00:16.13,Cap,,0,0,0,,{\pos(540,1450)}beauty {\c&H0060ECCD}and{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:16.13,0:00:16.21,Cap,,0,0,0,,{\pos(540,1450)}beauty and {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.21,0:00:16.41,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}beast{\c&H00FFFFFF&} where all
+Dialogue: 1,0:00:16.41,0:00:16.63,Cap,,0,0,0,,{\pos(540,1450)}beast {\c&H0060ECCD}where{\c&H00FFFFFF&} all
+Dialogue: 1,0:00:16.63,0:00:16.79,Cap,,0,0,0,,{\pos(540,1450)}beast where {\c&H0060ECCD}all{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.79,0:00:16.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} villagers
+Dialogue: 1,0:00:16.95,0:00:17.39,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}villagers{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.39,0:00:17.73,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}show{\c&H00FFFFFF&} up with
+Dialogue: 1,0:00:17.73,0:00:17.93,Cap,,0,0,0,,{\pos(540,1450)}show {\c&H0060ECCD}up{\c&H00FFFFFF&} with
+Dialogue: 1,0:00:17.93,0:00:18.07,Cap,,0,0,0,,{\pos(540,1450)}show up {\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.07,0:00:18.45,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}forches{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:18.45,0:00:18.65,Cap,,0,0,0,,{\pos(540,1450)}forches {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.65,0:00:19.37,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}pitchforks{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:19.37,0:00:20.39,Cap,,0,0,0,,{\pos(540,1450)}pitchforks {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.39,0:00:20.87,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}not{\c&H00FFFFFF&} in my
+Dialogue: 1,0:00:20.87,0:00:21.01,Cap,,0,0,0,,{\pos(540,1450)}not {\c&H0060ECCD}in{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:21.01,0:00:21.19,Cap,,0,0,0,,{\pos(540,1450)}not in {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.19,0:00:21.69,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}backyard{\c&H00FFFFFF&} that's
+Dialogue: 1,0:00:21.69,0:00:22.09,Cap,,0,0,0,,{\pos(540,1450)}backyard {\c&H0060ECCD}that's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.09,0:00:22.33,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}that{\c&H00FFFFFF&} NIMBY not in
+Dialogue: 1,0:00:22.33,0:00:22.79,Cap,,0,0,0,,{\pos(540,1450)}that {\c&H0060ECCD}NIMBY{\c&H00FFFFFF&} not in
+Dialogue: 1,0:00:22.79,0:00:23.57,Cap,,0,0,0,,{\pos(540,1450)}that NIMBY {\c&H0060ECCD}not{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:23.57,0:00:23.75,Cap,,0,0,0,,{\pos(540,1450)}that NIMBY not {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.75,0:00:23.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}my{\c&H00FFFFFF&} backyard thing
+Dialogue: 1,0:00:23.95,0:00:24.39,Cap,,0,0,0,,{\pos(540,1450)}my {\c&H0060ECCD}backyard{\c&H00FFFFFF&} thing
+Dialogue: 1,0:00:24.39,0:00:24.73,Cap,,0,0,0,,{\pos(540,1450)}my backyard {\c&H0060ECCD}thing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.73,0:00:24.91,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}is{\c&H00FFFFFF&} our biggest
+Dialogue: 1,0:00:24.91,0:00:25.07,Cap,,0,0,0,,{\pos(540,1450)}is {\c&H0060ECCD}our{\c&H00FFFFFF&} biggest
+Dialogue: 1,0:00:25.07,0:00:25.49,Cap,,0,0,0,,{\pos(540,1450)}is our {\c&H0060ECCD}biggest{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.49,0:00:26.05,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} our biggest
+Dialogue: 1,0:00:26.05,0:00:26.17,Cap,,0,0,0,,{\pos(540,1450)}it's {\c&H0060ECCD}our{\c&H00FFFFFF&} biggest
+Dialogue: 1,0:00:26.17,0:00:26.45,Cap,,0,0,0,,{\pos(540,1450)}it's our {\c&H0060ECCD}biggest{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.45,0:00:26.77,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}hurdle{\c&H00FFFFFF&} in this
+Dialogue: 1,0:00:26.77,0:00:27.01,Cap,,0,0,0,,{\pos(540,1450)}hurdle {\c&H0060ECCD}in{\c&H00FFFFFF&} this
+Dialogue: 1,0:00:27.01,0:00:27.21,Cap,,0,0,0,,{\pos(540,1450)}hurdle in {\c&H0060ECCD}this{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.21,0:00:27.74,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}industry{\c&H00FFFFFF&} yeah I
+Dialogue: 1,0:00:27.74,0:00:28.26,Cap,,0,0,0,,{\pos(540,1450)}industry {\c&H0060ECCD}yeah{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:28.26,0:00:29.25,Cap,,0,0,0,,{\pos(540,1450)}industry yeah {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.93,0:00:30.07,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}mean{\c&H00FFFFFF&} I looked at
+Dialogue: 1,0:00:30.07,0:00:30.27,Cap,,0,0,0,,{\pos(540,1450)}mean {\c&H0060ECCD}I{\c&H00FFFFFF&} looked at
+Dialogue: 1,0:00:30.27,0:00:30.61,Cap,,0,0,0,,{\pos(540,1450)}mean I {\c&H0060ECCD}looked{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:30.61,0:00:30.81,Cap,,0,0,0,,{\pos(540,1450)}mean I looked {\c&H0060ECCD}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.81,0:00:30.99,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}it{\c&H00FFFFFF&} you know to
+Dialogue: 1,0:00:30.99,0:00:31.23,Cap,,0,0,0,,{\pos(540,1450)}it {\c&H0060ECCD}you{\c&H00FFFFFF&} know to
+Dialogue: 1,0:00:31.23,0:00:31.41,Cap,,0,0,0,,{\pos(540,1450)}it you {\c&H0060ECCD}know{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:31.41,0:00:31.69,Cap,,0,0,0,,{\pos(540,1450)}it you know {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.69,0:00:31.89,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} I and I
+Dialogue: 1,0:00:31.89,0:00:32.19,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}I{\c&H00FFFFFF&} and I
+Dialogue: 1,0:00:32.19,0:00:32.41,Cap,,0,0,0,,{\pos(540,1450)}the I {\c&H0060ECCD}and{\c&H00FFFFFF&} I
+Dialogue: 1,0:00:32.41,0:00:32.53,Cap,,0,0,0,,{\pos(540,1450)}the I and {\c&H0060ECCD}I{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.53,0:00:32.75,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}even{\c&H00FFFFFF&} brought it
+Dialogue: 1,0:00:32.75,0:00:33.01,Cap,,0,0,0,,{\pos(540,1450)}even {\c&H0060ECCD}brought{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:33.01,0:00:33.19,Cap,,0,0,0,,{\pos(540,1450)}even brought {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.19,0:00:33.35,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}up{\c&H00FFFFFF&} in front of
+Dialogue: 1,0:00:33.35,0:00:33.53,Cap,,0,0,0,,{\pos(540,1450)}up {\c&H0060ECCD}in{\c&H00FFFFFF&} front of
+Dialogue: 1,0:00:33.53,0:00:33.65,Cap,,0,0,0,,{\pos(540,1450)}up in {\c&H0060ECCD}front{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:33.65,0:00:33.75,Cap,,0,0,0,,{\pos(540,1450)}up in front {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.75,0:00:33.83,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} board and I'm
+Dialogue: 1,0:00:33.83,0:00:34.09,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}board{\c&H00FFFFFF&} and I'm
+Dialogue: 1,0:00:34.09,0:00:34.27,Cap,,0,0,0,,{\pos(540,1450)}the board {\c&H0060ECCD}and{\c&H00FFFFFF&} I'm
+Dialogue: 1,0:00:34.27,0:00:34.43,Cap,,0,0,0,,{\pos(540,1450)}the board and {\c&H0060ECCD}I'm{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.43,0:00:34.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}like{\c&H00FFFFFF&} what's the
+Dialogue: 1,0:00:34.95,0:00:36.07,Cap,,0,0,0,,{\pos(540,1450)}like {\c&H0060ECCD}what's{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:36.07,0:00:36.29,Cap,,0,0,0,,{\pos(540,1450)}like what's {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.29,0:00:36.67,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}difference{\c&H00FFFFFF&} in
+Dialogue: 1,0:00:36.67,0:00:37.01,Cap,,0,0,0,,{\pos(540,1450)}difference {\c&H0060ECCD}in{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.01,0:00:37.59,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}clean{\c&H00FFFFFF&} water going
+Dialogue: 1,0:00:37.59,0:00:38.19,Cap,,0,0,0,,{\pos(540,1450)}clean {\c&H0060ECCD}water{\c&H00FFFFFF&} going
+Dialogue: 1,0:00:38.19,0:00:39.07,Cap,,0,0,0,,{\pos(540,1450)}clean water {\c&H0060ECCD}going{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.07,0:00:39.37,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}on{\c&H00FFFFFF&} to the ground
+Dialogue: 1,0:00:39.37,0:00:39.53,Cap,,0,0,0,,{\pos(540,1450)}on {\c&H0060ECCD}to{\c&H00FFFFFF&} the ground
+Dialogue: 1,0:00:39.53,0:00:39.65,Cap,,0,0,0,,{\pos(540,1450)}on to {\c&H0060ECCD}the{\c&H00FFFFFF&} ground
+Dialogue: 1,0:00:39.65,0:00:40.05,Cap,,0,0,0,,{\pos(540,1450)}on to the {\c&H0060ECCD}ground{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.05,0:00:40.87,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}versus{\c&H00FFFFFF&} them not
+Dialogue: 1,0:00:40.87,0:00:41.09,Cap,,0,0,0,,{\pos(540,1450)}versus {\c&H0060ECCD}them{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:41.09,0:00:41.29,Cap,,0,0,0,,{\pos(540,1450)}versus them {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.29,0:00:41.63,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}pumping{\c&H00FFFFFF&} their
+Dialogue: 1,0:00:41.63,0:00:41.79,Cap,,0,0,0,,{\pos(540,1450)}pumping {\c&H0060ECCD}their{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.79,0:00:42.13,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}septic{\c&H00FFFFFF&} tank in 20
+Dialogue: 1,0:00:42.13,0:00:42.31,Cap,,0,0,0,,{\pos(540,1450)}septic {\c&H0060ECCD}tank{\c&H00FFFFFF&} in 20
+Dialogue: 1,0:00:42.31,0:00:42.47,Cap,,0,0,0,,{\pos(540,1450)}septic tank {\c&H0060ECCD}in{\c&H00FFFFFF&} 20
+Dialogue: 1,0:00:42.47,0:00:42.69,Cap,,0,0,0,,{\pos(540,1450)}septic tank in {\c&H0060ECCD}20{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.69,0:00:43.08,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}years{\c&H00FFFFFF&} right
+Dialogue: 1,0:00:43.08,0:00:43.77,Cap,,0,0,0,,{\pos(540,1450)}years {\c&H0060ECCD}right{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.77,0:00:44.27,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}what's{\c&H00FFFFFF&} the what's
+Dialogue: 1,0:00:44.27,0:00:44.39,Cap,,0,0,0,,{\pos(540,1450)}what's {\c&H0060ECCD}the{\c&H00FFFFFF&} what's
+Dialogue: 1,0:00:44.39,0:00:44.69,Cap,,0,0,0,,{\pos(540,1450)}what's the {\c&H0060ECCD}what's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.69,0:00:44.83,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}the{\c&H00FFFFFF&} difference
+Dialogue: 1,0:00:44.83,0:00:45.21,Cap,,0,0,0,,{\pos(540,1450)}the {\c&H0060ECCD}difference{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.21,0:00:45.95,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}there's{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:45.95,0:00:46.11,Cap,,0,0,0,,{\pos(540,1450)}there's {\c&H0060ECCD}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.11,0:00:46.65,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}difference{\c&H00FFFFFF&} my
+Dialogue: 1,0:00:46.65,0:00:47.13,Cap,,0,0,0,,{\pos(540,1450)}difference {\c&H0060ECCD}my{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.13,0:00:47.47,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}water's{\c&H00FFFFFF&} cleaner
+Dialogue: 1,0:00:47.47,0:00:47.87,Cap,,0,0,0,,{\pos(540,1450)}water's {\c&H0060ECCD}cleaner{\c&H00FFFFFF&}
