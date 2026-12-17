@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build. 13 clips from the Septage Disposal Crisis episode with Joey Goforth and Justin Bowers of Go4th Rental Services (Covington, TN) and co-host Jon Jouvenaux (VibraWaste), take 170502 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced and lip sync applied). keep = inclusive word-index ranges. Release FRIDAY 2027-01-08 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 1-8 to Thu 1-14 (noon and 5 PM CT are held by other episodes' Shorts); the five best also to Instagram and Facebook at 10 AM on weekdays. {justin} tags Justin, {joey} Joey, {go4th} the company, {jon} Jon. Per Ashley 2026-12-17 (job 417): every headline, Short title and caption names the septage disposal context in its first line; caption_y per clip from the measured mouth of whoever is on screen. caption_y = mouth-corner p99 + 115, capped 1540 (200k-dump-bill capped: its speakers sit low, p99 1431).",
+ "_how": "Recipe for shorts.build. 13 clips from the Septage Disposal Crisis episode with Joey Goforth and Justin Bowers of Go4th Rental Services (Covington, TN) and co-host Jon Jouvenaux (VibraWaste), take 170502 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced and lip sync applied). keep = inclusive word-index ranges. Release FRIDAY 2027-01-08 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 1-8 to Thu 1-14 (noon and 5 PM CT are held by other episodes' Shorts); the five best also to Instagram and Facebook at 10 AM on weekdays. {justin} tags Justin, {joey} Joey, {go4th} the company, {jon} Jon. Per Ashley 2026-12-17 (job 417): every headline, Short title and caption names the septage disposal context in its first line; caption_y per clip from the measured mouth of whoever is on screen. caption_y = mouth-corner p99 + 115, capped 1540 (200k-dump-bill capped: its speakers sit low, p99 1431). 2026-12-17 (Ashley): {vibrawaste} tagged on every Short (YouTube @VibraWaste; no Facebook, Instagram or TikTok found).",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -41,6 +41,15 @@
     "youtube",
     "facebook"
    ]
+  },
+  "vibrawaste": {
+   "name": "VibraWaste",
+   "youtube": "@VibraWaste",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ]
   }
  },
  "cover_with": "with Justin Bowers of Go4th Rental Services",
@@ -65,12 +74,12 @@
    "fixes": {},
    "youtube": {
     "title": "Septic haulers near them drive an hour one way to dump septage",
-    "description": "Septage disposal is getting harder for pumpers. {justin} of {go4th} says most haulers near them drive at least an hour one way to dump, and some dump sites may raise their rates or stop taking waste.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal is getting harder for pumpers. {justin} of {go4th} says most haulers near them drive at least an hour one way to dump, and some dump sites may raise their rates or stop taking waste. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Most septic haulers near {go4th} drive at least an hour one way just to dump septage. {justin} says there is chatter that some dump sites may raise their rates or stop taking waste, and that is no good for anybody. So they are planning a purpose-built septage facility the local haulers can share. Would you use a shared dump?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"Most of everybody's having to drive at least an hour one way to dump.\" {justin} of {go4th} on the septage disposal problem in their part of Tennessee. Some dump sites may raise rates or stop taking waste, so they are planning a purpose-built facility for local pumpers. How far is your dump?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "If you pump septic tanks, the drive to the dump is part of the job. {justin} of {go4th} in Tennessee says most septic haulers near them drive at least an hour one way to dump, and there is chatter that some dump sites may raise their rates or stop taking waste. So he and Joey are working on a purpose-built septage facility local pumpers can use, so nobody has to worry about a dump closing on them. How far do you drive to dump?\n\n#septic #septage"
+    "tiktok": "Most septic haulers near {go4th} drive at least an hour one way just to dump septage. {justin} says there is chatter that some dump sites may raise their rates or stop taking waste, and that is no good for anybody. So they are planning a purpose-built septage facility the local haulers can share. Would you use a shared dump? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"Most of everybody's having to drive at least an hour one way to dump.\" {justin} of {go4th} on the septage disposal problem in their part of Tennessee. Some dump sites may raise rates or stop taking waste, so they are planning a purpose-built facility for local pumpers. How far is your dump? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "If you pump septic tanks, the drive to the dump is part of the job. {justin} of {go4th} in Tennessee says most septic haulers near them drive at least an hour one way to dump, and there is chatter that some dump sites may raise their rates or stop taking waste. So he and Joey are working on a purpose-built septage facility local pumpers can use, so nobody has to worry about a dump closing on them. How far do you drive to dump? My series co-host {jon} of {vibrawaste} joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -106,10 +115,10 @@
    },
    "youtube": {
     "title": "A septic company spends about $200,000 a year on septage dump fees",
-    "description": "Septage dump fees add up. Joey says he has no clue what the bill is, and then {justin} of {go4th} says they are spending somewhere in the neighborhood of $200,000 a year.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage dump fees add up. Joey says he has no clue what the bill is, and then {justin} of {go4th} says they are spending somewhere in the neighborhood of $200,000 a year. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Ask {joey} of {go4th} what the septage dump bill is and you get \"I have no clue, I don't pay the bills.\" Then {justin} says they're spending somewhere in the neighborhood of $200,000 a year on dump fees. Knowing your numbers matters. Do you know yours?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "Ask {joey} of {go4th} what the septage dump bill is and you get \"I have no clue, I don't pay the bills.\" Then {justin} says they're spending somewhere in the neighborhood of $200,000 a year on dump fees. Knowing your numbers matters. Do you know yours? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -142,10 +151,10 @@
    },
    "youtube": {
     "title": "The septage aha moment: you are only sending the city water",
-    "description": "Septage disposal and the city: {justin} of {go4th} says some cities were already at max capacity, until he got them to understand that what they would release is not full of wipes. \"We're just going to be pushing water on you.\"\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the city: {justin} of {go4th} says some cities were already at max capacity, until he got them to understand that what they would release is not full of wipes. \"We're just going to be pushing water on you.\" {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Some cities are maxed out and will not take anything. Then {justin} of {go4th} got one to understand that what they would release is not full of wipes and everything else that goes into a septic system. \"We're gonna be just pushing water on you.\" That was the aha moment for the city. Agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "Some cities are maxed out and will not take anything. Then {justin} of {go4th} got one to understand that what they would release is not full of wipes and everything else that goes into a septic system. \"We're gonna be just pushing water on you.\" That was the aha moment for the city. Agree? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -176,10 +185,10 @@
    },
    "youtube": {
     "title": "Septic pumpers can lose 30 to 45 minutes at the dump cleaning up trash",
-    "description": "Septage disposal costs time, not just fees. {justin} of {go4th} says it is not uncommon to spend 30 to 45 minutes at the dump cleaning up and bagging trash so they do not leave it a mess.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal costs time, not just fees. {justin} of {go4th} says it is not uncommon to spend 30 to 45 minutes at the dump cleaning up and bagging trash so they do not leave it a mess. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Septage disposal costs you time, not just fees. {justin} of {go4th} says when there is a lot of trash in the load it is not uncommon to spend 30 to 45 minutes at the dump cleaning up and bagging everything, because they do not want to leave the dump a mess. With the Muckraker that gets cleaned up for you. How long are your dump stops?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "Septage disposal costs you time, not just fees. {justin} of {go4th} says when there is a lot of trash in the load it is not uncommon to spend 30 to 45 minutes at the dump cleaning up and bagging everything, because they do not want to leave the dump a mess. With the Muckraker that gets cleaned up for you. How long are your dump stops? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -212,10 +221,10 @@
    },
    "youtube": {
     "title": "A city told this septage hauler he needs a flow meter and a pH monitor",
-    "description": "Septage disposal in Arizona: {jon} of VibraWaste says the city told a hauler he needs a flow meter and a pH monitor. If the pH leaves the six to nine range, it flags the load and will not let the truck dump.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal in Arizona: {jon} of {vibrawaste} says the city told a hauler he needs a flow meter and a pH monitor. If the pH leaves the six to nine range, it flags the load and will not let the truck dump.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "A city in Arizona told a septage hauler he needs a flow meter and a pH monitor to dump into the sewer. {jon} of VibraWaste says if the pH goes out of that six to nine range, it flags it and the truck will not dump. The plant's biggest indicator of wastewater strength is pH. Would your city ask for this?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "A city in Arizona told a septage hauler he needs a flow meter and a pH monitor to dump into the sewer. {jon} of {vibrawaste} says if the pH goes out of that six to nine range, it flags it and the truck will not dump. The plant's biggest indicator of wastewater strength is pH. Would your city ask for this?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -247,10 +256,10 @@
    },
    "youtube": {
     "title": "Why the city wants this septage water released at 1 to 3 in the morning",
-    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the utility wants the water released off-peak, maybe one to three in the morning, so they are using a frac tank and a time release valve.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the utility wants the water released off-peak, maybe one to three in the morning, so they are using a frac tank and a time release valve. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "The city has one rule for septage water: release it off-peak. {justin} of {go4th} says the utility director suggested maybe one to three in the morning, so they will use a frac tank and a time release valve so it does not surge the system. Easy fix. Would you have thought of it?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "The city has one rule for septage water: release it off-peak. {justin} of {go4th} says the utility director suggested maybe one to three in the morning, so they will use a frac tank and a time release valve so it does not surge the system. Easy fix. Would you have thought of it? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -281,12 +290,12 @@
    },
    "youtube": {
     "title": "One more septic pump-out a day is about $10,000 more per truck per month",
-    "description": "Septage disposal math from {jon} of VibraWaste: a faster dump gets the truck back to work, and one more pump-out a day at about $500 comes to about $10,000 more revenue per truck per month.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal math from {jon} of {vibrawaste}: a faster dump gets the truck back to work, and one more pump-out a day at about $500 comes to about $10,000 more revenue per truck per month.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "A faster septage dump can pay for itself. {jon} of VibraWaste says if a rapid discharge gets your truck out to do one more pump-out a day at around $500, that is about $10,000 of additional revenue per truck per month. A capital investment is not hard to pay for at that rate. Run the numbers on your trucks, agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"That ends up being about 10 grand additional revenue per truck per month.\" {jon} of VibraWaste on septage disposal math. A rapid discharge gets the truck back out to work, and one more septic pump-out a day at about $500 adds up fast. Have you run that math on your trucks?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "What is a closer septage dump worth? {jon} of VibraWaste walks through it. When you can do a rapid discharge and get the truck back out to work, one more septic pump-out a day, at around $500 on average with add-ons, ends up being about $10,000 of additional revenue per truck per month. At that rate, he says, a capital investment is not hard to pay for. Have you ever run that math on your trucks?\n\n#septic #septage"
+    "tiktok": "A faster septage dump can pay for itself. {jon} of {vibrawaste} says if a rapid discharge gets your truck out to do one more pump-out a day at around $500, that is about $10,000 of additional revenue per truck per month. A capital investment is not hard to pay for at that rate. Run the numbers on your trucks, agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"That ends up being about 10 grand additional revenue per truck per month.\" {jon} of {vibrawaste} on septage disposal math. A rapid discharge gets the truck back out to work, and one more septic pump-out a day at about $500 adds up fast. Have you run that math on your trucks?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "What is a closer septage dump worth? {jon} of {vibrawaste} walks through it. When you can do a rapid discharge and get the truck back out to work, one more septic pump-out a day, at around $500 on average with add-ons, ends up being about $10,000 of additional revenue per truck per month. At that rate, he says, a capital investment is not hard to pay for. Have you ever run that math on your trucks?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -320,10 +329,10 @@
    },
    "youtube": {
     "title": "How a city bills your sewer, and why septage on a metered price can save money",
-    "description": "Septage disposal and sewer bills: {jon} of VibraWaste explains that cities usually bill your sewer by doubling the gallons through your water meter, and dropping septage into a normal metered price could save a hauler good money.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and sewer bills: {jon} of {vibrawaste} explains that cities usually bill your sewer by doubling the gallons through your water meter, and dropping septage into a normal metered price could save a hauler good money.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "Most people do not realize this about septage disposal and sewer bills. {jon} of VibraWaste says cities usually charge you by doubling the gallons that went through your water meter. That is why wealthier neighborhoods have a second meter for irrigation. Dropping septage into a normal metered price could save a hauler pretty good money. Did you know that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "Most people do not realize this about septage disposal and sewer bills. {jon} of {vibrawaste} says cities usually charge you by doubling the gallons that went through your water meter. That is why wealthier neighborhoods have a second meter for irrigation. Dropping septage into a normal metered price could save a hauler pretty good money. Did you know that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -356,12 +365,12 @@
    },
    "youtube": {
     "title": "Septage plan: take the trash out first so the city gets only water",
-    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the biggest thing is getting the trash out up front so it never clogs the city's pumps or grinders. \"We're just sending them water.\"\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the biggest thing is getting the trash out up front so it never clogs the city's pumps or grinders. \"We're just sending them water.\" {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "The biggest thing {justin} of {go4th} says about their septage disposal plan: get all the trash out up front. Pumps and grinders at the city plant don't have to deal with it, \"nerf footballs or whatever\" that gets down the toilet. They're just sending the city water. Smart or not?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"We're just sending them water.\" {justin} of {go4th} on their septage disposal plan: the trash comes out first, so the city's pumps and grinders never see it. Nerf footballs and everything else that ends up down a toilet stays out. Would this win over your city?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Here is how {justin} of {go4th} says their septage disposal plan helps the city. The biggest thing is getting all the trash out on the front end, so it never gets into the city's pumps or grinders and nobody is trying to pump nerf footballs or whatever else people get down the toilet. What goes to the city is mostly water. Would that win over your city?\n\n#septic #septage"
+    "tiktok": "The biggest thing {justin} of {go4th} says about their septage disposal plan: get all the trash out up front. Pumps and grinders at the city plant don't have to deal with it, \"nerf footballs or whatever\" that gets down the toilet. They're just sending the city water. Smart or not? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"We're just sending them water.\" {justin} of {go4th} on their septage disposal plan: the trash comes out first, so the city's pumps and grinders never see it. Nerf footballs and everything else that ends up down a toilet stays out. Would this win over your city? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Here is how {justin} of {go4th} says their septage disposal plan helps the city. The biggest thing is getting all the trash out on the front end, so it never gets into the city's pumps or grinders and nobody is trying to pump nerf footballs or whatever else people get down the toilet. What goes to the city is mostly water. Would that win over your city? My series co-host {jon} of {vibrawaste} joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -394,10 +403,10 @@
    },
    "youtube": {
     "title": "A septic pumper dumped back to this city before, then got shut down",
-    "description": "Septage disposal and the city: {justin} of {go4th} says a pumper in their town once dumped back on the city and it went well, until he did not keep up with his regulatory paperwork and they shut him down.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the city: {justin} of {go4th} says a pumper in their town once dumped back on the city and it went well, until he did not keep up with his regulatory paperwork and they shut him down. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "A septic pumper in this town once dumped back to the city and it was going good. Then he did not keep up with his regulatory stuff and let it get out of whack, so they shut him down. {justin} of {go4th} says that means the town is already familiar with what they want to do. Keep up with your paperwork, agree?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "A septic pumper in this town once dumped back to the city and it was going good. Then he did not keep up with his regulatory stuff and let it get out of whack, so they shut him down. {justin} of {go4th} says that means the town is already familiar with what they want to do. Keep up with your paperwork, agree? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
@@ -430,12 +439,12 @@
    },
    "youtube": {
     "title": "The city said no to septage, then yes once he explained it was just water",
-    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the city's first answer was \"we don't want that mess.\" Once he explained what the machine does, they said they could take the water.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the city sewer: {justin} of {go4th} says the city's first answer was \"we don't want that mess.\" Once he explained what the machine does, they said they could take the water. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "The city's first answer to a septage disposal site was no: \"we don't want that mess.\" Then {justin} of {go4th} explained that the machine takes the trash out and only water goes to the city, and the answer became \"we could do that.\" A little education changed the whole conversation. What would you tell your city?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"As soon as I started talking to them the first time, it was like, no, we don't want that mess.\" {justin} of {go4th} on pitching a septage disposal site to the city. Then he told them about the machine and what it does, and suddenly: \"well, yeah, we could take the water.\" What would you tell your city?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "Nobody wants to hear \"septage\" at a city meeting. {justin} of {go4th} says the city's first answer to their septage disposal plan was no, because they did not want that mess. Then he explained the machine takes the trash out and they would only be sending water, and the city said yes, they could take that. Sometimes the answer changes once somebody understands the process. Have you had that happen with your city?\n\n#septic #septage"
+    "tiktok": "The city's first answer to a septage disposal site was no: \"we don't want that mess.\" Then {justin} of {go4th} explained that the machine takes the trash out and only water goes to the city, and the answer became \"we could do that.\" A little education changed the whole conversation. What would you tell your city? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"As soon as I started talking to them the first time, it was like, no, we don't want that mess.\" {justin} of {go4th} on pitching a septage disposal site to the city. Then he told them about the machine and what it does, and suddenly: \"well, yeah, we could take the water.\" What would you tell your city? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "Nobody wants to hear \"septage\" at a city meeting. {justin} of {go4th} says the city's first answer to their septage disposal plan was no, because they did not want that mess. Then he explained the machine takes the trash out and they would only be sending water, and the city said yes, they could take that. Sometimes the answer changes once somebody understands the process. Have you had that happen with your city? My series co-host {jon} of {vibrawaste} joined us for this one.\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -483,12 +492,12 @@
    },
    "youtube": {
     "title": "A septage dump site and the most well-attended city council meeting ever",
-    "description": "Septage disposal and the neighbors: {jon} of VibraWaste says they tried to buy a property for a septage dump, posted about it on Facebook, and it became the most well-attended city council meeting in the city's history. \"The townspeople came out with torches and pitchforks.\"\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and the neighbors: {jon} of {vibrawaste} says they tried to buy a property for a septage dump, posted about it on Facebook, and it became the most well-attended city council meeting in the city's history. \"The townspeople came out with torches and pitchforks.\"\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "We tried to buy a property for a septage dump and it became the most well-attended city council meeting in the city's history. {jon} of VibraWaste says the townspeople came out with torches and pitchforks, not in my backyard. He had 13 acres in mind for the whole ops center. Ever had a neighbor fight like that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
-    "instagram": "\"The townspeople came out with torches and pitchforks.\" {jon} of VibraWaste on trying to buy a property for a septage dump. The post went up on Facebook, and it was the most well-attended city council meeting in the city's history. Not in my backyard. Ever faced that?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
-    "facebook": "When you say \"septage dump\" to a town, people hear something else. {jon} of VibraWaste says they were trying to buy a property, put out on Facebook that they were going to do a sewage dump, and it was the most well-attended city council meeting in the city's history. The townspeople came out with torches and pitchforks. It was 13 acres, a perfect place to move the whole ops center, and the mayor submarined it. Has a neighbor fight ever cost you a site?\n\n#septic #septage"
+    "tiktok": "We tried to buy a property for a septage dump and it became the most well-attended city council meeting in the city's history. {jon} of {vibrawaste} says the townspeople came out with torches and pitchforks, not in my backyard. He had 13 acres in mind for the whole ops center. Ever had a neighbor fight like that?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor",
+    "instagram": "\"The townspeople came out with torches and pitchforks.\" {jon} of {vibrawaste} on trying to buy a property for a septage dump. The post went up on Facebook, and it was the most well-attended city council meeting in the city's history. Not in my backyard. Ever faced that?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage #septiccontractor #pumper",
+    "facebook": "When you say \"septage dump\" to a town, people hear something else. {jon} of {vibrawaste} says they were trying to buy a property, put out on Facebook that they were going to do a sewage dump, and it was the most well-attended city council meeting in the city's history. The townspeople came out with torches and pitchforks. It was 13 acres, a perfect place to move the whole ops center, and the mayor submarined it. Has a neighbor fight ever cost you a site?\n\n#septic #septage"
    },
    "approved": false,
    "layout": "crop",
@@ -525,10 +534,10 @@
    },
    "youtube": {
     "title": "If your septic trucks are full and you have nowhere to dump, you are out of business",
-    "description": "Septage disposal and control: {justin} of {go4th} says at some point they needed to control their own destiny, because if the trucks are full and you have nowhere to put it, you are out of business.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
+    "description": "Septage disposal and control: {justin} of {go4th} says at some point they needed to control their own destiny, because if the trucks are full and you have nowhere to put it, you are out of business. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septage"
    },
    "captions": {
-    "tiktok": "If your septic trucks are full and you have nowhere to dump, you are out of business. That is why {justin} of {go4th} and {joey} started looking at their own septage disposal site. \"At some point we need to kind of control our own destiny.\" Do you control yours?\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
+    "tiktok": "If your septic trucks are full and you have nowhere to dump, you are out of business. That is why {justin} of {go4th} and {joey} started looking at their own septage disposal site. \"At some point we need to kind of control our own destiny.\" Do you control yours? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septicbusiness #septage #septiccontractor"
    },
    "approved": false,
    "layout": "crop",
