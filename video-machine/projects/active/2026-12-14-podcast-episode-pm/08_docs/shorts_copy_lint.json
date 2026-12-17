@@ -1,0 +1,10 @@
+{
+  "skip-the-operator": {
+    "fails": [],
+    "warns": []
+  },
+  "same-rate-for-everyone": {
+    "fails": [],
+    "warns": []
+  }
+}
