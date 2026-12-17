@@ -403,6 +403,7 @@
   "host_sharpen": 30,
   "host_natural": 0.7,
   "host_edge_clean": true,
-  "headline_pos": "bottom"
+  "headline_pos": "bottom",
+  "series_top": true
  }
 }
