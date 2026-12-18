@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:47.74,Title,,0,0,0,,{\an5\pos(540,250)}Septage {\c&H0060ECCD}pitchforks{\c&H00FFFFFF&}:\Nnot in my backyard
+Dialogue: 2,0:00:00.00,0:00:47.74,Title,,0,0,0,,{\an5\pos(540,250)}{\c&H0060ECCD}Pitchforks{\c&H00FFFFFF&} at my\Nseptic plant
 Dialogue: 1,0:00:00.00,0:00:00.27,Cap,,0,0,0,,{\pos(540,1450)}{\c&H0060ECCD}and{\c&H00FFFFFF&} when the
 Dialogue: 1,0:00:00.27,0:00:00.95,Cap,,0,0,0,,{\pos(540,1450)}and {\c&H0060ECCD}when{\c&H00FFFFFF&} the
 Dialogue: 1,0:00:00.95,0:00:01.27,Cap,,0,0,0,,{\pos(540,1450)}and when {\c&H0060ECCD}the{\c&H00FFFFFF&}

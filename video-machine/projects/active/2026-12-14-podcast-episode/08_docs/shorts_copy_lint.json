@@ -1,24 +1,4 @@
 {
-  "closed-week": {
-    "fails": [],
-    "warns": []
-  },
-  "permit-year": {
-    "fails": [],
-    "warns": []
-  },
-  "play-water": {
-    "fails": [],
-    "warns": []
-  },
-  "pool-filters": {
-    "fails": [],
-    "warns": []
-  },
-  "permit-first": {
-    "fails": [],
-    "warns": []
-  },
   "always-open": {
     "fails": [],
     "warns": []
@@ -27,27 +7,7 @@
     "fails": [],
     "warns": []
   },
-  "email-chain": {
-    "fails": [],
-    "warns": []
-  },
   "200-neighbors": {
-    "fails": [],
-    "warns": []
-  },
-  "nimby-pitchforks": {
-    "fails": [],
-    "warns": []
-  },
-  "engineer-ai": {
-    "fails": [],
-    "warns": []
-  },
-  "code-book": {
-    "fails": [],
-    "warns": []
-  },
-  "pizza-place": {
     "fails": [],
     "warns": []
   }
