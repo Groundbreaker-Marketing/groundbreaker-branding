@@ -2,19 +2,19 @@
  {
   "label": "before the sponsor read",
   "kind": "commercial",
-  "music_start": 1020.94,
-  "music_end": 1024.94,
-  "gap_start": 1021.24,
+  "music_start": 1014.62,
+  "music_end": 1018.62,
+  "gap_start": 1014.93,
   "gap_seconds": 3.12,
-  "next_voice": 1024.54
+  "next_voice": 1018.23
  },
  {
   "label": "after the sponsor read",
   "kind": "commercial",
-  "music_start": 1079.82,
-  "music_end": 1083.82,
-  "gap_start": 1080.17,
+  "music_start": 1073.51,
+  "music_end": 1077.51,
+  "gap_start": 1073.85,
   "gap_seconds": 3.08,
-  "next_voice": 1083.44
+  "next_voice": 1077.12
  }
 ]

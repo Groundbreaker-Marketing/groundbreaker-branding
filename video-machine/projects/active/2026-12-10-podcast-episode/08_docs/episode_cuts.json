@@ -1,6 +1,6 @@
 {
- "output_seconds": 3000.28,
- "segments": 5,
+ "output_seconds": 2993.96,
+ "segments": 6,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -12,17 +12,102 @@
   "input_lra": "5.70"
  },
  "joins_not_in_silence": [],
- "cut_words": [],
+ "cut_words": [
+  {
+   "take": "180551",
+   "i": 2618,
+   "word": "just",
+   "at": 1001.27,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2619,
+   "word": "through",
+   "at": 1002.527,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2620,
+   "word": "that",
+   "at": 1002.667,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2621,
+   "word": "exercise",
+   "at": 1002.807,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2622,
+   "word": "i",
+   "at": 1003.247,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2623,
+   "word": "just",
+   "at": 1003.547,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2624,
+   "word": "learned",
+   "at": 1003.707,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2625,
+   "word": "that",
+   "at": 1004.007,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2626,
+   "word": "like",
+   "at": 1004.207,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2627,
+   "word": "um",
+   "at": 1006.617,
+   "why": "drop"
+  },
+  {
+   "take": "180551",
+   "i": 2628,
+   "word": "and",
+   "at": 1006.85,
+   "why": "drop"
+  }
+ ],
  "joins": [
   {
-   "at": 1024.36,
+   "at": 980.64,
+   "out_db": -50.1,
+   "in_db": -67.2,
+   "after": "operating expense and",
+   "before": "actually I learned"
+  },
+  {
+   "at": 1018.05,
    "out_db": -76.0,
    "in_db": -56.8,
    "after": "and what doesn't.",
    "before": "This podcast is"
   },
   {
-   "at": 1083.25,
+   "at": 1076.93,
    "out_db": -58.2,
    "in_db": -63.6,
    "after": "talk to you",
