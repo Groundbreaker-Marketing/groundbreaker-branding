@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:32.24,Title,,0,0,0,,{\an5\pos(540,250)}Do what you\N{\c&H0060ECCD}say{\c&H00FFFFFF&} you'll do
+Dialogue: 2,0:00:00.00,0:00:32.24,Title,,0,0,0,,{\an5\pos(540,250)}Septic pros: do what\Nyou {\c&H0060ECCD}say{\c&H00FFFFFF&} you'll do
 Dialogue: 1,0:00:00.00,0:00:00.16,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}Do{\c&H00FFFFFF&} what you say
 Dialogue: 1,0:00:00.16,0:00:00.38,Cap,,0,0,0,,{\pos(540,385)}Do {\c&H0060ECCD}what{\c&H00FFFFFF&} you say
 Dialogue: 1,0:00:00.38,0:00:00.50,Cap,,0,0,0,,{\pos(540,385)}Do what {\c&H0060ECCD}you{\c&H00FFFFFF&} say

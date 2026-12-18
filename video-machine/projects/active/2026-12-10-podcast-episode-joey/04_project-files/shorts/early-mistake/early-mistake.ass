@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:30.15,Title,,0,0,0,,{\an5\pos(540,250)}My biggest early\N{\c&H0060ECCD}mistake{\c&H00FFFFFF&} with my crew
+Dialogue: 2,0:00:00.00,0:00:30.15,Title,,0,0,0,,{\an5\pos(540,250)}My biggest {\c&H0060ECCD}mistake{\c&H00FFFFFF&}\Nwith my septic crew
 Dialogue: 1,0:00:00.11,0:00:00.21,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}I{\c&H00FFFFFF&} expected them
 Dialogue: 1,0:00:00.21,0:00:00.67,Cap,,0,0,0,,{\pos(540,385)}I {\c&H0060ECCD}expected{\c&H00FFFFFF&} them
 Dialogue: 1,0:00:00.67,0:00:00.99,Cap,,0,0,0,,{\pos(540,385)}I expected {\c&H0060ECCD}them{\c&H00FFFFFF&}

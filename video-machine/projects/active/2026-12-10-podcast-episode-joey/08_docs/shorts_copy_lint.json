@@ -7,17 +7,15 @@
     "fails": [],
     "warns": []
   },
-  "four-rules": {
-    "fails": [],
-    "warns": []
-  },
   "do-what-you-say": {
     "fails": [],
     "warns": []
   },
   "disposal-fees": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "customer-for-life": {
     "fails": [],
@@ -25,31 +23,19 @@
   },
   "grandma-water": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "early-mistake": {
     "fails": [],
     "warns": []
   },
-  "hire-by-goals": {
-    "fails": [],
-    "warns": []
-  },
-  "behind-the-times": {
-    "fails": [],
-    "warns": []
-  },
   "bake-the-cake": {
     "fails": [],
-    "warns": []
-  },
-  "honest-reviews": {
-    "fails": [],
-    "warns": []
-  },
-  "conservationists": {
-    "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "know-it-all": {
     "fails": [],

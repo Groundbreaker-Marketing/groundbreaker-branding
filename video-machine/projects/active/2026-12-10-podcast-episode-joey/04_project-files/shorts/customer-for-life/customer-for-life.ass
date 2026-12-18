@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:34.55,Title,,0,0,0,,{\an5\pos(540,250)}An upset customer can be\Na {\c&H0060ECCD}lifetime{\c&H00FFFFFF&} customer
+Dialogue: 2,0:00:00.00,0:00:34.55,Title,,0,0,0,,{\an5\pos(540,250)}An upset septic customer\Ncan stay for {\c&H0060ECCD}life{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.32,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}just{\c&H00FFFFFF&} because
 Dialogue: 1,0:00:00.32,0:00:00.64,Cap,,0,0,0,,{\pos(540,385)}just {\c&H0060ECCD}because{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.64,0:00:00.84,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}they're{\c&H00FFFFFF&} upset

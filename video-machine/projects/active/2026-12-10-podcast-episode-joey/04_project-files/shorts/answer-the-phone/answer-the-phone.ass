@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:28.94,Title,,0,0,0,,{\an5\pos(540,250)}Rule #1 in my business:\N{\c&H0060ECCD}answer{\c&H00FFFFFF&} the phone
+Dialogue: 2,0:00:00.00,0:00:28.94,Title,,0,0,0,,{\an5\pos(540,250)}Septic rule #1:\N{\c&H0060ECCD}answer{\c&H00FFFFFF&} the phone
 Dialogue: 1,0:00:00.00,0:00:00.19,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}so{\c&H00FFFFFF&} the first
 Dialogue: 1,0:00:00.19,0:00:00.61,Cap,,0,0,0,,{\pos(540,385)}so {\c&H0060ECCD}the{\c&H00FFFFFF&} first
 Dialogue: 1,0:00:00.61,0:00:00.83,Cap,,0,0,0,,{\pos(540,385)}so the {\c&H0060ECCD}first{\c&H00FFFFFF&}

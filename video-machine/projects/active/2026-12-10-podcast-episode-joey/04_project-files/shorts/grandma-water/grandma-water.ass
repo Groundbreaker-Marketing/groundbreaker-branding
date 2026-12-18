@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:24.92,Title,,0,0,0,,{\an5\pos(540,250)}Grandma used 25 gallons.\NNow it's {\c&H0060ECCD}150{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:24.92,Title,,0,0,0,,{\an5\pos(540,250)}Grandma's septic: 25 gallons.\NNow it's {\c&H0060ECCD}150{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.25,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}people{\c&H00FFFFFF&} use more
 Dialogue: 1,0:00:00.25,0:00:00.61,Cap,,0,0,0,,{\pos(540,385)}people {\c&H0060ECCD}use{\c&H00FFFFFF&} more
 Dialogue: 1,0:00:00.61,0:00:00.83,Cap,,0,0,0,,{\pos(540,385)}people use {\c&H0060ECCD}more{\c&H00FFFFFF&}

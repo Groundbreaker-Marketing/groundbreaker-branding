@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:28.76,Title,,0,0,0,,{\an5\pos(540,250)}Don't be the\N{\c&H0060ECCD}know-it-all{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:28.76,Title,,0,0,0,,{\an5\pos(540,250)}Don't be the septic\N{\c&H0060ECCD}know-it-all{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.10,0:00:00.28,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}don't{\c&H00FFFFFF&} be the
 Dialogue: 1,0:00:00.28,0:00:00.44,Cap,,0,0,0,,{\pos(540,385)}don't {\c&H0060ECCD}be{\c&H00FFFFFF&} the
 Dialogue: 1,0:00:00.44,0:00:00.58,Cap,,0,0,0,,{\pos(540,385)}don't be {\c&H0060ECCD}the{\c&H00FFFFFF&}

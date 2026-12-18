@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:44.17,Title,,0,0,0,,{\an5\pos(540,250)}From one pump truck\Nto {\c&H0060ECCD}38{\c&H00FFFFFF&} people
+Dialogue: 2,0:00:00.00,0:00:44.17,Title,,0,0,0,,{\an5\pos(540,250)}From one septic truck\Nto a crew of {\c&H0060ECCD}38{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.26,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}we've{\c&H00FFFFFF&} been in the
 Dialogue: 1,0:00:00.26,0:00:00.54,Cap,,0,0,0,,{\pos(540,385)}we've {\c&H0060ECCD}been{\c&H00FFFFFF&} in the
 Dialogue: 1,0:00:00.54,0:00:01.64,Cap,,0,0,0,,{\pos(540,385)}we've been {\c&H0060ECCD}in{\c&H00FFFFFF&} the
