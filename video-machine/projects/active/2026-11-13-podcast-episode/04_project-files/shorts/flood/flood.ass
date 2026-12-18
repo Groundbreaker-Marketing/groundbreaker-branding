@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:45.76,Title,,0,0,0,,{\an5\pos(540,250)}We charged {\c&H0060ECCD}normal rates{\c&H00FFFFFF&}\Nduring the flood
+Dialogue: 2,0:00:00.00,0:00:45.76,Title,,0,0,0,,{\an5\pos(540,250)}Our septic rates stayed\N{\c&H0060ECCD}normal{\c&H00FFFFFF&} in the flood
 Dialogue: 1,0:00:00.00,0:00:00.21,Cap,,0,0,0,,{\pos(540,1533)}{\c&H0060ECCD}so{\c&H00FFFFFF&} a lot of
 Dialogue: 1,0:00:00.21,0:00:00.91,Cap,,0,0,0,,{\pos(540,1533)}so {\c&H0060ECCD}a{\c&H00FFFFFF&} lot of
 Dialogue: 1,0:00:00.91,0:00:01.09,Cap,,0,0,0,,{\pos(540,1533)}so a {\c&H0060ECCD}lot{\c&H00FFFFFF&} of
