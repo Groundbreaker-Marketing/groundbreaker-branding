@@ -1,18 +1,89 @@
 {
- "output_seconds": 3327.4,
- "segments": 7,
+ "output_seconds": 3308.8,
+ "segments": 9,
  "pause": {
-  "max_gap": 1000000.0,
+  "max_gap": 5.0,
   "pre": 0.3,
   "post": 0.45
  },
  "loudness_in": {
   "input_i": "-19.81",
   "input_tp": "1.64",
-  "input_lra": "3.70"
+  "input_lra": "3.60"
  },
  "joins_not_in_silence": [],
- "cut_words": [],
+ "cut_words": [
+  {
+   "take": "150718",
+   "i": 9446,
+   "word": "yeah",
+   "at": 3153.53,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9447,
+   "word": "we're",
+   "at": 3154.05,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9448,
+   "word": "good",
+   "at": 3154.39,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9449,
+   "word": "go",
+   "at": 3154.55,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9450,
+   "word": "ahead",
+   "at": 3154.73,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9451,
+   "word": "thank",
+   "at": 3154.95,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9452,
+   "word": "you",
+   "at": 3155.19,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9453,
+   "word": "all",
+   "at": 3155.317,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9454,
+   "word": "right",
+   "at": 3157.097,
+   "why": "drop"
+  },
+  {
+   "take": "150718",
+   "i": 9455,
+   "word": "perfect",
+   "at": 3157.457,
+   "why": "drop"
+  }
+ ],
  "joins": [
   {
    "at": 56.2,
@@ -34,6 +105,20 @@
    "in_db": -71.8,
    "after": "talk to you",
    "before": "yeah jason so"
+  },
+  {
+   "at": 3233.68,
+   "out_db": -73.5,
+   "in_db": -74.7,
+   "after": "prepared up to",
+   "before": "well as we"
+  },
+  {
+   "at": 3256.14,
+   "out_db": -66.2,
+   "in_db": -59.2,
+   "after": "your advice jason",
+   "before": "but you know"
   }
  ]
 }
