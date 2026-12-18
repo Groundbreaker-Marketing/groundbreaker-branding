@@ -1,6 +1,6 @@
 {
- "output_seconds": 3559.72,
- "segments": 5,
+ "output_seconds": 3535.04,
+ "segments": 7,
  "pause": {
   "max_gap": 1000000.0,
   "pre": 0.3,
@@ -11,8 +11,360 @@
   "input_tp": "2.43",
   "input_lra": "4.90"
  },
- "joins_not_in_silence": [],
- "cut_words": [],
+ "joins_not_in_silence": [
+  {
+   "at": 1294.37,
+   "out_db": -59.6,
+   "in_db": -31.0,
+   "after": "staff, myself included.",
+   "before": "yeah. So one's"
+  }
+ ],
+ "cut_words": [
+  {
+   "take": "170046",
+   "i": 4669,
+   "word": "Um,",
+   "at": 1436.2,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4670,
+   "word": "one",
+   "at": 1436.76,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4671,
+   "word": "actually",
+   "at": 1437.0,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4672,
+   "word": "works",
+   "at": 1437.6,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4673,
+   "word": "remotely",
+   "at": 1438.16,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4674,
+   "word": "in",
+   "at": 1438.58,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4675,
+   "word": "Massachusetts.",
+   "at": 1439.24,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4676,
+   "word": "Excuse",
+   "at": 1440.2,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4677,
+   "word": "me",
+   "at": 1440.68,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4678,
+   "word": "a",
+   "at": 1440.82,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4679,
+   "word": "second.",
+   "at": 1440.92,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4680,
+   "word": "I",
+   "at": 1441.16,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4681,
+   "word": "need",
+   "at": 1441.2,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4682,
+   "word": "a",
+   "at": 1441.32,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4683,
+   "word": "sip.",
+   "at": 1441.42,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4684,
+   "word": "I'm",
+   "at": 1443.78,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4685,
+   "word": "not",
+   "at": 1444.18,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4686,
+   "word": "used",
+   "at": 1444.26,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4687,
+   "word": "to",
+   "at": 1444.4,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4688,
+   "word": "talking",
+   "at": 1444.5,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4689,
+   "word": "as",
+   "at": 1444.76,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4690,
+   "word": "much.",
+   "at": 1444.92,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4691,
+   "word": "Um,",
+   "at": 1445.84,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 4692,
+   "word": "um,",
+   "at": 1447.58,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12349,
+   "word": "One",
+   "at": 3616.3,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12350,
+   "word": "piece",
+   "at": 3616.74,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12351,
+   "word": "of",
+   "at": 3617.06,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12352,
+   "word": "advice",
+   "at": 3617.24,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12353,
+   "word": "would",
+   "at": 3617.7,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12354,
+   "word": "be",
+   "at": 3618.38,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12355,
+   "word": "to,",
+   "at": 3618.92,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12356,
+   "word": "and",
+   "at": 3619.8,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12357,
+   "word": "it's",
+   "at": 3623.02,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12358,
+   "word": "to",
+   "at": 3623.2,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12359,
+   "word": "like",
+   "at": 3623.34,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12360,
+   "word": "a",
+   "at": 3623.52,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12361,
+   "word": "business",
+   "at": 3623.6,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12362,
+   "word": "owner,",
+   "at": 3623.88,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12363,
+   "word": "correct?",
+   "at": 3624.28,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12364,
+   "word": "Am",
+   "at": 3624.7,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12365,
+   "word": "I",
+   "at": 3624.72,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12366,
+   "word": "handling",
+   "at": 3624.84,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12367,
+   "word": "the",
+   "at": 3625.26,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12368,
+   "word": "angle",
+   "at": 3625.42,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12369,
+   "word": "correctly?",
+   "at": 3625.62,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12370,
+   "word": "Yes,",
+   "at": 3626.08,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12371,
+   "word": "exactly.",
+   "at": 3626.22,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12372,
+   "word": "Yep.",
+   "at": 3626.44,
+   "why": "drop"
+  },
+  {
+   "take": "170046",
+   "i": 12373,
+   "word": "Um,",
+   "at": 3626.58,
+   "why": "drop"
+  }
+ ],
  "joins": [
   {
    "at": 1224.86,
@@ -27,6 +379,20 @@
    "in_db": -68.9,
    "after": "talk to you",
    "before": "So how many"
+  },
+  {
+   "at": 1294.37,
+   "out_db": -59.6,
+   "in_db": -31.0,
+   "after": "staff, myself included.",
+   "before": "yeah. So one's"
+  },
+  {
+   "at": 3461.14,
+   "out_db": -59.6,
+   "in_db": -71.1,
+   "after": "would it be?",
+   "before": "answer every call"
   }
  ]
 }
