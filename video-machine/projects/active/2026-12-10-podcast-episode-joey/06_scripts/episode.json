@@ -562,7 +562,7 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "publish_at": "2027-01-27T08:00:00",
   "youtube": {
    "title": "30 Years in Septic: 4 Rules That Grew One Pump Truck Into 38 People",
