@@ -238,7 +238,8 @@
    "cover_raise": 200,
    "cover_with": "with Jon Jouvenaux of VibraWaste",
    "caption_y": 1120,
-   "cover": "07_notes/shorts/covers/ph-monitor.jpg"
+   "cover": "07_notes/shorts/covers/ph-monitor.jpg",
+   "cover_shift": 70
   },
   {
    "id": "off-peak-release",
@@ -311,7 +312,8 @@
    "cover_raise": 200,
    "cover_with": "with Jon Jouvenaux of VibraWaste",
    "caption_y": 1109,
-   "cover": "07_notes/shorts/covers/ten-grand-per-truck.jpg"
+   "cover": "07_notes/shorts/covers/ten-grand-per-truck.jpg",
+   "cover_shift": 130
   },
   {
    "id": "metered-sewer-bill",
@@ -346,7 +348,8 @@
    "cover_raise": 200,
    "cover_with": "with Jon Jouvenaux of VibraWaste",
    "caption_y": 1177,
-   "cover": "07_notes/shorts/covers/metered-sewer-bill.jpg"
+   "cover": "07_notes/shorts/covers/metered-sewer-bill.jpg",
+   "cover_shift": 70
   },
   {
    "id": "trash-out-first",
@@ -513,7 +516,8 @@
    "cover_raise": 200,
    "cover_with": "with Jon Jouvenaux of VibraWaste",
    "caption_y": 1145,
-   "cover": "07_notes/shorts/covers/mayor-pitchforks.jpg"
+   "cover": "07_notes/shorts/covers/mayor-pitchforks.jpg",
+   "cover_shift": 70
   },
   {
    "id": "control-our-destiny",
