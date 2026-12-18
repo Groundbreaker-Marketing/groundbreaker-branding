@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:41.08,Title,,0,0,0,,{\an5\pos(540,250)}Talk less.\N{\c&H0060ECCD}Listen{\c&H00FFFFFF&} more
+Dialogue: 2,0:00:00.00,0:00:41.08,Title,,0,0,0,,{\an5\pos(540,250)}Advice for septic owners:\Ntalk less, {\c&H0060ECCD}listen{\c&H00FFFFFF&} more
 Dialogue: 1,0:00:00.00,0:00:00.15,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} think just ask
 Dialogue: 1,0:00:00.15,0:00:00.45,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}think{\c&H00FFFFFF&} just ask
 Dialogue: 1,0:00:00.45,0:00:00.73,Cap,,0,0,0,,{\pos(540,1400)}I think {\c&H0060ECCD}just{\c&H00FFFFFF&} ask
