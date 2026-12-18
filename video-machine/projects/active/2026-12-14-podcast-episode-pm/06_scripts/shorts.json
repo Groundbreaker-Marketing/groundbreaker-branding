@@ -48,7 +48,7 @@
      398
     ]
    ],
-   "title": "Septage plant:\n4 loads a day to *7*",
+   "title": "Septic waste plant:\n4 loads a day to *7*",
    "fixes": {
     "296": "I",
     "308": "I",
@@ -128,7 +128,7 @@
      509
     ]
    ],
-   "title": "Septage dump fees\njump *33%*",
+   "title": "Septic dump fees\njump *33%*",
    "fixes": {
     "483": "I"
    },
@@ -189,7 +189,7 @@
      1609
     ]
    ],
-   "title": "My septage plant\nbegan with *lime*",
+   "title": "My septic waste plant\nbegan with *lime*",
    "fixes": {
     "1534": "I",
     "1543": "I",
@@ -252,7 +252,7 @@
      1990
     ]
    ],
-   "title": "Plant won't take\nseptage? *Pretreat*",
+   "title": "Plant won't take septic\nwaste? *Pretreat*",
    "fixes": {
     "1878": "treatment",
     "1886": "pre-treat",
@@ -331,7 +331,7 @@
      2603
     ]
    ],
-   "title": "Need a dump site?\nSkip the *operator*",
+   "title": "Need a septic dump site?\nSkip the *operator*",
    "fixes": {},
    "youtube": {
     "title": "Need a septage dump site? Skip the operator, talk to the bosses",
@@ -404,7 +404,7 @@
      5808
     ]
    ],
-   "title": "Plant dump fee:\n5 to *10 cents*",
+   "title": "Septic dump fee:\n5 to *10 cents*",
    "fixes": {
     "5728": "South",
     "5729": "Bend",
@@ -470,7 +470,7 @@
      5969
     ]
    ],
-   "title": "A septage plant\nsells *know-how*",
+   "title": "A septic waste plant\nsells *know-how*",
    "fixes": {
     "5967": "I"
    },
@@ -532,7 +532,7 @@
      6503
     ]
    ],
-   "title": "Septage plant?\nLawyer: *just do it*",
+   "title": "Septic waste plant?\nLawyer: *just do it*",
    "fixes": {
     "6375": "sewer",
     "6402": "I",
@@ -610,7 +610,7 @@
      6890
     ]
    ],
-   "title": "New septage plants\nnever *paid*",
+   "title": "New septic waste plants\nnever *paid*",
    "fixes": {
     "6838": "I",
     "6842": "I",
@@ -674,7 +674,7 @@
      8046
     ]
    ],
-   "title": "Disposal stuck?\nLeave the *truck*",
+   "title": "Septic disposal stuck?\nLeave the *truck*",
    "fixes": {
     "7988": "I",
     "7999": "I",
@@ -754,7 +754,7 @@
      5169
     ]
    ],
-   "title": "I love my septage\n*centrifuge*",
+   "title": "I love my septic waste\n*centrifuge*",
    "fixes": {},
    "youtube": {
     "title": "Septage plant centrifuge: expensive to fix, but he loves it",
@@ -813,7 +813,7 @@
      4091
     ]
    ],
-   "title": "Same dump rate\nfor my *rivals*",
+   "title": "Same septic dump rate\nfor my *rivals*",
    "fixes": {
     "4000": "I",
     "4007": "Philadelphia",
@@ -879,7 +879,7 @@
      7146
     ]
    ],
-   "title": "Septage sewer fee:\n*millions*",
+   "title": "Septic waste sewer fee:\n*millions*",
    "fixes": {},
    "youtube": {
     "title": "Septage plant sewer connection fee can cost millions",
