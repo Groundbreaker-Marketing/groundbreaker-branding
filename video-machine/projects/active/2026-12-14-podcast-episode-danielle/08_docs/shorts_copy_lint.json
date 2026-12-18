@@ -3,15 +3,11 @@
     "fails": [],
     "warns": []
   },
-  "laid-off": {
+  "answering-service": {
     "fails": [],
     "warns": [
       "on-screen title line over 24 chars; it may wrap"
     ]
-  },
-  "answering-service": {
-    "fails": [],
-    "warns": []
   },
   "paid-too-good": {
     "fails": [],
@@ -19,35 +15,7 @@
       "on-screen title line over 24 chars; it may wrap"
     ]
   },
-  "bullied": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
   "two-week-trial": {
-    "fails": [],
-    "warns": []
-  },
-  "tetris": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
-  "grant-wait": {
-    "fails": [],
-    "warns": []
-  },
-  "cost-and-clay": {
-    "fails": [],
-    "warns": []
-  },
-  "ai-click": {
-    "fails": [],
-    "warns": []
-  },
-  "first-client": {
     "fails": [],
     "warns": [
       "on-screen title line over 24 chars; it may wrap"
@@ -55,6 +23,8 @@
   },
   "starbucks": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   }
 }
