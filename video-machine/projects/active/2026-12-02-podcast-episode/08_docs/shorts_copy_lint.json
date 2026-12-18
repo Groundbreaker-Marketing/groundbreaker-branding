@@ -11,7 +11,9 @@
   },
   "dad-quit-school": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "trial-day": {
     "fails": [],
@@ -29,15 +31,21 @@
   },
   "doubled-revenue": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "grab-the-shovel": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "retired-owner-trains": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "six-totes": {
     "fails": [],
@@ -45,10 +53,14 @@
   },
   "grow-slower": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "advice-younger-self": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   }
 }

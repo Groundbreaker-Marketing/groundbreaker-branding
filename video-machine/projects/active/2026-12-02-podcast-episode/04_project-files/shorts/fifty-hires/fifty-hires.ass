@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:01:01.13,Title,,0,0,0,,{\an5\pos(540,250)}50 hires in 8 years.\N{\c&H0060ECCD}Values{\c&H00FFFFFF&} were the problem
+Dialogue: 2,0:00:00.00,0:01:01.13,Title,,0,0,0,,{\an5\pos(540,250)}50 septic hires in 8 years.\N{\c&H0060ECCD}Values{\c&H00FFFFFF&} were the problem
 Dialogue: 1,0:00:00.00,0:00:00.35,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}in{\c&H00FFFFFF&} the last eight
 Dialogue: 1,0:00:00.35,0:00:00.45,Cap,,0,0,0,,{\pos(540,1400)}in {\c&H0060ECCD}the{\c&H00FFFFFF&} last eight
 Dialogue: 1,0:00:00.45,0:00:00.73,Cap,,0,0,0,,{\pos(540,1400)}in the {\c&H0060ECCD}last{\c&H00FFFFFF&} eight

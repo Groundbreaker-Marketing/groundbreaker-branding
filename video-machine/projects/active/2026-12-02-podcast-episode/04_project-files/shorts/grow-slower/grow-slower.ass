@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:44.61,Title,,0,0,0,,{\an5\pos(540,250)}We won't sacrifice our\N{\c&H0060ECCD}values{\c&H00FFFFFF&} to grow
+Dialogue: 2,0:00:00.00,0:00:44.61,Title,,0,0,0,,{\an5\pos(540,250)}Our septic company won't\Ntrade {\c&H0060ECCD}values{\c&H00FFFFFF&} for growth
 Dialogue: 1,0:00:00.04,0:00:00.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}certainly{\c&H00FFFFFF&} had
 Dialogue: 1,0:00:00.64,0:00:01.00,Cap,,0,0,0,,{\pos(540,1400)}certainly {\c&H0060ECCD}had{\c&H00FFFFFF&}
 Dialogue: 1,0:00:01.00,0:00:01.24,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}that{\c&H00FFFFFF&} mindset like

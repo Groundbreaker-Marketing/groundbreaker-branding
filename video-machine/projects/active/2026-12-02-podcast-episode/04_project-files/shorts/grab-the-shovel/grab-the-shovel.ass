@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:38.69,Title,,0,0,0,,{\an5\pos(540,250)}Be the boss who'll grab\Nthe {\c&H0060ECCD}shovel{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:38.69,Title,,0,0,0,,{\an5\pos(540,250)}Be the septic boss who'll\Ngrab the {\c&H0060ECCD}shovel{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.01,0:00:00.13,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} think anybody
 Dialogue: 1,0:00:00.13,0:00:00.47,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}think{\c&H00FFFFFF&} anybody
 Dialogue: 1,0:00:00.47,0:00:01.27,Cap,,0,0,0,,{\pos(540,1400)}I think {\c&H0060ECCD}anybody{\c&H00FFFFFF&}

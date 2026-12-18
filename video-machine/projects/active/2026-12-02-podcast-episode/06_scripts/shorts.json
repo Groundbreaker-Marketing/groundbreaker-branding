@@ -243,7 +243,8 @@
     "scheduled": "2027-01-14T12:00:00",
     "caption_sha": "ca0edfcbe8911c81",
     "render_sha": "d3a42da62ea58e42"
-   }
+   },
+   "cover_raise": 290
   },
   {
    "id": "trial-day",
@@ -540,7 +541,8 @@
     "scheduled": "2027-01-16T17:00:00",
     "caption_sha": "d21fbd02cb91a500",
     "render_sha": "59603d3950d22aa9"
-   }
+   },
+   "cover_raise": 230
   },
   {
    "id": "retired-owner-trains",
@@ -708,7 +710,8 @@
     "scheduled": "2027-01-16T12:00:00",
     "caption_sha": "e3168075c51b68c9",
     "render_sha": "70adf412ac89f033"
-   }
+   },
+   "cover_raise": 290
   },
   {
    "id": "advice-younger-self",
