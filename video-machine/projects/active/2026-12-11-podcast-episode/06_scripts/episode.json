@@ -1,8 +1,9 @@
 {
  "_how": "Recipe for podcast.episode. Guest episode, John Vlk of Vlk Septic Inspections (booking: John Vlk, Vlk Septic Inspections, jvlkseptic@gmail.com, no website; nhsepticinspector.com footer: Vlk Septic Inspections, LLC / South Branch Septic, LLC, Wentworth NH), recorded on Zoom 2026-12-11 (room 6620561605, one part, 151212, 1280x720 at 25 fps with gallery view; no AI upscale at 720p). One continuous keep of the interview, word 0 ('Hey everyone') to 7506 ('appreciate it'), split only by the Groundbreaker sponsor read at word 2332 (podcast.spot, between topics). Source = podcast.follow (the person talking on screen) remixed by podcast.avsync: Ashley's own track de-reverbed (02_audio/ashley-clean.wav), John's track through dialogue.enhance --mode eq (02_audio/john-vlk-eq.wav: his Zoom audio stopped at 4 kHz, like Ben Bahler's; the highs mode Ashley picked for Ben ran past the Mini job's 2-hour limit twice, whole and in chunks, so this mix has the presence EQ only), John moved 49 ms earlier (avsync measure, weak correlation 0.05 through his beard; Ashley +8 ms, left alone). No profanity in the recording.",
  "slug": "septic-inspector-presby",
- "title": "Ex-Presby R&D Head: The 2 Things That Make a Septic System Last",
+ "title": "Being the Cheapest Septic Company Is Not a Business Plan",
  "title_options": [
+  "Being the Cheapest Septic Company Is Not a Business Plan",
   "Ex-Presby R&D Head: The 2 Things That Make a Septic System Last",
   "Why a Septic Inspector Won't Race to the Bottom on Price",
   "From Presby R&D to a One-Man Septic Inspection Business",
@@ -371,7 +372,7 @@
  "publish": {
   "approved": false,
   "youtube": {
-   "title": "Ex-Presby R&D Head: The 2 Things That Make a Septic System Last",
+   "title": "Being the Cheapest Septic Company Is Not a Business Plan",
    "description": "John Vlk owns Vlk Septic Inspections and South Branch Septic in Wentworth, New Hampshire. Before he started inspecting septic systems in 2020, he spent 10 years working for a surveyor and then moved to Presby, first as a technical advisor and then in research and development. Today he inspects, pumps, repairs and installs septic systems, mostly on his own with help from his family.\n\nIn this episode, John explains what goes into getting a septic product approved state by state, why each lab test can cost about $600, and the two things that decide whether a septic system lasts. He walks through what he checks on every inspection, how he uses deed research to find the septic plan, the reporting app he helped build, and why he tells every septic owner not to race to the bottom on price.\n\nWhat we cover:\n- Meet John Vlk of Vlk Septic Inspections\n- From surveyor to Presby R&D to his own septic company\n- Why he likes running a one-man septic business\n- Getting a septic product approved: state rules and NSF testing\n- The two things that make a septic system last\n- Septic maintenance: grease, filters and toilet paper\n- What he checks on every septic inspection, and how he finds the plan\n- The inspection report app he helped build, and serving on the state board\n- His advice: value your work and don't race to the bottom\n\nLinks from John:\n- Vlk Septic Inspections: https://nhsepticinspector.com\n- National Onsite (the septic inspection report app John uses): https://nationalonsite.com\n",
    "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
    "category": "EDUCATION",
@@ -402,20 +403,24 @@
   "source": "01_footage/zoom-151212.mp4",
   "lines": [
    [
-    "2 THINGS THAT",
+    "BEING THE",
     "small"
    ],
    [
-    "MAKE A SEPTIC",
-    "big"
-   ],
-   [
-    "SYSTEM",
-    "big"
-   ],
-   [
-    "LAST",
+    "CHEAPEST",
     "box"
+   ],
+   [
+    "SEPTIC COMPANY",
+    "big"
+   ],
+   [
+    "IS NOT A",
+    "small"
+   ],
+   [
+    "BUSINESS PLAN",
+    "big"
    ]
   ],
   "guest": {
