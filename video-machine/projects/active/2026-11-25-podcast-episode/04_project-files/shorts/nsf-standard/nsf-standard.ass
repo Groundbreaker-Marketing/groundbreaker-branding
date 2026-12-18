@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:57.39,Title,,0,0,0,,{\an5\pos(540,250)}A 50% nitrate cut can\Nstill be {\c&H0060ECCD}too much{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:57.39,Title,,0,0,0,,{\an5\pos(540,250)}A 50% septic nitrate cut\Ncan still be {\c&H0060ECCD}too much{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.04,0:00:00.64,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}NSF{\c&H00FFFFFF&} 245 standard
 Dialogue: 1,0:00:00.64,0:00:01.78,Cap,,0,0,0,,{\pos(540,1400)}NSF {\c&H0060ECCD}245{\c&H00FFFFFF&} standard
 Dialogue: 1,0:00:01.78,0:00:02.24,Cap,,0,0,0,,{\pos(540,1400)}NSF 245 {\c&H0060ECCD}standard{\c&H00FFFFFF&}
