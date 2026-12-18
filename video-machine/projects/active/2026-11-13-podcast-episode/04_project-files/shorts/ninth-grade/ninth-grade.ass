@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:24.60,Title,,0,0,0,,{\an5\pos(540,250)}My dad said I'd never\N{\c&H0060ECCD}amount{\c&H00FFFFFF&} to anything
+Dialogue: 2,0:00:00.00,0:00:24.60,Title,,0,0,0,,{\an5\pos(540,250)}A septic owner told he'd\Nnever {\c&H0060ECCD}amount{\c&H00FFFFFF&} to much
 Dialogue: 1,0:00:00.07,0:00:00.55,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}Education{\c&H00FFFFFF&} is key
 Dialogue: 1,0:00:00.55,0:00:00.81,Cap,,0,0,0,,{\pos(540,1540)}Education {\c&H0060ECCD}is{\c&H00FFFFFF&} key
 Dialogue: 1,0:00:00.81,0:00:01.13,Cap,,0,0,0,,{\pos(540,1540)}Education is {\c&H0060ECCD}key{\c&H00FFFFFF&}
