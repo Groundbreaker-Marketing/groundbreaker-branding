@@ -59,7 +59,8 @@
    ],
    "fixes": {},
    "cover_at": 1319.5,
-   "cover": "07_notes/shorts/covers/customer-not-right.jpg"
+   "cover": "07_notes/shorts/covers/customer-not-right.jpg",
+   "cover_shift": 80
   },
   {
    "id": "laid-off",
@@ -127,7 +128,8 @@
    ],
    "fixes": {},
    "cover_at": 1410.3,
-   "cover": "07_notes/shorts/covers/answering-service.jpg"
+   "cover": "07_notes/shorts/covers/answering-service.jpg",
+   "cover_shift": 130
   },
   {
    "id": "paid-too-good",
@@ -438,7 +440,8 @@
    ],
    "fixes": {},
    "cover_at": 3530.9,
-   "cover": "07_notes/shorts/covers/starbucks.jpg"
+   "cover": "07_notes/shorts/covers/starbucks.jpg",
+   "cover_shift": 110
   }
  ]
 }
