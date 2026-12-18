@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:39.57,Title,,0,0,0,,{\an5\pos(540,250)}She writes the recipe.\NI {\c&H0060ECCD}bake{\c&H00FFFFFF&} the cake
+Dialogue: 2,0:00:00.00,0:00:39.57,Title,,0,0,0,,{\an5\pos(540,250)}Our septic company: she writes\Nthe recipe. I {\c&H0060ECCD}bake{\c&H00FFFFFF&} the cake
 Dialogue: 1,0:00:00.00,0:00:00.31,Cap,,0,0,0,,{\pos(540,385)}{\c&H0060ECCD}she's{\c&H00FFFFFF&} never shot
 Dialogue: 1,0:00:00.31,0:00:00.59,Cap,,0,0,0,,{\pos(540,385)}she's {\c&H0060ECCD}never{\c&H00FFFFFF&} shot
 Dialogue: 1,0:00:00.59,0:00:01.05,Cap,,0,0,0,,{\pos(540,385)}she's never {\c&H0060ECCD}shot{\c&H00FFFFFF&}
