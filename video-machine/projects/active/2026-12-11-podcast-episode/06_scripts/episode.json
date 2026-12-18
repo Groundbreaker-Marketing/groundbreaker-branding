@@ -370,7 +370,7 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "youtube": {
    "title": "Being the Cheapest Septic Company Is Not a Business Plan",
    "description": "John Vlk owns Vlk Septic Inspections and South Branch Septic in Wentworth, New Hampshire. Before he started inspecting septic systems in 2020, he spent 10 years working for a surveyor and then moved to Presby, first as a technical advisor and then in research and development. Today he inspects, pumps, repairs and installs septic systems, mostly on his own with help from his family.\n\nIn this episode, John explains what goes into getting a septic product approved state by state, why each lab test can cost about $600, and the two things that decide whether a septic system lasts. He walks through what he checks on every inspection, how he uses deed research to find the septic plan, the reporting app he helped build, and why he tells every septic owner not to race to the bottom on price.\n\nWhat we cover:\n- Meet John Vlk of Vlk Septic Inspections\n- From surveyor to Presby R&D to his own septic company\n- Why he likes running a one-man septic business\n- Getting a septic product approved: state rules and NSF testing\n- The two things that make a septic system last\n- Septic maintenance: grease, filters and toilet paper\n- What he checks on every septic inspection, and how he finds the plan\n- The inspection report app he helped build, and serving on the state board\n- His advice: value your work and don't race to the bottom\n\nLinks from John:\n- Vlk Septic Inspections: https://nhsepticinspector.com\n- National Onsite (the septic inspection report app John uses): https://nationalonsite.com\n",
@@ -394,7 +394,13 @@
     "The #2 Septic Podcast"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "publish_at": "2027-02-03T08:00:00",
+  "youtube_upload": {
+   "video_id": "tY6TNNvSspQ",
+   "url": "https://youtu.be/tY6TNNvSspQ",
+   "scheduled": "2027-02-03T08:00:00"
+  }
  },
  "thumbnail": {
   "layout": "cutout",
