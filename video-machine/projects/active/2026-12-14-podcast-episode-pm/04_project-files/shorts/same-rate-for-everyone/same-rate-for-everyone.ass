@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:51.47,Title,,0,0,0,,{\an5\pos(540,250)}Same dump rate\Nfor my {\c&H0060ECCD}rivals{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:51.47,Title,,0,0,0,,{\an5\pos(540,250)}Same septic dump rate\Nfor my {\c&H0060ECCD}rivals{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.19,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}might{\c&H00FFFFFF&} say of my
 Dialogue: 1,0:00:00.19,0:00:00.43,Cap,,0,0,0,,{\pos(540,1499)}might {\c&H0060ECCD}say{\c&H00FFFFFF&} of my
 Dialogue: 1,0:00:00.43,0:00:00.93,Cap,,0,0,0,,{\pos(540,1499)}might say {\c&H0060ECCD}of{\c&H00FFFFFF&} my

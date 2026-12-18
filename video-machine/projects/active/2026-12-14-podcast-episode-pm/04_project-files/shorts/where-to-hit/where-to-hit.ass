@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:40.39,Title,,0,0,0,,{\an5\pos(540,250)}A septage plant\Nsells {\c&H0060ECCD}know-how{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:40.39,Title,,0,0,0,,{\an5\pos(540,250)}A septic plant\Nsells {\c&H0060ECCD}know-how{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.18,Cap,,0,0,0,,{\pos(540,1267)}{\c&H0060ECCD}that{\c&H00FFFFFF&} old adage of
 Dialogue: 1,0:00:00.18,0:00:00.38,Cap,,0,0,0,,{\pos(540,1267)}that {\c&H0060ECCD}old{\c&H00FFFFFF&} adage of
 Dialogue: 1,0:00:00.38,0:00:00.80,Cap,,0,0,0,,{\pos(540,1267)}that old {\c&H0060ECCD}adage{\c&H00FFFFFF&} of
