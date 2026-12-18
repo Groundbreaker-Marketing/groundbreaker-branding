@@ -17,7 +17,9 @@
   },
   "ph-monitor": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "off-peak-release": {
     "fails": [],
@@ -29,7 +31,9 @@
   },
   "metered-sewer-bill": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "trash-out-first": {
     "fails": [],
@@ -37,11 +41,15 @@
   },
   "shut-down-before": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "city-said-no": {
     "fails": [],
-    "warns": []
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
   },
   "mayor-pitchforks": {
     "fails": [],

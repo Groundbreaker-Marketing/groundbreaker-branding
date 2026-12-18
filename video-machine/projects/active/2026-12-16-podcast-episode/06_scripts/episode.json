@@ -334,7 +334,7 @@
   "commercial": "groundbreaker-sponsor-uncle-harry"
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "youtube": {
    "title": "Septage Disposal Crisis: How to Pitch a Septage Site to Your City",
    "description": "This is another guest episode of our Septage Disposal Crisis series, where my co-host Jon Jouvenaux of VibraWaste and I talk with septic owners who are solving their disposal problem or are in the middle of it.\n\nJoey Goforth and Justin Bowers run Go4th Rental Services in Tennessee: portable toilets, pump trucks, water trucks and equipment rentals. Most septic haulers around them drive at least an hour one way to dump, and some dump sites may raise their rates or stop taking waste. So they are planning a purpose-built facility that takes septage from local haulers, pulls the trash out, and sends only water to the city sewer. They are not finished yet, and they share where they are right now.\n\nIf your dump site is far, full or about to change its rules, you will hear how the city went from no to yes once they explained that it would only be water, why the site sits a little over five miles from the plant, why the city wants the water released off-peak, what the city may monitor and charge, and what a $200,000 a year dump bill looks like next to the cost of the building and the machine.\n\nWhat we cover:\n- Meet Joey Goforth and Justin Bowers of Go4th Rental Services\n- Why Tennessee haulers need a disposal site of their own\n- How to get a city to say yes to septage water\n- Why the site sits five miles from the plant, and the off-peak release\n- What the city may charge: a metered sewer fee\n- What the city will monitor: flow, pH and a yearly audit\n- Where the trash goes and what dump fees really cost\n- Neighbors, permits and a building that is already there\n- The aha moment: you are only sending the city water\n\nThe AI prompt I mentioned, which interviews you about all of your costs and tells you how much to charge for pump-outs and your other jobs: How to Price Your Septic Services, https://groundbreakermarketing.com/how-to-price-your-septic-services/\n\nLinks from our guests:\n- VibraWaste: https://vibrawaste.com\n",
@@ -361,7 +361,13 @@
     "The #2 Septic Podcast"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "publish_at": "2027-01-08T08:00:00",
+  "youtube_upload": {
+   "video_id": "ydUJTOGXg-0",
+   "url": "https://youtu.be/ydUJTOGXg-0",
+   "scheduled": "2027-01-08T08:00:00"
+  }
  },
  "thumbnail": {
   "layout": "trio",
