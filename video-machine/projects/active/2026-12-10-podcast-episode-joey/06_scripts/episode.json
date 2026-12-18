@@ -150,18 +150,11 @@
   "at": 65.875,
   "source": "01_footage/zoom-200003.mp4",
   "lines": [
-   [
-    "1 PUMP TRUCK",
-    "small"
-   ],
-   [
-    "38 PEOPLE",
-    "big"
-   ],
-   [
-    "4 RULES",
-    "box"
-   ]
+   ["THE", "small"],
+   ["4 RULES", "box"],
+   ["THAT BUILT A", "small"],
+   ["38-PERSON", "big"],
+   ["SEPTIC COMPANY", "big"]
   ],
   "guest": {
    "at": 2834.5,
