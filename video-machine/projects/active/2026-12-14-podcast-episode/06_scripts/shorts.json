@@ -397,7 +397,7 @@
      6879
     ]
    ],
-   "title": "The city septic waste plant\nis *always closed*",
+   "title": "Septic plant:\n*always closed*",
    "fixes": {
     "6842": "I",
     "6845": "I",
@@ -456,7 +456,7 @@
      3571
     ]
    ],
-   "title": "Dumping septic waste cost\nme *18 cents* a gallon",
+   "title": "Septic dumping:\n*18 cents* a gallon",
    "fixes": {
     "3458": "I",
     "3463": "I",
@@ -591,7 +591,7 @@
      4524
     ]
    ],
-   "title": "*200* people showed up to\nstop my septic waste plant",
+   "title": "*200* people vs\nmy septic plant",
    "fixes": {
     "4368": "I",
     "4369": "I",
@@ -674,7 +674,7 @@
      4814
     ]
    ],
-   "title": "Septic plant *pitchforks*:\nnot in my backyard",
+   "title": "*Pitchforks* at my\nseptic plant",
    "fixes": {
     "4689": "Facebook",
     "4700": "BBB",
