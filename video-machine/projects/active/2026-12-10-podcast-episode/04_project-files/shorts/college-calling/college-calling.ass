@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:50.13,Title,,0,0,0,,{\an5\pos(540,250)}I knew {\c&H0060ECCD}immediately{\c&H00FFFFFF&}\Nthis was it
+Dialogue: 2,0:00:00.00,0:00:50.13,Title,,0,0,0,,{\an5\pos(540,250)}I knew {\c&H0060ECCD}immediately{\c&H00FFFFFF&}\Nseptic was it
 Dialogue: 1,0:00:00.00,0:00:00.13,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} initially went
 Dialogue: 1,0:00:00.13,0:00:00.39,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}initially{\c&H00FFFFFF&} went
 Dialogue: 1,0:00:00.39,0:00:00.61,Cap,,0,0,0,,{\pos(540,1400)}I initially {\c&H0060ECCD}went{\c&H00FFFFFF&}

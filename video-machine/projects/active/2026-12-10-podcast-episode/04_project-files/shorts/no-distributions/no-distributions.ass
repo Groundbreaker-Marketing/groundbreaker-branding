@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:40.67,Title,,0,0,0,,{\an5\pos(540,250)}No {\c&H0060ECCD}distributions{\c&H00FFFFFF&}\Nfor 15 years
+Dialogue: 2,0:00:00.00,0:00:40.67,Title,,0,0,0,,{\an5\pos(540,250)}A septic owner with no\N{\c&H0060ECCD}distributions{\c&H00FFFFFF&} for 15 years
 Dialogue: 1,0:00:00.00,0:00:00.11,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}I{\c&H00FFFFFF&} almost never
 Dialogue: 1,0:00:00.11,0:00:00.31,Cap,,0,0,0,,{\pos(540,1400)}I {\c&H0060ECCD}almost{\c&H00FFFFFF&} never
 Dialogue: 1,0:00:00.31,0:00:00.61,Cap,,0,0,0,,{\pos(540,1400)}I almost {\c&H0060ECCD}never{\c&H00FFFFFF&}
