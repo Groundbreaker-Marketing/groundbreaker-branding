@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:56.07,Title,,0,0,0,,{\an5\pos(540,250)}Septage sewer fee:\N{\c&H0060ECCD}millions{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:56.07,Title,,0,0,0,,{\an5\pos(540,250)}Septic sewer fee:\N{\c&H0060ECCD}millions{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.28,Cap,,0,0,0,,{\pos(540,1521)}{\c&H0060ECCD}there's{\c&H00FFFFFF&} these
 Dialogue: 1,0:00:00.28,0:00:00.48,Cap,,0,0,0,,{\pos(540,1521)}there's {\c&H0060ECCD}these{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.48,0:00:00.90,Cap,,0,0,0,,{\pos(540,1521)}{\c&H0060ECCD}impact{\c&H00FFFFFF&} fees or

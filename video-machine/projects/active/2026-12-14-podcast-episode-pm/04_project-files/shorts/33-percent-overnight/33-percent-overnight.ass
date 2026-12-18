@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:41.89,Title,,0,0,0,,{\an5\pos(540,250)}Septage dump fees\Njump {\c&H0060ECCD}33%{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:41.89,Title,,0,0,0,,{\an5\pos(540,250)}Septic dump fees\Njump {\c&H0060ECCD}33%{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.11,Cap,,0,0,0,,{\pos(540,1451)}{\c&H0060ECCD}And{\c&H00FFFFFF&} then I
 Dialogue: 1,0:00:00.11,0:00:00.27,Cap,,0,0,0,,{\pos(540,1451)}And {\c&H0060ECCD}then{\c&H00FFFFFF&} I
 Dialogue: 1,0:00:00.27,0:00:00.43,Cap,,0,0,0,,{\pos(540,1451)}And then {\c&H0060ECCD}I{\c&H00FFFFFF&}
