@@ -1,0 +1,103 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:29.03,Title,,0,0,0,,{\an5\pos(540,250)}Open a septic dump to all?\NHair-deep in {\c&H0060ECCD}grease{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.28,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} trying to
+Dialogue: 1,0:00:00.28,0:00:00.58,Cap,,0,0,0,,{\pos(540,1512)}we're {\c&H0060ECCD}trying{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:00.58,0:00:00.92,Cap,,0,0,0,,{\pos(540,1512)}we're trying {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.92,0:00:01.98,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}play{\c&H00FFFFFF&} that that
+Dialogue: 1,0:00:01.98,0:00:02.22,Cap,,0,0,0,,{\pos(540,1512)}play {\c&H0060ECCD}that{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:02.22,0:00:02.58,Cap,,0,0,0,,{\pos(540,1512)}play that {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.58,0:00:02.88,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}game{\c&H00FFFFFF&} of how many
+Dialogue: 1,0:00:02.88,0:00:03.28,Cap,,0,0,0,,{\pos(540,1512)}game {\c&H0060ECCD}of{\c&H00FFFFFF&} how many
+Dialogue: 1,0:00:03.28,0:00:03.76,Cap,,0,0,0,,{\pos(540,1512)}game of {\c&H0060ECCD}how{\c&H00FFFFFF&} many
+Dialogue: 1,0:00:03.76,0:00:03.96,Cap,,0,0,0,,{\pos(540,1512)}game of how {\c&H0060ECCD}many{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.96,0:00:04.36,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}companies{\c&H00FFFFFF&} because
+Dialogue: 1,0:00:04.36,0:00:04.88,Cap,,0,0,0,,{\pos(540,1512)}companies {\c&H0060ECCD}because{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.88,0:00:05.64,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}if{\c&H00FFFFFF&} I said you
+Dialogue: 1,0:00:05.64,0:00:05.76,Cap,,0,0,0,,{\pos(540,1512)}if {\c&H0060ECCD}I{\c&H00FFFFFF&} said you
+Dialogue: 1,0:00:05.76,0:00:06.22,Cap,,0,0,0,,{\pos(540,1512)}if I {\c&H0060ECCD}said{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:06.22,0:00:07.36,Cap,,0,0,0,,{\pos(540,1512)}if I said {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.40,0:00:07.58,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}know{\c&H00FFFFFF&} borders are
+Dialogue: 1,0:00:07.58,0:00:08.28,Cap,,0,0,0,,{\pos(540,1512)}know {\c&H0060ECCD}borders{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:08.28,0:00:08.50,Cap,,0,0,0,,{\pos(540,1512)}know borders {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.50,0:00:08.76,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}open{\c&H00FFFFFF&} come come
+Dialogue: 1,0:00:08.76,0:00:09.12,Cap,,0,0,0,,{\pos(540,1512)}open {\c&H0060ECCD}come{\c&H00FFFFFF&} come
+Dialogue: 1,0:00:09.12,0:00:09.42,Cap,,0,0,0,,{\pos(540,1512)}open come {\c&H0060ECCD}come{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.42,0:00:09.66,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}one{\c&H00FFFFFF&} come all you
+Dialogue: 1,0:00:09.66,0:00:09.84,Cap,,0,0,0,,{\pos(540,1512)}one {\c&H0060ECCD}come{\c&H00FFFFFF&} all you
+Dialogue: 1,0:00:09.84,0:00:10.20,Cap,,0,0,0,,{\pos(540,1512)}one come {\c&H0060ECCD}all{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:10.20,0:00:10.96,Cap,,0,0,0,,{\pos(540,1512)}one come all {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.96,0:00:11.16,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}know{\c&H00FFFFFF&} they'll they
+Dialogue: 1,0:00:11.16,0:00:11.82,Cap,,0,0,0,,{\pos(540,1512)}know {\c&H0060ECCD}they'll{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:11.82,0:00:12.02,Cap,,0,0,0,,{\pos(540,1512)}know they'll {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.02,0:00:12.30,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}will{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:12.30,0:00:14.12,Cap,,0,0,0,,{\pos(540,1512)}will {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:14.12,0:00:14.22,Cap,,0,0,0,,{\pos(540,1512)}will you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.22,0:00:14.48,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}next{\c&H00FFFFFF&} thing you
+Dialogue: 1,0:00:14.48,0:00:14.62,Cap,,0,0,0,,{\pos(540,1512)}next {\c&H0060ECCD}thing{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:14.62,0:00:14.76,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}know{\c&H00FFFFFF&} I'm gonna be
+Dialogue: 1,0:00:14.76,0:00:14.94,Cap,,0,0,0,,{\pos(540,1512)}know {\c&H0060ECCD}I'm{\c&H00FFFFFF&} gonna be
+Dialogue: 1,0:00:14.94,0:00:15.02,Cap,,0,0,0,,{\pos(540,1512)}know I'm {\c&H0060ECCD}gonna{\c&H00FFFFFF&} be
+Dialogue: 1,0:00:15.02,0:00:15.22,Cap,,0,0,0,,{\pos(540,1512)}know I'm gonna {\c&H0060ECCD}be{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.22,0:00:15.46,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know up to
+Dialogue: 1,0:00:15.46,0:00:15.64,Cap,,0,0,0,,{\pos(540,1512)}you {\c&H0060ECCD}know{\c&H00FFFFFF&} up to
+Dialogue: 1,0:00:15.64,0:00:16.08,Cap,,0,0,0,,{\pos(540,1512)}you know {\c&H0060ECCD}up{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:16.08,0:00:16.20,Cap,,0,0,0,,{\pos(540,1512)}you know up {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.20,0:00:16.34,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}my{\c&H00FFFFFF&} hair follicles
+Dialogue: 1,0:00:16.34,0:00:16.52,Cap,,0,0,0,,{\pos(540,1512)}my {\c&H0060ECCD}hair{\c&H00FFFFFF&} follicles
+Dialogue: 1,0:00:16.52,0:00:17.06,Cap,,0,0,0,,{\pos(540,1512)}my hair {\c&H0060ECCD}follicles{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.06,0:00:17.22,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}and{\c&H00FFFFFF&} grease so
+Dialogue: 1,0:00:17.22,0:00:17.56,Cap,,0,0,0,,{\pos(540,1512)}and {\c&H0060ECCD}grease{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:17.56,0:00:18.62,Cap,,0,0,0,,{\pos(540,1512)}and grease {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.62,0:00:18.84,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}well{\c&H00FFFFFF&} we yeah and
+Dialogue: 1,0:00:18.84,0:00:18.96,Cap,,0,0,0,,{\pos(540,1512)}well {\c&H0060ECCD}we{\c&H00FFFFFF&} yeah and
+Dialogue: 1,0:00:18.96,0:00:19.36,Cap,,0,0,0,,{\pos(540,1512)}well we {\c&H0060ECCD}yeah{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:19.36,0:00:19.54,Cap,,0,0,0,,{\pos(540,1512)}well we yeah {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.54,0:00:19.74,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}that's{\c&H00FFFFFF&} not a
+Dialogue: 1,0:00:19.74,0:00:19.86,Cap,,0,0,0,,{\pos(540,1512)}that's {\c&H0060ECCD}not{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:19.86,0:00:19.98,Cap,,0,0,0,,{\pos(540,1512)}that's not {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.98,0:00:20.18,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}place{\c&H00FFFFFF&} you want
+Dialogue: 1,0:00:20.18,0:00:20.34,Cap,,0,0,0,,{\pos(540,1512)}place {\c&H0060ECCD}you{\c&H00FFFFFF&} want
+Dialogue: 1,0:00:20.34,0:00:20.50,Cap,,0,0,0,,{\pos(540,1512)}place you {\c&H0060ECCD}want{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.50,0:00:20.88,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}grease{\c&H00FFFFFF&} it's not
+Dialogue: 1,0:00:20.88,0:00:21.42,Cap,,0,0,0,,{\pos(540,1512)}grease {\c&H0060ECCD}it's{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:21.42,0:00:21.52,Cap,,0,0,0,,{\pos(540,1512)}grease it's {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.52,0:00:21.76,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}on{\c&H00FFFFFF&} your hair
+Dialogue: 1,0:00:21.76,0:00:21.86,Cap,,0,0,0,,{\pos(540,1512)}on {\c&H0060ECCD}your{\c&H00FFFFFF&} hair
+Dialogue: 1,0:00:21.86,0:00:22.06,Cap,,0,0,0,,{\pos(540,1512)}on your {\c&H0060ECCD}hair{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.06,0:00:22.50,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}follicles{\c&H00FFFFFF&} no you
+Dialogue: 1,0:00:22.50,0:00:23.36,Cap,,0,0,0,,{\pos(540,1512)}follicles {\c&H0060ECCD}no{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:23.36,0:00:24.16,Cap,,0,0,0,,{\pos(540,1512)}follicles no {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.16,0:00:24.44,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}can't{\c&H00FFFFFF&} wash that
+Dialogue: 1,0:00:24.44,0:00:24.76,Cap,,0,0,0,,{\pos(540,1512)}can't {\c&H0060ECCD}wash{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:24.76,0:00:25.04,Cap,,0,0,0,,{\pos(540,1512)}can't wash {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.04,0:00:25.30,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}stuff{\c&H00FFFFFF&} off you
+Dialogue: 1,0:00:25.30,0:00:25.58,Cap,,0,0,0,,{\pos(540,1512)}stuff {\c&H0060ECCD}off{\c&H00FFFFFF&} you
+Dialogue: 1,0:00:25.58,0:00:25.74,Cap,,0,0,0,,{\pos(540,1512)}stuff off {\c&H0060ECCD}you{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.74,0:00:25.90,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}gotta{\c&H00FFFFFF&} wear it off
+Dialogue: 1,0:00:25.90,0:00:26.18,Cap,,0,0,0,,{\pos(540,1512)}gotta {\c&H0060ECCD}wear{\c&H00FFFFFF&} it off
+Dialogue: 1,0:00:26.18,0:00:26.40,Cap,,0,0,0,,{\pos(540,1512)}gotta wear {\c&H0060ECCD}it{\c&H00FFFFFF&} off
+Dialogue: 1,0:00:26.40,0:00:26.68,Cap,,0,0,0,,{\pos(540,1512)}gotta wear it {\c&H0060ECCD}off{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.68,0:00:27.12,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}no{\c&H00FFFFFF&} my wife would
+Dialogue: 1,0:00:27.12,0:00:27.40,Cap,,0,0,0,,{\pos(540,1512)}no {\c&H0060ECCD}my{\c&H00FFFFFF&} wife would
+Dialogue: 1,0:00:27.40,0:00:27.60,Cap,,0,0,0,,{\pos(540,1512)}no my {\c&H0060ECCD}wife{\c&H00FFFFFF&} would
+Dialogue: 1,0:00:27.60,0:00:27.70,Cap,,0,0,0,,{\pos(540,1512)}no my wife {\c&H0060ECCD}would{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.70,0:00:27.82,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}be{\c&H00FFFFFF&} outside with a
+Dialogue: 1,0:00:27.82,0:00:28.16,Cap,,0,0,0,,{\pos(540,1512)}be {\c&H0060ECCD}outside{\c&H00FFFFFF&} with a
+Dialogue: 1,0:00:28.16,0:00:28.38,Cap,,0,0,0,,{\pos(540,1512)}be outside {\c&H0060ECCD}with{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:28.38,0:00:28.48,Cap,,0,0,0,,{\pos(540,1512)}be outside with {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.48,0:00:28.72,Cap,,0,0,0,,{\pos(540,1512)}{\c&H0060ECCD}pressure{\c&H00FFFFFF&} washer
+Dialogue: 1,0:00:28.72,0:00:29.22,Cap,,0,0,0,,{\pos(540,1512)}pressure {\c&H0060ECCD}washer{\c&H00FFFFFF&}

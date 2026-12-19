@@ -1,0 +1,146 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:54.91,Title,,0,0,0,,{\an5\pos(540,250)}What the county tests\Nat our septic {\c&H0060ECCD}plant{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.45,0:00:01.15,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} we get
+Dialogue: 1,0:00:01.15,0:00:01.47,Cap,,0,0,0,,{\pos(540,1540)}it's {\c&H0060ECCD}we{\c&H00FFFFFF&} get
+Dialogue: 1,0:00:01.47,0:00:01.67,Cap,,0,0,0,,{\pos(540,1540)}it's we {\c&H0060ECCD}get{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.67,0:00:02.07,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}randomly{\c&H00FFFFFF&} tested
+Dialogue: 1,0:00:02.07,0:00:02.51,Cap,,0,0,0,,{\pos(540,1540)}randomly {\c&H0060ECCD}tested{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.51,0:00:03.17,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}we{\c&H00FFFFFF&} get
+Dialogue: 1,0:00:03.17,0:00:03.37,Cap,,0,0,0,,{\pos(540,1540)}we {\c&H0060ECCD}get{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.37,0:00:04.05,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}semi-annual{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.05,0:00:04.41,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}testing{\c&H00FFFFFF&} and then
+Dialogue: 1,0:00:04.41,0:00:04.83,Cap,,0,0,0,,{\pos(540,1540)}testing {\c&H0060ECCD}and{\c&H00FFFFFF&} then
+Dialogue: 1,0:00:04.83,0:00:05.91,Cap,,0,0,0,,{\pos(540,1540)}testing and {\c&H0060ECCD}then{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.91,0:00:06.51,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}through{\c&H00FFFFFF&} our
+Dialogue: 1,0:00:06.51,0:00:07.09,Cap,,0,0,0,,{\pos(540,1540)}through {\c&H0060ECCD}our{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.09,0:00:08.61,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}county{\c&H00FFFFFF&} compliance
+Dialogue: 1,0:00:08.61,0:00:09.43,Cap,,0,0,0,,{\pos(540,1540)}county {\c&H0060ECCD}compliance{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.43,0:00:10.29,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}and{\c&H00FFFFFF&} then the the
+Dialogue: 1,0:00:10.29,0:00:10.61,Cap,,0,0,0,,{\pos(540,1540)}and {\c&H0060ECCD}then{\c&H00FFFFFF&} the the
+Dialogue: 1,0:00:10.61,0:00:11.35,Cap,,0,0,0,,{\pos(540,1540)}and then {\c&H0060ECCD}the{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:11.35,0:00:11.91,Cap,,0,0,0,,{\pos(540,1540)}and then the {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.91,0:00:12.23,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}DEP{\c&H00FFFFFF&} comes out
+Dialogue: 1,0:00:12.23,0:00:12.69,Cap,,0,0,0,,{\pos(540,1540)}DEP {\c&H0060ECCD}comes{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:12.69,0:00:12.87,Cap,,0,0,0,,{\pos(540,1540)}DEP comes {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.87,0:00:13.13,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}once{\c&H00FFFFFF&} a year with
+Dialogue: 1,0:00:13.13,0:00:13.27,Cap,,0,0,0,,{\pos(540,1540)}once {\c&H0060ECCD}a{\c&H00FFFFFF&} year with
+Dialogue: 1,0:00:13.27,0:00:14.07,Cap,,0,0,0,,{\pos(540,1540)}once a {\c&H0060ECCD}year{\c&H00FFFFFF&} with
+Dialogue: 1,0:00:14.07,0:00:14.51,Cap,,0,0,0,,{\pos(540,1540)}once a year {\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.51,0:00:14.91,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}OSHA{\c&H00FFFFFF&} and they do
+Dialogue: 1,0:00:14.91,0:00:15.49,Cap,,0,0,0,,{\pos(540,1540)}OSHA {\c&H0060ECCD}and{\c&H00FFFFFF&} they do
+Dialogue: 1,0:00:15.49,0:00:15.63,Cap,,0,0,0,,{\pos(540,1540)}OSHA and {\c&H0060ECCD}they{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:15.63,0:00:15.77,Cap,,0,0,0,,{\pos(540,1540)}OSHA and they {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.77,0:00:15.91,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}a{\c&H00FFFFFF&} walk around
+Dialogue: 1,0:00:15.91,0:00:16.15,Cap,,0,0,0,,{\pos(540,1540)}a {\c&H0060ECCD}walk{\c&H00FFFFFF&} around
+Dialogue: 1,0:00:16.15,0:00:16.35,Cap,,0,0,0,,{\pos(540,1540)}a walk {\c&H0060ECCD}around{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.35,0:00:16.61,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}tests{\c&H00FFFFFF&} and stuff
+Dialogue: 1,0:00:16.61,0:00:16.79,Cap,,0,0,0,,{\pos(540,1540)}tests {\c&H0060ECCD}and{\c&H00FFFFFF&} stuff
+Dialogue: 1,0:00:16.79,0:00:16.93,Cap,,0,0,0,,{\pos(540,1540)}tests and {\c&H0060ECCD}stuff{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.93,0:00:17.07,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}like{\c&H00FFFFFF&} that and
+Dialogue: 1,0:00:17.07,0:00:17.31,Cap,,0,0,0,,{\pos(540,1540)}like {\c&H0060ECCD}that{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:17.31,0:00:17.95,Cap,,0,0,0,,{\pos(540,1540)}like that {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.95,0:00:18.21,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} so every
+Dialogue: 1,0:00:18.21,0:00:18.51,Cap,,0,0,0,,{\pos(540,1540)}yeah {\c&H0060ECCD}so{\c&H00FFFFFF&} every
+Dialogue: 1,0:00:18.51,0:00:19.01,Cap,,0,0,0,,{\pos(540,1540)}yeah so {\c&H0060ECCD}every{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.01,0:00:19.43,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}every{\c&H00FFFFFF&} batch gets
+Dialogue: 1,0:00:19.43,0:00:19.87,Cap,,0,0,0,,{\pos(540,1540)}every {\c&H0060ECCD}batch{\c&H00FFFFFF&} gets
+Dialogue: 1,0:00:19.87,0:00:20.63,Cap,,0,0,0,,{\pos(540,1540)}every batch {\c&H0060ECCD}gets{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.63,0:00:21.37,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}ph{\c&H00FFFFFF&} calibrated to
+Dialogue: 1,0:00:21.37,0:00:22.07,Cap,,0,0,0,,{\pos(540,1540)}ph {\c&H0060ECCD}calibrated{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:22.07,0:00:22.99,Cap,,0,0,0,,{\pos(540,1540)}ph calibrated {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.99,0:00:23.15,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}stay{\c&H00FFFFFF&} within
+Dialogue: 1,0:00:23.15,0:00:23.51,Cap,,0,0,0,,{\pos(540,1540)}stay {\c&H0060ECCD}within{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.51,0:00:23.89,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}within{\c&H00FFFFFF&} range and
+Dialogue: 1,0:00:23.89,0:00:24.43,Cap,,0,0,0,,{\pos(540,1540)}within {\c&H0060ECCD}range{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:24.43,0:00:25.05,Cap,,0,0,0,,{\pos(540,1540)}within range {\c&H0060ECCD}and{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.05,0:00:25.33,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}then{\c&H00FFFFFF&} when we do
+Dialogue: 1,0:00:25.33,0:00:25.81,Cap,,0,0,0,,{\pos(540,1540)}then {\c&H0060ECCD}when{\c&H00FFFFFF&} we do
+Dialogue: 1,0:00:25.81,0:00:25.91,Cap,,0,0,0,,{\pos(540,1540)}then when {\c&H0060ECCD}we{\c&H00FFFFFF&} do
+Dialogue: 1,0:00:25.91,0:00:26.01,Cap,,0,0,0,,{\pos(540,1540)}then when we {\c&H0060ECCD}do{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.01,0:00:26.15,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}our{\c&H00FFFFFF&} semi-annual
+Dialogue: 1,0:00:26.15,0:00:27.05,Cap,,0,0,0,,{\pos(540,1540)}our {\c&H0060ECCD}semi-annual{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.05,0:00:28.39,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}reports{\c&H00FFFFFF&} we have
+Dialogue: 1,0:00:28.39,0:00:28.81,Cap,,0,0,0,,{\pos(540,1540)}reports {\c&H0060ECCD}we{\c&H00FFFFFF&} have
+Dialogue: 1,0:00:28.81,0:00:28.99,Cap,,0,0,0,,{\pos(540,1540)}reports we {\c&H0060ECCD}have{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.99,0:00:29.25,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}to{\c&H00FFFFFF&} get a sample
+Dialogue: 1,0:00:29.25,0:00:29.71,Cap,,0,0,0,,{\pos(540,1540)}to {\c&H0060ECCD}get{\c&H00FFFFFF&} a sample
+Dialogue: 1,0:00:29.71,0:00:29.83,Cap,,0,0,0,,{\pos(540,1540)}to get {\c&H0060ECCD}a{\c&H00FFFFFF&} sample
+Dialogue: 1,0:00:29.83,0:00:30.17,Cap,,0,0,0,,{\pos(540,1540)}to get a {\c&H0060ECCD}sample{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.17,0:00:30.61,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}of{\c&H00FFFFFF&} our discharge
+Dialogue: 1,0:00:30.61,0:00:30.77,Cap,,0,0,0,,{\pos(540,1540)}of {\c&H0060ECCD}our{\c&H00FFFFFF&} discharge
+Dialogue: 1,0:00:30.77,0:00:31.13,Cap,,0,0,0,,{\pos(540,1540)}of our {\c&H0060ECCD}discharge{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.13,0:00:31.47,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}water{\c&H00FFFFFF&} and making
+Dialogue: 1,0:00:31.47,0:00:32.09,Cap,,0,0,0,,{\pos(540,1540)}water {\c&H0060ECCD}and{\c&H00FFFFFF&} making
+Dialogue: 1,0:00:32.09,0:00:32.33,Cap,,0,0,0,,{\pos(540,1540)}water and {\c&H0060ECCD}making{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.33,0:00:32.57,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}sure{\c&H00FFFFFF&} that the the
+Dialogue: 1,0:00:32.57,0:00:32.85,Cap,,0,0,0,,{\pos(540,1540)}sure {\c&H0060ECCD}that{\c&H00FFFFFF&} the the
+Dialogue: 1,0:00:32.85,0:00:33.19,Cap,,0,0,0,,{\pos(540,1540)}sure that {\c&H0060ECCD}the{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:33.19,0:00:33.59,Cap,,0,0,0,,{\pos(540,1540)}sure that the {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.59,0:00:34.19,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}the{\c&H00FFFFFF&} cbod's the
+Dialogue: 1,0:00:34.19,0:00:35.01,Cap,,0,0,0,,{\pos(540,1540)}the {\c&H0060ECCD}cbod's{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:35.01,0:00:35.33,Cap,,0,0,0,,{\pos(540,1540)}the cbod's {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.33,0:00:36.59,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}tss's{\c&H00FFFFFF&} and all
+Dialogue: 1,0:00:36.59,0:00:36.83,Cap,,0,0,0,,{\pos(540,1540)}tss's {\c&H0060ECCD}and{\c&H00FFFFFF&} all
+Dialogue: 1,0:00:36.83,0:00:36.97,Cap,,0,0,0,,{\pos(540,1540)}tss's and {\c&H0060ECCD}all{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.97,0:00:37.15,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}that{\c&H00FFFFFF&} stuff that
+Dialogue: 1,0:00:37.15,0:00:37.37,Cap,,0,0,0,,{\pos(540,1540)}that {\c&H0060ECCD}stuff{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:37.37,0:00:37.49,Cap,,0,0,0,,{\pos(540,1540)}that stuff {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.49,0:00:37.61,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}we{\c&H00FFFFFF&} get tested for
+Dialogue: 1,0:00:37.61,0:00:37.77,Cap,,0,0,0,,{\pos(540,1540)}we {\c&H0060ECCD}get{\c&H00FFFFFF&} tested for
+Dialogue: 1,0:00:37.77,0:00:38.01,Cap,,0,0,0,,{\pos(540,1540)}we get {\c&H0060ECCD}tested{\c&H00FFFFFF&} for
+Dialogue: 1,0:00:38.01,0:00:39.03,Cap,,0,0,0,,{\pos(540,1540)}we get tested {\c&H0060ECCD}for{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.03,0:00:39.47,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}stay{\c&H00FFFFFF&} within the
+Dialogue: 1,0:00:39.47,0:00:39.69,Cap,,0,0,0,,{\pos(540,1540)}stay {\c&H0060ECCD}within{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:39.69,0:00:39.83,Cap,,0,0,0,,{\pos(540,1540)}stay within {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.83,0:00:40.33,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}parameters{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:40.33,0:00:41.95,Cap,,0,0,0,,{\pos(540,1540)}parameters {\c&H0060ECCD}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.95,0:00:42.35,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}what{\c&H00FFFFFF&} they are
+Dialogue: 1,0:00:42.35,0:00:42.47,Cap,,0,0,0,,{\pos(540,1540)}what {\c&H0060ECCD}they{\c&H00FFFFFF&} are
+Dialogue: 1,0:00:42.47,0:00:42.65,Cap,,0,0,0,,{\pos(540,1540)}what they {\c&H0060ECCD}are{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.65,0:00:42.95,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}what{\c&H00FFFFFF&} they're
+Dialogue: 1,0:00:42.95,0:00:43.09,Cap,,0,0,0,,{\pos(540,1540)}what {\c&H0060ECCD}they're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.09,0:00:43.39,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}allowing{\c&H00FFFFFF&} us to
+Dialogue: 1,0:00:43.39,0:00:43.67,Cap,,0,0,0,,{\pos(540,1540)}allowing {\c&H0060ECCD}us{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:43.67,0:00:44.01,Cap,,0,0,0,,{\pos(540,1540)}allowing us {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.01,0:00:44.19,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}put{\c&H00FFFFFF&} down right
+Dialogue: 1,0:00:44.19,0:00:45.51,Cap,,0,0,0,,{\pos(540,1540)}put {\c&H0060ECCD}down{\c&H00FFFFFF&} right
+Dialogue: 1,0:00:45.51,0:00:45.73,Cap,,0,0,0,,{\pos(540,1540)}put down {\c&H0060ECCD}right{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.73,0:00:46.19,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}yeah{\c&H00FFFFFF&} we pay we
+Dialogue: 1,0:00:46.19,0:00:46.35,Cap,,0,0,0,,{\pos(540,1540)}yeah {\c&H0060ECCD}we{\c&H00FFFFFF&} pay we
+Dialogue: 1,0:00:46.35,0:00:46.69,Cap,,0,0,0,,{\pos(540,1540)}yeah we {\c&H0060ECCD}pay{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:46.69,0:00:47.37,Cap,,0,0,0,,{\pos(540,1540)}yeah we pay {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.37,0:00:47.65,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}pay{\c&H00FFFFFF&} you know per
+Dialogue: 1,0:00:47.65,0:00:47.91,Cap,,0,0,0,,{\pos(540,1540)}pay {\c&H0060ECCD}you{\c&H00FFFFFF&} know per
+Dialogue: 1,0:00:47.91,0:00:48.47,Cap,,0,0,0,,{\pos(540,1540)}pay you {\c&H0060ECCD}know{\c&H00FFFFFF&} per
+Dialogue: 1,0:00:48.47,0:00:48.77,Cap,,0,0,0,,{\pos(540,1540)}pay you know {\c&H0060ECCD}per{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.77,0:00:49.15,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}gallon{\c&H00FFFFFF&} but it's
+Dialogue: 1,0:00:49.15,0:00:49.99,Cap,,0,0,0,,{\pos(540,1540)}gallon {\c&H0060ECCD}but{\c&H00FFFFFF&} it's
+Dialogue: 1,0:00:49.99,0:00:50.25,Cap,,0,0,0,,{\pos(540,1540)}gallon but {\c&H0060ECCD}it's{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.25,0:00:50.41,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}like{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:50.41,0:00:50.69,Cap,,0,0,0,,{\pos(540,1540)}like {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:50.69,0:00:50.77,Cap,,0,0,0,,{\pos(540,1540)}like you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.77,0:00:50.93,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}it's{\c&H00FFFFFF&} a flat rate
+Dialogue: 1,0:00:50.93,0:00:51.05,Cap,,0,0,0,,{\pos(540,1540)}it's {\c&H0060ECCD}a{\c&H00FFFFFF&} flat rate
+Dialogue: 1,0:00:51.05,0:00:51.37,Cap,,0,0,0,,{\pos(540,1540)}it's a {\c&H0060ECCD}flat{\c&H00FFFFFF&} rate
+Dialogue: 1,0:00:51.37,0:00:51.61,Cap,,0,0,0,,{\pos(540,1540)}it's a flat {\c&H0060ECCD}rate{\c&H00FFFFFF&}
+Dialogue: 1,0:00:51.61,0:00:51.85,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}per{\c&H00FFFFFF&} thousand
+Dialogue: 1,0:00:51.85,0:00:52.25,Cap,,0,0,0,,{\pos(540,1540)}per {\c&H0060ECCD}thousand{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.25,0:00:52.73,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}gallon{\c&H00FFFFFF&} which is
+Dialogue: 1,0:00:52.73,0:00:53.69,Cap,,0,0,0,,{\pos(540,1540)}gallon {\c&H0060ECCD}which{\c&H00FFFFFF&} is
+Dialogue: 1,0:00:53.69,0:00:53.91,Cap,,0,0,0,,{\pos(540,1540)}gallon which {\c&H0060ECCD}is{\c&H00FFFFFF&}
+Dialogue: 1,0:00:53.91,0:00:54.37,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}significantly{\c&H00FFFFFF&}
+Dialogue: 1,0:00:54.37,0:00:55.01,Cap,,0,0,0,,{\pos(540,1540)}{\c&H0060ECCD}less{\c&H00FFFFFF&}

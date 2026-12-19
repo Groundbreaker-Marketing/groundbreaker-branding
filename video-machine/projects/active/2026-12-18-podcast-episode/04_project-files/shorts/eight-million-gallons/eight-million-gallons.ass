@@ -1,0 +1,134 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:43.16,Title,,0,0,0,,{\an5\pos(540,250)}25,000 gallons a day\Nat one septic {\c&H0060ECCD}plant{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:02.40,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}five{\c&H00FFFFFF&} to six days
+Dialogue: 1,0:00:02.40,0:00:02.56,Cap,,0,0,0,,{\pos(540,1477)}five {\c&H0060ECCD}to{\c&H00FFFFFF&} six days
+Dialogue: 1,0:00:02.56,0:00:02.74,Cap,,0,0,0,,{\pos(540,1477)}five to {\c&H0060ECCD}six{\c&H00FFFFFF&} days
+Dialogue: 1,0:00:02.74,0:00:02.94,Cap,,0,0,0,,{\pos(540,1477)}five to six {\c&H0060ECCD}days{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.94,0:00:03.16,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}a{\c&H00FFFFFF&} week at
+Dialogue: 1,0:00:03.16,0:00:03.74,Cap,,0,0,0,,{\pos(540,1477)}a {\c&H0060ECCD}week{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:03.74,0:00:04.54,Cap,,0,0,0,,{\pos(540,1477)}a week {\c&H0060ECCD}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.54,0:00:05.70,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}probably{\c&H00FFFFFF&} about 25
+Dialogue: 1,0:00:05.70,0:00:07.48,Cap,,0,0,0,,{\pos(540,1477)}probably {\c&H0060ECCD}about{\c&H00FFFFFF&} 25
+Dialogue: 1,0:00:07.48,0:00:08.00,Cap,,0,0,0,,{\pos(540,1477)}probably about {\c&H0060ECCD}25{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.00,0:00:08.38,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}to{\c&H00FFFFFF&} 30 000 gallons
+Dialogue: 1,0:00:08.38,0:00:08.58,Cap,,0,0,0,,{\pos(540,1477)}to {\c&H0060ECCD}30{\c&H00FFFFFF&} 000 gallons
+Dialogue: 1,0:00:08.58,0:00:08.90,Cap,,0,0,0,,{\pos(540,1477)}to 30 {\c&H0060ECCD}000{\c&H00FFFFFF&} gallons
+Dialogue: 1,0:00:08.90,0:00:09.22,Cap,,0,0,0,,{\pos(540,1477)}to 30 000 {\c&H0060ECCD}gallons{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.22,0:00:09.38,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}a{\c&H00FFFFFF&} day you know
+Dialogue: 1,0:00:09.38,0:00:09.89,Cap,,0,0,0,,{\pos(540,1477)}a {\c&H0060ECCD}day{\c&H00FFFFFF&} you know
+Dialogue: 1,0:00:09.89,0:00:10.45,Cap,,0,0,0,,{\pos(540,1477)}a day {\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:10.45,0:00:10.55,Cap,,0,0,0,,{\pos(540,1477)}a day you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.55,0:00:10.81,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} we're we're
+Dialogue: 1,0:00:10.81,0:00:11.27,Cap,,0,0,0,,{\pos(540,1477)}we're {\c&H0060ECCD}we're{\c&H00FFFFFF&} we're
+Dialogue: 1,0:00:11.27,0:00:11.77,Cap,,0,0,0,,{\pos(540,1477)}we're we're {\c&H0060ECCD}we're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.77,0:00:11.99,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}booking{\c&H00FFFFFF&} we we got
+Dialogue: 1,0:00:11.99,0:00:12.23,Cap,,0,0,0,,{\pos(540,1477)}booking {\c&H0060ECCD}we{\c&H00FFFFFF&} we got
+Dialogue: 1,0:00:12.23,0:00:12.47,Cap,,0,0,0,,{\pos(540,1477)}booking we {\c&H0060ECCD}we{\c&H00FFFFFF&} got
+Dialogue: 1,0:00:12.47,0:00:12.75,Cap,,0,0,0,,{\pos(540,1477)}booking we we {\c&H0060ECCD}got{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.75,0:00:13.39,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}three{\c&H00FFFFFF&} grease
+Dialogue: 1,0:00:13.39,0:00:13.63,Cap,,0,0,0,,{\pos(540,1477)}three {\c&H0060ECCD}grease{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.63,0:00:13.87,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}trucks{\c&H00FFFFFF&} on the
+Dialogue: 1,0:00:13.87,0:00:14.03,Cap,,0,0,0,,{\pos(540,1477)}trucks {\c&H0060ECCD}on{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:14.03,0:00:14.13,Cap,,0,0,0,,{\pos(540,1477)}trucks on {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.13,0:00:14.37,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}road{\c&H00FFFFFF&} constantly
+Dialogue: 1,0:00:14.37,0:00:14.93,Cap,,0,0,0,,{\pos(540,1477)}road {\c&H0060ECCD}constantly{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.93,0:00:15.33,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know
+Dialogue: 1,0:00:15.33,0:00:15.45,Cap,,0,0,0,,{\pos(540,1477)}you {\c&H0060ECCD}know{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.45,0:00:16.05,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}unloading{\c&H00FFFFFF&} two or
+Dialogue: 1,0:00:16.05,0:00:16.27,Cap,,0,0,0,,{\pos(540,1477)}unloading {\c&H0060ECCD}two{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:16.27,0:00:16.41,Cap,,0,0,0,,{\pos(540,1477)}unloading two {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.41,0:00:16.49,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}three{\c&H00FFFFFF&} times a day
+Dialogue: 1,0:00:16.49,0:00:16.75,Cap,,0,0,0,,{\pos(540,1477)}three {\c&H0060ECCD}times{\c&H00FFFFFF&} a day
+Dialogue: 1,0:00:16.75,0:00:16.89,Cap,,0,0,0,,{\pos(540,1477)}three times {\c&H0060ECCD}a{\c&H00FFFFFF&} day
+Dialogue: 1,0:00:16.89,0:00:18.13,Cap,,0,0,0,,{\pos(540,1477)}three times a {\c&H0060ECCD}day{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.13,0:00:18.67,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}and{\c&H00FFFFFF&} then not
+Dialogue: 1,0:00:18.67,0:00:18.85,Cap,,0,0,0,,{\pos(540,1477)}and {\c&H0060ECCD}then{\c&H00FFFFFF&} not
+Dialogue: 1,0:00:18.85,0:00:19.29,Cap,,0,0,0,,{\pos(540,1477)}and then {\c&H0060ECCD}not{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.29,0:00:19.77,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}factoring{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:19.77,0:00:20.03,Cap,,0,0,0,,{\pos(540,1477)}factoring {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:20.03,0:00:20.31,Cap,,0,0,0,,{\pos(540,1477)}factoring in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.31,0:00:20.59,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}the{\c&H00FFFFFF&} random loads
+Dialogue: 1,0:00:20.59,0:00:20.95,Cap,,0,0,0,,{\pos(540,1477)}the {\c&H0060ECCD}random{\c&H00FFFFFF&} loads
+Dialogue: 1,0:00:20.95,0:00:21.43,Cap,,0,0,0,,{\pos(540,1477)}the random {\c&H0060ECCD}loads{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.43,0:00:21.69,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}of{\c&H00FFFFFF&} septic we take
+Dialogue: 1,0:00:21.69,0:00:22.65,Cap,,0,0,0,,{\pos(540,1477)}of {\c&H0060ECCD}septic{\c&H00FFFFFF&} we take
+Dialogue: 1,0:00:22.65,0:00:22.79,Cap,,0,0,0,,{\pos(540,1477)}of septic {\c&H0060ECCD}we{\c&H00FFFFFF&} take
+Dialogue: 1,0:00:22.79,0:00:23.07,Cap,,0,0,0,,{\pos(540,1477)}of septic we {\c&H0060ECCD}take{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.07,0:00:23.77,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}and{\c&H00FFFFFF&} we have one
+Dialogue: 1,0:00:23.77,0:00:23.93,Cap,,0,0,0,,{\pos(540,1477)}and {\c&H0060ECCD}we{\c&H00FFFFFF&} have one
+Dialogue: 1,0:00:23.93,0:00:24.23,Cap,,0,0,0,,{\pos(540,1477)}and we {\c&H0060ECCD}have{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:24.23,0:00:24.63,Cap,,0,0,0,,{\pos(540,1477)}and we have {\c&H0060ECCD}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.63,0:00:25.03,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}we{\c&H00FFFFFF&} have one other
+Dialogue: 1,0:00:25.03,0:00:25.23,Cap,,0,0,0,,{\pos(540,1477)}we {\c&H0060ECCD}have{\c&H00FFFFFF&} one other
+Dialogue: 1,0:00:25.23,0:00:25.53,Cap,,0,0,0,,{\pos(540,1477)}we have {\c&H0060ECCD}one{\c&H00FFFFFF&} other
+Dialogue: 1,0:00:25.53,0:00:25.87,Cap,,0,0,0,,{\pos(540,1477)}we have one {\c&H0060ECCD}other{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.87,0:00:26.47,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}contractor{\c&H00FFFFFF&} or
+Dialogue: 1,0:00:26.47,0:00:26.91,Cap,,0,0,0,,{\pos(540,1477)}contractor {\c&H0060ECCD}or{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.91,0:00:27.57,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}grease{\c&H00FFFFFF&} company
+Dialogue: 1,0:00:27.57,0:00:27.97,Cap,,0,0,0,,{\pos(540,1477)}grease {\c&H0060ECCD}company{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.97,0:00:28.21,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}that{\c&H00FFFFFF&} dumps with
+Dialogue: 1,0:00:28.21,0:00:28.79,Cap,,0,0,0,,{\pos(540,1477)}that {\c&H0060ECCD}dumps{\c&H00FFFFFF&} with
+Dialogue: 1,0:00:28.79,0:00:28.87,Cap,,0,0,0,,{\pos(540,1477)}that dumps {\c&H0060ECCD}with{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.87,0:00:29.01,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}us{\c&H00FFFFFF&} as well so
+Dialogue: 1,0:00:29.01,0:00:29.17,Cap,,0,0,0,,{\pos(540,1477)}us {\c&H0060ECCD}as{\c&H00FFFFFF&} well so
+Dialogue: 1,0:00:29.17,0:00:29.43,Cap,,0,0,0,,{\pos(540,1477)}us as {\c&H0060ECCD}well{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:29.43,0:00:29.75,Cap,,0,0,0,,{\pos(540,1477)}us as well {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.75,0:00:30.37,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know we're
+Dialogue: 1,0:00:30.37,0:00:30.43,Cap,,0,0,0,,{\pos(540,1477)}you {\c&H0060ECCD}know{\c&H00FFFFFF&} we're
+Dialogue: 1,0:00:30.43,0:00:30.61,Cap,,0,0,0,,{\pos(540,1477)}you know {\c&H0060ECCD}we're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.61,0:00:31.21,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}we're{\c&H00FFFFFF&} doing
+Dialogue: 1,0:00:31.21,0:00:31.35,Cap,,0,0,0,,{\pos(540,1477)}we're {\c&H0060ECCD}doing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.35,0:00:31.59,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} good as
+Dialogue: 1,0:00:31.59,0:00:31.81,Cap,,0,0,0,,{\pos(540,1477)}pretty {\c&H0060ECCD}good{\c&H00FFFFFF&} as
+Dialogue: 1,0:00:31.81,0:00:31.99,Cap,,0,0,0,,{\pos(540,1477)}pretty good {\c&H0060ECCD}as{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.99,0:00:32.13,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}far{\c&H00FFFFFF&} as you're
+Dialogue: 1,0:00:32.13,0:00:32.39,Cap,,0,0,0,,{\pos(540,1477)}far {\c&H0060ECCD}as{\c&H00FFFFFF&} you're
+Dialogue: 1,0:00:32.39,0:00:32.91,Cap,,0,0,0,,{\pos(540,1477)}far as {\c&H0060ECCD}you're{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.91,0:00:33.11,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}doing{\c&H00FFFFFF&} yeah so if
+Dialogue: 1,0:00:33.11,0:00:33.87,Cap,,0,0,0,,{\pos(540,1477)}doing {\c&H0060ECCD}yeah{\c&H00FFFFFF&} so if
+Dialogue: 1,0:00:33.87,0:00:34.09,Cap,,0,0,0,,{\pos(540,1477)}doing yeah {\c&H0060ECCD}so{\c&H00FFFFFF&} if
+Dialogue: 1,0:00:34.09,0:00:34.23,Cap,,0,0,0,,{\pos(540,1477)}doing yeah so {\c&H0060ECCD}if{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.23,0:00:34.35,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}you're{\c&H00FFFFFF&} doing
+Dialogue: 1,0:00:34.35,0:00:34.53,Cap,,0,0,0,,{\pos(540,1477)}you're {\c&H0060ECCD}doing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.53,0:00:35.25,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}30,000{\c&H00FFFFFF&} gallons a
+Dialogue: 1,0:00:35.25,0:00:35.57,Cap,,0,0,0,,{\pos(540,1477)}30,000 {\c&H0060ECCD}gallons{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:35.57,0:00:35.79,Cap,,0,0,0,,{\pos(540,1477)}30,000 gallons {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.79,0:00:35.93,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}day{\c&H00FFFFFF&} five days a
+Dialogue: 1,0:00:35.93,0:00:36.29,Cap,,0,0,0,,{\pos(540,1477)}day {\c&H0060ECCD}five{\c&H00FFFFFF&} days a
+Dialogue: 1,0:00:36.29,0:00:36.55,Cap,,0,0,0,,{\pos(540,1477)}day five {\c&H0060ECCD}days{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:36.55,0:00:36.73,Cap,,0,0,0,,{\pos(540,1477)}day five days {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.73,0:00:36.99,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}week{\c&H00FFFFFF&} 52 weeks out
+Dialogue: 1,0:00:36.99,0:00:38.13,Cap,,0,0,0,,{\pos(540,1477)}week {\c&H0060ECCD}52{\c&H00FFFFFF&} weeks out
+Dialogue: 1,0:00:38.13,0:00:38.63,Cap,,0,0,0,,{\pos(540,1477)}week 52 {\c&H0060ECCD}weeks{\c&H00FFFFFF&} out
+Dialogue: 1,0:00:38.63,0:00:38.87,Cap,,0,0,0,,{\pos(540,1477)}week 52 weeks {\c&H0060ECCD}out{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.87,0:00:38.97,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}of{\c&H00FFFFFF&} the year
+Dialogue: 1,0:00:38.97,0:00:39.09,Cap,,0,0,0,,{\pos(540,1477)}of {\c&H0060ECCD}the{\c&H00FFFFFF&} year
+Dialogue: 1,0:00:39.09,0:00:39.31,Cap,,0,0,0,,{\pos(540,1477)}of the {\c&H0060ECCD}year{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.31,0:00:39.61,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}you're{\c&H00FFFFFF&} doing just
+Dialogue: 1,0:00:39.61,0:00:39.89,Cap,,0,0,0,,{\pos(540,1477)}you're {\c&H0060ECCD}doing{\c&H00FFFFFF&} just
+Dialogue: 1,0:00:39.89,0:00:40.21,Cap,,0,0,0,,{\pos(540,1477)}you're doing {\c&H0060ECCD}just{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.21,0:00:40.47,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}short{\c&H00FFFFFF&} of 8
+Dialogue: 1,0:00:40.47,0:00:40.61,Cap,,0,0,0,,{\pos(540,1477)}short {\c&H0060ECCD}of{\c&H00FFFFFF&} 8
+Dialogue: 1,0:00:40.61,0:00:40.77,Cap,,0,0,0,,{\pos(540,1477)}short of {\c&H0060ECCD}8{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.77,0:00:41.05,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}million{\c&H00FFFFFF&} gallons a
+Dialogue: 1,0:00:41.05,0:00:41.45,Cap,,0,0,0,,{\pos(540,1477)}million {\c&H0060ECCD}gallons{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:41.45,0:00:41.63,Cap,,0,0,0,,{\pos(540,1477)}million gallons {\c&H0060ECCD}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.63,0:00:41.87,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}year{\c&H00FFFFFF&} that sounds
+Dialogue: 1,0:00:41.87,0:00:42.53,Cap,,0,0,0,,{\pos(540,1477)}year {\c&H0060ECCD}that{\c&H00FFFFFF&} sounds
+Dialogue: 1,0:00:42.53,0:00:42.75,Cap,,0,0,0,,{\pos(540,1477)}year that {\c&H0060ECCD}sounds{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.75,0:00:42.93,Cap,,0,0,0,,{\pos(540,1477)}{\c&H0060ECCD}about{\c&H00FFFFFF&} right
+Dialogue: 1,0:00:42.93,0:00:43.29,Cap,,0,0,0,,{\pos(540,1477)}about {\c&H0060ECCD}right{\c&H00FFFFFF&}
