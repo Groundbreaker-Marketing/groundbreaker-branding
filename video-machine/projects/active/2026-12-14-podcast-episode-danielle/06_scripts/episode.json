@@ -1,8 +1,8 @@
 {
  "slug": "septic-answer-every-call",
- "title": "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
+ "title": "The Race to the Bottom Is Killing Integrity in the Septic Industry",
  "title_options": [
-  "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
+  "The Race to the Bottom Is Killing Integrity in the Septic Industry",
   "Laid Off, Then Built a 20-Person Septic Company in the Hamptons",
   "How a Septic Company Dispatches Trucks by Gallons (It Is Like Tetris)",
   "Septic Grants on Long Island: How One Installer Handles the Paperwork",
@@ -269,8 +269,8 @@
  "publish": {
   "approved": false,
   "youtube": {
-   "title": "She Never Used an Answering Service. Her Septic Company Has 20 Employees.",
-   "description": "Danielle Quackenbush is the co-owner of Quackenbush Cesspools Inc, a septic service, installation and excavation company serving the Hamptons and Eastern Long Island. She and her husband started it in 2009 with one used truck, and today the company has about 20 employees, a fleet of pump trucks and two excavators.\n\nIf you run a septic business, you will hear how Danielle handles the grant paperwork for innovative and alternative systems, why she has never used an answering service, how her office tracks every job and how her team dispatches trucks by gallons. She also shares how she hires with a two-week paid trial and why she refuses to lower her prices to win a job.\n\nWhat we cover:\n- Meet Danielle Quackenbush and her Hamptons septic company\n- What maintaining an IA septic system involves\n- Why systems on Long Island cost $25,000 to $100,000\n- How to help customers get septic grants\n- Laid off and starting from nothing: the first truck\n- Why she never uses an answering service\n- Running installs with Google Sheets and Housecall Pro\n- Growing past family: hiring and the two-week trial\n- Dispatching septic trucks like a game of Tetris\n- Integrity, fair prices and knowing your worth\n\nLinks from Danielle:\n- Quackenbush Cesspools Inc: https://quackenbushcesspools.com\n",
+   "title": "The Race to the Bottom Is Killing Integrity in the Septic Industry",
+   "description": "Danielle Quackenbush is the co-owner of Quackenbush Cesspools Inc, a septic service, installation and excavation company serving the Hamptons and Eastern Long Island. She and her husband started it in 2009 with one used truck, and today the company has about 20 employees, a fleet of pump trucks and two excavators.\n\nIf you run a septic business, you will hear Danielle's take on the race to the bottom: why underpricing hurts the whole industry, why she refuses to lower her price to win a job, and what integrity looks like when a customer says another company is $1,300 cheaper. She also shares why she has never used an answering service, how her office tracks every job, how her team dispatches trucks by gallons, how she hires with a two-week paid trial and how she handles the grant paperwork for innovative and alternative systems.\n\nWhat we cover:\n- Meet Danielle Quackenbush and her Hamptons septic company\n- What maintaining an IA septic system involves\n- Why systems on Long Island cost $25,000 to $100,000\n- How to help customers get septic grants\n- Laid off and starting from nothing: the first truck\n- Why she never uses an answering service\n- Running installs with Google Sheets and Housecall Pro\n- Growing past family: hiring and the two-week trial\n- Dispatching septic trucks like a game of Tetris\n- The race to the bottom, integrity and knowing your worth\n\nLinks from Danielle:\n- Quackenbush Cesspools Inc: https://quackenbushcesspools.com\n",
    "playlist_id": "PLCj0Nkh3V00C-S17nnEE4psF-DgefPWh4",
    "category": "EDUCATION",
    "tags": [
@@ -296,40 +296,98 @@
   "layout": "cutout",
   "bg": "black",
   "out": "07_notes/episode/thumbnail.jpg",
-  "headline_w": 440,
+  "headline_w": 400,
   "host_restore": 0.0,
-  "host_sharpen": 70,
-  "host_natural": 0.5,
   "host_edge_clean": true,
-  "host_face_y": 380,
   "host_brighten": 1.12,
   "host_gamma": 1.1,
   "host_halo_clamp": true,
-  "at": 880.6,
   "source": "01_footage/zoom-170046.mp4",
   "lines": [
    [
-    "20 YEARS",
+    "THE RACE TO",
     "small"
    ],
    [
-    "NO ANSWERING",
+    "THE BOTTOM",
     "big"
    ],
    [
-    "SERVICE",
+    "KILLS INTEGRITY",
     "box"
    ]
   ],
+  "host_scale": 1.0638,
+  "host_natural": 0.7,
+  "host_sharpen": 30,
+  "at": 309.0,
+  "host_face_y": 355.5,
   "guest": {
-   "at": 2827.3,
+   "at": 152.0,
    "brighten": 1.3,
    "gamma": 1.35,
    "contrast": 1.1,
    "sharpen": 90,
    "restore": 1.0,
-   "scale": 0.85,
+   "scale": 0.9534,
+   "face_y": 369.4,
    "halo_clamp": true
+  },
+  "variants": {
+   "2-mid-laugh": {
+    "at": 1696.75,
+    "host_natural": 0.7,
+    "host_face_y": 361.0,
+    "host_scale": 1.1948,
+    "guest": {
+     "at": 485.0,
+     "brighten": 1.3,
+     "gamma": 1.35,
+     "contrast": 1.1,
+     "sharpen": 90,
+     "restore": 1.0,
+     "scale": 0.8392,
+     "face_y": 358.0,
+     "halo_clamp": true
+    },
+    "out": "08_docs/thumbnail-options/option-2-mid-laugh.jpg"
+   },
+   "3-late": {
+    "at": 1004.5,
+    "host_natural": 0.7,
+    "host_face_y": 362.7,
+    "host_scale": 1.159,
+    "guest": {
+     "at": 552.25,
+     "brighten": 1.3,
+     "gamma": 1.35,
+     "contrast": 1.1,
+     "sharpen": 90,
+     "restore": 1.0,
+     "scale": 0.8505,
+     "face_y": 356.4,
+     "halo_clamp": true
+    },
+    "out": "08_docs/thumbnail-options/option-3-late.jpg"
+   },
+   "4-natural-full": {
+    "at": 3180.75,
+    "host_natural": 1.0,
+    "host_face_y": 360.7,
+    "host_scale": 1.142,
+    "guest": {
+     "at": 892.0,
+     "brighten": 1.3,
+     "gamma": 1.35,
+     "contrast": 1.1,
+     "sharpen": 90,
+     "restore": 1.0,
+     "scale": 0.8558,
+     "face_y": 355.7,
+     "halo_clamp": true
+    },
+    "out": "08_docs/thumbnail-options/option-4-natural-full.jpg"
+   }
   }
  }
 }
