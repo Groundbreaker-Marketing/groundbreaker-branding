@@ -1,0 +1,128 @@
+{
+ "sewer-water": {
+  "frames": 246,
+  "face_frames": 246,
+  "corner_med": 1326,
+  "corner_p99": 1412,
+  "corner_max": 1428,
+  "lip_p99": 1484,
+  "chin_p99": 1560
+ },
+ "grease-for-power": {
+  "frames": 149,
+  "face_frames": 149,
+  "corner_med": 1314,
+  "corner_p99": 1390,
+  "corner_max": 1401,
+  "lip_p99": 1464,
+  "chin_p99": 1555
+ },
+ "plant-anyone-can-run": {
+  "frames": 160,
+  "face_frames": 160,
+  "corner_med": 1317,
+  "corner_p99": 1369,
+  "corner_max": 1369,
+  "lip_p99": 1435,
+  "chin_p99": 1523
+ },
+ "florida-sunshine": {
+  "frames": 130,
+  "face_frames": 130,
+  "corner_med": 1313,
+  "corner_p99": 1384,
+  "corner_max": 1392,
+  "lip_p99": 1458,
+  "chin_p99": 1550
+ },
+ "full-dump": {
+  "frames": 147,
+  "face_frames": 147,
+  "corner_med": 1018,
+  "corner_p99": 1336,
+  "corner_max": 1350,
+  "lip_p99": 1403,
+  "chin_p99": 1493
+ },
+ "hair-follicles": {
+  "frames": 116,
+  "face_frames": 116,
+  "corner_med": 1333,
+  "corner_p99": 1397,
+  "corner_max": 1418,
+  "lip_p99": 1468,
+  "chin_p99": 1558
+ },
+ "car-wash": {
+  "frames": 197,
+  "face_frames": 197,
+  "corner_med": 1352,
+  "corner_p99": 1425,
+  "corner_max": 1426,
+  "lip_p99": 1498,
+  "chin_p99": 1590
+ },
+ "break-even-math": {
+  "frames": 249,
+  "face_frames": 249,
+  "corner_med": 1006,
+  "corner_p99": 1294,
+  "corner_max": 1305,
+  "lip_p99": 1357,
+  "chin_p99": 1443
+ },
+ "eight-million-gallons": {
+  "frames": 193,
+  "face_frames": 193,
+  "corner_med": 1294,
+  "corner_p99": 1362,
+  "corner_max": 1395,
+  "lip_p99": 1426,
+  "chin_p99": 1512
+ },
+ "county-testing": {
+  "frames": 218,
+  "face_frames": 218,
+  "corner_med": 1368,
+  "corner_p99": 1426,
+  "corner_max": 1429,
+  "lip_p99": 1506,
+  "chin_p99": 1610
+ },
+ "permits-first": {
+  "frames": 227,
+  "face_frames": 227,
+  "corner_med": 1310,
+  "corner_p99": 1384,
+  "corner_max": 1419,
+  "lip_p99": 1464,
+  "chin_p99": 1570
+ },
+ "young-man-old-game": {
+  "frames": 170,
+  "face_frames": 170,
+  "corner_med": 1306,
+  "corner_p99": 1370,
+  "corner_max": 1382,
+  "lip_p99": 1441,
+  "chin_p99": 1527
+ },
+ "get-uncomfortable": {
+  "frames": 204,
+  "face_frames": 204,
+  "corner_med": 1313,
+  "corner_p99": 1392,
+  "corner_max": 1418,
+  "lip_p99": 1469,
+  "chin_p99": 1566
+ },
+ "saved-half-million": {
+  "frames": 135,
+  "face_frames": 135,
+  "corner_med": 1033,
+  "corner_p99": 1081,
+  "corner_max": 1088,
+  "lip_p99": 1176,
+  "chin_p99": 1292
+ }
+}

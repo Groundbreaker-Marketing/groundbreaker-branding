@@ -1,0 +1,1697 @@
+{
+ "take": "213439",
+ "fps": "25",
+ "frames": 78113,
+ "lag_frames": 0,
+ "people": [
+  "ashley-christian",
+  "jonjouvenaux",
+  "ryan-gascon"
+ ],
+ "talk_from": "words",
+ "names_from": "timeline",
+ "layouts": [
+  {
+   "from": 0.0,
+   "to": 3126.0,
+   "tiles": [
+    [
+     0,
+     0,
+     640,
+     360
+    ],
+    [
+     640,
+     0,
+     640,
+     360
+    ],
+    [
+     320,
+     360,
+     640,
+     360
+    ]
+   ],
+   "people": [
+    "ashley-christian",
+    "ryan-gascon",
+    "jonjouvenaux"
+   ]
+  }
+ ],
+ "wrong_seconds": 284.3,
+ "fixed_seconds": 256.0,
+ "unmatched_seconds": 0.3,
+ "fixes": [
+  {
+   "from": 11.88,
+   "to": 14.72,
+   "frames": [
+    297,
+    368
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 122.68,
+   "to": 123.68,
+   "frames": [
+    3067,
+    3092
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 337.68,
+   "to": 340.36,
+   "frames": [
+    8442,
+    8509
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 409.92,
+   "to": 412.72,
+   "frames": [
+    10248,
+    10318
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 474.48,
+   "to": 477.16,
+   "frames": [
+    11862,
+    11929
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 570.96,
+   "to": 573.6,
+   "frames": [
+    14274,
+    14340
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 607.2,
+   "to": 609.88,
+   "frames": [
+    15180,
+    15247
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 698.68,
+   "to": 701.64,
+   "frames": [
+    17467,
+    17541
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 707.68,
+   "to": 708.88,
+   "frames": [
+    17692,
+    17722
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 713.6,
+   "to": 716.48,
+   "frames": [
+    17840,
+    17912
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 719.12,
+   "to": 721.12,
+   "frames": [
+    17978,
+    18028
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 743.6,
+   "to": 746.52,
+   "frames": [
+    18590,
+    18663
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 782.72,
+   "to": 784.12,
+   "frames": [
+    19568,
+    19603
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 793.24,
+   "to": 794.52,
+   "frames": [
+    19831,
+    19863
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 843.32,
+   "to": 845.88,
+   "frames": [
+    21083,
+    21147
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 928.96,
+   "to": 931.64,
+   "frames": [
+    23224,
+    23291
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 943.6,
+   "to": 946.76,
+   "frames": [
+    23590,
+    23669
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 989.84,
+   "to": 991.2,
+   "frames": [
+    24746,
+    24780
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 991.48,
+   "to": 993.12,
+   "frames": [
+    24787,
+    24828
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1016.48,
+   "to": 1019.12,
+   "frames": [
+    25412,
+    25478
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1095.2,
+   "to": 1097.92,
+   "frames": [
+    27380,
+    27448
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1148.68,
+   "to": 1150.16,
+   "frames": [
+    28717,
+    28754
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1153.68,
+   "to": 1156.44,
+   "frames": [
+    28842,
+    28911
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1156.76,
+   "to": 1158.72,
+   "frames": [
+    28919,
+    28968
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1161.76,
+   "to": 1163.48,
+   "frames": [
+    29044,
+    29087
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1226.4,
+   "to": 1229.24,
+   "frames": [
+    30660,
+    30731
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1261.72,
+   "to": 1264.36,
+   "frames": [
+    31543,
+    31609
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1267.2,
+   "to": 1269.92,
+   "frames": [
+    31680,
+    31748
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1282.48,
+   "to": 1285.2,
+   "frames": [
+    32062,
+    32130
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1294.32,
+   "to": 1296.88,
+   "frames": [
+    32358,
+    32422
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1310.56,
+   "to": 1312.08,
+   "frames": [
+    32764,
+    32802
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1315.88,
+   "to": 1318.96,
+   "frames": [
+    32897,
+    32974
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1331.36,
+   "to": 1333.04,
+   "frames": [
+    33284,
+    33326
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1336.12,
+   "to": 1338.96,
+   "frames": [
+    33403,
+    33474
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1342.88,
+   "to": 1345.72,
+   "frames": [
+    33572,
+    33643
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1405.36,
+   "to": 1408.2,
+   "frames": [
+    35134,
+    35205
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1431.04,
+   "to": 1433.88,
+   "frames": [
+    35776,
+    35847
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1482.88,
+   "to": 1485.72,
+   "frames": [
+    37072,
+    37143
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1489.72,
+   "to": 1492.28,
+   "frames": [
+    37243,
+    37307
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1527.84,
+   "to": 1530.72,
+   "frames": [
+    38196,
+    38268
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1548.88,
+   "to": 1551.72,
+   "frames": [
+    38722,
+    38793
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1580.16,
+   "to": 1583.12,
+   "frames": [
+    39504,
+    39578
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1678.72,
+   "to": 1681.36,
+   "frames": [
+    41968,
+    42034
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1693.2,
+   "to": 1695.88,
+   "frames": [
+    42330,
+    42397
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1713.44,
+   "to": 1716.64,
+   "frames": [
+    42836,
+    42916
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1756.24,
+   "to": 1758.6,
+   "frames": [
+    43906,
+    43965
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1771.48,
+   "to": 1774.16,
+   "frames": [
+    44287,
+    44354
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1780.16,
+   "to": 1781.8,
+   "frames": [
+    44504,
+    44545
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1781.8,
+   "to": 1782.96,
+   "frames": [
+    44545,
+    44574
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1784.32,
+   "to": 1785.64,
+   "frames": [
+    44608,
+    44641
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1787.4,
+   "to": 1788.6,
+   "frames": [
+    44685,
+    44715
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1789.16,
+   "to": 1791.12,
+   "frames": [
+    44729,
+    44778
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1860.96,
+   "to": 1862.0,
+   "frames": [
+    46524,
+    46550
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1864.68,
+   "to": 1867.44,
+   "frames": [
+    46617,
+    46686
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1920.28,
+   "to": 1922.88,
+   "frames": [
+    48007,
+    48072
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1931.56,
+   "to": 1932.84,
+   "frames": [
+    48289,
+    48321
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1942.64,
+   "to": 1945.48,
+   "frames": [
+    48566,
+    48637
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 1993.96,
+   "to": 1997.36,
+   "frames": [
+    49849,
+    49934
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2007.92,
+   "to": 2010.72,
+   "frames": [
+    50198,
+    50268
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2011.48,
+   "to": 2013.4,
+   "frames": [
+    50287,
+    50335
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2059.04,
+   "to": 2061.64,
+   "frames": [
+    51476,
+    51541
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2087.68,
+   "to": 2090.32,
+   "frames": [
+    52192,
+    52258
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2090.36,
+   "to": 2093.28,
+   "frames": [
+    52259,
+    52332
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2113.96,
+   "to": 2116.64,
+   "frames": [
+    52849,
+    52916
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2130.8,
+   "to": 2133.36,
+   "frames": [
+    53270,
+    53334
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2139.36,
+   "to": 2141.92,
+   "frames": [
+    53484,
+    53548
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2145.96,
+   "to": 2147.92,
+   "frames": [
+    53649,
+    53698
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2180.12,
+   "to": 2182.64,
+   "frames": [
+    54503,
+    54566
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2184.76,
+   "to": 2185.76,
+   "frames": [
+    54619,
+    54644
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2192.68,
+   "to": 2193.88,
+   "frames": [
+    54817,
+    54847
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2210.2,
+   "to": 2212.72,
+   "frames": [
+    55255,
+    55318
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2212.88,
+   "to": 2215.68,
+   "frames": [
+    55322,
+    55392
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2215.76,
+   "to": 2218.36,
+   "frames": [
+    55394,
+    55459
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2224.24,
+   "to": 2226.72,
+   "frames": [
+    55606,
+    55668
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2234.88,
+   "to": 2237.76,
+   "frames": [
+    55872,
+    55944
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2258.2,
+   "to": 2261.0,
+   "frames": [
+    56455,
+    56525
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2311.16,
+   "to": 2313.64,
+   "frames": [
+    57779,
+    57841
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2321.24,
+   "to": 2324.12,
+   "frames": [
+    58031,
+    58103
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2392.72,
+   "to": 2395.12,
+   "frames": [
+    59818,
+    59878
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2398.72,
+   "to": 2401.4,
+   "frames": [
+    59968,
+    60035
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2405.76,
+   "to": 2407.32,
+   "frames": [
+    60144,
+    60183
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2425.28,
+   "to": 2427.12,
+   "frames": [
+    60632,
+    60678
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2440.32,
+   "to": 2443.4,
+   "frames": [
+    61008,
+    61085
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2451.96,
+   "to": 2454.64,
+   "frames": [
+    61299,
+    61366
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2467.08,
+   "to": 2469.64,
+   "frames": [
+    61677,
+    61741
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2487.36,
+   "to": 2490.2,
+   "frames": [
+    62184,
+    62255
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2510.64,
+   "to": 2513.44,
+   "frames": [
+    62766,
+    62836
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2531.36,
+   "to": 2534.2,
+   "frames": [
+    63284,
+    63355
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2615.56,
+   "to": 2618.96,
+   "frames": [
+    65389,
+    65474
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2646.16,
+   "to": 2649.56,
+   "frames": [
+    66154,
+    66239
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2792.96,
+   "to": 2794.96,
+   "frames": [
+    69824,
+    69874
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "ashley-christian",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2796.8,
+   "to": 2798.36,
+   "frames": [
+    69920,
+    69959
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2801.56,
+   "to": 2806.4,
+   "frames": [
+    70039,
+    70160
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2810.72,
+   "to": 2813.4,
+   "frames": [
+    70268,
+    70335
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2860.48,
+   "to": 2862.88,
+   "frames": [
+    71512,
+    71572
+   ],
+   "person": "ryan-gascon",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    652,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2868.92,
+   "to": 2871.96,
+   "frames": [
+    71723,
+    71799
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 2875.64,
+   "to": 2878.64,
+   "frames": [
+    71891,
+    71966
+   ],
+   "person": "jonjouvenaux",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    332,
+    366,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3004.24,
+   "to": 3006.96,
+   "frames": [
+    75106,
+    75174
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "jonjouvenaux",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3029.36,
+   "to": 3032.24,
+   "frames": [
+    75734,
+    75806
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3035.68,
+   "to": 3038.44,
+   "frames": [
+    75892,
+    75961
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3051.12,
+   "to": 3052.52,
+   "frames": [
+    76278,
+    76313
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3104.16,
+   "to": 3105.2,
+   "frames": [
+    77604,
+    77630
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  },
+  {
+   "from": 3116.36,
+   "to": 3124.52,
+   "frames": [
+    77909,
+    78113
+   ],
+   "person": "ashley-christian",
+   "zoom_showed": "ryan-gascon",
+   "tile": [
+    12,
+    6,
+    614,
+    346
+   ]
+  }
+ ]
+}

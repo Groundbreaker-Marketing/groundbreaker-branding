@@ -1,0 +1,74 @@
+{
+  "sewer-water": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "grease-for-power": {
+    "fails": [],
+    "warns": []
+  },
+  "plant-anyone-can-run": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "florida-sunshine": {
+    "fails": [],
+    "warns": []
+  },
+  "full-dump": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "hair-follicles": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "car-wash": {
+    "fails": [],
+    "warns": []
+  },
+  "break-even-math": {
+    "fails": [],
+    "warns": []
+  },
+  "eight-million-gallons": {
+    "fails": [],
+    "warns": []
+  },
+  "county-testing": {
+    "fails": [],
+    "warns": []
+  },
+  "permits-first": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "young-man-old-game": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "get-uncomfortable": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  },
+  "saved-half-million": {
+    "fails": [],
+    "warns": [
+      "on-screen title line over 24 chars; it may wrap"
+    ]
+  }
+}

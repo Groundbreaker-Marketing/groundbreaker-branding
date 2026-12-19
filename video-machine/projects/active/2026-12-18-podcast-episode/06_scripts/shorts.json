@@ -1,0 +1,583 @@
+{
+ "_how": "Recipe for shorts.build. 14 clips from the Septage Disposal Crisis episode with Ryan Gascon of Blue Septic Tank Service (Bradenton, FL) and co-host Jon Jouvenaux (VibraWaste), take 213439 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced and lip sync applied). keep = inclusive word-index ranges. Release FRIDAY 2027-01-15 (series episode). Every clip to YouTube and TikTok at 10 AM and 3 PM CT, Fri 1-15 to Thu 1-21 (noon and 5 PM CT are held by other episodes' Shorts); the five best also to Instagram and Facebook at 10 AM on weekdays. {ryan} tags Ryan, {blue} the company, {jon} Jon, {vibrawaste} his company.",
+ "fillers": true,
+ "max_gap": 1.0,
+ "guests": {
+  "blue": {
+   "name": "Blue Septic Tank Service",
+   "facebook": {
+    "id": "100054862585364",
+    "name": "Blue Septic Tank Service, Inc."
+   },
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  "ryan": {
+   "name": "Ryan Gascon",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  "jon": {
+   "name": "Jon Jouvenaux",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  "vibrawaste": {
+   "name": "VibraWaste",
+   "youtube": "@VibraWaste",
+   "no_account": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ]
+  }
+ },
+ "cover_with": "with Ryan Gascon of Blue Septic Tank Service",
+ "title_y": 250,
+ "title_size": 58,
+ "clips": [
+  {
+   "id": "sewer-water",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     2764,
+     2945
+    ]
+   ],
+   "title": "Where our septic and\ngrease plant's water *goes*",
+   "fixes": {
+    "2821": "I've",
+    "2823": "I've"
+   },
+   "youtube": {
+    "title": "Where does a septic and grease plant's water go? Into the county sewer",
+    "description": "Septage and grease disposal is easier when you do not have to truck the water away. {ryan} of {blue} says the clean water from his plant goes into the county sewer, and that is the best part. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Where does the water from a septic and grease plant go? \"That's the greatest part about all this, not having to truck the water away.\" {ryan} of {blue} says his clean water goes into the sewer because of how his property is zoned. Other plants he has helped have to truck it out or land apply it. Could your site do this? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap",
+    "instagram": "\"That's the greatest part about all this, not having to truck the water away.\" {ryan} of {blue} on where the water goes from his septic and grease plant: into the county sewer. Other plants he has helped build truck the water out or land apply it after a chlorine contactor and UV. Where does yours go? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper",
+    "facebook": "If you run a septic or grease dump, the question nobody asks first is where the water goes. {ryan} of {blue} in Florida says his clean water goes into the county sewer, which means he never has to truck it away. He has helped other people build plants, and for many of them it was a main challenge: permits, and then where the water is going to go. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-15T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1023.4,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/sewer-water.jpg",
+   "cover_shift": 90,
+   "caption_y": 1527
+  },
+  {
+   "id": "grease-for-power",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     923,
+     1044
+    ]
+   ],
+   "title": "Septic plant grease:\nthe power-plant *idea*",
+   "fixes": {
+    "925": "FP&L",
+    "942": "I",
+    "982": "I",
+    "996": "I"
+   },
+   "youtube": {
+    "title": "We tried to sell our septic plant's grease to the power company",
+    "description": "What do you do with the dry grease left from septage and grease processing? {ryan} of {blue} says it goes to the landfill, and he tried to get Florida Power and Light to burn it for energy. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Grease burns at a really high, clean BTU. {ryan} of {blue} tried to get Florida Power and Light to burn his dry grease for energy before COVID. They asked how many tons he could deliver, and he could not get it dry enough or out there fast enough. Right now it goes to the landfill and he pays for it by the pound. Would you try it? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-15T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 362.1,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/grease-for-power.jpg",
+   "cover_shift": 90,
+   "caption_y": 1505
+  },
+  {
+   "id": "plant-anyone-can-run",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     1209,
+     1340
+    ]
+   ],
+   "title": "A septic and grease plant\nanyone can *run*",
+   "fixes": {
+    "1218": "I",
+    "1219": "I",
+    "1227": "I",
+    "1239": "I",
+    "1275": "I've"
+   },
+   "youtube": {
+    "title": "A septic and grease plant anyone off the street can run",
+    "description": "{ryan} of {blue} built his plant to be cut and dry: no electric motors, all manual, and a couple of minutes of training. Here is what happens when a truck backs in to dump. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"I wanted to make it to where anyone I can get off the street, a couple minutes of training, they can do it.\" {ryan} of {blue} designed his septic and grease dump with no electrical motors. A truck backs in, everything goes through a screen he made out of expanded metal, and the utensils that never belong in a grease trap get caught. Would you simplify yours? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-16T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 446.3,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/plant-anyone-can-run.jpg",
+   "cover_shift": 90,
+   "caption_y": 1484
+  },
+  {
+   "id": "florida-sunshine",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     1894,
+     1997
+    ]
+   ],
+   "title": "Our septic and grease\nplant runs on *sunshine*",
+   "fixes": {
+    "1908": "Florida",
+    "1933": "I'll",
+    "1991": "I"
+   },
+   "youtube": {
+    "title": "Florida sun dries our grease plant's sludge, and the landfill charges by the pound",
+    "description": "{ryan} of {blue} says the sunshine in Florida dries out his dewatering boxes in 24 to 48 hours, and that matters because the landfill charges by the pound. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "The landfill charges by the pound, so the lighter you can get the waste, the better. {ryan} of {blue} says the great state of Florida does half the drying for him: after about 24 to 48 hours in the dewatering box, the sludge goes to a drying bed. Free dewatering is a real edge for septic and grease haulers. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-16T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 687.4,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/florida-sunshine.jpg",
+   "cover_shift": 90,
+   "caption_y": 1499
+  },
+  {
+   "id": "full-dump",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     4244,
+     4321
+    ]
+   ],
+   "title": "Full dump? Septic and grease\nhaulers get turned *away*",
+   "fixes": {
+    "4293": "Seinfeld"
+   },
+   "youtube": {
+    "title": "Septic and grease haulers get turned away at the dump after reserving their loads",
+    "description": "{jon} of {vibrawaste}, my series co-host, on what happens when you reserve your loads at the permitted grease facility and get there with your last load and they are full. Reserving is not the same as holding the reservation. {ryan} of {blue} nodded along.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "You reserve your loads at the permitted grease disposal facility, you show up with the last one, and they say sorry, we're full. {jon} of {vibrawaste}, my series co-host, says they know how to take a reservation but not how to hold it. Now the truck sits overnight with a full load of grease. Ever been turned away at the dump? Ryan Gascon of {blue} joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-17T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_with": "with Jon Jouvenaux of VibraWaste",
+   "cover_at": 1479.8,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/full-dump.jpg",
+   "cover_shift": 60,
+   "caption_y": 1451
+  },
+  {
+   "id": "hair-follicles",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     5118,
+     5205
+    ]
+   ],
+   "title": "Open a septic dump to all?\nHair-deep in *grease*",
+   "fixes": {
+    "5131": "I",
+    "5154": "I'm"
+   },
+   "youtube": {
+    "title": "What happens if a septic and grease dump opens to every hauler: up to my hair follicles in grease",
+    "description": "{ryan} of {blue} would like to take more haulers, but if he said borders are open, come one come all, next thing he knows he is up to his hair follicles in grease. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"If I said borders are open, come one, come all, next thing you know I'm up to my hair follicles in grease.\" {ryan} of {blue} is trying to open his septic and grease dump to more haulers without getting buried. His wife would be outside with a pressure washer. Where do you draw the line on who dumps with you? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-17T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1769.9,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/hair-follicles.jpg",
+   "cover_shift": 90,
+   "caption_y": 1512
+  },
+  {
+   "id": "car-wash",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     4845,
+     4987
+    ]
+   ],
+   "title": "One *car wash* load can\nshut a septic dump",
+   "fixes": {
+    "4942": "I",
+    "4951": "I",
+    "4964": "I",
+    "4966": "I"
+   },
+   "youtube": {
+    "title": "One car wash load in a grease and septic dump got the county calling",
+    "description": "Why does {ryan} of {blue} make haulers show their trip logs before they dump? His grandfather got burned by someone dumping car wash waste, and the county started calling about readings at the nearest lift stations. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "One car wash load changed how a whole septic and grease plant lets people in. {ryan} of {blue} says his grandfather got burned by a hauler dumping car wash, and then the county was calling about readings at the nearest lift stations. Now handshakes are out, and he needs to see where a load came from and see it come out of your trip log. Who do you let dump? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap",
+    "instagram": "One car wash load changed how a whole septic and grease plant lets haulers in. {ryan} of {blue} says his grandfather got burned by someone dumping car wash, and then the county called about readings at the nearest lift stations. \"There's a lot of uncomfortable conversations to have after that.\" Now he needs to see the trip log before anybody dumps. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper",
+    "facebook": "Here is the reason a septic and grease dump does not just open the gates. {ryan} of {blue} in Florida says his grandfather got burned back in the day when someone dumped car wash waste, and then the county was calling about odd readings at the nearest lift stations. There were a lot of uncomfortable conversations after that, so now he has to see where the load came from and see it come out of your trip log. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-18T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 1682.9,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/car-wash.jpg",
+   "cover_shift": 90,
+   "caption_y": 1540
+  },
+  {
+   "id": "break-even-math",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     6449,
+     6626
+    ]
+   ],
+   "title": "Septic dump costs:\ndo the break-even *math*",
+   "fixes": {
+    "6644": "I"
+   },
+   "youtube": {
+    "title": "Septic dump costs: do the break-even math before you build your own plant",
+    "description": "If you are thinking of building your own septage or grease plant, do the math on what it would cost to build against what you pay to dump now, and find the break-even time frame. Then use your favorite AI to run the numbers. {ryan} of {blue} and {jon} of {vibrawaste} joined me for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Think a septic dump or grease plant would pay for itself? Do the math. What would it cost to put in the facility against what you pay to dump now, and what is the break-even: six months, a year, two years? Then take the transcripts from our whole septage disposal series, hand them to your favorite AI, and have it run your numbers. {ryan} of {blue} and {jon} of {vibrawaste} joined me for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-18T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_with": "on The #2 Septic Podcast",
+   "cover_at": 2241.9,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/break-even-math.jpg",
+   "cover_shift": 0,
+   "caption_y": 1409
+  },
+  {
+   "id": "eight-million-gallons",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     2462,
+     2583
+    ]
+   ],
+   "title": "25,000 gallons a day\nat one septic *plant*",
+   "fixes": {},
+   "youtube": {
+    "title": "How much does a family septic and grease plant process? Just short of 8 million gallons a year",
+    "description": "{ryan} of {blue} runs about 25,000 to 30,000 gallons a day through his septic and grease plant, with three grease trucks on the road. {jon} of {vibrawaste}, my series co-host, did the math. {jon} runs a plant of his own, and says Ryan is doubling his annual gallon count.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"About 25,000 to 30,000 gallons a day.\" {ryan} of {blue} calls his family company a mom and pop, and that works out to just short of 8 million gallons of grease and septage waste a year. Three grease trucks, unloading two or three times a day. How many gallons does your dump take? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap",
+    "instagram": "\"About 25,000 to 30,000 gallons a day.\" {ryan} of {blue} calls his family company a mom and pop. Three grease trucks unload two or three times a day at his septic and grease plant, and {jon} of {vibrawaste} figured that is just short of 8 million gallons a year. How many gallons does your dump take?\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper",
+    "facebook": "A mom and pop that processes just short of 8 million gallons a year. {ryan} of {blue} in Florida runs a septic and grease plant that takes about 25,000 to 30,000 gallons a day, with three grease trucks unloading two or three times a day and one other hauler dumping with them. His co-host {jon} of {vibrawaste} said that doubles the gallons his own company does. How many gallons does your plant take?\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-19T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 893.7,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/eight-million-gallons.jpg",
+   "cover_shift": 90,
+   "caption_y": 1477
+  },
+  {
+   "id": "county-testing",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     3093,
+     3233
+    ]
+   ],
+   "title": "What the county tests\nat our septic *plant*",
+   "fixes": {
+    "3115": "DEP",
+    "3123": "OSHA"
+   },
+   "youtube": {
+    "title": "What the county tests when a septic and grease plant dumps its water in the sewer",
+    "description": "How closely is a plant that discharges to the sewer watched? {ryan} of {blue} says random tests, semi-annual testing, a DEP walk-around once a year, and every batch pH calibrated. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Sending your water to the county sewer means being watched. {ryan} of {blue} says they get tested at random, tested twice a year, and the DEP and OSHA come out once a year to walk around. Every batch is pH calibrated, and the semi-annual reports check CBOD and TSS. The payoff is a flat rate per thousand gallons, like a sewer bill. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-19T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 1115.4,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/county-testing.jpg",
+   "cover_shift": 90,
+   "caption_y": 1540
+  },
+  {
+   "id": "permits-first",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     6823,
+     6988
+    ]
+   ],
+   "title": "Building a septic dump\nplant? Start with the *county*",
+   "fixes": {
+    "6824": "I",
+    "6843": "I",
+    "6848": "I",
+    "6945": "I"
+   },
+   "youtube": {
+    "title": "Building a septic or grease dump plant? Permits come before equipment",
+    "description": "When people ask {ryan} of {blue} about building their own treatment plant for septage or grease, the first thing he says is that the biggest hurdle is the county: officials, local ordinances, property and zoning, and where the water goes. Then the equipment. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "Building your own septic or grease plant? \"That's going to be your biggest hurdle: getting with your county officials.\" {ryan} of {blue} says to know your local ordinances, your zoning and where the water goes before you ever try to buy equipment. Then the numbers: a Flowtrend box was about $45,000 for him and a polymer unit runs $5,000 to $10,000. Who have you talked to at the county? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap",
+    "instagram": "\"That's going to be your biggest hurdle: getting with your county officials.\" {ryan} of {blue} on building your own septic or grease plant. Know your ordinances, zoning and where the water goes before you buy equipment. For him a Flowtrend box was about $45,000 and a polymer unit $5,000 to $10,000. Who have you talked to at the county? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper",
+    "facebook": "Thinking about building your own septage or grease dump? {ryan} of {blue} in Florida says the first thing he tells people is that the county will be your biggest hurdle. Know your local ordinances, your property and zoning, and where the water is going to go, all before you start trying to buy equipment. Once that is set in stone, he says the equipment gets relatively simple: a Flowtrend box was about $45,000 for him. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-20T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 2357.9,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/permits-first.jpg",
+   "cover_shift": 90,
+   "caption_y": 1499
+  },
+  {
+   "id": "young-man-old-game",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     8140,
+     8193
+    ],
+    [
+     8199,
+     8229
+    ]
+   ],
+   "title": "A 36-year-old in the old-man\nseptic *game*",
+   "fixes": {},
+   "youtube": {
+    "title": "He is 36 and runs a third-generation septic and grease plant",
+    "description": "{ryan} of {blue} would love to find someone experienced enough but young enough to stay in the game for a while. They are the great white buffalos of the septage and grease industry. He just turned 36, and he has been a young man in an old man game since his grandfather passed in 2015. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"Experienced enough, but young enough to stay in the game for a little bit longer. Those are the great white buffalos of our industry.\" {ryan} of {blue} just turned 36 and runs a third-generation septic and grease plant. He has been a young man in an old man game since his grandfather passed in 2015. Is your next hire out there? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-20T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_at": 2792.0,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/young-man-old-game.jpg",
+   "cover_shift": 90,
+   "caption_y": 1485
+  },
+  {
+   "id": "get-uncomfortable",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     8956,
+     9097
+    ]
+   ],
+   "title": "Septic and grease hauler's\nbest *advice*",
+   "fixes": {},
+   "youtube": {
+    "title": "A septic and grease plant owner's million-dollar advice: learn to thrive being uncomfortable",
+    "description": "I asked {ryan} of {blue} for a piece of million-dollar advice for anyone listening. \"Learn to thrive in being uncomfortable.\" {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"Learn to thrive in being uncomfortable.\" That was {ryan} of {blue}'s million-dollar advice after a conversation about septage and grease disposal. Running a business is a million challenges, so get comfortable in stressful environments, keep moving forward, and pay it forward to other haulers. There is plenty of everything to go around. What are you uncomfortable about right now? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap",
+    "instagram": "\"Learn to thrive in being uncomfortable.\" {ryan} of {blue}, who runs a third-generation septic and grease plant, on the best advice he has for anyone listening. Stay comfortable in stressful environments, keep moving, keep learning from other haulers, and pay it forward. What are you uncomfortable about right now? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper",
+    "facebook": "I asked {ryan} of {blue} in Florida for a piece of million-dollar advice for anyone running a septic or grease business. His answer: learn to thrive in being uncomfortable. Running a business is a million challenges, so be comfortable in stressful environments, keep moving forward, learn from the past, look to the future, and talk with other haulers and pay it forward. There is plenty of everything to go around. {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\n#septic #septage"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-21T10:00:00",
+   "networks": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "cover_at": 3063.1,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/get-uncomfortable.jpg",
+   "cover_shift": 90,
+   "caption_y": 1507
+  },
+  {
+   "id": "saved-half-million",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     8504,
+     8590
+    ]
+   ],
+   "title": "I could've saved a half\nmillion on septic *disposal*",
+   "fixes": {
+    "8505": "I've",
+    "8526": "I'd",
+    "8568": "I",
+    "8583": "I'd"
+   },
+   "youtube": {
+    "title": "He could have saved a half million building his septic disposal site",
+    "description": "{jon} of {vibrawaste}, my series co-host, says what he has learned from talking to operators all over the country discharging into municipal sewers could have saved him a half or three-quarter million dollars when he built his own clean water farm. {ryan} of {blue} joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "captions": {
+    "tiktok": "\"I could have possibly saved myself a half or three-quarter millions of dollars.\" {jon} of {vibrawaste}, my series co-host, on what he learned from talking to operators who send their water to the municipal sewer, and what that would have done for the septage disposal site he built himself. This is why we do this series. Ryan Gascon of {blue} joined us for this one.\n\nFull episode on our YouTube: {episode}\n\n#septic #septage #septicbusiness #greasetrap"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "publish_at": "2027-01-21T15:00:00",
+   "networks": [
+    "youtube",
+    "tiktok"
+   ],
+   "cover_with": "with Jon Jouvenaux of VibraWaste",
+   "cover_at": 2915.3,
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/saved-half-million.jpg",
+   "cover_shift": 60,
+   "caption_y": 1196
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: Title,Montserrat,58,&H00FFFFFF,&H00FFFFFF,&H002B351C,&H002B351C,-1,0,0,0,100,100,0,0,3,24,0,2,70,70,0,1
+Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:32.57,Title,,0,0,0,,{\an5\pos(540,250)}Our septic and grease\Nplant runs on {\c&H0060ECCD}sunshine{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:00.22,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}and{\c&H00FFFFFF&} then from
+Dialogue: 1,0:00:00.22,0:00:00.32,Cap,,0,0,0,,{\pos(540,1499)}and {\c&H0060ECCD}then{\c&H00FFFFFF&} from
+Dialogue: 1,0:00:00.32,0:00:00.46,Cap,,0,0,0,,{\pos(540,1499)}and then {\c&H0060ECCD}from{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.46,0:00:00.64,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}then{\c&H00FFFFFF&} on the the
+Dialogue: 1,0:00:00.64,0:00:01.00,Cap,,0,0,0,,{\pos(540,1499)}then {\c&H0060ECCD}on{\c&H00FFFFFF&} the the
+Dialogue: 1,0:00:01.00,0:00:01.76,Cap,,0,0,0,,{\pos(540,1499)}then on {\c&H0060ECCD}the{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:01.76,0:00:03.30,Cap,,0,0,0,,{\pos(540,1499)}then on the {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.30,0:00:03.86,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}dewatering{\c&H00FFFFFF&} boxes
+Dialogue: 1,0:00:03.86,0:00:04.22,Cap,,0,0,0,,{\pos(540,1499)}dewatering {\c&H0060ECCD}boxes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.22,0:00:04.80,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}in{\c&H00FFFFFF&} the great
+Dialogue: 1,0:00:04.80,0:00:04.88,Cap,,0,0,0,,{\pos(540,1499)}in {\c&H0060ECCD}the{\c&H00FFFFFF&} great
+Dialogue: 1,0:00:04.88,0:00:05.00,Cap,,0,0,0,,{\pos(540,1499)}in the {\c&H0060ECCD}great{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.00,0:00:05.18,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}state{\c&H00FFFFFF&} of Florida
+Dialogue: 1,0:00:05.18,0:00:05.30,Cap,,0,0,0,,{\pos(540,1499)}state {\c&H0060ECCD}of{\c&H00FFFFFF&} Florida
+Dialogue: 1,0:00:05.30,0:00:05.54,Cap,,0,0,0,,{\pos(540,1499)}state of {\c&H0060ECCD}Florida{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.54,0:00:05.68,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}we{\c&H00FFFFFF&} got so much
+Dialogue: 1,0:00:05.68,0:00:05.88,Cap,,0,0,0,,{\pos(540,1499)}we {\c&H0060ECCD}got{\c&H00FFFFFF&} so much
+Dialogue: 1,0:00:05.88,0:00:06.08,Cap,,0,0,0,,{\pos(540,1499)}we got {\c&H0060ECCD}so{\c&H00FFFFFF&} much
+Dialogue: 1,0:00:06.08,0:00:06.28,Cap,,0,0,0,,{\pos(540,1499)}we got so {\c&H0060ECCD}much{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.28,0:00:06.68,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}sunshine{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:06.68,0:00:07.16,Cap,,0,0,0,,{\pos(540,1499)}sunshine {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.16,0:00:07.38,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} much dries
+Dialogue: 1,0:00:07.38,0:00:07.52,Cap,,0,0,0,,{\pos(540,1499)}pretty {\c&H0060ECCD}much{\c&H00FFFFFF&} dries
+Dialogue: 1,0:00:07.52,0:00:07.78,Cap,,0,0,0,,{\pos(540,1499)}pretty much {\c&H0060ECCD}dries{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.78,0:00:07.92,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}up{\c&H00FFFFFF&} those boxes
+Dialogue: 1,0:00:07.92,0:00:08.08,Cap,,0,0,0,,{\pos(540,1499)}up {\c&H0060ECCD}those{\c&H00FFFFFF&} boxes
+Dialogue: 1,0:00:08.08,0:00:08.40,Cap,,0,0,0,,{\pos(540,1499)}up those {\c&H0060ECCD}boxes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.40,0:00:08.66,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}pretty{\c&H00FFFFFF&} quickly so
+Dialogue: 1,0:00:08.66,0:00:09.04,Cap,,0,0,0,,{\pos(540,1499)}pretty {\c&H0060ECCD}quickly{\c&H00FFFFFF&} so
+Dialogue: 1,0:00:09.04,0:00:09.88,Cap,,0,0,0,,{\pos(540,1499)}pretty quickly {\c&H0060ECCD}so{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.88,0:00:10.66,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}after{\c&H00FFFFFF&} about 24 to
+Dialogue: 1,0:00:10.66,0:00:10.96,Cap,,0,0,0,,{\pos(540,1499)}after {\c&H0060ECCD}about{\c&H00FFFFFF&} 24 to
+Dialogue: 1,0:00:10.96,0:00:11.48,Cap,,0,0,0,,{\pos(540,1499)}after about {\c&H0060ECCD}24{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:11.48,0:00:11.84,Cap,,0,0,0,,{\pos(540,1499)}after about 24 {\c&H0060ECCD}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.84,0:00:12.74,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}48{\c&H00FFFFFF&} hours about
+Dialogue: 1,0:00:12.74,0:00:13.18,Cap,,0,0,0,,{\pos(540,1499)}48 {\c&H0060ECCD}hours{\c&H00FFFFFF&} about
+Dialogue: 1,0:00:13.18,0:00:13.46,Cap,,0,0,0,,{\pos(540,1499)}48 hours {\c&H0060ECCD}about{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.46,0:00:13.60,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}the{\c&H00FFFFFF&} longest I'll
+Dialogue: 1,0:00:13.60,0:00:13.98,Cap,,0,0,0,,{\pos(540,1499)}the {\c&H0060ECCD}longest{\c&H00FFFFFF&} I'll
+Dialogue: 1,0:00:13.98,0:00:14.30,Cap,,0,0,0,,{\pos(540,1499)}the longest {\c&H0060ECCD}I'll{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.30,0:00:14.52,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}try{\c&H00FFFFFF&} to let that
+Dialogue: 1,0:00:14.52,0:00:14.62,Cap,,0,0,0,,{\pos(540,1499)}try {\c&H0060ECCD}to{\c&H00FFFFFF&} let that
+Dialogue: 1,0:00:14.62,0:00:14.70,Cap,,0,0,0,,{\pos(540,1499)}try to {\c&H0060ECCD}let{\c&H00FFFFFF&} that
+Dialogue: 1,0:00:14.70,0:00:14.86,Cap,,0,0,0,,{\pos(540,1499)}try to let {\c&H0060ECCD}that{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.86,0:00:15.02,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}stuff{\c&H00FFFFFF&} sit in the
+Dialogue: 1,0:00:15.02,0:00:15.18,Cap,,0,0,0,,{\pos(540,1499)}stuff {\c&H0060ECCD}sit{\c&H00FFFFFF&} in the
+Dialogue: 1,0:00:15.18,0:00:15.28,Cap,,0,0,0,,{\pos(540,1499)}stuff sit {\c&H0060ECCD}in{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:15.28,0:00:15.34,Cap,,0,0,0,,{\pos(540,1499)}stuff sit in {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.34,0:00:16.62,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}box{\c&H00FFFFFF&} we'll put it
+Dialogue: 1,0:00:16.62,0:00:17.40,Cap,,0,0,0,,{\pos(540,1499)}box {\c&H0060ECCD}we'll{\c&H00FFFFFF&} put it
+Dialogue: 1,0:00:17.40,0:00:17.58,Cap,,0,0,0,,{\pos(540,1499)}box we'll {\c&H0060ECCD}put{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:17.58,0:00:17.66,Cap,,0,0,0,,{\pos(540,1499)}box we'll put {\c&H0060ECCD}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.66,0:00:17.78,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}onto{\c&H00FFFFFF&} a drying bed
+Dialogue: 1,0:00:17.78,0:00:17.96,Cap,,0,0,0,,{\pos(540,1499)}onto {\c&H0060ECCD}a{\c&H00FFFFFF&} drying bed
+Dialogue: 1,0:00:17.96,0:00:18.28,Cap,,0,0,0,,{\pos(540,1499)}onto a {\c&H0060ECCD}drying{\c&H00FFFFFF&} bed
+Dialogue: 1,0:00:18.28,0:00:18.50,Cap,,0,0,0,,{\pos(540,1499)}onto a drying {\c&H0060ECCD}bed{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.50,0:00:18.74,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}let{\c&H00FFFFFF&} dry a little
+Dialogue: 1,0:00:18.74,0:00:18.96,Cap,,0,0,0,,{\pos(540,1499)}let {\c&H0060ECCD}dry{\c&H00FFFFFF&} a little
+Dialogue: 1,0:00:18.96,0:00:19.16,Cap,,0,0,0,,{\pos(540,1499)}let dry {\c&H0060ECCD}a{\c&H00FFFFFF&} little
+Dialogue: 1,0:00:19.18,0:00:19.32,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}bit{\c&H00FFFFFF&} further try
+Dialogue: 1,0:00:19.32,0:00:20.42,Cap,,0,0,0,,{\pos(540,1499)}bit {\c&H0060ECCD}further{\c&H00FFFFFF&} try
+Dialogue: 1,0:00:20.42,0:00:20.94,Cap,,0,0,0,,{\pos(540,1499)}bit further {\c&H0060ECCD}try{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.94,0:00:21.06,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}to{\c&H00FFFFFF&} get that as
+Dialogue: 1,0:00:21.06,0:00:21.20,Cap,,0,0,0,,{\pos(540,1499)}to {\c&H0060ECCD}get{\c&H00FFFFFF&} that as
+Dialogue: 1,0:00:21.20,0:00:21.36,Cap,,0,0,0,,{\pos(540,1499)}to get {\c&H0060ECCD}that{\c&H00FFFFFF&} as
+Dialogue: 1,0:00:21.36,0:00:21.56,Cap,,0,0,0,,{\pos(540,1499)}to get that {\c&H0060ECCD}as{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.56,0:00:21.86,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}dry{\c&H00FFFFFF&} as we can
+Dialogue: 1,0:00:21.86,0:00:22.10,Cap,,0,0,0,,{\pos(540,1499)}dry {\c&H0060ECCD}as{\c&H00FFFFFF&} we can
+Dialogue: 1,0:00:22.10,0:00:22.24,Cap,,0,0,0,,{\pos(540,1499)}dry as {\c&H0060ECCD}we{\c&H00FFFFFF&} can
+Dialogue: 1,0:00:22.24,0:00:22.66,Cap,,0,0,0,,{\pos(540,1499)}dry as we {\c&H0060ECCD}can{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.66,0:00:23.70,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}because{\c&H00FFFFFF&} they've
+Dialogue: 1,0:00:23.70,0:00:24.18,Cap,,0,0,0,,{\pos(540,1499)}because {\c&H0060ECCD}they've{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.18,0:00:24.28,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}you{\c&H00FFFFFF&} know when we
+Dialogue: 1,0:00:24.28,0:00:24.36,Cap,,0,0,0,,{\pos(540,1499)}you {\c&H0060ECCD}know{\c&H00FFFFFF&} when we
+Dialogue: 1,0:00:24.36,0:00:24.64,Cap,,0,0,0,,{\pos(540,1499)}you know {\c&H0060ECCD}when{\c&H00FFFFFF&} we
+Dialogue: 1,0:00:24.64,0:00:24.76,Cap,,0,0,0,,{\pos(540,1499)}you know when {\c&H0060ECCD}we{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.76,0:00:24.94,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}take{\c&H00FFFFFF&} it to the
+Dialogue: 1,0:00:24.94,0:00:25.00,Cap,,0,0,0,,{\pos(540,1499)}take {\c&H0060ECCD}it{\c&H00FFFFFF&} to the
+Dialogue: 1,0:00:25.00,0:00:25.10,Cap,,0,0,0,,{\pos(540,1499)}take it {\c&H0060ECCD}to{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:25.10,0:00:25.22,Cap,,0,0,0,,{\pos(540,1499)}take it to {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.22,0:00:25.68,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}landfill{\c&H00FFFFFF&} where
+Dialogue: 1,0:00:25.68,0:00:26.24,Cap,,0,0,0,,{\pos(540,1499)}landfill {\c&H0060ECCD}where{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.24,0:00:26.60,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}ultimately{\c&H00FFFFFF&} final
+Dialogue: 1,0:00:26.60,0:00:27.30,Cap,,0,0,0,,{\pos(540,1499)}ultimately {\c&H0060ECCD}final{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.30,0:00:27.56,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}point{\c&H00FFFFFF&} is they
+Dialogue: 1,0:00:27.56,0:00:27.88,Cap,,0,0,0,,{\pos(540,1499)}point {\c&H0060ECCD}is{\c&H00FFFFFF&} they
+Dialogue: 1,0:00:27.88,0:00:28.40,Cap,,0,0,0,,{\pos(540,1499)}point is {\c&H0060ECCD}they{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.40,0:00:28.60,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}charge{\c&H00FFFFFF&} us by per
+Dialogue: 1,0:00:28.60,0:00:28.74,Cap,,0,0,0,,{\pos(540,1499)}charge {\c&H0060ECCD}us{\c&H00FFFFFF&} by per
+Dialogue: 1,0:00:28.74,0:00:28.92,Cap,,0,0,0,,{\pos(540,1499)}charge us {\c&H0060ECCD}by{\c&H00FFFFFF&} per
+Dialogue: 1,0:00:28.92,0:00:29.26,Cap,,0,0,0,,{\pos(540,1499)}charge us by {\c&H0060ECCD}per{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.26,0:00:29.64,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}pound{\c&H00FFFFFF&} so lighter
+Dialogue: 1,0:00:29.64,0:00:30.64,Cap,,0,0,0,,{\pos(540,1499)}pound {\c&H0060ECCD}so{\c&H00FFFFFF&} lighter
+Dialogue: 1,0:00:30.64,0:00:31.22,Cap,,0,0,0,,{\pos(540,1499)}pound so {\c&H0060ECCD}lighter{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.22,0:00:31.44,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}I{\c&H00FFFFFF&} can get the
+Dialogue: 1,0:00:31.44,0:00:31.58,Cap,,0,0,0,,{\pos(540,1499)}I {\c&H0060ECCD}can{\c&H00FFFFFF&} get the
+Dialogue: 1,0:00:31.58,0:00:31.68,Cap,,0,0,0,,{\pos(540,1499)}I can {\c&H0060ECCD}get{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:31.68,0:00:31.80,Cap,,0,0,0,,{\pos(540,1499)}I can get {\c&H0060ECCD}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.80,0:00:32.14,Cap,,0,0,0,,{\pos(540,1499)}{\c&H0060ECCD}waste{\c&H00FFFFFF&} the better
+Dialogue: 1,0:00:32.14,0:00:32.34,Cap,,0,0,0,,{\pos(540,1499)}waste {\c&H0060ECCD}the{\c&H00FFFFFF&} better
+Dialogue: 1,0:00:32.34,0:00:32.68,Cap,,0,0,0,,{\pos(540,1499)}waste the {\c&H0060ECCD}better{\c&H00FFFFFF&}
