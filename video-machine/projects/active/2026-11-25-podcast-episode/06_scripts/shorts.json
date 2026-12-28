@@ -889,30 +889,33 @@
    "fixes": {},
    "end_pad": 0.12,
    "cover": "07_notes/shorts/covers/nsf-standard.jpg",
-   "metricool": {
-    "post_id": 472335563,
-    "posts": [
-     {
-      "networks": [
-       "tiktok"
-      ],
-      "post_id": 472335563
-     }
-    ],
-    "media": "https://static.metricool.com/video/4530374/202611/02b5ddc747fb43d4.mp4",
-    "scheduled": "2027-01-05T17:00:00",
-    "caption_sha": "2927a439fb04cb25",
-    "render_sha": "ea12975736dd4678",
-    "cover": "https://static.metricool.com/video/4530374/202612/f775d3ce1f054fb2.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5c7d3d874f024d2a.mp4"
+   "canceled": {
+    "metricool": {
+     "post_id": 472335563,
+     "posts": [
+      {
+       "networks": [
+        "tiktok"
+       ],
+       "post_id": 472335563
+      }
+     ],
+     "media": "https://static.metricool.com/video/4530374/202611/02b5ddc747fb43d4.mp4",
+     "scheduled": "2027-01-05T17:00:00",
+     "caption_sha": "2927a439fb04cb25",
+     "render_sha": "ea12975736dd4678",
+     "cover": "https://static.metricool.com/video/4530374/202612/f775d3ce1f054fb2.jpg",
+     "tiktok_media": "https://static.metricool.com/video/4530374/202612/5c7d3d874f024d2a.mp4"
+    },
+    "youtube_upload": {
+     "video_id": "0rukpWKi08A",
+     "url": "https://youtu.be/0rukpWKi08A",
+     "scheduled": "2027-01-05T17:00:00",
+     "caption_sha": "2927a439fb04cb25",
+     "render_sha": "ea12975736dd4678"
+    }
    },
-   "youtube_upload": {
-    "video_id": "0rukpWKi08A",
-    "url": "https://youtu.be/0rukpWKi08A",
-    "scheduled": "2027-01-05T17:00:00",
-    "caption_sha": "2927a439fb04cb25",
-    "render_sha": "ea12975736dd4678"
-   }
+   "dropped": "2026-12-28: Ashley: Don't publish in Ops"
   }
  ]
 }
