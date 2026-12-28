@@ -2938,6 +2938,117 @@
     "caption_sha": "d0333353edfa4cbe",
     "render_sha": "e84be9c8216ef48f"
    }
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-180551-clean.mov",
+   "words": "02_audio/words/180551-synced.json",
+   "keep": [
+    [
+     3262,
+     3271
+    ],
+    [
+     3555,
+     3567
+    ],
+    [
+     3314,
+     3319
+    ],
+    [
+     3321,
+     3340
+    ],
+    [
+     3478,
+     3501
+    ],
+    [
+     6970,
+     6985
+    ],
+    [
+     7108,
+     7132
+    ]
+   ],
+   "fixes": {
+    "3262": "I",
+    "3314": "So",
+    "3315": "I",
+    "3319": "CFO.",
+    "3478": "Our",
+    "3488": "I",
+    "3501": "be.",
+    "6970": "I",
+    "7040": "I",
+    "7047": "money.",
+    "7067": "Because",
+    "7072": "forecast.",
+    "7108": "I",
+    "7123": "I",
+    "7129": "I",
+    "3555": "I",
+    "3567": "any.",
+    "3321": "What",
+    "3340": "books.",
+    "7132": "forecast.",
+    "3271": "times.",
+    "6985": "years.",
+    "7111": "an"
+   },
+   "title": "This septic owner almost\n*ran out* of cash",
+   "layout": "crop",
+   "crop_x": 0.48,
+   "approved": false,
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2027-01-20T09:00:00",
+   "captions": {
+    "instagram": "\"We were making money, but I ran out of money.\" That's {brian} of {septic} on the cash crunch that almost sank his growing septic company. A fractional CFO, a monthly close and a 12-month forecast fixed it, and after 15 years of taking almost nothing out, he can finally budget a monthly owner distribution. Does your septic company know where its cash will be a year from now?\n\nFull episode: {episode}\n\n#septic #septicbusiness #cashflow #septiccontractor #businessowner"
+   },
+   "render": "05_exports/compilation/compilation.mp4",
+   "cover_at": 2783.0,
+   "youtube": {
+    "title": "A septic company making money almost ran out of cash",
+    "description": "{brian} of {septic} was making money and still almost ran out of it. Hear how a fractional CFO and a 12-month forecast fixed it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #cashflow"
+   },
+   "cover_title": "A septic owner\n*almost* ran out",
+   "cover_raise": 200,
+   "cover": "07_notes/shorts/covers/compilation.jpg",
+   "cover_fade": "soft",
+   "cover_shift": 90
+  }
+ ],
+ "moment_starts": [
+  3555,
+  3314,
+  3478,
+  6970,
+  7108
+ ],
+ "solo": [
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-10-podcast-episode/01_footage/zoom-people/180551-brian.m4a",
+   "ref": [
+    1366.8,
+    1371.0
+   ],
+   "from": 1366.65,
+   "fade": 0.005,
+   "guess": 0.283
+  },
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-10-podcast-episode/01_footage/zoom-people/180551-brian.m4a",
+   "ref": [
+    1344.0,
+    1348.5
+   ],
+   "from": 1340.9,
+   "fade": 0.005,
+   "guess": 0.283
   }
  ]
 }
