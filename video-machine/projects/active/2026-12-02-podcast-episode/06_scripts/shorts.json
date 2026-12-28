@@ -784,6 +784,101 @@
     "caption_sha": "e5d6f313e0ba58b4",
     "render_sha": "e1e997c97623bce5"
    }
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-210209-clean.mov",
+   "words": "02_audio/words/210209-synced.json",
+   "keep": [
+    [
+     5921,
+     5950
+    ],
+    [
+     6000,
+     6027
+    ],
+    [
+     6078,
+     6103
+    ],
+    [
+     6129,
+     6155
+    ],
+    [
+     6762,
+     6769
+    ]
+   ],
+   "fixes": {
+    "5921": "But",
+    "5950": "done.",
+    "6000": "We",
+    "6027": "invoices.",
+    "6078": "And",
+    "6103": "years.",
+    "6129": "December",
+    "6155": "go.",
+    "6762": "It's",
+    "6769": "revenue."
+   },
+   "start_adj": {
+    "5921": 0.14,
+    "6000": 0.413,
+    "6078": 0.36,
+    "6129": 0.52,
+    "6762": 0.623
+   },
+   "end_adj": {
+    "5950": 0.103,
+    "6027": -0.14,
+    "6103": 0.13,
+    "6155": 0.103,
+    "6769": 0.193
+   },
+   "title": "A retiring septic owner:\nwe *doubled* his revenue",
+   "youtube": {
+    "title": "We bought a retiring septic company and doubled its revenue",
+    "description": "{ben} of {drainage} on buying a retiring septic owner's company and doubling its revenue.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccompany"
+   },
+   "layout": "crop",
+   "crop_x": 0.59,
+   "caption_y": 1450,
+   "cover_at": 2463.3,
+   "cover_title": "We *doubled* his\nseptic revenue",
+   "captions": {
+    "instagram": "\"I have six totes of invoices from 30 years.\" That's how a retiring septic owner described what he was selling. {ben} of {drainage} bought the company with the payments spread over six years, and they doubled its revenue in the first year. Would you buy a septic company on trust? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccompany #septicpumping #buyingabusiness"
+   },
+   "approved": false,
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2027-01-13T15:00:00",
+   "render": "05_exports/compilation/compilation.mp4",
+   "cover_raise": 300,
+   "cover_fade": "soft",
+   "cover": "07_notes/shorts/covers/compilation.jpg"
+  }
+ ],
+ "moment_starts": [
+  5921,
+  6000,
+  6078,
+  6129,
+  6762
+ ],
+ "solo": [
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-02-podcast-episode/01_footage/zoom-people/210209-null.m4a",
+   "guess": 0.655,
+   "ref": [
+    2160.4,
+    2162.1
+   ],
+   "from": 2163.3,
+   "to": 2164.6,
+   "fade": 0.04
   }
  ]
 }
