@@ -1,0 +1,115 @@
+{
+ "_how": "SAMPLE ONLY (Ashley, 2026-12-28): one compilation Reel from Jason Harris's Septage Disposal Crisis episode (slug septage-permit-year), the format of Culture Apothecary's new-episode Reels. Not approved, not scheduled, never pushed to Ops. Same source and words as the episode's Shorts (take 150718, zoom-150718-clean.mov, 150718-synced.json, 01_footage and 02_audio/words are links to the episode project). Five moments, hard cuts: 1 the dump site closes, 2 the question and 18 cents a gallon, 3 the year it sat, 4 the 200 neighbors, 5 the payoff cost. Render: shorts.build (start_adj and end_adj move each join onto the real onset or end of the word, measured on the audio). Music and end card: python -m shorts.compilation finish, with 04_music/bed.wav, 'Riding High on the Wind' (Epidemic Sound recording d51c7d7f-3123-4fb4-b66f-5b639d8e20e9, edit 4bdf61d2-f71e-4e11-8a9a-75ea0aeda56c cut to 50.75 s, Groundbreaker's Business plan). Look matches the approved Shorts (crop 0.5, caption_y 1450, no name bar). VERSION 2 (2026-12-28, Ashley's notes on v1): no music (shorts.compilation finish --no-music); the last moment now ends on Jason's own 'four cents a gallon' (word 3142), because 'but it's for processing and sending it to the city' is Jon Jouvenaux's voice, not Jason's, and Jason's 'Versus 18' overlaps its last words. v1 recipe kept as 06_scripts/shorts-v1.json.",
+ "moment_starts": [
+  255,
+  3403,
+  641,
+  4452,
+  3117
+ ],
+ "fillers": false,
+ "max_gap": 1.0,
+ "title_y": 380,
+ "title_size": 58,
+ "clips": [
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-150718-clean.mov",
+   "words": "02_audio/words/150718-synced.json",
+   "keep": [
+    [
+     255,
+     274
+    ],
+    [
+     299,
+     306
+    ],
+    [
+     308,
+     313
+    ],
+    [
+     3403,
+     3433
+    ],
+    [
+     641,
+     666
+    ],
+    [
+     4452,
+     4455
+    ],
+    [
+     4460,
+     4489
+    ],
+    [
+     4493,
+     4496
+    ],
+    [
+     4514,
+     4517
+    ],
+    [
+     3117,
+     3127
+    ],
+    [
+     3131,
+     3142
+    ]
+   ],
+   "fixes": {
+    "255": "Hey,",
+    "299": "People",
+    "308": "What",
+    "313": "do?",
+    "3403": "What",
+    "3429": "trucks?",
+    "641": "I",
+    "649": "I",
+    "663": "Florida",
+    "666": "astronomical.",
+    "4452": "We",
+    "4475": "I",
+    "4489": "it.",
+    "4493": "The",
+    "4496": "clean.",
+    "4514": "They",
+    "4517": "down.",
+    "3117": "Where",
+    "3127": "gallon?",
+    "3131": "I'm",
+    "3138": "half,",
+    "3142": "gallon."
+   },
+   "start_adj": {
+    "308": -0.195,
+    "3403": -0.15,
+    "4452": -0.07,
+    "4493": 0.47,
+    "4514": 0.13,
+    "3117": -0.14
+   },
+   "end_adj": {
+    "313": 0.05,
+    "4496": 0.03,
+    "4517": 0.08,
+    "3127": 0.08,
+    "3142": 0.1
+   },
+   "title": "His septic dump site closed.\nSo he built a *plant*.",
+   "layout": "crop",
+   "crop_x": 0.5,
+   "caption_y": 1450,
+   "cover_at": 1488.6,
+   "cover_title": "His septic dump\nsite *closed*",
+   "cover_raise": 330,
+   "cover": "07_notes/shorts/covers/compilation.jpg"
+  }
+ ],
+ "cover_with": "with Jason Harris of All About Septic Services"
+}
