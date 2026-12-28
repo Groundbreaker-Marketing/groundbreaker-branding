@@ -43,6 +43,41 @@
  "cover_with": "with Bryer Manwell, environmental engineer and geoscientist",
  "title_y": 250,
  "title_size": 58,
+ "moment_starts": [
+  3644,
+  4665,
+  4771,
+  5089
+ ],
+ "solo": [
+  {
+   "track": "01_footage/zoom-people/160150-bryer-manwell-caulwell-eng-and-geosci.m4a",
+   "ref": [
+    1355.0,
+    1358.0
+   ],
+   "from": 1351.6,
+   "fade": 0.04
+  },
+  {
+   "track": "01_footage/zoom-people/160150-bryer-manwell-caulwell-eng-and-geosci.m4a",
+   "ref": [
+    1738.0,
+    1742.0
+   ],
+   "from": 1737.3,
+   "fade": 0.04
+  },
+  {
+   "track": "01_footage/zoom-people/160150-bryer-manwell-caulwell-eng-and-geosci.m4a",
+   "ref": [
+    1841.6,
+    1843.6
+   ],
+   "from": 1841.55,
+   "fade": 0.04
+  }
+ ],
  "clips": [
   {
    "id": "treatment-nitrate",
@@ -916,6 +951,68 @@
     }
    },
    "dropped": "2026-12-28: Ashley: Don't publish in Ops"
+  },
+  {
+   "id": "compilation",
+   "_how": "The episode's Instagram compilation Reel, for Ashley's review only (2026-12-28, same style as Jason Harris's approved version 3). Five moments, one story: advanced treatment made more nitrate (1396-1405, 1412-1419), the makers say 5 and she measured 30 (3644-3683), her barrier took 35 to below detection (4665-4685), the installer skipped her recipe (4771-4786, 4850-4859), the lake still sees 0.1 (5089-5105). None is from the dropped nsf-standard clip. No music. Build: shorts.build --only compilation, then shorts.compilation finish --no-music.",
+   "source": "01_footage/zoom-160150-clean.mov",
+   "words": "02_audio/words/160150-synced.json",
+   "keep": [
+    [
+     1396,
+     1405
+    ],
+    [
+     1412,
+     1419
+    ],
+    [
+     3644,
+     3683
+    ],
+    [
+     4665,
+     4685
+    ],
+    [
+     4771,
+     4786
+    ],
+    [
+     4850,
+     4859
+    ],
+    [
+     5089,
+     5092
+    ],
+    [
+     5094,
+     5105
+    ]
+   ],
+   "fixes": {},
+   "title": "Septic treatment that\nmade *more nitrate*",
+   "layout": "crop",
+   "crop_x": 0.49,
+   "cover_at": 1842.0,
+   "cover_title": "Septic units made\n*more nitrate*",
+   "cover_shift": 70,
+   "cover_fade": "soft",
+   "render": "05_exports/compilation/compilation.mp4",
+   "youtube": {
+    "title": "The septic treatment that made more nitrate",
+    "description": "{bryer} of {caulwell} found that advanced septic units were creating more intense nitrate plumes. Here is what she measured, and what fixed it.\n\nFull episode: {episode}\n\n#septic #nitrate #septicinstaller"
+   },
+   "captions": {
+    "instagram": "Better treatment made the nitrate worse. {bryer} of {caulwell} found that advanced septic units were creating more intense nitrate plumes. Manufacturers told her 5 milligrams per liter. In ten years of monitoring, she hasn't seen lower than 30. Her passive barrier took 35 down to below detection, until an installer skipped her recipe and nothing was treated until cell six. Even then, she measures 0.1 at the lake. Have you seen this on a job?\n\nFull episode: {episode}\n\n#septic #nitrate #septicinstaller #onsitewastewater #septicbusiness"
+   },
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2026-12-30T10:00:00",
+   "approved": false,
+   "cover": "07_notes/shorts/covers/compilation.jpg"
   }
  ]
 }
