@@ -1,37 +1,13 @@
 {
-  "monthly-close": {
+  "almost-ran-out": {
     "fails": [],
     "warns": []
   },
-  "double-the-hourly-rate": {
+  "own-septage-facility": {
     "fails": [],
     "warns": []
   },
-  "sneaky-equipment-payments": {
-    "fails": [],
-    "warns": []
-  },
-  "december-to-april": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
-  "no-payroll-line": {
-    "fails": [],
-    "warns": []
-  },
-  "college-calling": {
-    "fails": [],
-    "warns": []
-  },
-  "grow-with-your-cpa": {
-    "fails": [],
-    "warns": [
-      "on-screen title line over 24 chars; it may wrap"
-    ]
-  },
-  "no-distributions": {
+  "bigger-challenge-bigger-opportunity": {
     "fails": [],
     "warns": [
       "on-screen title line over 24 chars; it may wrap"
