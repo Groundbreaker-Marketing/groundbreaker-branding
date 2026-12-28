@@ -645,6 +645,136 @@
     "caption_sha": "f9fd0a6558701a9e",
     "render_sha": "e005cea21f542478"
    }
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-220042-clean.mov",
+   "words": "02_audio/words/220042-synced.json",
+   "keep": [
+    [
+     3324,
+     3332
+    ],
+    [
+     3336,
+     3359
+    ],
+    [
+     3375,
+     3394
+    ],
+    [
+     3453,
+     3463
+    ],
+    [
+     3466,
+     3467
+    ],
+    [
+     3493,
+     3514
+    ],
+    [
+     3524,
+     3535
+    ],
+    [
+     3581,
+     3583
+    ],
+    [
+     3585,
+     3592
+    ],
+    [
+     3595,
+     3606
+    ],
+    [
+     3608,
+     3618
+    ],
+    [
+     3626,
+     3640
+    ]
+   ],
+   "fixes": {
+    "3324": "When",
+    "3326": "left,",
+    "3332": "nothing.",
+    "3375": "We",
+    "3394": "presentation.",
+    "3453": "Once",
+    "3467": "key.",
+    "3493": "There's",
+    "3514": "everything.",
+    "3524": "It's",
+    "3535": "it.",
+    "3581": "A lot",
+    "3592": "clients.",
+    "3595": "Believe",
+    "3606": "too.",
+    "3618": "and",
+    "3626": "the",
+    "3640": "closing.",
+    "3608": "If",
+    "3356": "to stay",
+    "3358": "",
+    "3359": "house.",
+    "3336": "The company's"
+   },
+   "title": "No septic referrals.\nSo he went to *agents*.",
+   "layout": "crop",
+   "crop_x": 0.49,
+   "caption_y": 1450,
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2027-01-06T10:00:00",
+   "approved": false,
+   "render": "05_exports/compilation/compilation.mp4",
+   "captions": {
+    "instagram": "When we left, we walked away with nothing. {chris} of {sudano} left his father's company with none of the agent referrals, so he started over with breakfast meetings and a short presentation. Now agents are a huge referral base, and the install and repair work follows the inspections, even from sellers before closing. Are you in front of the agents?\n\nFull episode: {episode}\n\n#septic #realestate #septicbusiness #septicinspection #septiccontractor"
+   },
+   "cover_at": 1146.2,
+   "cover_title": "No septic\n*referrals*",
+   "cover_raise": 90,
+   "cover_shift": 75,
+   "cover_fade": "soft",
+   "youtube": {
+    "title": "He left with no septic referrals. So he went to real estate agents.",
+    "description": "When we left, we walked away with nothing. {chris} of {sudano} left his father's company with none of the agent referrals, so he started over with breakfast meetings and a short presentation. Now agents are a huge referral base, and the install and repair work follows the inspections, even from sellers before closing. Are you in front of the agents?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septicinspection"
+   },
+   "cover": "07_notes/shorts/covers/compilation.jpg"
+  }
+ ],
+ "moment_starts": [
+  3324,
+  3375,
+  3453,
+  3581
+ ],
+ "solo": [
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-01-podcast-episode/01_footage/zoom-people/220042-chris-sudano.m4a",
+   "ref": [
+    1161.0,
+    1165.5
+   ],
+   "from": 1165.9,
+   "fade": 0.04
+  },
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-01-podcast-episode/01_footage/zoom-people/220042-chris-sudano.m4a",
+   "ref": [
+    1201.9,
+    1205.4
+   ],
+   "from": 1206.8,
+   "to": 1208.5,
+   "fade": 0.04
   }
  ]
 }
