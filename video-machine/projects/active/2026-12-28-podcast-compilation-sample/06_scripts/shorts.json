@@ -105,10 +105,12 @@
    "layout": "crop",
    "crop_x": 0.5,
    "caption_y": 1450,
-   "cover_at": 1488.6,
+   "cover_at": 2060.0,
    "cover_title": "His septic dump\nsite *closed*",
-   "cover_raise": 330,
-   "cover": "07_notes/shorts/covers/compilation.jpg"
+   "cover_raise": 260,
+   "cover": "07_notes/shorts/covers/compilation.jpg",
+   "cover_shift": 75,
+   "cover_fade": "soft"
   }
  ],
  "cover_with": "with Jason Harris of All About Septic Services",
