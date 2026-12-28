@@ -1,5 +1,5 @@
 {
- "_how": "Recipe for shorts.build. 13 clips from the Septage Disposal Crisis episode with Joey Goforth and Justin Bowers of Go4th Rental Services (Covington, TN) and co-host Jon Jouvenaux (VibraWaste), take 170502 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced and lip sync applied). keep = inclusive word-index ranges. Release FRIDAY 2027-01-08 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 1-8 to Thu 1-14 (noon and 5 PM CT are held by other episodes' Shorts); the five best also to Instagram and Facebook at 10 AM on weekdays. {justin} tags Justin, {joey} Joey, {go4th} the company, {jon} Jon. Per Ashley 2026-12-17 (job 417): every headline, Short title and caption names the septage disposal context in its first line; caption_y per clip from the measured mouth of whoever is on screen. caption_y = mouth-corner p99 + 115, capped 1540 (200k-dump-bill capped: its speakers sit low, p99 1431). 2026-12-17 (Ashley): {vibrawaste} tagged on every Short (YouTube @VibraWaste; no Facebook, Instagram or TikTok found).",
+ "_how": "Recipe for shorts.build. 13 clips from the Septage Disposal Crisis episode with Joey Goforth and Justin Bowers of Go4th Rental Services (Covington, TN) and co-host Jon Jouvenaux (VibraWaste), take 170502 (Zoom HD 1280x720, camera follows whoever talks, no upscale; source = clean remix with Ashley's room echo reduced and lip sync applied). keep = inclusive word-index ranges. Release FRIDAY 2027-01-08 (series episode). Every clip to YouTube and TikTok, two a day at 10 AM and 3 PM CT, Fri 1-8 to Thu 1-14 (noon and 5 PM CT are held by other episodes' Shorts); the five best also to Instagram and Facebook at 10 AM on weekdays. {justin} tags Justin, {joey} Joey, {go4th} the company, {jon} Jon. Per Ashley 2026-12-17 (job 417): every headline, Short title and caption names the septage disposal context in its first line; caption_y per clip from the measured mouth of whoever is on screen. caption_y = mouth-corner p99 + 115, capped 1540 (200k-dump-bill capped: its speakers sit low, p99 1431). 2026-12-17 (Ashley): {vibrawaste} tagged on every Short (YouTube @VibraWaste; no Facebook, Instagram or TikTok found). 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment. 2026-12-28 (Ashley, review only): clip 'compilation', one Instagram Reel of five Justin Bowers moments (hour-long dump drive and rates, 'I can't dump next year', trucks full and out of business, 30 to 45 minutes of trash cleanup, the city's no then 'we could take the water'), no music, OUT NOW end card. Instagram only; it goes out release day at 9 AM CT, before the 10 AM single. Never uses the dropped 200k-dump-bill moment.",
  "fillers": true,
  "max_gap": 1.0,
  "guests": {
@@ -904,6 +904,111 @@
     "caption_sha": "0fe3cc3f3aa3ae9b",
     "render_sha": "0eb5402739729318"
    }
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-170502-clean.mov",
+   "words": "02_audio/words/170502-synced.json",
+   "keep": [
+    [
+     436,
+     449
+    ],
+    [
+     458,
+     485
+    ],
+    [
+     3410,
+     3429
+    ],
+    [
+     6886,
+     6900
+    ],
+    [
+     1232,
+     1235
+    ],
+    [
+     1240,
+     1268
+    ],
+    [
+     1404,
+     1478
+    ]
+   ],
+   "fixes": {
+    "458": "There's",
+    "479": "right?",
+    "470": "rates,",
+    "478": "waste,",
+    "480": "So",
+    "485": "anybody.",
+    "449": "dump.",
+    "3410": "Right",
+    "3415": "I",
+    "3419": "year,",
+    "3423": "I",
+    "3427": "I'm",
+    "3429": "do.",
+    "6886": "If",
+    "6887": "our",
+    "6897": "we're",
+    "6900": "business.",
+    "1232": "Where",
+    "1268": "know.",
+    "1404": "As",
+    "1407": "I",
+    "1423": "mess,",
+    "1426": "I",
+    "1453": "water,",
+    "1478": "that."
+   },
+   "start_adj": {
+    "436": 0.62,
+    "3410": -0.08,
+    "6886": 0.4,
+    "1404": -0.13
+   },
+   "end_adj": {
+    "485": 0.27,
+    "3429": 0.05,
+    "6900": 0.12,
+    "1268": 0.08,
+    "1235": 0.3
+   },
+   "title": "No septic dump site?\nThey're *building* one",
+   "youtube": {
+    "title": "No septic dump site? Haulers in Tennessee are building one",
+    "description": "Septage disposal moments from {justin} of {go4th}. Full episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "approved": false,
+   "layout": "crop",
+   "crop_x": 0.5,
+   "caption_y": 1311,
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2027-01-08T09:00:00",
+   "captions": {
+    "instagram": "\"If our trucks are full, we have nowhere to put it. We're out of business.\" {justin} of {go4th} on the septage disposal crisis in their part of Tennessee. Haulers there drive an hour to dump, and the city's first answer to a septage facility was no. Then he explained the machine, and it was \"well yeah, we could take the water.\" Would your town say yes? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #pumper #septiccontractor"
+   },
+   "render": "05_exports/compilation/compilation.mp4",
+   "cover_at": 436.0,
+   "cover_title": "No place to dump\nseptic? Build *one*",
+   "cover_raise": 260,
+   "cover_shift": 75,
+   "cover_fade": "soft",
+   "cover": "07_notes/shorts/covers/compilation.jpg"
   }
+ ],
+ "moment_starts": [
+  436,
+  3410,
+  6886,
+  1232,
+  1404
  ]
 }
