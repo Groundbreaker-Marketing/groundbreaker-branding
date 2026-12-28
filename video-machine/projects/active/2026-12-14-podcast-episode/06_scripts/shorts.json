@@ -757,7 +757,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 2822.0,
@@ -776,12 +775,6 @@
        "tiktok"
       ],
       "post_id": 473600530
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 473600547
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/c3589ac52073411f.mp4",
@@ -836,7 +829,8 @@
     "tiktok"
    ],
    "cover_at": 3092.6,
-   "cover": "07_notes/shorts/covers/code-book.jpg"
+   "cover": "07_notes/shorts/covers/code-book.jpg",
+   "dropped": "2026-12-28: Ashley: Don't publish in Ops"
   },
   {
    "id": "pizza-place",
@@ -872,7 +866,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 2694.9,
@@ -891,12 +884,6 @@
        "tiktok"
       ],
       "post_id": 473600699
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 473600715
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/6c7d5e3649ad420c.mp4",
