@@ -144,30 +144,33 @@
    "cover": "07_notes/shorts/covers/grease-for-power.jpg",
    "cover_shift": 90,
    "caption_y": 1505,
-   "metricool": {
-    "post_id": 476090839,
-    "posts": [
-     {
-      "networks": [
-       "tiktok"
-      ],
-      "post_id": 476090839
-     }
-    ],
-    "media": "https://static.metricool.com/video/4530374/202612/e90ce8a7100448be.mp4",
-    "scheduled": "2027-01-15T15:00:00",
-    "caption_sha": "b476efb2206da4f5",
-    "render_sha": "ba348a472dae20e4",
-    "cover": "https://static.metricool.com/video/4530374/202612/ef3c2d48250b4ed5.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/252d6a5480d547c8.mp4"
+   "canceled": {
+    "metricool": {
+     "post_id": 476090839,
+     "posts": [
+      {
+       "networks": [
+        "tiktok"
+       ],
+       "post_id": 476090839
+      }
+     ],
+     "media": "https://static.metricool.com/video/4530374/202612/e90ce8a7100448be.mp4",
+     "scheduled": "2027-01-15T15:00:00",
+     "caption_sha": "b476efb2206da4f5",
+     "render_sha": "ba348a472dae20e4",
+     "cover": "https://static.metricool.com/video/4530374/202612/ef3c2d48250b4ed5.jpg",
+     "tiktok_media": "https://static.metricool.com/video/4530374/202612/252d6a5480d547c8.mp4"
+    },
+    "youtube_upload": {
+     "video_id": "iFd4J7l12Jc",
+     "url": "https://youtu.be/iFd4J7l12Jc",
+     "scheduled": "2027-01-15T15:00:00",
+     "caption_sha": "b476efb2206da4f5",
+     "render_sha": "ba348a472dae20e4"
+    }
    },
-   "youtube_upload": {
-    "video_id": "iFd4J7l12Jc",
-    "url": "https://youtu.be/iFd4J7l12Jc",
-    "scheduled": "2027-01-15T15:00:00",
-    "caption_sha": "b476efb2206da4f5",
-    "render_sha": "ba348a472dae20e4"
-   }
+   "dropped": "2026-12-28: Ashley 2026-12-28: cancel it"
   },
   {
    "id": "plant-anyone-can-run",
