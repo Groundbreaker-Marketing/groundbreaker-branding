@@ -13,7 +13,7 @@ Style: Name,Montserrat,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:54.99,Title,,0,0,0,,{\an5\pos(540,250)}The bigger the challenge,\Nthe bigger the {\c&H0060ECCD}opportunity{\c&H00FFFFFF&}
+Dialogue: 2,0:00:00.00,0:00:54.99,Title,,0,0,0,,{\an5\pos(540,250)}In septic, bigger challenges\Nmean bigger {\c&H0060ECCD}opportunity{\c&H00FFFFFF&}
 Dialogue: 1,0:00:00.00,0:00:00.39,Cap,,0,0,0,,{\pos(540,1400)}{\c&H0060ECCD}my{\c&H00FFFFFF&} view on
 Dialogue: 1,0:00:00.39,0:00:01.31,Cap,,0,0,0,,{\pos(540,1400)}my {\c&H0060ECCD}view{\c&H00FFFFFF&} on
 Dialogue: 1,0:00:01.31,0:00:01.99,Cap,,0,0,0,,{\pos(540,1400)}my view {\c&H0060ECCD}on{\c&H00FFFFFF&}

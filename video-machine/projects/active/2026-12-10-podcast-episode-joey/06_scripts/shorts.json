@@ -157,7 +157,43 @@
     "1127": "Sanitation"
    },
    "cover_at": 530.0,
-   "cover": "07_notes/shorts/covers/pump-truck-to-38.jpg"
+   "cover": "07_notes/shorts/covers/pump-truck-to-38.jpg",
+   "metricool": {
+    "post_id": 475082394,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 475082394
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475082416
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 475082429
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/ca7a589e03eb4111.mp4",
+    "scheduled": "2027-01-27T12:00:00",
+    "caption_sha": "cd3f9de8df5e31d9",
+    "render_sha": "ac04ca2099e42595",
+    "cover": "https://static.metricool.com/video/4530374/202612/f3eceef821fd47d5.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/26f72066a1824f41.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "Do3wDvXED3s",
+    "url": "https://youtu.be/Do3wDvXED3s",
+    "scheduled": "2027-01-27T12:00:00",
+    "caption_sha": "cd3f9de8df5e31d9",
+    "render_sha": "ac04ca2099e42595"
+   }
   },
   {
    "id": "answer-the-phone",
@@ -282,7 +318,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 560.0,
-   "cover": "07_notes/shorts/covers/answer-the-phone.jpg"
+   "cover": "07_notes/shorts/covers/answer-the-phone.jpg",
+   "metricool": {
+    "post_id": 475082552,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475082552
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/4b1d854888e94e67.mp4",
+    "scheduled": "2027-01-27T17:00:00",
+    "caption_sha": "9b5f8098432f565a",
+    "render_sha": "bb7bbf644962dcd0",
+    "cover": "https://static.metricool.com/video/4530374/202612/ce9f056889d84133.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/bee1b4891e774d71.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "EieO-5vr560",
+    "url": "https://youtu.be/EieO-5vr560",
+    "scheduled": "2027-01-27T17:00:00",
+    "caption_sha": "9b5f8098432f565a",
+    "render_sha": "bb7bbf644962dcd0"
+   }
   },
   {
    "id": "four-rules",
@@ -411,7 +471,43 @@
     "1127": "Sanitation"
    },
    "cover_at": 880.0,
-   "cover": "07_notes/shorts/covers/four-rules.jpg"
+   "cover": "07_notes/shorts/covers/four-rules.jpg",
+   "metricool": {
+    "post_id": 475082659,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 475082659
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475082677
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 475082689
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/dbc9cee83c424b80.mp4",
+    "scheduled": "2027-01-28T12:00:00",
+    "caption_sha": "eb0e29d9b8c8816b",
+    "render_sha": "6a6107b3ca437227",
+    "cover": "https://static.metricool.com/video/4530374/202612/bc1b5fe155a649ce.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/358309e2e51d44ec.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "etbNLlvLxsk",
+    "url": "https://youtu.be/etbNLlvLxsk",
+    "scheduled": "2027-01-28T12:00:00",
+    "caption_sha": "eb0e29d9b8c8816b",
+    "render_sha": "6a6107b3ca437227"
+   }
   },
   {
    "id": "do-what-you-say",
@@ -536,7 +632,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 899.0,
-   "cover": "07_notes/shorts/covers/do-what-you-say.jpg"
+   "cover": "07_notes/shorts/covers/do-what-you-say.jpg",
+   "metricool": {
+    "post_id": 475082794,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475082794
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/374c9185ba78459d.mp4",
+    "scheduled": "2027-01-28T17:00:00",
+    "caption_sha": "25f178e19d05f486",
+    "render_sha": "0b78ed128d912fef",
+    "cover": "https://static.metricool.com/video/4530374/202612/10aa9ad4cb1243e7.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/4330b93106414e22.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "egFgk35R8lY",
+    "url": "https://youtu.be/egFgk35R8lY",
+    "scheduled": "2027-01-28T17:00:00",
+    "caption_sha": "25f178e19d05f486",
+    "render_sha": "0b78ed128d912fef"
+   }
   },
   {
    "id": "disposal-fees",
@@ -665,7 +785,43 @@
     "1127": "Sanitation"
    },
    "cover_at": 1697.0,
-   "cover": "07_notes/shorts/covers/disposal-fees.jpg"
+   "cover": "07_notes/shorts/covers/disposal-fees.jpg",
+   "metricool": {
+    "post_id": 475082885,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 475082885
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475082900
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 475082913
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/5f1362f81abe44d1.mp4",
+    "scheduled": "2027-01-29T12:00:00",
+    "caption_sha": "4090a15ecf8bf147",
+    "render_sha": "ccbf0d2b3872f8c7",
+    "cover": "https://static.metricool.com/video/4530374/202612/baa63237a1904bfb.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/a3205a0ff57447d7.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "L2xqpMuhrNU",
+    "url": "https://youtu.be/L2xqpMuhrNU",
+    "scheduled": "2027-01-29T12:00:00",
+    "caption_sha": "4090a15ecf8bf147",
+    "render_sha": "ccbf0d2b3872f8c7"
+   }
   },
   {
    "id": "customer-for-life",
@@ -790,7 +946,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 1445.0,
-   "cover": "07_notes/shorts/covers/customer-for-life.jpg"
+   "cover": "07_notes/shorts/covers/customer-for-life.jpg",
+   "metricool": {
+    "post_id": 475083024,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083024
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/8725755c2c434ad2.mp4",
+    "scheduled": "2027-01-29T17:00:00",
+    "caption_sha": "a1d6fc0acaead04b",
+    "render_sha": "ab144ed18ceaec3f",
+    "cover": "https://static.metricool.com/video/4530374/202612/f5065efeda8f494b.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/8e249a8217dc4271.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "q3tkv8ZKD0o",
+    "url": "https://youtu.be/q3tkv8ZKD0o",
+    "scheduled": "2027-01-29T17:00:00",
+    "caption_sha": "a1d6fc0acaead04b",
+    "render_sha": "ab144ed18ceaec3f"
+   }
   },
   {
    "id": "grandma-water",
@@ -915,7 +1095,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 2780.0,
-   "cover": "07_notes/shorts/covers/grandma-water.jpg"
+   "cover": "07_notes/shorts/covers/grandma-water.jpg",
+   "metricool": {
+    "post_id": 475083150,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083150
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/bb3b01875b4442e6.mp4",
+    "scheduled": "2027-01-30T12:00:00",
+    "caption_sha": "a3b69e0f5fac89d1",
+    "render_sha": "802de3262f4ff462",
+    "cover": "https://static.metricool.com/video/4530374/202612/47c89fc7ca1244fc.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5267447ffd12488c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "eMECYMmQMQQ",
+    "url": "https://youtu.be/eMECYMmQMQQ",
+    "scheduled": "2027-01-30T12:00:00",
+    "caption_sha": "a3b69e0f5fac89d1",
+    "render_sha": "802de3262f4ff462"
+   }
   },
   {
    "id": "early-mistake",
@@ -1040,7 +1244,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 1103.0,
-   "cover": "07_notes/shorts/covers/early-mistake.jpg"
+   "cover": "07_notes/shorts/covers/early-mistake.jpg",
+   "metricool": {
+    "post_id": 475083245,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083245
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/b219875cf6c1451f.mp4",
+    "scheduled": "2027-01-30T17:00:00",
+    "caption_sha": "28d9afefb904c369",
+    "render_sha": "dabeaf7a692c6fa9",
+    "cover": "https://static.metricool.com/video/4530374/202612/17296a89c08f4210.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/a5dcc64de57c426c.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "we7yH2HS5d8",
+    "url": "https://youtu.be/we7yH2HS5d8",
+    "scheduled": "2027-01-30T17:00:00",
+    "caption_sha": "28d9afefb904c369",
+    "render_sha": "dabeaf7a692c6fa9"
+   }
   },
   {
    "id": "hire-by-goals",
@@ -1165,7 +1393,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 930.0,
-   "cover": "07_notes/shorts/covers/hire-by-goals.jpg"
+   "cover": "07_notes/shorts/covers/hire-by-goals.jpg",
+   "metricool": {
+    "post_id": 475083363,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083363
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/f6b048ff37d04fa6.mp4",
+    "scheduled": "2027-01-31T12:00:00",
+    "caption_sha": "d0104e385c72ca0e",
+    "render_sha": "d284ab2480197dfb",
+    "cover": "https://static.metricool.com/video/4530374/202612/24a8ccc125ee40c5.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/785767c78d5a4fae.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "a7bBAoy2znk",
+    "url": "https://youtu.be/a7bBAoy2znk",
+    "scheduled": "2027-01-31T12:00:00",
+    "caption_sha": "d0104e385c72ca0e",
+    "render_sha": "d284ab2480197dfb"
+   }
   },
   {
    "id": "behind-the-times",
@@ -1290,7 +1542,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 2772.5,
-   "cover": "07_notes/shorts/covers/behind-the-times.jpg"
+   "cover": "07_notes/shorts/covers/behind-the-times.jpg",
+   "metricool": {
+    "post_id": 475083492,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083492
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/e21844f0895d40dc.mp4",
+    "scheduled": "2027-01-31T17:00:00",
+    "caption_sha": "afaf5be9a2708d42",
+    "render_sha": "2aaef393f323b06b",
+    "cover": "https://static.metricool.com/video/4530374/202612/6f7dfddc3e72446d.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/c7b4ce6952be42b5.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "TISYl4Bywz4",
+    "url": "https://youtu.be/TISYl4Bywz4",
+    "scheduled": "2027-01-31T17:00:00",
+    "caption_sha": "afaf5be9a2708d42",
+    "render_sha": "2aaef393f323b06b"
+   }
   },
   {
    "id": "bake-the-cake",
@@ -1419,7 +1695,43 @@
     "1127": "Sanitation"
    },
    "cover_at": 2236.0,
-   "cover": "07_notes/shorts/covers/bake-the-cake.jpg"
+   "cover": "07_notes/shorts/covers/bake-the-cake.jpg",
+   "metricool": {
+    "post_id": 475083580,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 475083580
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083591
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 475083610
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/a9969f327c9243db.mp4",
+    "scheduled": "2027-02-01T12:00:00",
+    "caption_sha": "36d23a21a0a2ee5f",
+    "render_sha": "4820210250730896",
+    "cover": "https://static.metricool.com/video/4530374/202612/231592e1baf64f5b.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/157ec20623ec46a2.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "RzwKI2zrz9k",
+    "url": "https://youtu.be/RzwKI2zrz9k",
+    "scheduled": "2027-02-01T12:00:00",
+    "caption_sha": "36d23a21a0a2ee5f",
+    "render_sha": "4820210250730896"
+   }
   },
   {
    "id": "honest-reviews",
@@ -1674,7 +1986,43 @@
     "1127": "Sanitation"
    },
    "cover_at": 2622.0,
-   "cover": "07_notes/shorts/covers/conservationists.jpg"
+   "cover": "07_notes/shorts/covers/conservationists.jpg",
+   "metricool": {
+    "post_id": 475083706,
+    "posts": [
+     {
+      "networks": [
+       "facebook"
+      ],
+      "post_id": 475083706
+     },
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083719
+     },
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 475083731
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/f95bfa4b6b674cf4.mp4",
+    "scheduled": "2027-02-02T12:00:00",
+    "caption_sha": "1e7c2f9f5ef1521d",
+    "render_sha": "b945a15f153b8bfc",
+    "cover": "https://static.metricool.com/video/4530374/202612/4e06de78a5e6406f.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/2d964c5b6dfa41dc.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "qZLF2jHhXhs",
+    "url": "https://youtu.be/qZLF2jHhXhs",
+    "scheduled": "2027-02-02T12:00:00",
+    "caption_sha": "1e7c2f9f5ef1521d",
+    "render_sha": "b945a15f153b8bfc"
+   }
   },
   {
    "id": "know-it-all",
@@ -1799,7 +2147,31 @@
     "1127": "Sanitation"
    },
    "cover_at": 2640.0,
-   "cover": "07_notes/shorts/covers/know-it-all.jpg"
+   "cover": "07_notes/shorts/covers/know-it-all.jpg",
+   "metricool": {
+    "post_id": 475083856,
+    "posts": [
+     {
+      "networks": [
+       "tiktok"
+      ],
+      "post_id": 475083856
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/a6b0177298b84f94.mp4",
+    "scheduled": "2027-02-02T17:00:00",
+    "caption_sha": "e2d9e61a02cc8727",
+    "render_sha": "1583762006317cdb",
+    "cover": "https://static.metricool.com/video/4530374/202612/1fb8dfec86654f80.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/12e02aaf38f34f2d.mp4"
+   },
+   "youtube_upload": {
+    "video_id": "zQuJ_gcpaXc",
+    "url": "https://youtu.be/zQuJ_gcpaXc",
+    "scheduled": "2027-02-02T17:00:00",
+    "caption_sha": "e2d9e61a02cc8727",
+    "render_sha": "1583762006317cdb"
+   }
   }
  ]
 }
