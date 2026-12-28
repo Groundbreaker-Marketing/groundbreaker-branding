@@ -1,5 +1,5 @@
 {
- "_how": "SAMPLE ONLY (Ashley, 2026-12-28): one compilation Reel from Jason Harris's Septage Disposal Crisis episode (slug septage-permit-year), the format of Culture Apothecary's new-episode Reels. Not approved, not scheduled, never pushed to Ops. Same source and words as the episode's Shorts (take 150718, zoom-150718-clean.mov, 150718-synced.json, 01_footage and 02_audio/words are links to the episode project). Five moments, hard cuts: 1 the dump site closes, 2 the question and 18 cents a gallon, 3 the year it sat, 4 the 200 neighbors, 5 the payoff cost. Render: shorts.build (start_adj and end_adj move each join onto the real onset or end of the word, measured on the audio). Music and end card: python -m shorts.compilation finish, with 04_music/bed.wav, 'Riding High on the Wind' (Epidemic Sound recording d51c7d7f-3123-4fb4-b66f-5b639d8e20e9, edit 4bdf61d2-f71e-4e11-8a9a-75ea0aeda56c cut to 50.75 s, Groundbreaker's Business plan). Look matches the approved Shorts (crop 0.5, caption_y 1450, no name bar). VERSION 2 (2026-12-28, Ashley's notes on v1): no music (shorts.compilation finish --no-music); the last moment now ends on Jason's own 'four cents a gallon' (word 3142), because 'but it's for processing and sending it to the city' is Jon Jouvenaux's voice, not Jason's, and Jason's 'Versus 18' overlaps its last words. v1 recipe kept as 06_scripts/shorts-v1.json.",
+ "_how": "SAMPLE ONLY (Ashley, 2026-12-28): one compilation Reel from Jason Harris's Septage Disposal Crisis episode (slug septage-permit-year), the format of Culture Apothecary's new-episode Reels. Not approved, not scheduled, never pushed to Ops. Same source and words as the episode's Shorts (take 150718, zoom-150718-clean.mov, 150718-synced.json, 01_footage and 02_audio/words are links to the episode project). Five moments, hard cuts: 1 the dump site closes, 2 the question and 18 cents a gallon, 3 the year it sat, 4 the 200 neighbors, 5 the payoff cost. Render: shorts.build (start_adj and end_adj move each join onto the real onset or end of the word, measured on the audio). Music and end card: python -m shorts.compilation finish, with 04_music/bed.wav, 'Riding High on the Wind' (Epidemic Sound recording d51c7d7f-3123-4fb4-b66f-5b639d8e20e9, edit 4bdf61d2-f71e-4e11-8a9a-75ea0aeda56c cut to 50.75 s, Groundbreaker's Business plan). Look matches the approved Shorts (crop 0.5, caption_y 1450, no name bar). VERSION 2 (2026-12-28, Ashley's notes on v1): no music (shorts.compilation finish --no-music); the last moment now ends on Jason's own 'four cents a gallon' (word 3142), because 'but it's for processing and sending it to the city' is Jon Jouvenaux's voice, not Jason's, and Jason's 'Versus 18' overlaps its last words. v1 recipe kept as 06_scripts/shorts-v1.json. VERSION 3 (Ashley's notes on v2): in the 'protest against it' stretch (source 1483.85 to the end of the moment) the mix is replaced by Jason's own Zoom track (recipe 'solo'; shorts.compilation lines it up and sets its level on 1482.0-1483.8, the two seconds before the patch, because the mix is compressed and the gain differs by 1.6 to 6 dB across the moment), because Jon and Ashley are heard over it; and a moment's first word no longer shows before its cut (shorts.build), which drew 'The water is' over 'against it'. v2 recipe: shorts-v2.json.",
  "moment_starts": [
   255,
   3403,
@@ -111,5 +111,16 @@
    "cover": "07_notes/shorts/covers/compilation.jpg"
   }
  ],
- "cover_with": "with Jason Harris of All About Septic Services"
+ "cover_with": "with Jason Harris of All About Septic Services",
+ "solo": [
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-14-podcast-episode/01_footage/zoom-people/150718-all-about-septic.m4a",
+   "ref": [
+    1482.0,
+    1483.8
+   ],
+   "from": 1483.85,
+   "fade": 0.04
+  }
+ ]
 }
