@@ -1,12 +1,8 @@
 {
-  "full-dump": {
+  "compilation": {
     "fails": [],
     "warns": [
       "on-screen title line over 24 chars; it may wrap"
     ]
-  },
-  "break-even-math": {
-    "fails": [],
-    "warns": []
   }
 }

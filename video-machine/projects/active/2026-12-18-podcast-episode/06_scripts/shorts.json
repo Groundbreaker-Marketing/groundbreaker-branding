@@ -983,6 +983,125 @@
     "caption_sha": "5fd30ce685dfda0a",
     "render_sha": "81f9507de13f0e52"
    }
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-213439-clean.mov",
+   "words": "02_audio/words/213439-synced.json",
+   "keep": [
+    [
+     4273,
+     4288
+    ],
+    [
+     4326,
+     4348
+    ],
+    [
+     607,
+     622
+    ],
+    [
+     650,
+     673
+    ],
+    [
+     6112,
+     6129
+    ],
+    [
+     6264,
+     6306
+    ]
+   ],
+   "fixes": {
+    "4273": "We",
+    "4326": "Truck",
+    "4327": "sits",
+    "607": "At",
+    "650": "Weekend",
+    "6112": "Our",
+    "6128": "",
+    "6272": "4,000",
+    "6273": "",
+    "6266": "",
+    "6279": "",
+    "6281": "",
+    "6264": "We're",
+    "620": "",
+    "662": ""
+   },
+   "start_adj": {
+    "4273": -0.04,
+    "4326": -0.03,
+    "607": -0.08,
+    "650": 0.36,
+    "6112": -0.03,
+    "6264": -0.15
+   },
+   "end_adj": {
+    "4288": 0.16,
+    "4348": -0.17,
+    "622": -0.07,
+    "673": 0.15,
+    "6129": 0.05,
+    "6306": -0.14
+   },
+   "title": "Septic dump full?\nHis plant costs under *half*",
+   "layout": "crop",
+   "crop_x": 0.544,
+   "crop_t": [
+    [
+     229.8,
+     0.544
+    ],
+    [
+     242.52,
+     0.551
+    ],
+    [
+     1478.53,
+     0.565
+    ],
+    [
+     1495.73,
+     0.586
+    ],
+    [
+     2104.88,
+     0.627
+    ],
+    [
+     2155.3,
+     0.578
+    ]
+   ],
+   "caption_y": 1476,
+   "networks": [
+    "instagram"
+   ],
+   "captions": {
+    "instagram": "Your last load of the day, and the dump says nope, we're full. The truck sits overnight with a full load of grease, and by morning it's cold and stuck in the truck. {jon} of {vibrawaste} knows that day. {ryan} of {blue} runs his own grease plant, so his trucks empty at the end of every day, even on holiday weekends when the plants are closed. At his county's 14 cents a gallon, a 4,000 gallon load is about $500 to $600 to dump. He figures his own plant runs less than half of that. Ever been turned away at the dump?\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper"
+   },
+   "render": "05_exports/compilation/compilation.mp4",
+   "approved": false,
+   "publish_at": "2027-01-15T09:00:00",
+   "cover_at": 245.0,
+   "cover_title": "Septic dump *full?*",
+   "cover_raise": 110,
+   "cover_fade": "soft",
+   "youtube": {
+    "title": "Instagram compilation Reel: septic dump full? His own plant costs under half",
+    "description": "Not posted to YouTube (an Instagram Reel). {ryan} of {blue} and {jon} of {vibrawaste} on septage and grease disposal.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
+   },
+   "cover": "07_notes/shorts/covers/compilation.jpg",
+   "cover_shift": 150
   }
+ ],
+ "moment_starts": [
+  4273,
+  607,
+  6112,
+  6264
  ]
 }
