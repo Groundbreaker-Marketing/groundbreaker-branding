@@ -84,7 +84,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 101.0,
@@ -103,12 +102,6 @@
        "tiktok"
       ],
       "post_id": 473598844
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 473598853
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/ca1bd2ce17a54a7a.mp4",
@@ -919,6 +912,137 @@
     "scheduled": "2027-01-07T10:00:00",
     "caption_sha": "6cbfc7109d914990",
     "render_sha": "78f50568914fa5b9"
+   }
+  },
+  {
+   "id": "compilation",
+   "_how": "The episode's Instagram compilation Reel, approved by Ashley 2026-12-28 ('reel is perfect now. I love it'; 'yes, schedule Jason's reel for Friday at 10 AM'), with cover v2. The finished file is version 3 of project 2026-12-28-podcast-compilation-sample (shorts.compilation finish --no-music, recipe keys moment_starts and solo live there): re-render it there and copy it to 'render', never from this recipe. It takes closed-week's Instagram slot and its approved Instagram caption.",
+   "source": "01_footage/zoom-150718-clean.mov",
+   "words": "02_audio/words/150718-synced.json",
+   "keep": [
+    [
+     255,
+     274
+    ],
+    [
+     299,
+     306
+    ],
+    [
+     308,
+     313
+    ],
+    [
+     3403,
+     3433
+    ],
+    [
+     641,
+     666
+    ],
+    [
+     4452,
+     4455
+    ],
+    [
+     4460,
+     4489
+    ],
+    [
+     4493,
+     4496
+    ],
+    [
+     4514,
+     4517
+    ],
+    [
+     3117,
+     3127
+    ],
+    [
+     3131,
+     3142
+    ]
+   ],
+   "fixes": {
+    "255": "Hey,",
+    "299": "People",
+    "308": "What",
+    "313": "do?",
+    "3403": "What",
+    "3429": "trucks?",
+    "641": "I",
+    "649": "I",
+    "663": "Florida",
+    "666": "astronomical.",
+    "4452": "We",
+    "4475": "I",
+    "4489": "it.",
+    "4493": "The",
+    "4496": "clean.",
+    "4514": "They",
+    "4517": "down.",
+    "3117": "Where",
+    "3127": "gallon?",
+    "3131": "I'm",
+    "3138": "half,",
+    "3142": "gallon."
+   },
+   "start_adj": {
+    "308": -0.195,
+    "3403": -0.15,
+    "4452": -0.07,
+    "4493": 0.47,
+    "4514": 0.13,
+    "3117": -0.14
+   },
+   "end_adj": {
+    "313": 0.05,
+    "4496": 0.03,
+    "4517": 0.08,
+    "3127": 0.08,
+    "3142": 0.1
+   },
+   "title": "His septic dump site closed.\nSo he built a *plant*.",
+   "layout": "crop",
+   "crop_x": 0.5,
+   "caption_y": 1450,
+   "cover_at": 2060.0,
+   "cover_title": "His septic dump\nsite *closed*",
+   "cover_raise": 260,
+   "cover": "07_notes/shorts/covers/compilation.jpg",
+   "cover_shift": 75,
+   "cover_fade": "soft",
+   "title_y": 380,
+   "render": "05_exports/compilation/compilation.mp4",
+   "youtube": {
+    "title": "His septic dump site closed. So he built a plant.",
+    "description": "\"People are still calling us every single day.\" {jason} of {aas} always had a place to dump, until the plant called to say it was closing for a week. A whole week with full trucks and no place to take them. What would you do? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #pumper"
+   },
+   "captions": {
+    "instagram": "\"People are still calling us every single day.\" {jason} of {aas} always had a place to dump, until the plant called to say it was closing for a week. A whole week with full trucks and no place to take them. What would you do? {jon} of {vibrawaste}, my series co-host, joined us for this one.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #septichauler #pumper"
+   },
+   "networks": [
+    "instagram"
+   ],
+   "publish_at": "2027-01-01T10:00:00",
+   "approved": true,
+   "metricool": {
+    "post_id": 490863239,
+    "posts": [
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 490863239
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/f861ee510afb403c.mp4",
+    "scheduled": "2027-01-01T10:00:00",
+    "caption_sha": "436062730bc70875",
+    "render_sha": "0af32dc00fdae87e",
+    "cover": "https://static.metricool.com/video/4530374/202612/f601ee5d42e34df5.jpg"
    }
   }
  ]
