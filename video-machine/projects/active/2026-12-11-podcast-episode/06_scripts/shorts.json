@@ -4090,10 +4090,6 @@
      3995
     ],
     [
-     6641,
-     6671
-    ],
-    [
      7413,
      7448
     ],
@@ -4376,7 +4372,7 @@
     "description": "John Vlk of Vlk Septic Inspections on why racing to the bottom on septic prices hurts everyone.\n\nFull episode: {episode}"
    },
    "captions": {
-    "instagram": "Being the cheapest septic company is not a business plan. {john} of {vlk} says customers will Google a price and swear it can't cost that much, when Google is pulling numbers from down south. He's also seen inspection reports that say you've got a problem without saying where it is, and he says those aren't worth the money. And when one company races to the bottom, a company with 20 employees can't do the bonus or has to cut people. Value your work. Agree?\n\nNew episode out now. Full episode: {episode}\n\n#septic #septicbusiness #pricing #septiccontractor #septicservice"
+    "instagram": "Being the cheapest septic company is not a business plan. {john} of {vlk} says customers will Google a price and swear it can't cost that much, when Google is pulling numbers from down south. And when one company races to the bottom, a company with 20 employees can't do the bonus or has to cut people. Value your work. Agree?\n\nNew episode out now. Full episode: {episode}\n\n#septic #septicbusiness #pricing #septiccontractor #septicservice"
    },
    "cover_at": 2815.0,
    "cover_raise": 400,
@@ -4393,8 +4389,19 @@
  ],
  "moment_starts": [
   3941,
-  6641,
   7413,
   7457
+ ],
+ "solo": [
+  {
+   "track": "/Users/josh/apps/clients/groundbreaker-branding/video-machine/projects/active/2026-12-11-podcast-episode/01_footage/zoom-people/151212-john-vlk.m4a",
+   "ref": [
+    1506.0,
+    1507.95
+   ],
+   "from": 1508.55,
+   "to": 1509.25,
+   "fade": 0.04
+  }
  ]
 }
