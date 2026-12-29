@@ -56,7 +56,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "fixes": {
@@ -327,12 +326,6 @@
        "tiktok"
       ],
       "post_id": 475294402
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 475294411
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/cd352afcb3e54f44.mp4",
@@ -688,7 +681,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "fixes": {
@@ -958,12 +950,6 @@
        "tiktok"
       ],
       "post_id": 475294651
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 475294660
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/0bf2f83f2659411b.mp4",

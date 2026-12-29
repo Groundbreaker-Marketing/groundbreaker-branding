@@ -56,7 +56,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 1136.0,
@@ -78,12 +77,6 @@
        "tiktok"
       ],
       "post_id": 472359186
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 472359205
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/34c3cc1a48fe4e54.mp4",
@@ -200,7 +193,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 718.0,
@@ -222,12 +214,6 @@
        "tiktok"
       ],
       "post_id": 472359357
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 472359368
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/45b6038ce7f34e8e.mp4",
@@ -740,7 +726,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_at": 2990.0,
@@ -762,12 +747,6 @@
        "tiktok"
       ],
       "post_id": 472359880
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 472359893
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/5813cddfa15844cd.mp4",
