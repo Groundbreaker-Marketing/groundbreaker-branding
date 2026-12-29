@@ -20,7 +20,12 @@ The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short
 - **Shape:** the angled cut from the GM mark, oversized. No leaves, ferns, shadows or clip art.
 - **Berry** never touches Pine and is never text on either green. **Lime** is never text on mint or white.
 - **Photos:** our own and our clients' only. No stock, no AI-made people or job sites.
+- **Tagline:** "Build Your Blue Collar Legacy" is retired (2026-12-29). Home page headline: "Marketing for septic and excavation
+  companies". Hook for ads and banners: "Everything we know, free. Or done for you, with a return you can count."
+- **Podcast:** `podcast/` holds the approved cover and YouTube banner. "The #2 Septic" on one line, speech bubbles under it:
+  Pod on mint, Cast on berry.
 - **Copy:** no em dashes, US spelling, every number has a time period and a "before".
 
-`source/` holds the scripts that made the guide and logos (one-time scripts from the 2026-12-29 design session;
-their paths point at that session's temp folder, so fix the paths before reusing them). Font: Gloock, open license.
+`source/guide.py` rebuilds the guide PDF (needs Chrome and `~/apps/groundbreaker-website` for two photos). `cover.mjs` and
+`youtube-banner.mjs` hold the podcast art layouts. `kit2.py` and `mix5.py` are from the 2026-12-29 design session; `kit2.py`
+(the logo maker) still points at that session's temp folder. Font: Gloock, open license.
