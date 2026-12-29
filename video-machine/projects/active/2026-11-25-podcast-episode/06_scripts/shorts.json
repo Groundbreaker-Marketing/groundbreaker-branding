@@ -984,7 +984,23 @@
    ],
    "publish_at": "2026-12-30T10:00:00",
    "approved": false,
-   "cover": "07_notes/shorts/covers/compilation.jpg"
+   "cover": "07_notes/shorts/covers/compilation.jpg",
+   "metricool": {
+    "post_id": 491959807,
+    "posts": [
+     {
+      "networks": [
+       "instagram"
+      ],
+      "post_id": 491959807
+     }
+    ],
+    "media": "https://static.metricool.com/video/4530374/202612/e6b02394f5574081.mp4",
+    "scheduled": "2026-12-30T10:00:00",
+    "caption_sha": "cfc40c6f017756e4",
+    "render_sha": "ff67fda12ef4cf7d",
+    "cover": "https://static.metricool.com/video/4530374/202612/18b4905877be4326.jpg"
+   }
   }
  ]
 }
