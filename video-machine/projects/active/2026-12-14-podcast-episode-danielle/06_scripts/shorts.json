@@ -442,6 +442,100 @@
    "cover_at": 3530.9,
    "cover": "07_notes/shorts/covers/starbucks.jpg",
    "cover_shift": 110
+  },
+  {
+   "id": "compilation",
+   "source": "01_footage/zoom-170046-clean.mov",
+   "words": "02_audio/words/170046-synced.json",
+   "keep": [
+    [
+     11111,
+     11120
+    ],
+    [
+     11152,
+     11191
+    ],
+    [
+     11205,
+     11224
+    ],
+    [
+     11499,
+     11516
+    ],
+    [
+     11525,
+     11566
+    ],
+    [
+     12054,
+     12105
+    ]
+   ],
+   "fixes": {
+    "11111": "You",
+    "11113": "$1,300",
+    "11114": "",
+    "11525": "If",
+    "12054": "Do"
+   },
+   "start_adj": {
+    "11205": 0.04,
+    "11111": -0.06,
+    "11499": -0.12
+   },
+   "end_adj": {},
+   "fillers": false,
+   "max_gap": 1.0,
+   "title": "He wanted her to match\nthe *cheaper* septic guy",
+   "layout": "crop",
+   "crop_x": 0.5,
+   "captions": {
+    "instagram": "A customer told {danielle} of {qcc} she was $1,300 more expensive than the other guy. Match his price and the job was hers. She said no. She knows what dumping, fuel and labor cost, so a price that low means you're not getting the service you think you are. And her question: you don't argue about the price of your latte, so why argue with your septic company? Agree?\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor #pricing"
+   },
+   "youtube": {
+    "title": "Why this septic owner won't match the cheaper septic company's price",
+    "description": "{danielle} of {qcc} on a septic customer who wanted her to match a price $1,300 lower.\n\nFull episode: {episode}\n\n#septic #septicbusiness #septiccontractor"
+   },
+   "approved": false,
+   "publish_at": "2027-02-10T10:00:00",
+   "networks": [
+    "instagram"
+   ],
+   "render": "05_exports/compilation/compilation.mp4",
+   "cover_at": 1319.5,
+   "cover_title": "Won't match the\n*cheaper* septic guy",
+   "cover_raise": 0,
+   "cover_fade": "soft",
+   "cover_shift": 235,
+   "cover": "07_notes/shorts/covers/compilation.jpg"
+  }
+ ],
+ "moment_starts": [
+  11205,
+  11499,
+  11525,
+  12054
+ ],
+ "solo": [
+  {
+   "track": "01_footage/zoom-people/170046-danielle-quackenbush.m4a",
+   "ref": [
+    3375.8,
+    3377.9
+   ],
+   "from": 3378.5,
+   "fade": 0.04
+  },
+  {
+   "track": "01_footage/zoom-people/170046-danielle-quackenbush.m4a",
+   "ref": [
+    3527.0,
+    3528.0
+   ],
+   "from": 3528.15,
+   "fade": 0.04
   }
  ]
 }
