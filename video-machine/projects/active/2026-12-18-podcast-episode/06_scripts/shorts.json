@@ -999,7 +999,11 @@
     ],
     [
      607,
-     622
+     619
+    ],
+    [
+     625,
+     642
     ],
     [
      650,
@@ -1028,8 +1032,8 @@
     "6279": "",
     "6281": "",
     "6264": "We're",
-    "620": "",
-    "662": ""
+    "662": "",
+    "625": "That"
    },
    "start_adj": {
     "4273": -0.04,
@@ -1037,17 +1041,19 @@
     "607": -0.08,
     "650": 0.36,
     "6112": -0.03,
-    "6264": -0.15
+    "6264": -0.15,
+    "625": -0.04
    },
    "end_adj": {
     "4288": 0.16,
     "4348": -0.17,
-    "622": -0.07,
     "673": 0.15,
     "6129": 0.05,
-    "6306": -0.14
+    "6306": -0.14,
+    "619": -0.15,
+    "642": 0.32
    },
-   "title": "Septic dump full?\nHis plant costs under *half*",
+   "title": "Septic dump full?\nHe pays under *half*",
    "layout": "crop",
    "crop_x": 0.544,
    "crop_t": [
@@ -1081,7 +1087,7 @@
     "instagram"
    ],
    "captions": {
-    "instagram": "Your last load of the day, and the dump says nope, we're full. The truck sits overnight with a full load of grease, and by morning it's cold and stuck in the truck. {jon} of {vibrawaste} knows that day. {ryan} of {blue} runs his own grease plant, so his trucks empty at the end of every day, even on holiday weekends when the plants are closed. At his county's 14 cents a gallon, a 4,000 gallon load is about $500 to $600 to dump. He figures his own plant runs less than half of that. Ever been turned away at the dump?\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper"
+    "instagram": "Your last load of the day, and the dump says nope, we're full. The truck sits overnight with a full load of grease, and by morning it's cold and stuck in the truck. {jon} of {vibrawaste} knows that day. {ryan} of {blue} runs his own grease plant, so his trucks empty at the end of every day. A lot of other companies don't have that flexibility, so on weekend emergencies and holiday weekends their trucks are the ones stuck full when the plants are closed. At his county's 14 cents a gallon, a 4,000 gallon load is about $500 to $600 to dump. He figures the water leaving his own plant costs him less than half of that. Ever been turned away at the dump?\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness #greasetrap #pumper"
    },
    "render": "05_exports/compilation/compilation.mp4",
    "approved": false,
@@ -1091,7 +1097,7 @@
    "cover_raise": 110,
    "cover_fade": "soft",
    "youtube": {
-    "title": "Instagram compilation Reel: septic dump full? His own plant costs under half",
+    "title": "Instagram compilation Reel: septic dump full? He pays under half",
     "description": "Not posted to YouTube (an Instagram Reel). {ryan} of {blue} and {jon} of {vibrawaste} on septage and grease disposal.\n\nFull episode: {episode}\n\n#septic #septage #septicbusiness"
    },
    "cover": "07_notes/shorts/covers/compilation.jpg",
