@@ -267,7 +267,7 @@
   "post": 0.45
  },
  "publish": {
-  "approved": false,
+  "approved": true,
   "youtube": {
    "title": "The Race to the Bottom Is Killing Integrity in the Septic Industry",
    "description": "Danielle Quackenbush is the co-owner of Quackenbush Cesspools Inc, a septic service, installation and excavation company serving the Hamptons and Eastern Long Island. She and her husband started it in 2009 with one used truck, and today the company has about 20 employees, a fleet of pump trucks and two excavators.\n\nIf you run a septic business, you will hear Danielle's take on the race to the bottom: why underpricing hurts the whole industry, why she refuses to lower her price to win a job, and what integrity looks like when a customer says another company is $1,300 cheaper. She also shares why she has never used an answering service, how her office tracks every job, how her team dispatches trucks by gallons, how she hires with a two-week paid trial and how she handles the grant paperwork for innovative and alternative systems.\n\nWhat we cover:\n- Meet Danielle Quackenbush and her Hamptons septic company\n- What maintaining an IA septic system involves\n- Why systems on Long Island cost $25,000 to $100,000\n- How to help customers get septic grants\n- Laid off and starting from nothing: the first truck\n- Why she never uses an answering service\n- Running installs with Google Sheets and Housecall Pro\n- Growing past family: hiring and the two-week trial\n- Dispatching septic trucks like a game of Tetris\n- The race to the bottom, integrity and knowing your worth\n\nLinks from Danielle:\n- Quackenbush Cesspools Inc: https://quackenbushcesspools.com\n",
@@ -290,7 +290,13 @@
     "The #2 Septic Podcast"
    ]
   },
-  "thumbnail": "07_notes/episode/thumbnail.jpg"
+  "thumbnail": "07_notes/episode/thumbnail.jpg",
+  "publish_at": "2027-02-10T08:00:00",
+  "youtube_upload": {
+   "video_id": "yq8_LyGAUw0",
+   "url": "https://youtu.be/yq8_LyGAUw0",
+   "scheduled": "2027-02-10T08:00:00"
+  }
  },
  "thumbnail": {
   "layout": "cutout",
