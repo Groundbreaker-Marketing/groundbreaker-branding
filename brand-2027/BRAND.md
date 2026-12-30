@@ -2,7 +2,7 @@
 
 Ashley approved the look on 2026-12-29 and had it switched on 2026-12-30. Live on the website, newsletter,
 podcast cover, YouTube, Facebook and the Google profile. Use this folder for all new Groundbreaker work.
-The dashboards and `../dashboard-kit` have not moved yet; leave them on the old look until that is planned.
+The internal and client dashboards moved on 2026-12-30: `../dashboard-kit` v1.4.0, and `ads-ops/call-tracking/worker/src/brand.js` for the client dashboards. The Access and client review pages have not moved yet.
 
 The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short:
 

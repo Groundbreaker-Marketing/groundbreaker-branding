@@ -1,4 +1,4 @@
-// Builds dist/ from src/ and ../logos. Run after any change: node dashboard-kit/build.mjs
+// Builds dist/ from src/ and the 2027 logos (../brand-2027/logos). Run after any change: node dashboard-kit/build.mjs
 // dist/gbm-dash.css  for static dashboard pages: page tokens + the bar (link it, or paste it into a <style>)
 // dist/gbm-bar.css   the bar alone, for pages that keep their own palette (client-facing pages)
 // dist/gbm-dash.js   for Workers and Pages Functions that render HTML strings (no browser JS)
@@ -14,7 +14,13 @@ const read = (p) => readFileSync(join(here, p), 'utf8').trim();
 const dataUri = (p, type) => `data:${type};base64,${readFileSync(join(here, p)).toString('base64')}`;
 const min = (css) => css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').replace(/\n+/g, '\n').trim();
 // Inline copies: no role/label (the link around them carries the name), a class for CSS.
-const inline = (file, cls) => read(file).replace(' role="img" aria-label="Groundbreaker Marketing"', ` class="${cls}" aria-hidden="true" focusable="false"`);
+const inline = (file, cls) => read(file).replace(/ width="\d+" height="\d+"/, '').replace(' role="img" aria-label="Groundbreaker Marketing"', ` class="${cls}" aria-hidden="true" focusable="false"`);
+const LOGOS = '../brand-2027/logos';
+const art = { // dist name -> the 2027 file
+  'gbm-logo.svg': `${LOGOS}/full-logo/groundbreaker-logo-on-light.svg`, 'gbm-logo-reverse.svg': `${LOGOS}/full-logo/groundbreaker-logo-on-dark.svg`,
+  'gbm-mark.svg': `${LOGOS}/gm-mark/groundbreaker-mark-on-light.svg`, 'gbm-mark-reverse.svg': `${LOGOS}/gm-mark/groundbreaker-mark-on-dark.svg`,
+  'gbm-favicon.svg': `${LOGOS}/favicon/gbm-favicon.svg`, 'gbm-favicon-32.png': `${LOGOS}/favicon/gbm-favicon-32.png`, 'gbm-touch-icon.png': `${LOGOS}/favicon/gbm-touch-icon.png`,
+};
 
 // ── App picker: who sees each app, read from that app's own gate config ──────────────────
 // A value is a JSON array ('["a@x","b@x"]') or a comma list ("a@x,b@x"), on one line.
@@ -43,9 +49,9 @@ const css = `${min(read('src/tokens.css'))}\n${barCss}`;
 // dashboard's CSP: each allows img-src data:); static pages link the files sync.mjs copies beside them.
 // The PNG is for browsers without SVG favicons; the touch icon is for an iPhone home screen.
 const favicon = (svg, png, touch) => `<link rel="icon" href="${png}" sizes="32x32"><link rel="icon" href="${svg}" type="image/svg+xml"><link rel="apple-touch-icon" href="${touch}">`;
-const faviconInline = favicon(dataUri('../logos/gbm-favicon.svg', 'image/svg+xml'), dataUri('../logos/gbm-favicon-32.png', 'image/png'), dataUri('../logos/gbm-touch-icon.png', 'image/png'));
+const faviconInline = favicon(dataUri(art['gbm-favicon.svg'], 'image/svg+xml'), dataUri(art['gbm-favicon-32.png'], 'image/png'), dataUri(art['gbm-touch-icon.png'], 'image/png'));
 const faviconFiles = favicon('/gbm-favicon.svg', '/gbm-favicon-32.png', '/gbm-touch-icon.png');
-const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..800&display=swap">';
+const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..800&family=Gloock&display=swap">';
 
 const js = `// ${banner}
 
@@ -56,12 +62,12 @@ export const FAVICON_LINKS = ${JSON.stringify(faviconInline)};
 export const FAVICON_FILE_LINKS = ${JSON.stringify(faviconFiles)};
 export const DASH_CSS = ${JSON.stringify(css)};
 export const BAR_CSS = ${JSON.stringify(barCss)};
-export const LOGO_REVERSE = ${JSON.stringify(inline('../logos/gbm-logo-reverse.svg', 'gbm-logo'))};
-export const MARK_REVERSE = ${JSON.stringify(inline('../logos/gbm-mark-reverse.svg', 'gbm-mark'))};
-export const LOGO_COLOR = ${JSON.stringify(inline('../logos/gbm-logo.svg', 'gbm-logo'))};
-// The GM mark the bar shows (v1.3.0). Its G takes the text color (--gbm-logo: forest on white,
-// near-white in dark mode); the M stays lime.
-export const MARK = ${JSON.stringify(inline('../logos/gbm-mark.svg', 'gbm-mark').replace('fill="#1c352b"', 'fill="currentColor"'))};
+export const LOGO_REVERSE = ${JSON.stringify(inline(art['gbm-logo-reverse.svg'], 'gbm-logo'))};
+export const MARK_REVERSE = ${JSON.stringify(inline(art['gbm-mark-reverse.svg'], 'gbm-mark'))};
+export const LOGO_COLOR = ${JSON.stringify(inline(art['gbm-logo.svg'], 'gbm-logo'))};
+// The GM mark the bar shows. Its G takes the text color (--gbm-logo: forest on white, mint in
+// dark mode); the M takes --gbm-cut (berry on white, lime in dark mode).
+export const MARK = ${JSON.stringify(inline(art['gbm-mark.svg'], 'gbm-mark').replace('fill="#0d2925"', 'fill="currentColor"').replace('fill="#8c2f47"', 'fill="var(--gbm-cut,#8c2f47)"'))};
 
 // Who may open each app, read from each app's own allowlist when the kit was built.
 export const APPS = ${JSON.stringify(apps)};
@@ -107,8 +113,8 @@ mkdirSync(join(here, 'dist'), { recursive: true });
 writeFileSync(join(here, 'dist/gbm-dash.css'), `/* ${banner} */\n${css}\n`);
 writeFileSync(join(here, 'dist/gbm-bar.css'), `/* ${banner} */\n${barCss}\n`);
 writeFileSync(join(here, 'dist/gbm-dash.js'), js);
-for (const f of ['gbm-logo.svg', 'gbm-logo-reverse.svg', 'gbm-mark.svg', 'gbm-mark-reverse.svg', 'gbm-favicon.svg']) writeFileSync(join(here, 'dist', f), read(`../logos/${f}`) + '\n');
-for (const f of ['gbm-favicon-32.png', 'gbm-touch-icon.png']) writeFileSync(join(here, 'dist', f), readFileSync(join(here, '../logos', f)));
+for (const f of ['gbm-logo.svg', 'gbm-logo-reverse.svg', 'gbm-mark.svg', 'gbm-mark-reverse.svg', 'gbm-favicon.svg']) writeFileSync(join(here, 'dist', f), read(art[f]) + '\n');
+for (const f of ['gbm-favicon-32.png', 'gbm-touch-icon.png']) writeFileSync(join(here, 'dist', f), readFileSync(join(here, art[f])));
 console.log(`built dashboard kit v${kit.version}: dist/gbm-dash.css (${css.length} B), dist/gbm-dash.js`);
 console.log('app picker (read from each gate):');
 for (const a of apps) console.log(`  ${a.name.padEnd(15)} ${[a.who.domain ? '@' + a.who.domain : '', ...(a.who.emails || [])].filter(Boolean).join(', ') || 'nobody'}`);

@@ -20,6 +20,7 @@ html{scroll-padding-top:calc(var(--gbm-top-h) + 12px)}
 .gbm-brand .gbm-logo,.gbm-brand .gbm-sep{display:none}
 .gbm-brand .gbm-mark{height:26px}
 .gbm-brand .gbm-mark path:first-of-type{fill:currentColor}
+.gbm-brand .gbm-mark path:last-of-type{fill:var(--gbm-cut)}
 .gbm-app{font-family:var(--gbm-font);font-weight:700;font-size:1.06rem;letter-spacing:-.015em;color:var(--gbm-bar-app);white-space:nowrap}
 .gbm-right{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;font-size:.82rem;color:var(--gbm-bar-ink-2)}
 .gbm-right .gbm-user{max-width:22ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -34,9 +35,9 @@ html{scroll-padding-top:calc(var(--gbm-top-h) + 12px)}
 
 /* Section tabs under the bar. Mark the current one with class="on" or aria-current="page". */
 .gbm-tabs{display:flex;gap:.1rem;padding:0 var(--gbm-gutter);background:var(--card,#fff);border-bottom:1px solid var(--line,#e2e6e1);overflow-x:auto;scrollbar-width:thin;font-family:var(--gbm-font)}
-.gbm-tabs a,.gbm-tabs button{font:inherit;font-size:.85rem;color:var(--ink-2,#4a5650);padding:.74rem .7rem .62rem;border:0;border-bottom:2px solid transparent;background:none;white-space:nowrap;text-decoration:none;cursor:pointer}
-.gbm-tabs a:hover,.gbm-tabs button:hover{color:var(--ink,#17201b)}
-.gbm-tabs .on,.gbm-tabs [aria-current="page"],.gbm-tabs [aria-selected="true"]{color:var(--ink,#17201b);font-weight:650;border-bottom-color:var(--gbm-accent)}
+.gbm-tabs a,.gbm-tabs button{font:inherit;font-size:.85rem;color:var(--ink-2,#43544f);padding:.74rem .7rem .62rem;border:0;border-bottom:2px solid transparent;background:none;white-space:nowrap;text-decoration:none;cursor:pointer}
+.gbm-tabs a:hover,.gbm-tabs button:hover{color:var(--ink,#0d2925)}
+.gbm-tabs .on,.gbm-tabs [aria-current="page"],.gbm-tabs [aria-selected="true"]{color:var(--ink,#0d2925);font-weight:650;border-bottom-color:var(--gbm-accent)}
 .gbm-tabs .badge{display:inline-block;min-width:18px;padding:0 5px;border-radius:999px;background:var(--crit,#b23a33);color:#fff;font-size:.68rem;font-weight:700;text-align:center;margin-left:.3rem}
 .gbm-tabs :focus-visible{outline:2px solid var(--gbm-accent);outline-offset:-2px;border-radius:6px}
 
