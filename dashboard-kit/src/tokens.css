@@ -1,14 +1,18 @@
 /* Groundbreaker dashboard tokens. One set for every internal dashboard, light and dark.
    Names match what Ops and Onboarding were written against, so their CSS needs no renames.
+   v1.4.0 (Ashley 2026-12-30): the 2027 brand. Forest is Night Forest #0d2925, the second green is Pine
+   #2c5a4d, page titles and big numbers are Gloock (--headline, 24px and up, weight 400 only), and the
+   GM mark's cut is berry on light, lime on dark. Backgrounds stay neutral: no mint sections.
    v1.3.0 (Ashley 2026-11-16): quiet neutrals with a slight green bias; forest is an accent
    (buttons, links, the selected tab), never a surface. Dark mode is a neutral near-black, and
    --forest turns lime there because pages use it as the accent and link color. */
 :root{
-  --ink:#17201b;--ink-2:#4a5650;--ink-3:#67716c;
+  --ink:#0d2925;--ink-2:#43544f;--ink-3:#61706b;
   --paper:#f6f7f5;--card:#ffffff;--paper-2:#eff1ee;--line:#e2e6e1;--line-2:#ecefeb;
-  --forest:#1c352b;--forest-2:#2a4b3d;--on-forest:#ffffff;--lime:#cdec60;--lime-ink:#4f6600;--accent-soft:#eaf2ec;
+  --forest:#0d2925;--forest-2:#2c5a4d;--on-forest:#ffffff;--lime:#cdec60;--lime-ink:#4f6600;--accent-soft:#e9f3ef;
   --good:#237a4b;--good-bg:#e5f3ea;--warn:#8a6200;--warn-bg:#fbf1d3;--crit:#b23a33;--crit-bg:#fbe6e3;--info-bg:#e7edf5;--info:#3b5f8a;
-  --shadow:0 12px 36px rgba(23,32,27,.12);
+  --shadow:0 12px 36px rgba(13,41,37,.12);
+  --headline:"Gloock",Georgia,"Times New Roman",serif;
   --display:"DM Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --body:"DM Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;

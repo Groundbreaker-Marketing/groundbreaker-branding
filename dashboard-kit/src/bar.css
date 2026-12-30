@@ -1,11 +1,11 @@
 /* Bar tokens, namespaced so the bar drops into a page that keeps its own palette
    (the client-facing Access page loads only bar.css + chrome.css). The bar and rail are white in
    light mode and the card color in dark mode, with hairlines; the accent marks the selected tab and app. */
-:root{--gbm-bar:#ffffff;--gbm-bar-ink:#17201b;--gbm-bar-ink-2:#4a5650;--gbm-bar-ink-3:#67716c;--gbm-bar-line:#e2e6e1;--gbm-bar-app:#17201b;
-  --gbm-logo:#1c352b;--gbm-accent:#1c352b;--gbm-accent-tint:#eaf2ec;--gbm-menu-shadow:0 12px 32px rgba(23,32,27,.14);
+:root{--gbm-bar:#ffffff;--gbm-bar-ink:#0d2925;--gbm-bar-ink-2:#43544f;--gbm-bar-ink-3:#61706b;--gbm-bar-line:#e2e6e1;--gbm-bar-app:#0d2925;
+  --gbm-logo:#0d2925;--gbm-cut:#8c2f47;--gbm-accent:#0d2925;--gbm-accent-tint:#e9f3ef;--gbm-menu-shadow:0 12px 32px rgba(13,41,37,.14);
   --gbm-rail-w:208px;--gbm-rail-dot:#c9cfca;--gbm-rail-hover:#f3f5f2;
   --gbm-gutter:clamp(16px,2.5vw,28px);--gbm-font:"DM Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--gbm-bar:#191c1a;--gbm-bar-ink:#eceeec;--gbm-bar-ink-2:#b3bab5;--gbm-bar-ink-3:#8b938e;--gbm-bar-line:#2a2f2c;--gbm-bar-app:#eceeec;
-  --gbm-logo:#f3f5ef;--gbm-accent:#cdec60;--gbm-accent-tint:#252b1c;--gbm-menu-shadow:0 12px 32px rgba(0,0,0,.5);--gbm-rail-dot:#3c433f;--gbm-rail-hover:#1f2321}}
+  --gbm-logo:#ddf4ec;--gbm-cut:#cdec60;--gbm-accent:#cdec60;--gbm-accent-tint:#252b1c;--gbm-menu-shadow:0 12px 32px rgba(0,0,0,.5);--gbm-rail-dot:#3c433f;--gbm-rail-hover:#1f2321}}
 :root[data-theme="dark"]{--gbm-bar:#191c1a;--gbm-bar-ink:#eceeec;--gbm-bar-ink-2:#b3bab5;--gbm-bar-ink-3:#8b938e;--gbm-bar-line:#2a2f2c;--gbm-bar-app:#eceeec;
-  --gbm-logo:#f3f5ef;--gbm-accent:#cdec60;--gbm-accent-tint:#252b1c;--gbm-menu-shadow:0 12px 32px rgba(0,0,0,.5);--gbm-rail-dot:#3c433f;--gbm-rail-hover:#1f2321}
+  --gbm-logo:#ddf4ec;--gbm-cut:#cdec60;--gbm-accent:#cdec60;--gbm-accent-tint:#252b1c;--gbm-menu-shadow:0 12px 32px rgba(0,0,0,.5);--gbm-rail-dot:#3c433f;--gbm-rail-hover:#1f2321}

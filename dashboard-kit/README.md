@@ -16,7 +16,7 @@ accent only.
 | `gbm-logo*.svg`, `gbm-mark*.svg` | Copies of `../logos` | Reviews |
 | `gbm-favicon.svg`, `gbm-favicon-32.png`, `gbm-touch-icon.png` | The GM favicon as files, for static pages (`FAVICON_FILE_LINKS` links them) | Access static pages |
 
-Sources live in `src/` (`tokens.css`, `bar.css`, `chrome.css`) and `../logos/`. `dist/` is built,
+Sources live in `src/` (`tokens.css`, `bar.css`, `chrome.css`) and `../brand-2027/logos/`. `dist/` is built,
 not committed (`sync.mjs` builds it first). Never edit a consumer's copy by hand.
 
 ## The header
@@ -48,6 +48,8 @@ ${bar({ app: 'Ops', user: user.name, signOut: '/cdn-cgi/access/logout',
   sets "Marketing" in lime, which washes out on white, so the bar no longer uses it; a
   hand-copied header that still carries it shows the mark alone. Inline SVG works under a strict
   CSP (`img-src` does not need to allow anything).
+- v1.4.0 (2026-12-30) is the 2027 brand: Night Forest and Pine, the new mark, and Gloock (`--headline`)
+  for page titles and big numbers of 24px and up, weight 400 only. Never point `--display` at Gloock.
 - Fonts: DM Sans from Google Fonts, the same face as groundbreakermarketing.com, and DM Mono for
   IDs and codes (`--mono`). A page's CSP
   needs `style-src https://fonts.googleapis.com` and `font-src https://fonts.gstatic.com`.
@@ -90,7 +92,7 @@ returns (a bare bar is sticky too), plus `FAVICON_FILE_LINKS` in the `<head>` (r
 
 ## Changing the kit
 
-1. Branch, edit `src/` or `../logos/`, bump `version` in `kit.json`.
+1. Branch, edit `src/` or `../brand-2027/logos/`, bump `version` in `kit.json`.
 2. `node dashboard-kit/build.mjs` rebuilds `dist/` if you want to look at it.
 3. PR, merge.
 4. `node dashboard-kit/sync.mjs` writes the new files into every consumer listed in
