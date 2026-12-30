@@ -1,7 +1,8 @@
 /* Groundbreaker dashboard tokens. One set for every internal dashboard, light and dark.
    Names match what Ops and Onboarding were written against, so their CSS needs no renames.
    v1.4.0 (Ashley 2026-12-30): the 2027 brand. Forest is Night Forest #0d2925, the second green is Pine
-   #2c5a4d, page titles and big numbers are Gloock (--headline, 24px and up, weight 400 only), and the
+   #2c5a4d, page titles are Gloock (--headline, 24px and up, weight 400 only), big numbers are
+   Source Serif 4 (--number, weight 600; v1.4.1, Ashley: Gloock numbers are hard to read), and the
    GM mark's cut is berry on light, lime on dark. Backgrounds stay neutral: no mint sections.
    v1.3.0 (Ashley 2026-11-16): quiet neutrals with a slight green bias; forest is an accent
    (buttons, links, the selected tab), never a surface. Dark mode is a neutral near-black, and
@@ -13,6 +14,7 @@
   --good:#237a4b;--good-bg:#e5f3ea;--warn:#8a6200;--warn-bg:#fbf1d3;--crit:#b23a33;--crit-bg:#fbe6e3;--info-bg:#e7edf5;--info:#3b5f8a;
   --shadow:0 12px 36px rgba(13,41,37,.12);
   --headline:"Gloock",Georgia,"Times New Roman",serif;
+  --number:"Source Serif 4",Georgia,"Times New Roman",serif;
   --display:"DM Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --body:"DM Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
