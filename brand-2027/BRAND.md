@@ -2,7 +2,7 @@
 
 Ashley approved the look on 2026-12-29 and had it switched on 2026-12-30. Live on the website, newsletter,
 podcast cover, YouTube, Facebook and the Google profile. Use this folder for all new Groundbreaker work.
-The internal and client dashboards moved on 2026-12-30: `../dashboard-kit` v1.4.0, and `ads-ops/call-tracking/worker/src/brand.js` for the client dashboards. The Access and client review pages have not moved yet.
+The internal and client dashboards moved on 2026-12-30: `../dashboard-kit` v1.4.0, and `ads-ops/call-tracking/worker/src/brand.js` for the client dashboards. The Access and client review pages moved the same day.
 
 The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short:
 
@@ -14,7 +14,7 @@ The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short
 | Berry | `#8C2F47` | The accent, about 10%: one berry thing per piece |
 | Lime | `#CDEC60` | The cut in the GM mark and small highlights only |
 
-- **Fonts:** Gloock for headlines and big numbers (one weight, upper and lowercase, 24 px or larger). DM Sans for the rest.
+- **Fonts:** Gloock for headlines (one weight, upper and lowercase, 24 px or larger). Source Serif 4 Semibold (600) for big numbers: prices, stats, dashboard figures (Ashley, 2026-12-30: Gloock numbers are hard to read). DM Sans for the rest.
 - **Logo:** `logos/full-logo` and `logos/gm-mark`, named by background: on-dark, on-light, on-berry, one-color-dark,
   one-color-white. Full logo 140 px minimum; below that use the mark alone. Clear space is a third of the mark's width.
 - **Shape:** the angled cut from the GM mark, oversized. No leaves, ferns, shadows or clip art.

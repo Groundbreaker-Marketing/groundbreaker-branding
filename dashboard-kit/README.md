@@ -49,7 +49,8 @@ ${bar({ app: 'Ops', user: user.name, signOut: '/cdn-cgi/access/logout',
   hand-copied header that still carries it shows the mark alone. Inline SVG works under a strict
   CSP (`img-src` does not need to allow anything).
 - v1.4.0 (2026-12-30) is the 2027 brand: Night Forest and Pine, the new mark, and Gloock (`--headline`)
-  for page titles and big numbers of 24px and up, weight 400 only. Never point `--display` at Gloock.
+  for page titles of 24px and up, weight 400 only. Never point `--display` at Gloock.
+- v1.4.1 (2026-12-30): big numbers are Source Serif 4 (`--number`), weight 600, never Gloock.
 - Fonts: DM Sans from Google Fonts, the same face as groundbreakermarketing.com, and DM Mono for
   IDs and codes (`--mono`). A page's CSP
   needs `style-src https://fonts.googleapis.com` and `font-src https://fonts.gstatic.com`.

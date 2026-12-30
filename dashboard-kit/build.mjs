@@ -51,7 +51,7 @@ const css = `${min(read('src/tokens.css'))}\n${barCss}`;
 const favicon = (svg, png, touch) => `<link rel="icon" href="${png}" sizes="32x32"><link rel="icon" href="${svg}" type="image/svg+xml"><link rel="apple-touch-icon" href="${touch}">`;
 const faviconInline = favicon(dataUri(art['gbm-favicon.svg'], 'image/svg+xml'), dataUri(art['gbm-favicon-32.png'], 'image/png'), dataUri(art['gbm-touch-icon.png'], 'image/png'));
 const faviconFiles = favicon('/gbm-favicon.svg', '/gbm-favicon-32.png', '/gbm-touch-icon.png');
-const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..800&family=Gloock&display=swap">';
+const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..800&family=Gloock&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">';
 
 const js = `// ${banner}
 
