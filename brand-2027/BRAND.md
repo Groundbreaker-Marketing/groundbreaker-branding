@@ -1,8 +1,8 @@
-# Groundbreaker brand, 2027: approved, NOT LIVE YET
+# Groundbreaker brand, 2027: LIVE since 2026-12-30
 
-Ashley approved this look and the guide on 2026-12-29. **Until switch day, everything public stays on the
-current brand** (`../logos`, `../tokens`, `../dashboard-kit`). Do not point any live site, dashboard, email or
-social profile at this folder before then. Rollout plan: https://claude.ai/artifact/Et6pbEYBjtM6KnbN24FZq5
+Ashley approved the look on 2026-12-29 and had it switched on 2026-12-30. Live on the website, newsletter,
+podcast cover, YouTube, Facebook and the Google profile. Use this folder for all new Groundbreaker work.
+The dashboards and `../dashboard-kit` have not moved yet; leave them on the old look until that is planned.
 
 The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short:
 
