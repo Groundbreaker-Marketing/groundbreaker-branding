@@ -54,7 +54,6 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "fixes": {
@@ -240,7 +239,7 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 1230,
+   "cover_at": 1346.4,
    "cover": "07_notes/shorts/covers/almost-ran-out.jpg",
    "metricool": {
     "post_id": 474889053,
@@ -255,13 +254,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889069
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 474889091
+      "post_id": 494263644
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/ea5de6a207f84610.mp4",
@@ -269,7 +262,7 @@
     "caption_sha": "ac69cc9dba49d5a9",
     "render_sha": "ab076a7eceab45b2",
     "cover": "https://static.metricool.com/video/4530374/202612/0589013b7d70409a.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/591afacb948b431d.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/80ac11ff978c4b11.mp4"
    },
    "youtube_upload": {
     "video_id": "ntjgEPxvk_k",
@@ -277,7 +270,9 @@
     "scheduled": "2027-01-20T12:00:00",
     "caption_sha": "ac69cc9dba49d5a9",
     "render_sha": "ab076a7eceab45b2"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant mint"
   },
   {
    "id": "monthly-close",
@@ -488,16 +483,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 1325,
+   "cover_at": 2251.0,
    "cover": "07_notes/shorts/covers/monthly-close.jpg",
    "metricool": {
-    "post_id": 474889278,
+    "post_id": 494263736,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889278
+      "post_id": 494263736
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/1a0e3a1295a54c87.mp4",
@@ -505,7 +500,7 @@
     "caption_sha": "918ea382a91c4182",
     "render_sha": "1d923ebb202ebc39",
     "cover": "https://static.metricool.com/video/4530374/202612/3e14274691a94b81.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/938576387d5c466a.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/a389dad4032d4538.mp4"
    },
    "youtube_upload": {
     "video_id": "QYuks23q4b4",
@@ -513,7 +508,9 @@
     "scheduled": "2027-01-20T17:00:00",
     "caption_sha": "918ea382a91c4182",
     "render_sha": "1d923ebb202ebc39"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top forest"
   },
   {
    "id": "solid-margin",
@@ -724,16 +721,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2030,
+   "cover_at": 1245.9,
    "cover": "07_notes/shorts/covers/solid-margin.jpg",
    "metricool": {
-    "post_id": 474889425,
+    "post_id": 494264016,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889425
+      "post_id": 494264016
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/d35502258e214c1b.mp4",
@@ -741,7 +738,7 @@
     "caption_sha": "a21b3ba09036ad62",
     "render_sha": "00962b338945dd19",
     "cover": "https://static.metricool.com/video/4530374/202612/535e90eda4cf488d.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/a96c5d9a65d04296.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/723b180eb48948d6.mp4"
    },
    "youtube_upload": {
     "video_id": "dAfbwxYU8Qo",
@@ -749,7 +746,9 @@
     "scheduled": "2027-01-21T17:00:00",
     "caption_sha": "a21b3ba09036ad62",
     "render_sha": "00962b338945dd19"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "full forest"
   },
   {
    "id": "double-the-hourly-rate",
@@ -963,7 +962,7 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2255,
+   "cover_at": 2276.1,
    "cover": "07_notes/shorts/covers/double-the-hourly-rate.jpg",
    "metricool": {
     "post_id": 474889564,
@@ -978,7 +977,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889582
+      "post_id": 494272205
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/6b36c5319bdd4173.mp4",
@@ -986,7 +985,7 @@
     "caption_sha": "28a9f629dad4da48",
     "render_sha": "73faf6df48656d75",
     "cover": "https://static.metricool.com/video/4530374/202612/915458e2e3d844d2.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/f370eeaba3484062.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/bba2046cc9c84e0f.mp4"
    },
    "youtube_upload": {
     "video_id": "VTN5uleepK4",
@@ -994,7 +993,9 @@
     "scheduled": "2027-01-22T12:00:00",
     "caption_sha": "28a9f629dad4da48",
     "render_sha": "73faf6df48656d75"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant berry"
   },
   {
    "id": "sneaky-equipment-payments",
@@ -1205,16 +1206,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2320,
+   "cover_at": 1597.7,
    "cover": "07_notes/shorts/covers/sneaky-equipment-payments.jpg",
    "metricool": {
-    "post_id": 474889760,
+    "post_id": 494264132,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889760
+      "post_id": 494264132
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/56a34f291522409f.mp4",
@@ -1222,7 +1223,7 @@
     "caption_sha": "f1de07412c73b83b",
     "render_sha": "e6b1d7f528e561f4",
     "cover": "https://static.metricool.com/video/4530374/202612/8456dee96e4c43c6.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/9919a78da068413a.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/4979068714cf42b6.mp4"
    },
    "youtube_upload": {
     "video_id": "ASdIwjsISiI",
@@ -1230,7 +1231,9 @@
     "scheduled": "2027-01-22T17:00:00",
     "caption_sha": "f1de07412c73b83b",
     "render_sha": "e6b1d7f528e561f4"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "cut mint"
   },
   {
    "id": "december-to-april",
@@ -1445,7 +1448,7 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2470,
+   "cover_at": 2200.7,
    "cover": "07_notes/shorts/covers/december-to-april.jpg",
    "metricool": {
     "post_id": 474889948,
@@ -1460,21 +1463,21 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 474889972
+      "post_id": 494267765
      },
      {
       "networks": [
        "instagram"
       ],
-      "post_id": 474889989
+      "post_id": 494229176
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/7155f2bff93c42c8.mp4",
     "scheduled": "2027-01-21T12:00:00",
     "caption_sha": "bdc8401a7a221a0d",
     "render_sha": "11bdf5b6f7191377",
-    "cover": "https://static.metricool.com/video/4530374/202612/e07fa2cc6e9e4914.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/b543ecd7a58b4b03.mp4"
+    "cover": "https://static.metricool.com/video/4530374/202612/324d90030f5847fa.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5a9e4ac9879f4541.mp4"
    },
    "youtube_upload": {
     "video_id": "6kP1TL0qJHc",
@@ -1482,7 +1485,10 @@
     "scheduled": "2027-01-21T12:00:00",
     "caption_sha": "bdc8401a7a221a0d",
     "render_sha": "11bdf5b6f7191377"
-   }
+   },
+   "cover_who": "guest",
+   "cover_style": "cut forest",
+   "cover_look": "cut forest"
   },
   {
    "id": "no-payroll-line",
@@ -1693,16 +1699,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 1860,
+   "cover_at": 2125.3,
    "cover": "07_notes/shorts/covers/no-payroll-line.jpg",
    "metricool": {
-    "post_id": 474890274,
+    "post_id": 494264227,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474890274
+      "post_id": 494264227
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/aa80603d3fad4925.mp4",
@@ -1710,7 +1716,7 @@
     "caption_sha": "a54a69637987ffe2",
     "render_sha": "d236bd020522e2fd",
     "cover": "https://static.metricool.com/video/4530374/202612/3b68cc685a21416d.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/33582e46e20840a5.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/4c8f5b00a04047a2.mp4"
    },
    "youtube_upload": {
     "video_id": "gY62EJB3eAI",
@@ -1718,7 +1724,9 @@
     "scheduled": "2027-01-23T12:00:00",
     "caption_sha": "a54a69637987ffe2",
     "render_sha": "d236bd020522e2fd"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top pine"
   },
   {
    "id": "college-calling",
@@ -1929,16 +1937,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 352,
+   "cover_at": 1321.3,
    "cover": "07_notes/shorts/covers/college-calling.jpg",
    "metricool": {
-    "post_id": 474890484,
+    "post_id": 494272400,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474890484
+      "post_id": 494272400
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/df9b28a6d0794555.mp4",
@@ -1946,7 +1954,7 @@
     "caption_sha": "750b3bb881c4afb7",
     "render_sha": "b8ec88f05a234c15",
     "cover": "https://static.metricool.com/video/4530374/202612/341863afc0fe49cd.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/1b4d7d8595234c12.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ea9f1212e32f4950.mp4"
    },
    "youtube_upload": {
     "video_id": "hJbZjJTTvTk",
@@ -1954,7 +1962,9 @@
     "scheduled": "2027-01-23T17:00:00",
     "caption_sha": "750b3bb881c4afb7",
     "render_sha": "b8ec88f05a234c15"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "cut berry"
   },
   {
    "id": "grow-with-your-cpa",
@@ -2165,16 +2175,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 1750,
+   "cover_at": 492.0,
    "cover": "07_notes/shorts/covers/grow-with-your-cpa.jpg",
    "metricool": {
-    "post_id": 474890712,
+    "post_id": 494264367,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474890712
+      "post_id": 494264367
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/7133a689c1964851.mp4",
@@ -2182,7 +2192,7 @@
     "caption_sha": "6c07458b1076938e",
     "render_sha": "9691e68a2c274cdc",
     "cover": "https://static.metricool.com/video/4530374/202612/b89ad61d58fa4b6f.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ba0cf2b4dc214898.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/04722baefd974dc4.mp4"
    },
    "youtube_upload": {
     "video_id": "QLKjW-0gAcM",
@@ -2190,7 +2200,9 @@
     "scheduled": "2027-01-24T12:00:00",
     "caption_sha": "6c07458b1076938e",
     "render_sha": "9691e68a2c274cdc"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant forest"
   },
   {
    "id": "own-septage-facility",
@@ -2401,16 +2413,16 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 500,
+   "cover_at": 1647.9,
    "cover": "07_notes/shorts/covers/own-septage-facility.jpg",
    "metricool": {
-    "post_id": 474890930,
+    "post_id": 494267970,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 474890930
+      "post_id": 494267970
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/20e572892ac84f16.mp4",
@@ -2418,7 +2430,7 @@
     "caption_sha": "4c4427b239837eb6",
     "render_sha": "3fdaaeb781bf9615",
     "cover": "https://static.metricool.com/video/4530374/202612/df1a3069c5c148f1.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/f3a543d19d07497f.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/2f930b80aa324347.mp4"
    },
    "youtube_upload": {
     "video_id": "RoUWZkbxWnA",
@@ -2426,7 +2438,9 @@
     "scheduled": "2027-01-24T17:00:00",
     "caption_sha": "4c4427b239837eb6",
     "render_sha": "3fdaaeb781bf9615"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top mint"
   },
   {
    "id": "no-distributions",
@@ -2640,7 +2654,7 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2760,
+   "cover_at": 693.1,
    "cover": "07_notes/shorts/covers/no-distributions.jpg",
    "metricool": {
     "post_id": 474891202,
@@ -2655,7 +2669,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 474891225
+      "post_id": 494272562
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/e7da0233b5434688.mp4",
@@ -2663,7 +2677,7 @@
     "caption_sha": "95347df674ec0244",
     "render_sha": "b83a7c794dded56b",
     "cover": "https://static.metricool.com/video/4530374/202612/57243f8d9f8345d5.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/eb35f53f9aa7434d.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/152b6bd46cfa4712.mp4"
    },
    "youtube_upload": {
     "video_id": "ArzsmXzG_cQ",
@@ -2671,7 +2685,9 @@
     "scheduled": "2027-01-25T12:00:00",
     "caption_sha": "95347df674ec0244",
     "render_sha": "b83a7c794dded56b"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "cut forest"
   },
   {
    "id": "bigger-challenge-bigger-opportunity",
@@ -2885,7 +2901,7 @@
     "831": "wastewater",
     "832": ""
    },
-   "cover_at": 2925,
+   "cover_at": 2803.8,
    "cover": "07_notes/shorts/covers/bigger-challenge-bigger-opportunity.jpg",
    "metricool": {
     "post_id": 474891464,
@@ -2900,7 +2916,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 474891484
+      "post_id": 494268071
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/7820849dd04a46b3.mp4",
@@ -2908,7 +2924,7 @@
     "caption_sha": "d0333353edfa4cbe",
     "render_sha": "e84be9c8216ef48f",
     "cover": "https://static.metricool.com/video/4530374/202612/c081ac2ab6264828.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/d92fe1fbc7cf44c6.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/0f3e266465f8452d.mp4"
    },
    "youtube_upload": {
     "video_id": "5OT-0fQM8nI",
@@ -2916,7 +2932,9 @@
     "scheduled": "2027-01-26T12:00:00",
     "caption_sha": "d0333353edfa4cbe",
     "render_sha": "e84be9c8216ef48f"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant pine"
   },
   {
    "id": "compilation",
@@ -2989,32 +3007,34 @@
     "instagram": "\"I don't understand how we can be making money, but don't have any.\" That's {brian} of {septic} on almost running out of cash a couple of times. A fractional CFO, a monthly close and a 12-month forecast fixed it, and after 15 years of taking almost nothing out, he can finally budget a monthly owner distribution. Does your septic company know where its cash will be a year from now?\n\nFull episode: {episode}\n\n#septic #septicbusiness #cashflow #septiccontractor #businessowner"
    },
    "render": "05_exports/compilation/compilation.mp4",
-   "cover_at": 2783.0,
+   "cover_at": 1899.2,
    "youtube": {
     "title": "A septic company making money almost ran out of cash",
     "description": "{brian} of {septic} was making money and still almost ran out of it. Hear how a fractional CFO and a 12-month forecast fixed it.\n\nFull episode: {episode}\n\n#septic #septicbusiness #cashflow"
    },
-   "cover_title": "A septic owner\n*almost* ran out",
+   "cover_title": "This septic owner almost ran out of cash",
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/compilation.jpg",
    "cover_fade": "soft",
    "cover_shift": 90,
    "metricool": {
-    "post_id": 491967425,
+    "post_id": 494228979,
     "posts": [
      {
       "networks": [
        "instagram"
       ],
-      "post_id": 491967425
+      "post_id": 494228979
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/0372232b25bd4824.mp4",
     "scheduled": "2027-01-20T09:00:00",
     "caption_sha": "c2a21c12f068f51d",
     "render_sha": "efcb0e2bab0d1ea5",
-    "cover": "https://static.metricool.com/video/4530374/202612/80cd609eee4e49d6.jpg"
-   }
+    "cover": "https://static.metricool.com/video/4530374/202612/10ec9b9c84744db1.jpg"
+   },
+   "cover_who": "guest",
+   "cover_look": "top berry"
   }
  ],
  "moment_starts": [
