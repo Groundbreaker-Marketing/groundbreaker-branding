@@ -77,19 +77,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 1023.4,
+   "cover_at": 674.9,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/sewer-water.jpg",
    "cover_shift": 90,
    "caption_y": 1527,
    "metricool": {
-    "post_id": 476090712,
+    "post_id": 494262631,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476090712
+      "post_id": 494262631
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/1f565f6a3ba74135.mp4",
@@ -97,7 +97,7 @@
     "caption_sha": "12f2afe80afe5460",
     "render_sha": "1d3d7dc2b4d98d21",
     "cover": "https://static.metricool.com/video/4530374/202612/da744344ec8d449b.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/07c56369d6334ec9.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/ae8dc7918f714980.mp4"
    },
    "youtube_upload": {
     "video_id": "SE1zLWcNFaE",
@@ -105,7 +105,9 @@
     "scheduled": "2027-01-17T10:00:00",
     "caption_sha": "12f2afe80afe5460",
     "render_sha": "1d3d7dc2b4d98d21"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "cut mint"
   },
   {
    "id": "grease-for-power",
@@ -205,19 +207,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 446.3,
+   "cover_at": 2801.8,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/plant-anyone-can-run.jpg",
    "cover_shift": 90,
    "caption_y": 1484,
    "metricool": {
-    "post_id": 476090920,
+    "post_id": 494256915,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476090920
+      "post_id": 494256915
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/3a0d39cb338b4364.mp4",
@@ -225,7 +227,7 @@
     "caption_sha": "83e42964adb71f9f",
     "render_sha": "87edb187a990ec8b",
     "cover": "https://static.metricool.com/video/4530374/202612/6e1e17c8975944d9.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/9389fc777c514716.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/c4d7630833e74c5b.mp4"
    },
    "youtube_upload": {
     "video_id": "wZ2AWBDXdx0",
@@ -233,7 +235,10 @@
     "scheduled": "2027-01-16T10:00:00",
     "caption_sha": "83e42964adb71f9f",
     "render_sha": "87edb187a990ec8b"
-   }
+   },
+   "cover_who": "guest",
+   "cover_style": "cut pine",
+   "cover_look": "cut pine"
   },
   {
    "id": "florida-sunshine",
@@ -266,19 +271,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 687.4,
+   "cover_at": 2323.3,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/florida-sunshine.jpg",
    "cover_shift": 90,
    "caption_y": 1499,
    "metricool": {
-    "post_id": 476091012,
+    "post_id": 494257083,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091012
+      "post_id": 494257083
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/31f85cdf8eb845bd.mp4",
@@ -286,7 +291,7 @@
     "caption_sha": "ce8cc103a90f1101",
     "render_sha": "f457dd6e14814319",
     "cover": "https://static.metricool.com/video/4530374/202612/6816231b6dec4313.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/cbdfa3efb22949e1.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/f3d60dc5024141f8.mp4"
    },
    "youtube_upload": {
     "video_id": "Q5S4SdiTgbo",
@@ -294,7 +299,9 @@
     "scheduled": "2027-01-16T15:00:00",
     "caption_sha": "ce8cc103a90f1101",
     "render_sha": "f457dd6e14814319"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant berry"
   },
   {
    "id": "full-dump",
@@ -326,11 +333,10 @@
    "networks": [
     "youtube",
     "tiktok",
-    "instagram",
     "facebook"
    ],
    "cover_with": "with Jon Jouvenaux of VibraWaste",
-   "cover_at": 1479.8,
+   "cover_at": 1313.0,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/full-dump.jpg",
    "cover_shift": 60,
@@ -348,13 +354,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091134
-     },
-     {
-      "networks": [
-       "instagram"
-      ],
-      "post_id": 476091152
+      "post_id": 494256516
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/7b52ce44a575426e.mp4",
@@ -362,7 +362,7 @@
     "caption_sha": "5e6234beacc5640c",
     "render_sha": "f8b1edbb5885bcf8",
     "cover": "https://static.metricool.com/video/4530374/202612/384f5ba467a14a6e.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/6ceabe14eacf41b4.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/b880d68f275a4018.mp4"
    },
    "youtube_upload": {
     "video_id": "1JE_H9SjBgU",
@@ -370,7 +370,9 @@
     "scheduled": "2027-01-15T10:00:00",
     "caption_sha": "5e6234beacc5640c",
     "render_sha": "f8b1edbb5885bcf8"
-   }
+   },
+   "cover_style": "slant forest",
+   "cover_look": "slant forest"
   },
   {
    "id": "hair-follicles",
@@ -402,19 +404,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 1769.9,
+   "cover_at": 2828.4,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/hair-follicles.jpg",
    "cover_shift": 90,
    "caption_y": 1512,
    "metricool": {
-    "post_id": 476091252,
+    "post_id": 494262845,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091252
+      "post_id": 494262845
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/a7e85572f8664283.mp4",
@@ -422,7 +424,7 @@
     "caption_sha": "dc3714216a9bd986",
     "render_sha": "60f32e4d81959dbb",
     "cover": "https://static.metricool.com/video/4530374/202612/08333490445a4bb5.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/b60167d839464b68.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/14a232e50e864392.mp4"
    },
    "youtube_upload": {
     "video_id": "jNQF9PiS2GM",
@@ -430,7 +432,9 @@
     "scheduled": "2027-01-17T15:00:00",
     "caption_sha": "dc3714216a9bd986",
     "render_sha": "60f32e4d81959dbb"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top pine"
   },
   {
    "id": "car-wash",
@@ -464,19 +468,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 1682.9,
+   "cover_at": 2190.3,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/car-wash.jpg",
    "cover_shift": 90,
    "caption_y": 1540,
    "metricool": {
-    "post_id": 476091356,
+    "post_id": 494267342,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091356
+      "post_id": 494267342
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/f23d887fd900434d.mp4",
@@ -484,7 +488,7 @@
     "caption_sha": "b81d7489784513c1",
     "render_sha": "1d8dfa9d195e2bbc",
     "cover": "https://static.metricool.com/video/4530374/202612/44bd16f25f414216.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/d0b5d61b1f8d4e39.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/44891b95899a4f20.mp4"
    },
    "youtube_upload": {
     "video_id": "TI5md9XwOq0",
@@ -492,7 +496,9 @@
     "scheduled": "2027-01-18T15:00:00",
     "caption_sha": "b81d7489784513c1",
     "render_sha": "1d8dfa9d195e2bbc"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant forest"
   },
   {
    "id": "break-even-math",
@@ -528,7 +534,7 @@
     "facebook"
    ],
    "cover_with": "on The #2 Septic Podcast",
-   "cover_at": 2241.9,
+   "cover_at": 2270.1,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/break-even-math.jpg",
    "cover_shift": 0,
@@ -546,21 +552,21 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091468
+      "post_id": 494295485
      },
      {
       "networks": [
        "instagram"
       ],
-      "post_id": 476091484
+      "post_id": 494228532
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/dcdc10e4815747ad.mp4",
     "scheduled": "2027-01-18T10:00:00",
     "caption_sha": "69bdbf4dc41782b0",
     "render_sha": "370a50233ff0d9cc",
-    "cover": "https://static.metricool.com/video/4530374/202612/98018a49059e416c.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/94f6367e9a444790.mp4"
+    "cover": "https://static.metricool.com/video/4530374/202612/3ae51980a35a49bb.jpg",
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/28a16944751e4e8a.mp4"
    },
    "youtube_upload": {
     "video_id": "JKcrQk-zWT8",
@@ -568,7 +574,9 @@
     "scheduled": "2027-01-18T10:00:00",
     "caption_sha": "69bdbf4dc41782b0",
     "render_sha": "370a50233ff0d9cc"
-   }
+   },
+   "cover_who": "host",
+   "cover_look": "cut berry"
   },
   {
    "id": "eight-million-gallons",
@@ -600,7 +608,7 @@
     "tiktok",
     "facebook"
    ],
-   "cover_at": 893.7,
+   "cover_at": 2137.2,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/eight-million-gallons.jpg",
    "cover_shift": 90,
@@ -618,7 +626,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091622
+      "post_id": 494263187
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/d5ca05204d4f4039.mp4",
@@ -626,7 +634,7 @@
     "caption_sha": "2ec050b1cb3ff8ab",
     "render_sha": "ee03320822b50603",
     "cover": "https://static.metricool.com/video/4530374/202612/06ff20c507a24b67.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/0abb768c91564148.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5252f1477a1a4d95.mp4"
    },
    "youtube_upload": {
     "video_id": "nqxQCUrkewk",
@@ -634,7 +642,9 @@
     "scheduled": "2027-01-19T10:00:00",
     "caption_sha": "2ec050b1cb3ff8ab",
     "render_sha": "ee03320822b50603"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top mint"
   },
   {
    "id": "county-testing",
@@ -666,19 +676,19 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 1115.4,
+   "cover_at": 1286.4,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/county-testing.jpg",
    "cover_shift": 90,
    "caption_y": 1540,
    "metricool": {
-    "post_id": 476091769,
+    "post_id": 494267455,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091769
+      "post_id": 494267455
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/bdcada016e9a462a.mp4",
@@ -686,7 +696,7 @@
     "caption_sha": "25a31a394e7c04cf",
     "render_sha": "db6ac1d5bce893b4",
     "cover": "https://static.metricool.com/video/4530374/202612/ce0599cb8e084bac.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/13b439fa5ee3414e.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/23b7f8ca44004aa7.mp4"
    },
    "youtube_upload": {
     "video_id": "aVP4XX6tESI",
@@ -694,7 +704,9 @@
     "scheduled": "2027-01-19T15:00:00",
     "caption_sha": "25a31a394e7c04cf",
     "render_sha": "db6ac1d5bce893b4"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "cut forest"
   },
   {
    "id": "permits-first",
@@ -731,7 +743,7 @@
     "tiktok",
     "facebook"
    ],
-   "cover_at": 2357.9,
+   "cover_at": 2057.4,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/permits-first.jpg",
    "cover_shift": 90,
@@ -749,7 +761,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091874
+      "post_id": 494263511
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/873ddd7fbeaa4077.mp4",
@@ -757,7 +769,7 @@
     "caption_sha": "0a4d4d7db7ba72c6",
     "render_sha": "6e0a364ea68caae1",
     "cover": "https://static.metricool.com/video/4530374/202612/f1bcb8002ece498d.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/4dc7a6f7fb5b4c10.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/eaf5c680238f4b7e.mp4"
    },
    "youtube_upload": {
     "video_id": "A4nc-rpsysk",
@@ -765,7 +777,9 @@
     "scheduled": "2027-01-20T10:00:00",
     "caption_sha": "0a4d4d7db7ba72c6",
     "render_sha": "6e0a364ea68caae1"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant pine"
   },
   {
    "id": "young-man-old-game",
@@ -798,7 +812,7 @@
     "youtube",
     "tiktok"
    ],
-   "cover_at": 2792.0,
+   "cover_at": 621.7,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/young-man-old-game.jpg",
    "cover_shift": 90,
@@ -810,13 +824,13 @@
     ]
    ],
    "metricool": {
-    "post_id": 476091970,
+    "post_id": 494267574,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476091970
+      "post_id": 494267574
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/b96bcff1b0154dc0.mp4",
@@ -824,7 +838,7 @@
     "caption_sha": "f81781ba4a50d8a8",
     "render_sha": "e898252b743d881b",
     "cover": "https://static.metricool.com/video/4530374/202612/ebce9f47147a434f.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/336a3cef8afb4526.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/5253146eb04c418a.mp4"
    },
    "youtube_upload": {
     "video_id": "MQGRz4FK6l4",
@@ -832,7 +846,9 @@
     "scheduled": "2027-01-20T15:00:00",
     "caption_sha": "f81781ba4a50d8a8",
     "render_sha": "e898252b743d881b"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "top berry"
   },
   {
    "id": "get-uncomfortable",
@@ -864,7 +880,7 @@
     "tiktok",
     "facebook"
    ],
-   "cover_at": 3063.1,
+   "cover_at": 1924.5,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/get-uncomfortable.jpg",
    "cover_shift": 90,
@@ -882,7 +898,7 @@
       "networks": [
        "tiktok"
       ],
-      "post_id": 476092102
+      "post_id": 494263830
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/ffef2a0f652a45b7.mp4",
@@ -890,7 +906,7 @@
     "caption_sha": "33a53bb3d4b33655",
     "render_sha": "81f13ee7e8134574",
     "cover": "https://static.metricool.com/video/4530374/202612/3b952c9fbd984842.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/74ad7b7292524ff8.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/1c3c2388a6d64b9d.mp4"
    },
    "youtube_upload": {
     "video_id": "gRvLnKCUrCw",
@@ -898,7 +914,9 @@
     "scheduled": "2027-01-21T10:00:00",
     "caption_sha": "33a53bb3d4b33655",
     "render_sha": "81f13ee7e8134574"
-   }
+   },
+   "cover_who": "guest",
+   "cover_look": "slant mint"
   },
   {
    "id": "saved-half-million",
@@ -933,19 +951,19 @@
     "tiktok"
    ],
    "cover_with": "with Jon Jouvenaux of VibraWaste",
-   "cover_at": 2915.3,
+   "cover_at": 2004.2,
    "cover_raise": 200,
    "cover": "07_notes/shorts/covers/saved-half-million.jpg",
    "cover_shift": 60,
    "caption_y": 1196,
    "metricool": {
-    "post_id": 476092207,
+    "post_id": 494263908,
     "posts": [
      {
       "networks": [
        "tiktok"
       ],
-      "post_id": 476092207
+      "post_id": 494263908
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/c311bdae944d4df3.mp4",
@@ -953,7 +971,7 @@
     "caption_sha": "5fd30ce685dfda0a",
     "render_sha": "81f9507de13f0e52",
     "cover": "https://static.metricool.com/video/4530374/202612/72c4ad179b3e4800.jpg",
-    "tiktok_media": "https://static.metricool.com/video/4530374/202612/100ca1c7b6984f20.mp4"
+    "tiktok_media": "https://static.metricool.com/video/4530374/202612/9a586f3287b44d60.mp4"
    },
    "youtube_upload": {
     "video_id": "FYfl53vfA_I",
@@ -961,7 +979,8 @@
     "scheduled": "2027-01-21T15:00:00",
     "caption_sha": "5fd30ce685dfda0a",
     "render_sha": "81f9507de13f0e52"
-   }
+   },
+   "cover_look": "top forest"
   },
   {
    "id": "compilation",
@@ -1071,8 +1090,8 @@
    "render": "05_exports/compilation/compilation.mp4",
    "approved": false,
    "publish_at": "2027-01-15T09:00:00",
-   "cover_at": 245.0,
-   "cover_title": "Septic dump *full?*",
+   "cover_at": 2216.9,
+   "cover_title": "Septic dump full? He pays under half",
    "cover_raise": 110,
    "cover_fade": "soft",
    "youtube": {
@@ -1082,21 +1101,23 @@
    "cover": "07_notes/shorts/covers/compilation.jpg",
    "cover_shift": 150,
    "metricool": {
-    "post_id": 491955376,
+    "post_id": 494228220,
     "posts": [
      {
       "networks": [
        "instagram"
       ],
-      "post_id": 491955376
+      "post_id": 494228220
      }
     ],
     "media": "https://static.metricool.com/video/4530374/202612/df608019c0444a37.mp4",
     "scheduled": "2027-01-15T09:00:00",
     "caption_sha": "53fc308814975bdc",
     "render_sha": "2c3e82cf2aff2f62",
-    "cover": "https://static.metricool.com/video/4530374/202612/7dff59b1785e4d69.jpg"
-   }
+    "cover": "https://static.metricool.com/video/4530374/202612/3479bba42a274a83.jpg"
+   },
+   "cover_who": "guest",
+   "cover_look": "slant mint"
   }
  ],
  "moment_starts": [
