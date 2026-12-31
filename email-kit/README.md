@@ -17,3 +17,11 @@ first, then copy to the repos that use them:
 
 Buttons are Night Forest with white text, links are Pine, quoted text sits on Pale Mint. Red stays for problems.
 Emails written as a letter from a person (Bill's scripts, post reviews, the growth plan) are not framed.
+
+## Website form lead emails
+
+`lead-mailframe.js` is the same header for the email a website form sends to the client. Each client site carries it as
+`functions/_lib/mailframe.js` (`astro/functions/_lib/` on the rebuilt sites), and the site kit does from 1.14.0
+(`architect/launch-kit/kit`). It is only for mail to the client: anything a visitor or job applicant receives stays in
+the client's own name. Left out: Diamond H3, Aeris, and the clients moving to Main Course Media (Family First, Grace Air,
+AryCo, Lamance).
