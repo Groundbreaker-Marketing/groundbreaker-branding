@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "updated": "2026-12-30",
+  "version": "1.4.2",
+  "updated": "2027-01-01",
   "_consumers": "Every dashboard that carries the kit, and where each dist file lands in it. Paths are relative to ~/apps. sync.mjs writes these; each repo then ships its own PR and deploy.",
   "consumers": [
     {

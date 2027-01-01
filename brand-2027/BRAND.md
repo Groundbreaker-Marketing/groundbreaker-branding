@@ -10,11 +10,14 @@ The full guide is `Groundbreaker-Brand-Guide.pdf` (13 pages). The rules in short
 |---|---|---|
 | Night Forest | `#0D2925` | Main dark background, all dark text |
 | Pine | `#2C5A4D` | Second green: panels, charts, icons |
-| Pale Mint | `#DDF4EC` | Light backgrounds, type on dark green |
+| Pale Mint | `#DDF4EC` | Type and the logo on dark green, thin rules, small highlights. Never the background of a section, panel or page (Ashley, 2027-01-01): use white or light gray `#F4F6F5` |
 | Berry | `#8C2F47` | The accent, about 10%: one berry thing per piece |
 | Lime | `#CDEC60` | The cut in the GM mark and small highlights only |
 
 - **Fonts:** Gloock for headlines (one weight, upper and lowercase, 24 px or larger). Source Serif 4 Semibold (600) for big numbers: prices, stats, dashboard figures (Ashley, 2026-12-30: Gloock numbers are hard to read). DM Sans for the rest.
+- **Logo lettering (Ashley, 2027-01-01):** "Groundbreaker" over "Marketing" in Gloock, capital M, letter spacing opened
+  0.05 em so no letters touch, Marketing at 104 against 128. Josh found the first version (lowercase m, tight spacing)
+  hard to read. `source/logo.py` rebuilds the files (`pip install fonttools uharfbuzz`; the font is in `source/fonts`).
 - **Logo:** `logos/full-logo` and `logos/gm-mark`, named by background: on-dark, on-light, on-berry, one-color-dark,
   one-color-white. Full logo 140 px minimum; below that use the mark alone. Clear space is a third of the mark's width.
 - **Shape:** the angled cut from the GM mark, oversized. No leaves, ferns, shadows or clip art.

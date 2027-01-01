@@ -15,8 +15,12 @@ first, then copy to the repos that use them:
 | ops-dashboard | `src/notify/mailframe.js` |
 | client-access | `functions/_lib/mailframe.js` |
 
-Buttons are Night Forest with white text, links are Pine, quoted text sits on Pale Mint. Red stays for problems.
+Buttons are Night Forest with white text, links are Pine, quoted text sits on light gray `#F4F6F5` (no mint backgrounds: Ashley, 2027-01-01). Red stays for problems.
 Emails written as a letter from a person (Bill's scripts, post reviews, the growth plan) are not framed.
+
+The logo is one hosted file, `images/newsletter/email-logo-on-dark-b47f80d2.png` in the `gbm-podcast` R2 bucket. To change the
+logo in every email at once, put the new 780 x 156 PNG at that same name and purge its URL in Cloudflare (done 2027-01-01
+for the capital M logo), so no repo needs a new copy of the frame.
 
 ## Website form lead emails
 
