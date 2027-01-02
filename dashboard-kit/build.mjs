@@ -88,15 +88,17 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 // It lists only the apps that email can open, and only when there are two or more.
 // Pass the page's section \`tabs\` here too (the items for tabs(), or HTML tabs() already made) so
 // the bar and tabs stick to the top of the screen together while the page scrolls.
-export function bar({ app, home = '/', user = '', signOut = '', signOutLabel = 'Sign out', right = '', current = '', email = '', tabs: sections = '' }) {
+// \`badges\`: a count to show beside an app in the picker, by app id ({ 'team-chat': 3 }); the Apps menu shows their sum.
+export function bar({ app, home = '/', user = '', signOut = '', signOutLabel = 'Sign out', right = '', current = '', email = '', tabs: sections = '', badges = {} }) {
   const initial = String(user || '').trim().charAt(0).toUpperCase();
   const who = user ? \`<span class="gbm-av" aria-hidden="true">\${esc(initial)}</span><span class="gbm-user">\${esc(user)}</span>\` : '';
   const out = signOut ? \`<a href="\${esc(signOut)}">\${esc(signOutLabel)}</a>\` : '';
   const side = right || who || out ? \`<div class="gbm-right">\${right}\${who}\${out}</div>\` : '';
   const mine = current ? appsFor(email, current) : [];
-  const links = mine.map((a) => \`<a class="gbm-app-link\${a.id === current ? ' on" aria-current="page' : ''}" href="\${esc(a.url)}"><i></i>\${esc(a.name)}</a>\`).join('');
+  const links = mine.map((a) => \`<a class="gbm-app-link\${a.id === current ? ' on" aria-current="page' : ''}" href="\${esc(a.url)}"><i></i>\${esc(a.name)}\${badges[a.id] ? \`<span class="badge">\${esc(badges[a.id])}</span>\` : ''}</a>\`).join('');
+  const waiting = mine.reduce((n, a) => n + (Number(badges[a.id]) || 0), 0);
   const picker = mine.length > 1;
-  const menu = picker ? \`<details class="gbm-apps"><summary>Apps</summary><nav class="gbm-apps-menu" aria-label="Groundbreaker apps">\${links}</nav></details>\` : '';
+  const menu = picker ? \`<details class="gbm-apps"><summary>Apps\${waiting ? \` <span class="badge">\${waiting}</span>\` : ''}</summary><nav class="gbm-apps-menu" aria-label="Groundbreaker apps">\${links}</nav></details>\` : '';
   const rail = picker ? \`<nav class="gbm-rail" aria-label="Groundbreaker apps"><div class="gbm-rail-in"><span class="gbm-rail-h">Apps</span>\${links}</div></nav>\` : '';
   const strip = Array.isArray(sections) ? tabs(sections) : sections;
   return \`<div class="gbm-top"><header class="gbm-bar"><a class="gbm-brand" href="\${esc(home)}" aria-label="Groundbreaker Marketing \${esc(app)}, home">\${MARK}<span class="gbm-app">\${esc(app)}</span></a>\${menu}\${side}</header>\${strip}</div>\${rail}\`;

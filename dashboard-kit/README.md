@@ -73,6 +73,9 @@ When someone changes an allowlist, rebuild and sync: `node dashboard-kit/sync.mj
 every dashboard whose copy is now behind. Adding an app: an entry in `apps.json` with its gate,
 then sync and ship every consumer so the new link shows up everywhere.
 
+A count beside an app: pass `badges` to `bar()`, keyed by app id (`badges: { 'team-chat': 3 }`).
+Ops does this for the team chat's unread messages; the other dashboards show the link with no count.
+
 Static page, same markup by hand: copy the `<header class="gbm-bar">…</header>` that `bar()`
 returns (a bare bar is sticky too), plus `FAVICON_FILE_LINKS` in the `<head>` (run `node -e "import('./dist/gbm-dash.js').then(m=>console.log(m.bar({app:'Name'})))"`).
 
