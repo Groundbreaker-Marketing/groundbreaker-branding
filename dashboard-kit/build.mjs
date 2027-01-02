@@ -89,12 +89,13 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 // Pass the page's section \`tabs\` here too (the items for tabs(), or HTML tabs() already made) so
 // the bar and tabs stick to the top of the screen together while the page scrolls.
 // \`badges\`: a count to show beside an app in the picker, by app id ({ 'team-chat': 3 }); the Apps menu shows their sum.
-export function bar({ app, home = '/', user = '', signOut = '', signOutLabel = 'Sign out', right = '', current = '', email = '', tabs: sections = '', badges = {} }) {
+// \`hide\`: app ids to leave out for this viewer, when the app rendering the page knows its own gate better than the list does.
+export function bar({ app, home = '/', user = '', signOut = '', signOutLabel = 'Sign out', right = '', current = '', email = '', tabs: sections = '', badges = {}, hide = [] }) {
   const initial = String(user || '').trim().charAt(0).toUpperCase();
   const who = user ? \`<span class="gbm-av" aria-hidden="true">\${esc(initial)}</span><span class="gbm-user">\${esc(user)}</span>\` : '';
   const out = signOut ? \`<a href="\${esc(signOut)}">\${esc(signOutLabel)}</a>\` : '';
   const side = right || who || out ? \`<div class="gbm-right">\${right}\${who}\${out}</div>\` : '';
-  const mine = current ? appsFor(email, current) : [];
+  const mine = current ? appsFor(email, current).filter((a) => a.id === current || !hide.includes(a.id)) : [];
   const links = mine.map((a) => \`<a class="gbm-app-link\${a.id === current ? ' on" aria-current="page' : ''}" href="\${esc(a.url)}"><i></i>\${esc(a.name)}\${badges[a.id] ? \`<span class="badge">\${esc(badges[a.id])}</span>\` : ''}</a>\`).join('');
   const waiting = mine.reduce((n, a) => n + (Number(badges[a.id]) || 0), 0);
   const picker = mine.length > 1;
